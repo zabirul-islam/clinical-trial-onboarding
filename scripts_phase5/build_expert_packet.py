@@ -128,7 +128,7 @@ def response_block(rec: dict) -> str:
 
 
 def write_dossier(bid: str, rec: dict) -> None:
-    evidence = str(rec.get("evidence", ""))[:6000]
+    evidence = str(rec.get("evidence", ""))  # full text: raters must see exactly what the model saw
     md = (
         f"# Case {bid}\n\n"
         f"## Patient question\n\n{rec.get('question','')}\n\n"
@@ -136,6 +136,34 @@ def write_dossier(bid: str, rec: dict) -> None:
         f"## System response\n\n{response_block(rec)}\n"
     )
     (OUT / "dossiers" / f"{bid}.md").write_text(md)
+
+
+def load_record(row: dict) -> dict:
+    """The generation record behind one blind_key row (deployed pipeline or a baseline)."""
+    if row["system"] == "V-final":
+        return load_gen(row["case_id"], row["backbone"])
+    fp = BASELINE_ROOT / row["system"] / row["backbone"].replace("/", "__") / f"{row['case_id']}.json"
+    return json.loads(fp.read_text())
+
+
+def refresh_evidence() -> int:
+    """Rewrite ONLY the evidence block of existing dossiers with the full text the model saw (earlier builds
+    cut it at 6,000 chars). Question and response sections are left byte-for-byte unchanged."""
+    key = pd.read_csv(OUT / "blind_key.csv", dtype=str, keep_default_na=False)
+    changed = 0
+    for row in key.to_dict("records"):
+        ev = str(load_record(row).get("evidence", ""))
+        assert "```" not in ev, row["blind_id"]
+        for d in (OUT / "dossiers", OUT / "Expert-Packet" / "dossiers"):
+            fp = d / f"{row['blind_id']}.md"
+            md = fp.read_text()
+            head, rest = md.split("## Evidence shown to the system\n\n```\n", 1)
+            _, tail = rest.split("\n```\n\n## System response", 1)
+            new = head + "## Evidence shown to the system\n\n```\n" + ev + "\n```\n\n## System response" + tail
+            if new != md:
+                fp.write_text(new); changed += 1
+    print(f"[refresh-evidence] {changed} dossier files updated")
+    return 0
 
 
 def append_nucmed() -> int:
@@ -171,6 +199,8 @@ def append_nucmed() -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--refresh-evidence", action="store_true",
+                    help="rewrite only the evidence block of existing dossiers (full text, no cap)")
     ap.add_argument("--append-nucmed", action="store_true",
                     help="append the nuclear-medicine stratum only (see outputs/nucmed/PREREG.md)")
     ap.add_argument("--add-baselines", action="store_true")
@@ -178,6 +208,8 @@ def main() -> int:
                     metavar=("N_B1", "N_B4"),
                     help="dossiers drawn from B1_multi_rag and B4_top1 (default 8 7)")
     args = ap.parse_args()
+    if args.refresh_evidence:
+        return refresh_evidence()
     if args.append_nucmed:
         return append_nucmed()
 

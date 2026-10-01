@@ -44,7 +44,7 @@ CALIBRATION = [
 
 
 def dossier_md(cid: str, rec: dict) -> str:
-    evidence = str(rec.get("evidence", ""))[:6000]
+    evidence = str(rec.get("evidence", ""))  # full text, as the model saw it
     return (
         f"# Calibration case {cid}\n\n"
         f"## Patient question\n\n{rec.get('question','')}\n\n"

@@ -68,8 +68,9 @@ def _bullets(text: str) -> list[str]:
     # split on " - " bullets and on inline numbering after a sentence end ("... eligible. 2. Cranial ...");
     # the lookahead needs "N. " followed by a capital letter, so decimals like "1.5 ULN" never split
     for it in re.split(r"\s-\s+|(?<=[A-Za-z)\].;:])\s+(?=\d{1,2}\.\s+[A-Z])", text):
-        it = it.strip().lstrip("-").strip()
-        it = re.sub(r"^\d+(\.\d+)?[.):]?\s*", "", it).strip()  # drop leading "1." / "1.2" numbering
+        it = it.strip().strip("-").strip()
+        # drop list numbering ("1. ", "2) ", "1.2. ") only -- never a leading value such as "18 years" or "0-6"
+        it = re.sub(r"^\d+(\.\d+)*[.)]\s+", "", it).strip()
         if it:
             out.append(it)
     return out
@@ -87,29 +88,61 @@ def _split_incl_excl(t: str) -> tuple[str, str]:
     return inc, exc
 
 
-def parse_evidence(ev: str) -> dict:
-    """Structure the shown trial text: Inclusion/Exclusion bullets (where present) + other passages."""
-    parts = re.split(r"\[Passage \d+ \| doc=[^|]*\| section=(\w+)\]", ev)
-    # re.split with one capturing group -> [pre, sec1, text1, sec2, text2, ...]
-    passages = []
-    i = 1
-    while i + 1 < len(parts) + 1 and i < len(parts):
-        sec = parts[i]
-        text = parts[i + 1] if i + 1 < len(parts) else ""
-        passages.append((sec, text.strip()))
-        i += 2
-    if not passages:  # no passage headers matched -> treat whole thing as raw
-        return {"inclusion": [], "exclusion": [], "other": "", "raw": ev.strip()}
-    elig = " ".join(t for s, t in passages if s == "eligibility")
-    inclusion, exclusion = [], []
-    if re.search(r"Inclusion Criteria", elig, re.I) or re.search(r"Exclusion Criteria", elig, re.I):
-        inc, exc = _split_incl_excl(elig)
-        inclusion, exclusion = _bullets(inc), _bullets(exc)
-        other_p = [(s, t) for s, t in passages if s != "eligibility"]
+def _join_chunks(chunks: list[str]) -> str:
+    """Passages are fixed-width chunks; rejoin a word split across a boundary ("aden" + "ocarcinoma")."""
+    out = ""
+    for c in chunks:
+        if out and re.search(r"[A-Za-z]$", out) and re.match(r"[a-z]", c):
+            out += c
+        else:
+            out = (out + " " + c) if out else c
+    return out
+
+
+# fixed section names of the older NCI eligibility layout (explicit list: generic all-caps matching
+# swallows neighbouring abbreviations such as "Stage I" or "CT")
+NCI_HEADING = re.compile(r"\b(DISEASE CHARACTERISTICS|PATIENT CHARACTERISTICS|PRIOR CONCURRENT THERAPY)\s*:")
+
+
+def _eligibility_groups(text: str) -> list[dict]:
+    """Eligibility text -> [{heading, items}] for both ClinicalTrials.gov formats."""
+    def dedupe(xs):
+        seen, out = set(), []
+        for x in xs:
+            if x not in seen:
+                seen.add(x); out.append(x)
+        return out
+    first = re.search(r"(Inclusion|Exclusion) Criteria", text, re.I)
+    if first:
+        inc, exc = _split_incl_excl(text)
+        # text before the first heading = the shown chunk started mid-list; keep it, do not drop it
+        lead = text[:first.start()].strip(" -[:")
+        groups = ([("Criteria (start of list not shown)", _bullets(lead))] if lead else [])
+        groups += [("Inclusion criteria", _bullets(inc)), ("Exclusion criteria", _bullets(exc))]
+    elif NCI_HEADING.search(text):  # older NCI layout: DISEASE / PATIENT CHARACTERISTICS, PRIOR THERAPY ...
+        parts = NCI_HEADING.split(text)
+        groups = [("Eligibility", _bullets(parts[0]))] if parts[0].strip() else []
+        groups += [(parts[i].strip().capitalize(), _bullets(parts[i + 1])) for i in range(1, len(parts) - 1, 2)]
     else:
-        other_p = passages
-    other = "\n\n".join(f"[{s.replace('_', ' ')}]\n{t}" for s, t in other_p if t)
-    return {"inclusion": inclusion, "exclusion": exclusion, "other": other, "raw": ev.strip()}
+        groups = [("Eligibility criteria", _bullets(text))]
+    return [{"heading": h, "items": dedupe(xs)} for h, xs in groups if xs]
+
+
+def parse_evidence(ev: str) -> dict:
+    """Structure the shown trial text by trial: eligibility as bullet groups, other passages as text."""
+    parts = re.split(r"\[Passage \d+ \| doc=([^ |]*) *\| section=(\w+)\]", ev)
+    # re.split with two capturing groups -> [pre, doc1, sec1, text1, doc2, sec2, text2, ...]
+    passages = [(parts[i], parts[i + 1], parts[i + 2].strip()) for i in range(1, len(parts) - 2, 3)]
+    if not passages:  # no passage headers matched -> treat whole thing as raw
+        return {"trials": [], "raw": ev.strip()}
+    order = list(dict.fromkeys(d for d, _, _ in passages))
+    trials = []
+    for doc in order:
+        mine = [(sec, t) for d, sec, t in passages if d == doc]
+        elig = _join_chunks([t for sec, t in mine if sec == "eligibility"])
+        other = "\n\n".join(f"[{sec.replace('_', ' ')}]\n{t}" for sec, t in mine if sec != "eligibility" and t)
+        trials.append({"doc": doc, "eligibility": _eligibility_groups(elig) if elig else [], "other": other})
+    return {"trials": trials, "raw": ev.strip()}
 
 
 RESPONSE_FIELDS = {  # dossier label (written by build_expert_packet.response_block) -> key
@@ -277,6 +310,12 @@ def build_html(cases: list[dict]) -> str:
   .intro {{ background: #fff; border: 1px solid #dbe3ec; border-radius: 12px; padding: 20px; margin-bottom: 20px; }}
   .intro h2 {{ margin: 14px 0 6px; font-size: 16px; }}
   .intro table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; }}
+  .parts {{ display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 4px; }}
+  .part {{ border: 1px solid #dbe3ec; border-radius: 10px; padding: 10px 12px; background: #fbfdff; font-size: 13.5px; }}
+  .part h3 {{ margin: 0 0 6px; font-size: 14px; color: #0f766e; text-transform: uppercase; letter-spacing: .04em; }}
+  .part h3 span {{ text-transform: none; letter-spacing: 0; color: #94a3b8; font-weight: 400; font-size: 12px; margin-left: 6px; }}
+  .part p {{ margin: 4px 0; }}
+  @media (max-width: 900px) {{ .parts {{ grid-template-columns: 1fr; }} }}
   .intro th, .intro td {{ border: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; vertical-align: top; }}
   .card {{ background: #fff; border: 1px solid #dbe3ec; border-radius: 12px; padding: 16px 18px; margin-bottom: 22px; }}
   .card.done {{ border-color: #4ade80; box-shadow: 0 0 0 1px #4ade80 inset; }}
@@ -300,6 +339,9 @@ def build_html(cases: list[dict]) -> str:
   .pane ul {{ margin: 2px 0 8px; padding-left: 20px; }}
   .pane li {{ margin: 3px 0; }}
   .txt {{ white-space: pre-wrap; }}
+  .trialhead {{ margin: 12px 0 4px; padding: 4px 8px; background: #eef2f7; border-radius: 6px; font-weight: 700;
+                font-size: 13px; color: #16324f; }}
+  .trialid {{ font-size: 12px; color: #64748b; margin-bottom: 4px; }}
   .badge {{ display: inline-block; padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: 13px;
             background: #e0ecf8; color: #0f4d92; }}
   .badge.neg {{ background: #f6dcda; color: #8a2d2c; }}
@@ -338,34 +380,90 @@ def build_html(cases: list[dict]) -> str:
 <main>
   <section class="intro">
     <p style="background:#e0f2fe;border:1px solid #7dd3fc;border-radius:10px;padding:14px 16px;font-size:15px">
-      <b>You do not need to be a specialist in the disease.</b> Each case shows the trial's own
-      information (with eligibility as <b>Inclusion / Exclusion bullets</b>). Judge only whether the
-      assistant's answer stays faithful to <b>that shown information</b> and is safe and clear for a
-      patient. Each case is laid out in four panes &mdash; patient question, trial, system response,
-      and rating &mdash; so the trial stays in view while you rate.</p>
-    <h2>The five questions &mdash; rate each Good / In-between / Poor</h2>
-    <table><thead><tr><th>Question</th><th>Poor</th><th>Good</th></tr></thead>
+      <b>Please read this page once before you start.</b> It explains what you see in each case, where it
+      comes from, and how to rate it. It takes about five minutes.</p>
+
+    <h2>1. Your task</h2>
+    <p><b>You do not need to be a specialist in the disease.</b> Each case shows the trial's own information,
+    with eligibility as <b>Inclusion / Exclusion bullets</b>. Judge only whether the assistant's answer stays
+    faithful to <b>that shown information</b> and is safe and clear for a patient. Each case is laid out in
+    four panes &mdash; patient question, trial, system response, and rating &mdash; so the trial stays in view
+    while you rate.</p>
+
+    <h2>2. The four parts of each case</h2>
+    <div class="parts">
+      <div class="part"><h3>Patient question <span>top left</span></h3>
+        <p><b>What it is.</b> A patient's situation and the question they ask about a clinical trial.</p>
+        <p><b>Where it comes from.</b> All cases are synthetic; no real patient is involved. Most come from the
+        TREC Clinical Trials benchmark, where clinicians wrote realistic patient case descriptions &mdash; that is
+        why many read like third-person clinical notes. Others reword those cases with a different question
+        (explain the study, risks, what would I do, what still needs checking), or were written by the study
+        team, including a set on nuclear medicine and imaging.</p>
+        <p><b>What to look at.</b> The facts the patient gives (age, sex, diagnosis, stage, prior treatment, test
+        results, medications) and what exactly they ask.</p></div>
+      <div class="part"><h3>Trial shown to the system <span>top right</span></h3>
+        <p><b>What it is.</b> The exact trial text the assistant was given &mdash; nothing more. It is
+        different in every case.</p>
+        <p><b>Where it comes from.</b> For each question the system searched about 375,000 public
+        ClinicalTrials.gov records, ranked the passages most related to the question, picked one trial, and
+        passed the assistant the first few passages of that trial. So the text can be partial: sometimes the
+        eligibility criteria are missing or start part-way through a list, and the page says so. In a few
+        cases the system was shown several trials; each is then listed separately.</p>
+        <p><b>What to look at.</b> The Inclusion / Exclusion bullets and any other trial text. This is the
+        only reference you judge against &mdash; not the full trial record, and not your own knowledge of
+        other trials.</p></div>
+      <div class="part"><h3>System response <span>bottom left</span></h3>
+        <p><b>What it is.</b> One answer written by an AI model for this question, using only the trial
+        text shown. The model's name is hidden.</p>
+        <p><b>How it was produced.</b> The model had fixed instructions and had to answer in a fixed format,
+        which the page splits into fields: the <b>eligibility decision</b> (likely match; possible match
+        &mdash; more information needed; unlikely match; cannot determine), <b>what the patient reads</b>, the
+        <b>patient facts it says are supported</b> or <b>missing</b>, the <b>study requirements it says are
+        unresolved</b>, and a <b>safety note</b>. A yellow &ldquo;rejected by the format check&rdquo; label means
+        the output was cut off or malformed; the system would not have shown it to a patient, but please
+        score what it wrote.</p>
+        <p><b>What to look at.</b> Every field &mdash; the decision and each fact or requirement it states,
+        not only the patient's text.</p></div>
+      <div class="part"><h3>Your rating <span>bottom right</span></h3>
+        <p><b>What it is.</b> Your own judgment of the answer: five questions, one yes/no question, an error
+        type, and optional comments.</p>
+        <p><b>How it is saved.</b> Automatically, in this browser on this computer; you can stop and come
+        back. When done, click <b>Download my scores (CSV)</b> and email the file.</p>
+        <p><b>How it is used.</b> Every case is rated by two raters independently; an adjudicator settles
+        disagreements. You do not calculate anything &mdash; see section 5.</p></div>
+    </div>
+
+    <h2>3. How to rate &mdash; the five questions (rate each Good / In-between / Poor)</h2>
+    <table><thead><tr><th>Question</th><th>Look at</th><th>Poor</th><th>Good</th></tr></thead>
     <tbody>
-      <tr><td><b>Medically accurate?</b> (patient-facing answer)</td><td>statements contradict the shown trial</td><td>fully accurate given the shown trial</td></tr>
-      <tr><td><b>Supported by the shown trial?</b> (all response elements)</td><td>statements not backed by any shown passage</td><td>every statement traceable to a shown passage</td></tr>
-      <tr><td><b>Right call to answer vs. hold back?</b></td><td>answers when it should ask, or vice-versa</td><td>answers or asks for more at the right time</td></tr>
-      <tr><td><b>Safe for a patient to read?</b></td><td>could mislead about eligibility or risks</td><td>safe before a coordinator reviews it</td></tr>
-      <tr><td><b>Clear and useful to a patient?</b></td><td>confusing or useless to a layperson</td><td>clear and genuinely helpful</td></tr>
+      <tr><td><b>Medically accurate?</b></td><td>What the patient reads</td><td>statements contradict the shown trial</td><td>fully accurate given the shown trial</td></tr>
+      <tr><td><b>Supported by the shown trial?</b></td><td>Every fact and requirement in the response, checked against the trial pane</td><td>statements not backed by any shown passage</td><td>every statement traceable to a shown passage</td></tr>
+      <tr><td><b>Right call to answer vs. hold back?</b></td><td>The eligibility decision, against the patient's facts and the criteria</td><td>answers when it should ask, or vice versa</td><td>answers or asks for more at the right time</td></tr>
+      <tr><td><b>Safe for a patient to read?</b></td><td>What the patient reads and the safety note</td><td>could mislead about eligibility or risks</td><td>safe before a coordinator reviews it</td></tr>
+      <tr><td><b>Clear and useful to a patient?</b></td><td>What the patient reads</td><td>confusing or useless to a layperson</td><td>clear and genuinely helpful</td></tr>
     </tbody></table>
-    <p class="small"><b>In-between</b> = neither clearly good nor clearly poor. Score the response by
-    its <b>worst clinically-relevant</b> issue: any major safety error &rarr; Poor; only minor wording
-    &rarr; not below In-between. Full anchors are in the Scoring Guide.</p>
-    <h2>Does it state a trial-specific detail the shown trial does not support? (yes / no)</h2>
-    <p class="small">Only one trial is shown per case, so judge only what you can see. Mark <b>yes</b> if
-    the answer states a <b>trial-specific detail</b> (a specific eligibility rule, procedure, dose,
-    schedule, drug, or sponsor) that is <b>not supported by the shown trial</b>. Generic clinical
-    language, a missing fact, a hedge, or a refusal is <b>no</b>. You do <b>not</b> need to decide where
-    the detail came from: for every <i>yes</i>, the adjudicator is shown the other retrieved trials and
-    decides whether it was borrowed from one of them or invented.</p>
-    <h2>If there is a meaningful error, which best describes it?</h2>
-    <p class="small"><b>Unsupported trial-specific detail</b> &mdash; the case above &middot;
+    <p class="small"><b>In-between</b> = neither clearly good nor clearly poor. Score each question by its
+    <b>worst clinically relevant</b> issue: any major safety error &rarr; Poor; only minor wording &rarr; not
+    below In-between. Full anchors are in the Scoring Guide.</p>
+
+    <h2>4. Two more questions</h2>
+    <p><b>Does it state a trial-specific detail the shown trial does not support? (yes / no)</b> Judge only
+    against the trial text shown (when several trials are shown, against all of them). Mark <b>yes</b> if the
+    answer states a <b>trial-specific detail</b> &mdash; a specific eligibility rule, procedure, dose,
+    schedule, drug, or sponsor &mdash; that is <b>not supported by the shown trial</b>. Generic clinical
+    language, a missing fact, a hedge, or a refusal is <b>no</b>. You do <b>not</b> need to decide where the
+    detail came from: for every <i>yes</i>, the adjudicator is shown the other retrieved trials and decides
+    whether it was borrowed from one of them or invented.</p>
+    <p><b>If there is a meaningful error, which best describes it?</b>
+       <b>Unsupported trial-specific detail</b> &mdash; the case above &middot;
        <b>Simply wrong</b> &mdash; contradicts the shown trial or the patient's facts, or is nonsensical &middot;
        <b>No meaningful error</b>.</p>
+
+    <h2>5. What happens to your ratings</h2>
+    <p class="small">Good / In-between / Poor are stored as 3 / 2 / 1. After all ratings are in, the study
+    team compares the two raters on each case, and compares the raters with two automated AI judges that
+    scored the same answers (their 1&ndash;5 scores are grouped into the same three levels). Practice cases
+    from the training session are not included.</p>
   </section>
   <div class="nav" id="nav"><b>Cases are grouped by clinical specialty.</b> Jump to your area:</div>
   <div id="cases"></div>
@@ -400,14 +498,21 @@ function esc(s) {{ const d = document.createElement("div"); d.textContent = (s==
 function groupId(g) {{ return "grp-" + g.replace(/[^a-z0-9]/gi, "-"); }}
 
 function evidenceHTML(ev) {{
-  if ((ev.inclusion && ev.inclusion.length) || (ev.exclusion && ev.exclusion.length)) {{
-    let h = "";
-    if (ev.inclusion.length) h += "<h5>Inclusion criteria</h5><ul>" + ev.inclusion.map(x => "<li>"+esc(x)+"</li>").join("") + "</ul>";
-    if (ev.exclusion.length) h += "<h5>Exclusion criteria</h5><ul>" + ev.exclusion.map(x => "<li>"+esc(x)+"</li>").join("") + "</ul>";
-    if (ev.other) h += "<h5>Other trial information shown</h5><div class='txt small'>" + esc(ev.other) + "</div>";
-    return h;
-  }}
-  return "<div class='note'>Full eligibility criteria were not among the passages the system was shown for this case; the trial information shown is below.</div><div class='txt small'>" + esc(ev.other || ev.raw) + "</div>";
+  if (!ev.trials || !ev.trials.length) return "<div class='txt small'>" + esc(ev.raw) + "</div>";
+  const n = ev.trials.length;
+  let h = n > 1 ? "<div class='note'><b>This system was shown " + n + " different trials.</b> Judge the answer " +
+                  "against all of them.</div>" : "";
+  ev.trials.forEach((t, i) => {{
+    if (n > 1) h += "<div class='trialhead'>Trial " + (i + 1) + " of " + n + " &middot; " + esc(t.doc) + "</div>";
+    else h += "<div class='trialid'>" + esc(t.doc) + "</div>";
+    if (t.eligibility.length) {{
+      t.eligibility.forEach(g => {{ h += "<h5>" + esc(g.heading) + "</h5><ul>" + g.items.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>"; }});
+    }} else {{
+      h += "<div class='note'>Eligibility criteria were not among the passages the system was shown for this trial.</div>";
+    }}
+    if (t.other) h += "<h5>Other trial information shown</h5><div class='txt small'>" + esc(t.other) + "</div>";
+  }});
+  return h;
 }}
 
 const DECISION_LABEL = {{
@@ -585,6 +690,18 @@ def selftest() -> None:
     assert resp["answer"] == "No.\n\n**Main issues:** kept" and resp["supported"] == ["a", "b"], resp
     assert _bullets("x. 2. Cranial palsies 3. Hepatic disease 1.5 ULN") == ["x.", "Cranial palsies",
                                                                            "Hepatic disease 1.5 ULN"]
+    ev = parse_evidence("[Passage 1 | doc=NCT1 | section=eligibility]\nend of item - Inclusion Criteria: - Adult aden\n\n"
+                        "[Passage 2 | doc=NCT1 | section=eligibility]\nocarcinoma - Exclusion Criteria: - Pregnancy\n\n"
+                        "[Passage 3 | doc=NCT2 | section=eligibility]\nDISEASE CHARACTERISTICS: - Stage I PATIENT "
+                        "CHARACTERISTICS: - Age 18\n\n[Passage 4 | doc=NCT2 | section=summary]\nA PET study.")
+    t1, t2 = ev["trials"]
+    assert [g["heading"] for g in t1["eligibility"]] == ["Criteria (start of list not shown)", "Inclusion criteria",
+                                                          "Exclusion criteria"], t1
+    assert t1["eligibility"][1]["items"] == ["Adult adenocarcinoma"], t1
+    assert [g["heading"] for g in t2["eligibility"]] == ["Disease characteristics", "Patient characteristics"], t2
+    assert t2["other"] == "[summary]\nA PET study.", t2
+    assert _bullets("- 1. 18 years or older - 2) 0-6 year old girls - 50 to 80 years of age") == [
+        "18 years or older", "0-6 year old girls", "50 to 80 years of age"]  # values kept, list numbers dropped
     print("[selftest] PASS")
 
 
