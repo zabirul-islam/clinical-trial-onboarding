@@ -258,6 +258,20 @@ def load_cases() -> list[dict]:
     return cases
 
 
+PRACTICE_DIR = ROOT / "outputs" / "expert_review" / "meeting" / "calibration"
+
+
+def load_practice_cases() -> list[dict]:
+    """The 8 training (calibration) cases, for the meeting only; never part of the scored set."""
+    from build_calibration_dossiers import CALIBRATION
+    cases = []
+    for pos, (cal_id, _cid, _bb, area, _note) in enumerate(CALIBRATION, start=1):
+        d = parse_dossier((PRACTICE_DIR / "dossiers" / f"{cal_id}.md").read_text())
+        cases.append({"order": pos, "blind_id": cal_id, "specialty": area,
+                      "group": "Practice cases (not scored)", **d})
+    return cases
+
+
 # Five dimensions; 3-point scale (Good/In-between/Poor -> 3/2/1). CSV columns are *_1to3.
 DIMS = [
     ("factuality_1to3", "Medically accurate?",
@@ -280,7 +294,14 @@ CSV_COLUMNS = [
 ]
 
 
-def build_html(cases: list[dict]) -> str:
+def build_html(cases: list[dict], practice: bool = False) -> str:
+    title = "Practice Cases (not scored)" if practice else "Clinical Expert Review"
+    store_key = "clinreview_practice_v1" if practice else "clinreview_v2"   # never share storage
+    csv_name = "practice_scores.csv" if practice else "scoring_sheet_filled.csv"
+    practice_banner = ('<p style="background:#fff7d6;border:1px solid #f0c94a;border-radius:10px;'
+                       'padding:12px 16px;font-size:15px"><b>Practice page &mdash; these 8 cases are for the '
+                       'training session only and are not part of the study.</b> Nothing you enter here is '
+                       'analysed.</p>') if practice else ""
     data_json = json.dumps(cases)
     dims_json = json.dumps(DIMS)
     cols_json = json.dumps(CSV_COLUMNS)
@@ -290,7 +311,7 @@ def build_html(cases: list[dict]) -> str:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clinical Expert Review</title>
+<title>{title}</title>
 <style>
   :root {{ color-scheme: light; }}
   * {{ box-sizing: border-box; }}
@@ -371,7 +392,7 @@ def build_html(cases: list[dict]) -> str:
 </head>
 <body>
 <header>
-  <h1>Clinical Expert Review</h1>
+  <h1>{title}</h1>
   <div class="bar"><i id="barfill"></i></div>
   <span class="progress"><span id="done">0</span> / {n} scored</span>
   <button class="dl" onclick="downloadCSV()">Download my scores (CSV)</button>
@@ -379,6 +400,7 @@ def build_html(cases: list[dict]) -> str:
 </header>
 <main>
   <section class="intro">
+    {practice_banner}
     <p style="background:#e0f2fe;border:1px solid #7dd3fc;border-radius:10px;padding:14px 16px;font-size:15px">
       <b>Please read this page once before you start.</b> It explains what you see in each case, where it
       comes from, and how to rate it. It takes about five minutes.</p>
@@ -490,7 +512,7 @@ def build_html(cases: list[dict]) -> str:
 const CASES = {data_json};
 const DIMS = {dims_json};
 const COLS = {cols_json};
-const KEY = "clinreview_v2";
+const KEY = "{store_key}";
 let store = JSON.parse(localStorage.getItem(KEY) || "{{}}");
 
 function save() {{ localStorage.setItem(KEY, JSON.stringify(store)); refresh(); }}
@@ -685,7 +707,7 @@ function downloadCSV() {{
   }});
   const blob = new Blob([lines.join("\\n")], {{type:"text/csv"}});
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob); a.download = "scoring_sheet_filled.csv"; a.click();
+  a.href = URL.createObjectURL(blob); a.download = "{csv_name}"; a.click();
 }}
 
 render();
@@ -726,9 +748,11 @@ def main() -> int:
     if "--selftest" in sys.argv:
         selftest()
         return 0
-    cases = load_cases()
-    OUT.write_text(build_html(cases), encoding="utf-8")
-    print(f"[wrote] {OUT}  ({len(cases)} cases, {OUT.stat().st_size//1024} KB, self-contained)")
+    practice = "--practice" in sys.argv
+    cases = load_practice_cases() if practice else load_cases()
+    out = PRACTICE_DIR / "Practice.html" if practice else OUT
+    out.write_text(build_html(cases, practice), encoding="utf-8")
+    print(f"[wrote] {out}  ({len(cases)} cases, {out.stat().st_size//1024} KB, self-contained)")
     return 0
 
 
