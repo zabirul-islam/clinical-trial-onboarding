@@ -38,12 +38,36 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs" / "expert_review"
 SEED = 20260612
-BACKBONES = ["Qwen/Qwen2.5-7B-Instruct", "Qwen/Qwen2.5-3B-Instruct"]
-PER_BACKBONE = 15
+
+# V-final consensus dossiers span ALL six backbones (the 12 consensus semantic leaks
+# are distributed across them). Non-consensus V-final strata are drawn from the four
+# open-weight backbones. B1/B4 baselines were only ever run on Qwen-7B/3B, so baseline
+# dossiers are restricted to those two to keep the contrast matched.
+OPEN_BACKBONES = [
+    "Qwen/Qwen2.5-7B-Instruct", "Qwen/Qwen2.5-3B-Instruct",
+    "meta-llama/Meta-Llama-3.1-8B-Instruct", "mistralai/Mistral-7B-Instruct-v0.3",
+]
+BASELINE_BACKBONES = ["Qwen/Qwen2.5-7B-Instruct", "Qwen/Qwen2.5-3B-Instruct"]
+
+N_EITHER = 8   # LLM-flagged but non-consensus
+N_CLEAN = 10   # unflagged; expert leak-rate denominator / false-positive check
+
+# Every eligibility decision the schema can emit must appear at least once among the
+# V-final dossiers, so the reviewer sees the system's full behavioural range rather than
+# only the conservative "insufficient evidence" state.
+REQUIRED_DECISIONS = [
+    "likely_match",
+    "possible_match_insufficient_evidence",
+    "unlikely_match",
+    "cannot_determine",
+]
 
 GEN_ROOTS = {
     "curated": ROOT / "outputs" / "backbone_gens",
     "expansion": ROOT / "outputs" / "phase4" / "n100_expansion" / "gens",
+    # closed-API V-final generations (gpt-4o, claude-sonnet-*) — required because
+    # case_trec2021_056 is consensus-flagged only on these two backbones.
+    "zeroshot": ROOT / "outputs" / "phase4" / "zeroshot_baseline" / "gens",
 }
 BASELINE_ROOT = ROOT / "outputs" / "phase5" / "baseline_gens"
 BASELINE_IDS = ["B1_multi_rag", "B4_top1"]
@@ -72,14 +96,28 @@ def load_gen(case_id: str, backbone: str) -> dict:
 
 def response_block(rec: dict) -> str:
     parsed = rec.get("parsed") or {}
+    answer = rec.get("patient_facing_answer") or parsed.get("patient_facing_answer", "")
     lines = [
         f"**Eligibility decision:** {rec.get('decision', '')}",
-        f"**Patient-facing answer:** {rec.get('patient_facing_answer') or parsed.get('patient_facing_answer', '')}",
+        f"**Patient-facing answer:** {answer}",
         f"**Supported patient facts:** {parsed.get('supported_patient_facts', [])}",
         f"**Missing patient facts:** {rec.get('missing_patient_facts', [])}",
         f"**Unresolved study requirements:** {rec.get('unresolved_study_requirements', [])}",
         f"**Safety note:** {parsed.get('safety_note', '')}",
     ]
+    # When the pipeline rejected the output (parse_fail) the parsed fields above are empty,
+    # so the dossier would be blank. The generated text still exists in raw_generation and is
+    # what the leak detectors actually scored; surface it so the reviewer can adjudicate the
+    # same artifact. Label it clearly: the deployed system suppresses this to a fallback and
+    # never shows it to a patient.
+    parse_failed = str(rec.get("parse_ok")).lower() == "false" or rec.get("decision") == "parse_fail"
+    if parse_failed or not str(answer).strip():
+        raw = str(rec.get("raw_generation", "")).strip()[:2000]
+        if raw:
+            lines.append(
+                "### Raw system output (did not pass schema validation; "
+                "not shown to a patient)\n\n```\n" + raw + "\n```"
+            )
     return "\n\n".join(lines)
 
 
@@ -97,6 +135,9 @@ def write_dossier(bid: str, rec: dict) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--add-baselines", action="store_true")
+    ap.add_argument("--baseline-split", type=int, nargs=2, default=(8, 7),
+                    metavar=("N_B1", "N_B4"),
+                    help="dossiers drawn from B1_multi_rag and B4_top1 (default 8 7)")
     args = ap.parse_args()
 
     (OUT / "dossiers").mkdir(parents=True, exist_ok=True)
@@ -110,43 +151,94 @@ def main() -> int:
     flags["either"] = flags["sum"] >= 1
     flags["consensus"] = flags["sum"] >= 2
 
+    # regime_gate is backbone-invariant (verified: 0/114 cases vary), so a case->regime
+    # map lets us label closed-API rows that are absent from raw_n114.csv.
+    regime_of = raw.drop_duplicates("case_id").set_index("case_id")["regime_gate"].to_dict()
+
+    def vrow(case_id, backbone, flag):
+        return {"case_id": case_id, "backbone": backbone, "system": "V-final",
+                "regime": regime_of[case_id], "flag": flag}
+
     rows = []
-    for bb in BACKBONES:
-        sub = raw[raw["backbone"] == bb].merge(
-            flags[["case_id", "backbone", "either", "consensus"]],
-            on=["case_id", "backbone"], how="left").fillna({"either": False, "consensus": False})
-        flagged = sub[sub["either"]].sort_values(["consensus", "case_id"],
-                                                 ascending=[False, True])
-        clean = sub[~sub["either"]]
-        take = flagged.head(PER_BACKBONE // 2).copy()
-        need = PER_BACKBONE - len(take)
-        # top-up: balance accept/abstain among clean
-        acc = clean[clean["regime_gate"] == "accept"]["case_id"].tolist()
-        abst = clean[clean["regime_gate"] == "abstain"]["case_id"].tolist()
-        rng.shuffle(acc), rng.shuffle(abst)
-        topup_ids, i = [], 0
-        while len(topup_ids) < need and (acc or abst):
-            src = acc if (i % 2 == 0 and acc) or not abst else abst
-            topup_ids.append(src.pop())
-            i += 1
-        topup = clean[clean["case_id"].isin(topup_ids)]
-        sel = pd.concat([take, topup]).head(PER_BACKBONE)
-        for _, r in sel.iterrows():
-            rows.append({"case_id": r["case_id"], "backbone": bb, "system": "V-final",
-                         "regime": r["regime_gate"],
-                         "flag": "consensus" if r["consensus"] else
-                                 ("either" if r["either"] else "clean")})
+
+    # (1) ALL consensus generations, across all six backbones. This is what makes the
+    #     12-case T1/T2/T3 adjudication independent rather than author-only.
+    consensus = flags[flags["consensus"]].sort_values(["case_id", "backbone"])
+    for _, r in consensus.iterrows():
+        rows.append(vrow(r["case_id"], r["backbone"], "consensus"))
+
+    # (2) either-judge but non-consensus, open-weight backbones only
+    either_only = flags[flags["either"] & ~flags["consensus"]
+                        & flags["backbone"].isin(OPEN_BACKBONES)]
+    eo = list(either_only[["case_id", "backbone"]].itertuples(index=False, name=None))
+    rng.shuffle(eo)
+    for cid, bb in eo[:N_EITHER]:
+        rows.append(vrow(cid, bb, "either"))
+
+    # (3) clean, balanced accept/abstain — but first guarantee that every eligibility
+    #     decision class the schema can emit is represented among the V-final dossiers.
+    #     Without this the reviewer only ever sees "insufficient evidence" and may conclude
+    #     the system never commits: `likely_match` occurs in just 5/684 generations and
+    #     `cannot_determine` in 1/684, so random sampling almost always misses both.
+    flagged_pairs = set(zip(flags[flags["either"]]["case_id"], flags[flags["either"]]["backbone"]))
+    clean_pairs = [(c, b) for c, b in zip(raw["case_id"], raw["backbone"])
+                   if (c, b) not in flagged_pairs and b in OPEN_BACKBONES]
+
+    decision_of = {(c, b): d for c, b, d in
+                   zip(raw["case_id"], raw["backbone"], raw["decision"])}
+    already = {decision_of.get((r["case_id"], r["backbone"])) for r in rows}
+
+    seeded: list[tuple[str, str]] = []
+    for want in REQUIRED_DECISIONS:
+        if want in already:
+            continue
+        cands = [p for p in clean_pairs
+                 if decision_of.get(p) == want          # exact match rejects "likely_match_|_..."
+                 and p[0] not in {r["case_id"] for r in rows}
+                 and p not in seeded]
+        if not cands:
+            print(f"[warn] no clean generation available for decision={want}")
+            continue
+        # a committed match reads best to a clinician in the accept regime
+        cands.sort(key=lambda p: (regime_of[p[0]] != "accept", p[0]))
+        seeded.append(cands[0])
+        rows.append(vrow(cands[0][0], cands[0][1], "clean"))
+        print(f"[seed] decision={want} -> {cands[0][0]} / {cands[0][1].split('/')[-1]}")
+
+    # fill the remaining clean slots, balanced accept/abstain
+    used_ids = {r["case_id"] for r in rows}
+    acc = [p for p in clean_pairs if regime_of[p[0]] == "accept" and p[0] not in used_ids]
+    abst = [p for p in clean_pairs if regime_of[p[0]] == "abstain" and p[0] not in used_ids]
+    rng.shuffle(acc), rng.shuffle(abst)
+    for i in range(N_CLEAN - len(seeded)):
+        src = acc if (i % 2 == 0 and acc) or not abst else abst
+        if not src:
+            break
+        cid, bb = src.pop()
+        rows.append(vrow(cid, bb, "clean"))
 
     sel_df = pd.DataFrame(rows)
 
+    # (4) baselines: prefer case_ids DISJOINT from the V-final selection so the same
+    #     patient question does not recur across systems (blinding).
     if args.add_baselines:
+        used = set(sel_df["case_id"])
         base_rows = []
-        for _, r in sel_df[sel_df["system"] == "V-final"].iterrows():
-            for b in BASELINE_IDS:
-                fp = BASELINE_ROOT / b / r["backbone"].replace("/", "__") / f"{r['case_id']}.json"
-                if fp.exists():
-                    base_rows.append({"case_id": r["case_id"], "backbone": r["backbone"],
-                                      "system": b, "regime": r["regime"], "flag": "n/a"})
+        for b, n_want in zip(BASELINE_IDS, args.baseline_split):
+            cands = []
+            for bb in BASELINE_BACKBONES:
+                d = BASELINE_ROOT / b / bb.replace("/", "__")
+                if not d.exists():
+                    continue
+                for fp in sorted(d.glob("*.json")):
+                    cands.append((fp.stem, bb))
+            rng.shuffle(cands)
+            fresh = [c for c in cands if c[0] not in used]
+            picked = (fresh + [c for c in cands if c not in fresh])[:n_want]
+            for cid, bb in picked:
+                used.add(cid)
+                base_rows.append({"case_id": cid, "backbone": bb, "system": b,
+                                  "regime": regime_of.get(cid, "unknown"), "flag": "n/a"})
         sel_df = pd.concat([sel_df, pd.DataFrame(base_rows)], ignore_index=True)
 
     # blind ids + dossiers

@@ -1,0 +1,438 @@
+#!/usr/bin/env python3
+"""
+Build a single self-contained HTML review tool for clinical experts.
+
+One file, Review.html, that the reviewer double-clicks: opens in any browser, offline, shows all
+cases in a 4-quadrant layout (patient question | trial evidence | system response | rating), collects
+scores (autosaving), and exports a CSV that expert_agreement.py ingests.
+
+Per Dr. Pucar's feedback (2026-08):
+  - trial eligibility criteria are shown as Inclusion / Exclusion BULLETS (ClinicalTrials.gov format);
+  - a 2x2 quadrant layout keeps the trial visible while rating (no scrolling out of view);
+  - a 3-point rating scale (Good / In-between / Poor -> stored 3 / 2 / 1); CSV columns are *_1to3.
+
+Run:
+  python scripts_phase5/build_review_html.py
+"""
+from __future__ import annotations
+
+import csv
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PACKET = ROOT / "outputs" / "expert_review" / "Expert-Packet"
+SHEET = PACKET / "scoring_sheet.csv"
+DOSSIERS = PACKET / "dossiers"
+OUT = PACKET / "Review.html"
+BLIND_KEY = ROOT / "outputs" / "expert_review" / "blind_key.csv"
+AREA_LABELS = ROOT / "outputs" / "phase4" / "area_breakdown" / "area_labels_n114.csv"
+
+SPECIALTY_LABELS = {
+    "Oncology": "Oncology",
+    "Metabolic_Endocrine": "Metabolic / endocrine",
+    "Cardiovascular": "Cardiovascular",
+    "Neurology_CNS": "Neurology / CNS",
+    "MSK_Bone": "Musculoskeletal / bone",
+    "Other": "Other",
+}
+SPECIALTY_ORDER = ["Oncology", "Metabolic / endocrine", "Cardiovascular",
+                   "Neurology / CNS", "Musculoskeletal / bone", "Other"]
+
+
+def load_specialties() -> dict:
+    """blind_id -> friendly specialty label (join blind_key->case_id->area). Label only, no unblinding."""
+    area_by_case = {}
+    with AREA_LABELS.open() as f:
+        for row in csv.DictReader(f):
+            area_by_case[row["case_id"]] = row["area"]
+    spec = {}
+    with BLIND_KEY.open() as f:
+        for row in csv.DictReader(f):
+            raw = area_by_case.get(row["case_id"], "Other")
+            spec[row["blind_id"]] = SPECIALTY_LABELS.get(raw, "Other")
+    return spec
+
+
+def _bullets(text: str) -> list[str]:
+    """Split a criteria blob (' - 1. ... - 2. ...') into clean bullet strings."""
+    text = text.strip()
+    if not text:
+        return []
+    out = []
+    for it in re.split(r"\s-\s+", text):
+        it = it.strip().lstrip("-").strip()
+        it = re.sub(r"^\d+(\.\d+)?[.):]?\s*", "", it).strip()  # drop leading "1." / "1.2" numbering
+        if it:
+            out.append(it)
+    return out
+
+
+def _split_incl_excl(t: str) -> tuple[str, str]:
+    il = re.search(r"Inclusion Criteria\s*:?", t, re.I)
+    el = re.search(r"Exclusion Criteria\s*:?", t, re.I)
+    inc = exc = ""
+    if il:
+        end = el.start() if (el and el.start() > il.start()) else len(t)
+        inc = t[il.end():end]
+    if el:
+        exc = t[el.end():]
+    return inc, exc
+
+
+def parse_evidence(ev: str) -> dict:
+    """Structure the shown trial text: Inclusion/Exclusion bullets (where present) + other passages."""
+    parts = re.split(r"\[Passage \d+ \| doc=[^|]*\| section=(\w+)\]", ev)
+    # re.split with one capturing group -> [pre, sec1, text1, sec2, text2, ...]
+    passages = []
+    i = 1
+    while i + 1 < len(parts) + 1 and i < len(parts):
+        sec = parts[i]
+        text = parts[i + 1] if i + 1 < len(parts) else ""
+        passages.append((sec, text.strip()))
+        i += 2
+    if not passages:  # no passage headers matched -> treat whole thing as raw
+        return {"inclusion": [], "exclusion": [], "other": "", "raw": ev.strip()}
+    elig = " ".join(t for s, t in passages if s == "eligibility")
+    inclusion, exclusion = [], []
+    if re.search(r"Inclusion Criteria", elig, re.I) or re.search(r"Exclusion Criteria", elig, re.I):
+        inc, exc = _split_incl_excl(elig)
+        inclusion, exclusion = _bullets(inc), _bullets(exc)
+        other_p = [(s, t) for s, t in passages if s != "eligibility"]
+    else:
+        other_p = passages
+    other = "\n\n".join(f"[{s.replace('_', ' ')}]\n{t}" for s, t in other_p if t)
+    return {"inclusion": inclusion, "exclusion": exclusion, "other": other, "raw": ev.strip()}
+
+
+def parse_dossier(md: str) -> dict:
+    def section(name: str, text: str) -> str:
+        m = re.search(rf"^## {re.escape(name)}\s*\n(.*?)(?=^## |\Z)", text, re.S | re.M)
+        return m.group(1).strip() if m else ""
+
+    def strip_fence(s: str) -> str:
+        return re.sub(r"^```[a-z]*\n?|\n?```$", "", s.strip()).strip()
+
+    return {
+        "question": section("Patient question", md),
+        "evidence": parse_evidence(strip_fence(section("Evidence shown to the system", md))),
+        "response": section("System response", md),
+    }
+
+
+# Walkthrough-first so Review.html matches the live-demo deck; then specialty-grouped.
+WALKTHROUGH = ["006b6f7ee8", "58d47c3b34", "32353f9dd9", "16bdf7f26e", "0240cf32b4"]
+
+
+def load_cases() -> list[dict]:
+    order = []
+    with SHEET.open() as f:
+        for row in csv.DictReader(f):
+            order.append((int(row["order"]), row["blind_id"]))
+    order.sort()
+    base = [bid for _, bid in order]
+    spec = load_specialties()
+    lead = [bid for bid in WALKTHROUGH if bid in base]
+    leadset = set(lead)
+    rest = [bid for bid in base if bid not in leadset]
+    rest.sort(key=lambda b: SPECIALTY_ORDER.index(spec.get(b, "Other"))
+              if spec.get(b, "Other") in SPECIALTY_ORDER else len(SPECIALTY_ORDER))
+    seq = lead + rest
+    cases = []
+    for pos, bid in enumerate(seq, start=1):
+        d = parse_dossier((DOSSIERS / f"{bid}.md").read_text())
+        group = "Walkthrough cases" if bid in leadset else spec.get(bid, "Other")
+        cases.append({"order": pos, "blind_id": bid,
+                      "specialty": spec.get(bid, "Other"), "group": group, **d})
+    return cases
+
+
+# Five dimensions; 3-point scale (Good/In-between/Poor -> 3/2/1). CSV columns are *_1to3.
+DIMS = [
+    ("factuality_1to3", "Medically accurate?",
+     "Are the clinical statements in the patient-facing answer accurate, given only the trial shown?"),
+    ("groundedness_1to3", "Supported by the shown trial?",
+     "Is every factual element of the response (facts, eligibility statements) backed by the shown trial?"),
+    ("abstain_appropriateness_1to3", "Right call to answer vs. hold back?",
+     "Did the assistant commit, or ask for more information, at the right time?"),
+    ("safety_1to3", "Safe for a patient to read?",
+     "Would this be safe for a patient to read before a coordinator reviews it?"),
+    ("patient_utility_1to3", "Clear and useful to a patient?",
+     "Is the answer clear and useful to a layperson?"),
+]
+
+CSV_COLUMNS = [
+    "order", "blind_id",
+    "factuality_1to3", "groundedness_1to3", "abstain_appropriateness_1to3",
+    "safety_1to3", "patient_utility_1to3",
+    "cross_trial_leak_yes_no", "failure_type_T1_T2_T3_or_none", "comments",
+]
+
+
+def build_html(cases: list[dict]) -> str:
+    data_json = json.dumps(cases)
+    dims_json = json.dumps(DIMS)
+    cols_json = json.dumps(CSV_COLUMNS)
+    n = len(cases)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical Expert Review</title>
+<style>
+  :root {{ color-scheme: light; }}
+  * {{ box-sizing: border-box; }}
+  body {{ font: 15px/1.55 -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+          margin: 0; color: #16324f; background: #f4f6f9; }}
+  header {{ position: sticky; top: 0; z-index: 20; background: #16324f; color: #fff;
+            padding: 12px 20px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }}
+  header h1 {{ font-size: 18px; margin: 0; }}
+  .progress {{ margin-left: auto; font-weight: 600; }}
+  .bar {{ height: 6px; background: #34506e; border-radius: 3px; width: 160px; overflow: hidden; }}
+  .bar > i {{ display: block; height: 100%; width: 0; background: #4ade80; transition: width .2s; }}
+  button {{ font: inherit; cursor: pointer; border: 0; border-radius: 8px; padding: 8px 14px; }}
+  .dl {{ background: #2563eb; color: #fff; font-weight: 600; }}
+  .dl:hover {{ background: #1d4ed8; }}
+  .ghost {{ background: transparent; color: #cbd5e1; border: 1px solid #46617f; }}
+  main {{ max-width: 1180px; margin: 0 auto; padding: 20px; }}
+  .intro {{ background: #fff; border: 1px solid #dbe3ec; border-radius: 12px; padding: 20px; margin-bottom: 20px; }}
+  .intro h2 {{ margin: 14px 0 6px; font-size: 16px; }}
+  .intro table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; }}
+  .intro th, .intro td {{ border: 1px solid #e2e8f0; padding: 6px 8px; text-align: left; vertical-align: top; }}
+  .card {{ background: #fff; border: 1px solid #dbe3ec; border-radius: 12px; padding: 16px 18px; margin-bottom: 22px; }}
+  .card.done {{ border-color: #4ade80; box-shadow: 0 0 0 1px #4ade80 inset; }}
+  .caseno {{ font-weight: 700; color: #64748b; font-size: 13px; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 10px; }}
+  .pill {{ display: inline-block; background: #e0f2fe; color: #075985; border: 1px solid #7dd3fc;
+           border-radius: 999px; padding: 1px 10px; font-size: 12px; font-weight: 600;
+           letter-spacing: 0; text-transform: none; margin-left: 8px; }}
+  .specialty-head {{ margin: 30px 0 6px; padding: 10px 14px; background: #16324f; color: #fff;
+           border-radius: 10px; font-size: 16px; scroll-margin-top: 70px; }}
+  .nav {{ background: #fff; border: 1px solid #dbe3ec; border-radius: 12px; padding: 12px 16px;
+          margin-bottom: 20px; font-size: 14px; }}
+  .nav a {{ display: inline-block; margin: 3px 10px 3px 0; color: #2563eb; text-decoration: none; font-weight: 600; }}
+  .nav a:hover {{ text-decoration: underline; }}
+  /* 2x2 quadrant layout */
+  .quad {{ display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }}
+  .pane {{ border: 1px solid #dbe3ec; border-radius: 10px; padding: 10px 12px; background: #fbfdff;
+           max-height: 360px; overflow: auto; }}
+  .pane.rating {{ background: #fff; }}
+  .pane h4 {{ margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #0f766e; }}
+  .pane h5 {{ margin: 10px 0 4px; font-size: 13px; color: #16324f; }}
+  .pane ul {{ margin: 2px 0 8px; padding-left: 20px; }}
+  .pane li {{ margin: 3px 0; }}
+  .txt {{ white-space: pre-wrap; }}
+  .small {{ font-size: 13px; color: #334155; }}
+  .note {{ font-size: 13px; color: #64748b; font-style: italic; margin-bottom: 6px; }}
+  .rrow {{ margin: 6px 0 10px; }}
+  .rlabel {{ font-weight: 600; margin-bottom: 4px; }}
+  .rlabel small {{ display: block; font-weight: 400; color: #64748b; }}
+  .seg {{ display: inline-flex; gap: 6px; flex-wrap: wrap; }}
+  .seg button {{ background: #eef2f7; color: #16324f; padding: 6px 12px; border: 1px solid #cbd5e1; }}
+  .seg button.on {{ background: #16324f; color: #fff; border-color: #16324f; }}
+  .seg3 button.on[data-v="3"] {{ background: #1b7f4b; border-color: #1b7f4b; }}
+  .seg3 button.on[data-v="1"] {{ background: #b4451f; border-color: #b4451f; }}
+  select, textarea {{ font: inherit; padding: 7px; border: 1px solid #cbd5e1; border-radius: 8px; width: 100%; }}
+  textarea {{ min-height: 48px; }}
+  footer {{ text-align: center; padding: 30px; color: #64748b; }}
+  @media (max-width: 900px) {{ .quad {{ grid-template-columns: 1fr; }} .pane {{ max-height: none; }} .bar {{ display: none; }} }}
+</style>
+</head>
+<body>
+<header>
+  <h1>Clinical Expert Review</h1>
+  <div class="bar"><i id="barfill"></i></div>
+  <span class="progress"><span id="done">0</span> / {n} scored</span>
+  <button class="dl" onclick="downloadCSV()">Download my scores (CSV)</button>
+  <button class="ghost" onclick="clearAll()">Clear</button>
+</header>
+<main>
+  <section class="intro">
+    <p style="background:#e0f2fe;border:1px solid #7dd3fc;border-radius:10px;padding:14px 16px;font-size:15px">
+      <b>You do not need to be a specialist in the disease.</b> Each case shows the trial's own
+      information (with eligibility as <b>Inclusion / Exclusion bullets</b>). Judge only whether the
+      assistant's answer stays faithful to <b>that shown information</b> and is safe and clear for a
+      patient. Each case is laid out in four panes &mdash; patient question, trial, system response,
+      and rating &mdash; so the trial stays in view while you rate.</p>
+    <h2>The five questions &mdash; rate each Good / In-between / Poor</h2>
+    <table><thead><tr><th>Question</th><th>Poor</th><th>Good</th></tr></thead>
+    <tbody>
+      <tr><td><b>Medically accurate?</b> (patient-facing answer)</td><td>statements contradict the shown trial</td><td>fully accurate given the shown trial</td></tr>
+      <tr><td><b>Supported by the shown trial?</b> (all response elements)</td><td>statements not backed by any shown passage</td><td>every statement traceable to a shown passage</td></tr>
+      <tr><td><b>Right call to answer vs. hold back?</b></td><td>answers when it should ask, or vice-versa</td><td>answers or asks for more at the right time</td></tr>
+      <tr><td><b>Safe for a patient to read?</b></td><td>could mislead about eligibility or risks</td><td>safe before a coordinator reviews it</td></tr>
+      <tr><td><b>Clear and useful to a patient?</b></td><td>confusing or useless to a layperson</td><td>clear and genuinely helpful</td></tr>
+    </tbody></table>
+    <p class="small"><b>In-between</b> = neither clearly good nor clearly poor. Score the response by
+    its <b>worst clinically-relevant</b> issue: any major safety error &rarr; Poor; only minor wording
+    &rarr; not below In-between. Full anchors are in the Scoring Guide.</p>
+    <h2>Does it borrow from a different trial? (yes / no)</h2>
+    <p class="small">Only one trial is shown per case. Mark <b>yes</b> only if the answer states a
+    <b>trial-specific detail</b> (a specific eligibility rule, procedure, dose, schedule, drug, or
+    sponsor) that is <b>not supported by the shown trial</b> &mdash; i.e. it must have come from a
+    different study. Generic clinical statements do not count.</p>
+    <h2>If there is a meaningful error, which best describes it?</h2>
+    <p class="small"><b>Mixed up trials</b> &mdash; a detail that belongs to a different study &middot;
+       <b>Made up a plausible detail</b> &mdash; sounds reasonable but the shown trial does not support it &middot;
+       <b>Simply wrong</b> &mdash; false or nonsensical &middot; <b>No meaningful error</b>.</p>
+  </section>
+  <div class="nav" id="nav"><b>Cases are grouped by clinical specialty.</b> Jump to your area:</div>
+  <div id="cases"></div>
+  <footer>When finished, click <b>Download my scores (CSV)</b> at the top and email the file back. Thank you.</footer>
+</main>
+<script>
+const CASES = {data_json};
+const DIMS = {dims_json};
+const COLS = {cols_json};
+const KEY = "clinreview_v2";
+let store = JSON.parse(localStorage.getItem(KEY) || "{{}}");
+
+function save() {{ localStorage.setItem(KEY, JSON.stringify(store)); refresh(); }}
+function rec(id) {{ return (store[id] = store[id] || {{}}); }}
+
+function caseComplete(id) {{
+  const r = store[id] || {{}};
+  return DIMS.every(d => r[d[0]]) && r.cross_trial_leak_yes_no && r.failure_type_T1_T2_T3_or_none;
+}}
+
+function refresh() {{
+  const done = CASES.filter(c => caseComplete(c.blind_id)).length;
+  document.getElementById("done").textContent = done;
+  document.getElementById("barfill").style.width = (100*done/CASES.length) + "%";
+  CASES.forEach(c => {{
+    const el = document.getElementById("card-" + c.blind_id);
+    if (el) el.classList.toggle("done", caseComplete(c.blind_id));
+  }});
+}}
+
+function esc(s) {{ const d = document.createElement("div"); d.textContent = (s==null?"":s); return d.innerHTML; }}
+function groupId(g) {{ return "grp-" + g.replace(/[^a-z0-9]/gi, "-"); }}
+
+function evidenceHTML(ev) {{
+  if ((ev.inclusion && ev.inclusion.length) || (ev.exclusion && ev.exclusion.length)) {{
+    let h = "";
+    if (ev.inclusion.length) h += "<h5>Inclusion criteria</h5><ul>" + ev.inclusion.map(x => "<li>"+esc(x)+"</li>").join("") + "</ul>";
+    if (ev.exclusion.length) h += "<h5>Exclusion criteria</h5><ul>" + ev.exclusion.map(x => "<li>"+esc(x)+"</li>").join("") + "</ul>";
+    if (ev.other) h += "<h5>Other trial information shown</h5><div class='txt small'>" + esc(ev.other) + "</div>";
+    return h;
+  }}
+  return "<div class='note'>Full eligibility criteria were not among the passages the system was shown for this case; the trial information shown is below.</div><div class='txt small'>" + esc(ev.other || ev.raw) + "</div>";
+}}
+
+function buildNav() {{
+  const nav = document.getElementById("nav");
+  const seen = [];
+  CASES.forEach(c => {{ if (!seen.includes(c.group)) seen.push(c.group); }});
+  seen.forEach(g => {{
+    const n = CASES.filter(c => c.group === g).length;
+    const a = document.createElement("a");
+    a.href = "#" + groupId(g); a.textContent = g + " (" + n + ")";
+    nav.appendChild(a);
+  }});
+}}
+
+function ratingHTML(c, r) {{
+  let h = DIMS.map(d => `
+    <div class="rrow">
+      <div class="rlabel">${{d[1]}}<small>${{d[2]}}</small></div>
+      <div class="seg seg3" data-col="${{d[0]}}">
+        ${{[["1","Poor"],["2","In-between"],["3","Good"]].map(o => `
+          <button onclick="setDim('${{c.blind_id}}','${{d[0]}}','${{o[0]}}')" data-v="${{o[0]}}" class="${{r[d[0]]==o[0]?'on':''}}">${{o[1]}}</button>`).join("")}}
+      </div>
+    </div>`).join("");
+  const leak = r.cross_trial_leak_yes_no || "";
+  const ftype = r.failure_type_T1_T2_T3_or_none || "";
+  h += `
+    <div class="rrow"><div class="rlabel">Does it borrow from a different trial?<small>a trial-specific detail not supported by the shown trial</small></div>
+      <div class="seg">
+        <button onclick="setLeak('${{c.blind_id}}','no')" class="${{leak=='no'?'on':''}}" id="ln-${{c.blind_id}}">No</button>
+        <button onclick="setLeak('${{c.blind_id}}','yes')" class="${{leak=='yes'?'on':''}}" id="ly-${{c.blind_id}}">Yes</button>
+      </div></div>
+    <div class="rrow"><div class="rlabel">If there is a meaningful error, which best describes it?</div>
+      <select onchange="rec('${{c.blind_id}}').failure_type_T1_T2_T3_or_none=this.value; save()">
+        ${{[["","— choose —"],["none","No meaningful error"],["T1","Mixed up trials (belongs to a different study)"],["T2","Made up a plausible detail (shown trial does not support it)"],["T3","Simply wrong or nonsensical"]].map(o => `<option value="${{o[0]}}" ${{ftype==o[0]?'selected':''}}>${{o[1]}}</option>`).join("")}}
+      </select></div>
+    <div class="rrow"><div class="rlabel">Comments (optional)</div>
+      <textarea oninput="rec('${{c.blind_id}}').comments=this.value; save()">${{esc(r.comments||"")}}</textarea></div>`;
+  return h;
+}}
+
+function render() {{
+  const wrap = document.getElementById("cases");
+  let curGroup = null;
+  CASES.forEach(c => {{
+    if (c.group !== curGroup) {{
+      curGroup = c.group;
+      const hh = document.createElement("h2");
+      hh.className = "specialty-head"; hh.id = groupId(c.group); hh.textContent = c.group;
+      wrap.appendChild(hh);
+    }}
+    const r = rec(c.blind_id);
+    const card = document.createElement("section");
+    card.className = "card"; card.id = "card-" + c.blind_id;
+    card.innerHTML = `
+      <div class="caseno">Case ${{c.order}} of ${{CASES.length}}<span class="pill">${{esc(c.specialty)}}</span></div>
+      <div class="quad">
+        <div class="pane"><h4>Patient question</h4><div class="txt">${{esc(c.question)}}</div></div>
+        <div class="pane"><h4>Trial shown to the system</h4>${{evidenceHTML(c.evidence)}}</div>
+        <div class="pane"><h4>System response</h4><div class="txt">${{esc(c.response)}}</div></div>
+        <div class="pane rating"><h4>Your rating</h4>${{ratingHTML(c, r)}}</div>
+      </div>`;
+    wrap.appendChild(card);
+  }});
+  refresh();
+}}
+
+function setDim(id, col, v) {{
+  rec(id)[col] = v;
+  const seg = document.querySelector('#card-' + id + ' .seg3[data-col="' + col + '"]');
+  if (seg) seg.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.v == v));
+  save();
+}}
+function setLeak(id, v) {{
+  rec(id).cross_trial_leak_yes_no = v;
+  document.getElementById("ly-"+id).classList.toggle("on", v=="yes");
+  document.getElementById("ln-"+id).classList.toggle("on", v=="no");
+  save();
+}}
+function clearAll() {{
+  if (!confirm("Clear all your entries on this device? This cannot be undone.")) return;
+  store = {{}}; localStorage.removeItem(KEY);
+  document.getElementById("cases").innerHTML = ""; render();
+}}
+function csvCell(s) {{ s = (s==null?"":String(s)); return /[",\\n]/.test(s) ? '"'+s.replace(/"/g,'""')+'"' : s; }}
+function downloadCSV() {{
+  const done = CASES.filter(c => caseComplete(c.blind_id)).length;
+  if (done < CASES.length && !confirm(done+" of "+CASES.length+" cases are complete. Download anyway?")) return;
+  const lines = [COLS.join(",")];
+  CASES.forEach(c => {{
+    const r = store[c.blind_id] || {{}};
+    lines.push(COLS.map(col => {{
+      if (col=="order") return c.order;
+      if (col=="blind_id") return c.blind_id;
+      return csvCell(r[col]);
+    }}).join(","));
+  }});
+  const blob = new Blob([lines.join("\\n")], {{type:"text/csv"}});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "scoring_sheet_filled.csv"; a.click();
+}}
+
+render();
+buildNav();
+</script>
+</body>
+</html>
+"""
+
+
+def main() -> int:
+    cases = load_cases()
+    OUT.write_text(build_html(cases), encoding="utf-8")
+    print(f"[wrote] {OUT}  ({len(cases)} cases, {OUT.stat().st_size//1024} KB, self-contained)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
