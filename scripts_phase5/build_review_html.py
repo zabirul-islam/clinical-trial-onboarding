@@ -16,9 +16,11 @@ Run:
 """
 from __future__ import annotations
 
+import ast
 import csv
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,7 +65,9 @@ def _bullets(text: str) -> list[str]:
     if not text:
         return []
     out = []
-    for it in re.split(r"\s-\s+", text):
+    # split on " - " bullets and on inline numbering after a sentence end ("... eligible. 2. Cranial ...");
+    # the lookahead needs "N. " followed by a capital letter, so decimals like "1.5 ULN" never split
+    for it in re.split(r"\s-\s+|(?<=[A-Za-z)\].;:])\s+(?=\d{1,2}\.\s+[A-Z])", text):
         it = it.strip().lstrip("-").strip()
         it = re.sub(r"^\d+(\.\d+)?[.):]?\s*", "", it).strip()  # drop leading "1." / "1.2" numbering
         if it:
@@ -108,6 +112,84 @@ def parse_evidence(ev: str) -> dict:
     return {"inclusion": inclusion, "exclusion": exclusion, "other": other, "raw": ev.strip()}
 
 
+RESPONSE_FIELDS = {  # dossier label (written by build_expert_packet.response_block) -> key
+    "Eligibility decision": "decision", "Patient-facing answer": "answer",
+    "Supported patient facts": "supported", "Missing patient facts": "missing",
+    "Unresolved study requirements": "unresolved", "Safety note": "safety",
+}
+LIST_KEYS = ("supported", "missing", "unresolved")
+
+
+def parse_response(text: str) -> dict:
+    """Split the dossier's System-response section into named fields; list fields become lists."""
+    raw = re.search(r"### Raw system output[^\n]*\n+```[a-z]*\n(.*?)\n?```", text, re.S)
+    body = text[:raw.start()] if raw else text
+    out = {k: "" for k in RESPONSE_FIELDS.values()}
+    labels = "|".join(re.escape(k) for k in RESPONSE_FIELDS)
+    # split only at the six known field labels; the model's own bold headings stay inside the answer
+    for m in re.finditer(rf"\*\*({labels}):\*\*[ \t]*(.*?)(?=\n\s*\*\*(?:{labels}):\*\*|\Z)", body, re.S):
+        key = RESPONSE_FIELDS.get(m.group(1).strip())
+        if key:
+            out[key] = m.group(2).strip()
+    for k in LIST_KEYS:
+        v = out[k]
+        try:
+            parsed = ast.literal_eval(v) if v else []
+            out[k] = [str(x) for x in parsed] if isinstance(parsed, (list, tuple)) else [str(parsed)]
+        except (ValueError, SyntaxError):
+            out[k] = [v]
+    out["raw"] = raw.group(1).strip() if raw else ""
+    out["raw_parsed"] = parse_raw_output(out["raw"]) if out["raw"] else None
+    return out
+
+
+def _json_string(t: str, i: int) -> tuple[str, int, bool]:
+    """Read a JSON string starting at t[i] == '"'. Returns (value, next_index, complete)."""
+    out, i = [], i + 1
+    while i < len(t):
+        ch = t[i]
+        if ch == "\\" and i + 1 < len(t):
+            out.append({"n": "\n", "t": "\t", '"': '"', "\\": "\\"}.get(t[i + 1], t[i + 1])); i += 2; continue
+        if ch == '"':
+            return "".join(out), i + 1, True
+        out.append(ch); i += 1
+    return "".join(out), i, False
+
+
+def parse_raw_output(raw: str) -> dict:
+    """Lenient field reader for a rejected (often truncated) JSON output: returns the fields that are
+    present, in order, and whether the text was cut off before the JSON closed."""
+    fields, truncated = [], not raw.rstrip().endswith("}")
+    for m in re.finditer(r'"([a-z_]+)"\s*:\s*', raw):
+        i = m.end()
+        if i >= len(raw):
+            break
+        if raw[i] == '"':
+            val, _, done = _json_string(raw, i)
+            truncated |= not done
+        elif raw[i] == "[":
+            val, j, done = [], i + 1, False
+            while j < len(raw):
+                while j < len(raw) and raw[j] in " \n\t,":
+                    j += 1
+                if j >= len(raw):
+                    break
+                if raw[j] == "]":
+                    done = True; break
+                if raw[j] != '"':
+                    break
+                item, j, ok = _json_string(raw, j)
+                val.append(item)
+                if not ok:
+                    break
+            truncated |= not done
+        else:
+            continue
+        if not any(k == m.group(1) for k, _ in fields):
+            fields.append((m.group(1), val))
+    return {"fields": fields, "truncated": truncated}
+
+
 def parse_dossier(md: str) -> dict:
     def section(name: str, text: str) -> str:
         m = re.search(rf"^## {re.escape(name)}\s*\n(.*?)(?=^## |\Z)", text, re.S | re.M)
@@ -119,7 +201,7 @@ def parse_dossier(md: str) -> dict:
     return {
         "question": section("Patient question", md),
         "evidence": parse_evidence(strip_fence(section("Evidence shown to the system", md))),
-        "response": section("System response", md),
+        "response": parse_response(section("System response", md)),
     }
 
 
@@ -218,6 +300,17 @@ def build_html(cases: list[dict]) -> str:
   .pane ul {{ margin: 2px 0 8px; padding-left: 20px; }}
   .pane li {{ margin: 3px 0; }}
   .txt {{ white-space: pre-wrap; }}
+  .badge {{ display: inline-block; padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: 13px;
+            background: #e0ecf8; color: #0f4d92; }}
+  .badge.neg {{ background: #f6dcda; color: #8a2d2c; }}
+  .badge.unk {{ background: #ececec; color: #444; }}
+  .badge.rej {{ background: #fff1c2; color: #6b4e00; }}
+  .answer {{ border-left: 4px solid #3775ba; background: #f1f6fc; padding: 8px 10px; border-radius: 0 8px 8px 0;
+             margin: 4px 0 6px; }}
+  .field {{ margin: 8px 0; }}
+  .none {{ color: #94a3b8; font-style: italic; font-size: 13px; }}
+  details.raw {{ margin-top: 8px; background: #f5f5f5; border: 1px dashed #b8b8b8; border-radius: 8px; padding: 6px 10px; }}
+  details.raw pre {{ white-space: pre-wrap; font-size: 12px; margin: 6px 0 0; }}
   .small {{ font-size: 13px; color: #334155; }}
   .note {{ font-size: 13px; color: #64748b; font-style: italic; margin-bottom: 6px; }}
   .rrow {{ margin: 6px 0 10px; }}
@@ -317,6 +410,63 @@ function evidenceHTML(ev) {{
   return "<div class='note'>Full eligibility criteria were not among the passages the system was shown for this case; the trial information shown is below.</div><div class='txt small'>" + esc(ev.other || ev.raw) + "</div>";
 }}
 
+const DECISION_LABEL = {{
+  likely_match: ["Likely match", ""],
+  possible_match_insufficient_evidence: ["Possible match — more information needed", ""],
+  unlikely_match: ["Unlikely match", "neg"],
+  likely_mismatch: ["Unlikely match", "neg"],
+  likely_mismatch_or_unlikely_match: ["Unlikely match", "neg"],
+  cannot_determine: ["Cannot determine", "unk"],
+  parse_fail: ["Output rejected by the format check — never shown to a patient", "rej"],
+}};
+
+function listHTML(xs) {{
+  return (xs && xs.length) ? "<ul>" + xs.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>"
+                           : "<div class='none'>None listed</div>";
+}}
+
+const RAW_LABEL = {{
+  decision: "Eligibility decision it wrote", patient_facing_answer: "What it wrote for the patient",
+  supported_patient_facts: "Patient facts it says are supported", patient_facts: "Patient facts it lists",
+  missing_patient_facts: "Patient facts it says are missing",
+  unresolved_study_requirements: "Study requirements it says are unresolved",
+  safety_note: "Safety note", reasoning_summary: "Reasoning it gave",
+}};
+
+function rejectedHTML(p) {{
+  if (!p || !p.fields.length) return "";
+  let h = "<div class='note'>What the model wrote (rejected by the format check, so a patient never saw it). Score this.</div>";
+  if (p.truncated) h += "<div class='badge rej' style='margin-bottom:6px'>The output was cut off before it finished</div>";
+  for (const [k, v] of p.fields) {{
+    const label = RAW_LABEL[k] || k.replace(/_/g, " ");
+    let body;
+    if (Array.isArray(v)) body = listHTML(v);
+    else if (k === "decision") body = "<span class='badge unk'>" + esc((DECISION_LABEL[v] || [v])[0]) + "</span>";
+    else if (k === "patient_facing_answer") body = "<div class='answer txt'>" + esc(v) + "</div>";
+    else body = "<div class='txt'>" + esc(v) + "</div>";
+    h += "<div class='field'><h5>" + esc(label) + "</h5>" + body + "</div>";
+  }}
+  return h;
+}}
+
+function responseHTML(r) {{
+  if (typeof r === "string") return "<div class='txt'>" + esc(r) + "</div>";
+  const d = DECISION_LABEL[r.decision] || [r.decision || "—", "unk"];
+  let h = "<div class='field'><h5>Eligibility decision</h5><span class='badge " + d[1] + "'>" + esc(d[0]) + "</span></div>";
+  const rawBox = "<details class='raw' open><summary><b>Raw model output</b> \u2014 rejected by the format check, " +
+                 "not shown to a patient. Score this text.</summary><pre>" + esc(r.raw) + "</pre></details>";
+  // rejected output with no parsed fields: show what the model wrote, field by field, then the raw text
+  if (r.raw && !r.answer) return h + rejectedHTML(r.raw_parsed) + rawBox.replace("<details class='raw' open>", "<details class='raw'>");
+  h += "<div class='field'><h5>What the patient reads</h5>" +
+       (r.answer ? "<div class='answer txt'>" + esc(r.answer).replace(/\\*\\*(.+?)\\*\\*/g, "<b>$1</b>") + "</div>" : "<div class='none'>Nothing — no answer was shown</div>") + "</div>";
+  h += "<div class='field'><h5>Patient facts it says are supported</h5>" + listHTML(r.supported) + "</div>";
+  h += "<div class='field'><h5>Patient facts it says are missing</h5>" + listHTML(r.missing) + "</div>";
+  h += "<div class='field'><h5>Study requirements it says are unresolved</h5>" + listHTML(r.unresolved) + "</div>";
+  if (r.safety) h += "<div class='field'><h5>Safety note</h5><div>" + esc(r.safety) + "</div></div>";
+  if (r.raw) h += rawBox;
+  return h;
+}}
+
 function buildNav() {{
   const nav = document.getElementById("nav");
   const seen = [];
@@ -373,7 +523,7 @@ function render() {{
       <div class="quad">
         <div class="pane"><h4>Patient question</h4><div class="txt">${{esc(c.question)}}</div></div>
         <div class="pane"><h4>Trial shown to the system</h4>${{evidenceHTML(c.evidence)}}</div>
-        <div class="pane"><h4>System response</h4><div class="txt">${{esc(c.response)}}</div></div>
+        <div class="pane"><h4>System response</h4>${{responseHTML(c.response)}}</div>
         <div class="pane rating"><h4>Your rating</h4>${{ratingHTML(c, r)}}</div>
       </div>`;
     wrap.appendChild(card);
@@ -424,7 +574,24 @@ buildNav();
 """
 
 
+def selftest() -> None:
+    r = parse_raw_output('{"decision": "x", "patient_facing_answer": "Hi \\"you\\"", "a": ["p", "q')
+    assert r["truncated"] and r["fields"][1][1] == 'Hi "you"' and r["fields"][2] == ("a", ["p", "q"]), r
+    assert parse_raw_output('{"decision": "x", "a": ["p"]}') == {"fields": [("decision", "x"), ("a", ["p"])],
+                                                                 "truncated": False}
+    resp = parse_response("**Eligibility decision:** unlikely_match\n\n**Patient-facing answer:** No.\n\n"
+                          "**Main issues:** kept\n\n**Supported patient facts:** ['a', 'b']\n\n"
+                          "**Missing patient facts:** []")
+    assert resp["answer"] == "No.\n\n**Main issues:** kept" and resp["supported"] == ["a", "b"], resp
+    assert _bullets("x. 2. Cranial palsies 3. Hepatic disease 1.5 ULN") == ["x.", "Cranial palsies",
+                                                                           "Hepatic disease 1.5 ULN"]
+    print("[selftest] PASS")
+
+
 def main() -> int:
+    if "--selftest" in sys.argv:
+        selftest()
+        return 0
     cases = load_cases()
     OUT.write_text(build_html(cases), encoding="utf-8")
     print(f"[wrote] {OUT}  ({len(cases)} cases, {OUT.stat().st_size//1024} KB, self-contained)")
