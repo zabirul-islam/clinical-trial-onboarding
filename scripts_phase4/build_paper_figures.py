@@ -68,6 +68,13 @@ AREA_DISPLAY = {"MSK_Bone": "Musculoskeletal", "Cardiovascular": "Cardiovascular
 
 
 def fig_per_area_heatmap():
+    # drawn at print size (7.2 in) so text stays >= 6 pt after placement at ~linewidth
+    with plt.rc_context({"font.size": 7, "axes.titlesize": 7.5, "xtick.labelsize": 6.5,
+                         "ytick.labelsize": 6.5}):
+        _per_area_heatmap()
+
+
+def _per_area_heatmap():
     df = pd.read_csv(ROOT / "outputs/phase4/n114_aggregate/summary_n114_per_area.csv")
     df = df[df["area"].isin(AREA_ORDER)]
 
@@ -75,7 +82,7 @@ def fig_per_area_heatmap():
     titles = ["Cross-trial leak rate", "Commit rate", "Parse-OK rate"]
     tops = [PALETTE["red_strong"], PALETTE["blue_main"], "#2E7D32"]
 
-    fig, axes = plt.subplots(1, 3, figsize=(13, 3.9))
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.6))
     for k, (ax, metric, title, top) in enumerate(zip(axes, metrics, titles, tops)):
         pivot = df.pivot_table(index="area", columns="backbone",
                                values=metric, aggfunc="first")
@@ -101,7 +108,7 @@ def fig_per_area_heatmap():
                 v = pivot.values[i, j]
                 txt = f"{v:.2f}" if not pd.isna(v) else "—"
                 color = "white" if (not pd.isna(v) and v / vmax > 0.6) else "black"
-                ax.text(j, i, txt, ha="center", va="center", fontsize=8, color=color)
+                ax.text(j, i, txt, ha="center", va="center", fontsize=6, color=color)
         cb = plt.colorbar(im, ax=ax, fraction=0.045, pad=0.03)
         cb.outline.set_visible(False)
         panel_label(ax, "abc"[k])

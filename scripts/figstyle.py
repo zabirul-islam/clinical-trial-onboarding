@@ -58,7 +58,7 @@ def apply_publication_style(font_size: float = 9, axes_linewidth: float = 1.0) -
 
 def panel_label(ax, letter: str) -> None:
     """Bold lowercase panel letter (Nature style) at the top-left of an axes."""
-    ax.text(-0.12, 1.06, letter, transform=ax.transAxes, fontsize=11,
+    ax.text(-0.12, 1.06, letter, transform=ax.transAxes, fontsize=plt.rcParams["font.size"] + 2,
             fontweight="bold", va="bottom", ha="left")
 
 

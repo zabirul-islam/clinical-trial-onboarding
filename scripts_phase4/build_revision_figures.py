@@ -47,7 +47,9 @@ def fig_abstain_regime_quality():
         "mistralai/Mistral-7B-Instruct-v0.3": "Mistral-7B",
     }
 
-    fig, axes = plt.subplots(1, 2, figsize=(11, 3.8), sharey=True)
+    plt.rcParams.update({"font.size": 7, "axes.titlesize": 7.5, "xtick.labelsize": 6.5,
+                         "ytick.labelsize": 6.5, "legend.fontsize": 6.5, "axes.labelsize": 7})
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.7), sharey=True)
     for k, (ax, regime) in enumerate(zip(axes, ["accept", "abstain"])):
         sub = df[df["regime_gate"] == regime]
         x = np.arange(len(DIMS))
