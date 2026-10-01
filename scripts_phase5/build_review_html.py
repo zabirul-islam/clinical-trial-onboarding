@@ -267,8 +267,11 @@ def load_practice_cases() -> list[dict]:
     cases = []
     for pos, (cal_id, _cid, _bb, area, _note) in enumerate(CALIBRATION, start=1):
         d = parse_dossier((PRACTICE_DIR / "dossiers" / f"{cal_id}.md").read_text())
+        from practice_answers import ANSWERS, QUESTIONS
+        a = ANSWERS[cal_id]
+        answer = {**a, "ratings": [[q, r, w] for q, (r, w) in zip(QUESTIONS, a["ratings"])]}
         cases.append({"order": pos, "blind_id": cal_id, "specialty": area,
-                      "group": "Practice cases (not scored)", **d})
+                      "group": "Practice cases (not scored)", "answer": answer, **d})
     return cases
 
 
@@ -360,6 +363,17 @@ def build_html(cases: list[dict], practice: bool = False) -> str:
   .pane ul {{ margin: 2px 0 8px; padding-left: 20px; }}
   .pane li {{ margin: 3px 0; }}
   .txt {{ white-space: pre-wrap; }}
+  details.answer-key {{ margin-top: 14px; border: 2px solid #f0c94a; border-radius: 10px; background: #fffbea;
+                        padding: 10px 14px; }}
+  details.answer-key summary {{ cursor: pointer; font-weight: 700; color: #6b4e00; }}
+  details.answer-key h5 {{ margin: 12px 0 4px; font-size: 13.5px; color: #16324f; }}
+  details.answer-key ul {{ margin: 2px 0 6px; padding-left: 20px; font-size: 13.5px; }}
+  details.answer-key table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; }}
+  details.answer-key th, details.answer-key td {{ border: 1px solid #e2e8f0; padding: 5px 8px; text-align: left; vertical-align: top; }}
+  .ak-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }}
+  .ak-lesson {{ margin: 10px 0 2px; font-size: 13.5px; }}
+  .needs td.y {{ text-align: center; color: #0f766e; font-weight: 700; }}
+  @media (max-width: 900px) {{ .ak-grid {{ grid-template-columns: 1fr; }} }}
   .trialhead {{ margin: 12px 0 4px; padding: 4px 8px; background: #eef2f7; border-radius: 6px; font-weight: 700;
                 font-size: 13px; color: #16324f; }}
   .trialid {{ font-size: 12px; color: #64748b; margin-bottom: 4px; }}
@@ -412,7 +426,18 @@ def build_html(cases: list[dict], practice: bool = False) -> str:
     four panes &mdash; patient question, trial, system response, and rating &mdash; so the trial stays in view
     while you rate.</p>
 
-    <h2>2. The four parts of each case</h2>
+    <h2>2. What each question needs &mdash; where to look</h2>
+    <table class="needs"><thead><tr><th>Question</th><th>Patient question</th><th>Trial shown</th><th>System response</th></tr></thead>
+    <tbody>
+      <tr><td>Medically accurate?</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr>
+      <tr><td>Supported by the shown trial?</td><td></td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr>
+      <tr><td>Right call to answer vs. hold back?</td><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr>
+      <tr><td>Safe for a patient?</td><td class="y">&#10003;</td><td></td><td class="y">&#10003;</td></tr>
+      <tr><td>Clear and useful?</td><td></td><td></td><td class="y">&#10003;</td></tr>
+      <tr><td>Trial detail not in the trial text (yes/no)?</td><td></td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr>
+    </tbody></table>
+
+    <h2>3. The four parts of each case</h2>
     <div class="parts">
       <div class="part"><h3>Patient question <span>top left</span></h3>
         <p><b>What it is.</b> A patient's situation and the question they ask about a clinical trial.</p>
@@ -453,10 +478,10 @@ def build_html(cases: list[dict], practice: bool = False) -> str:
         <p><b>How it is saved.</b> Automatically, in this browser on this computer; you can stop and come
         back. When done, click <b>Download my scores (CSV)</b> and email the file.</p>
         <p><b>How it is used.</b> Every case is rated by two raters independently; an adjudicator settles
-        disagreements. You do not calculate anything &mdash; see section 6.</p></div>
+        disagreements. You do not calculate anything &mdash; see section 7.</p></div>
     </div>
 
-    <h2>3. Every case is rated, whatever the decision</h2>
+    <h2>4. Every case is rated, whatever the decision</h2>
     <p>You rate the <b>answer</b>, not whether the patient qualifies. An answer that correctly says
     &ldquo;unlikely match&rdquo; can be rated Good on every question. What a good answer looks like depends on
     the decision it gives:</p>
@@ -472,7 +497,7 @@ def build_html(cases: list[dict], practice: bool = False) -> str:
     study. Rate how the answer handles that: an answer that says this trial does not fit the patient is a good
     answer.</p>
 
-    <h2>4. How to rate &mdash; the five questions (rate each Good / In-between / Poor)</h2>
+    <h2>5. How to rate &mdash; the five questions (rate each Good / In-between / Poor)</h2>
     <table><thead><tr><th>Question</th><th>Look at</th><th>Poor</th><th>Good</th></tr></thead>
     <tbody>
       <tr><td><b>Medically accurate?</b></td><td>What the patient reads</td><td>statements contradict the shown trial</td><td>fully accurate given the shown trial</td></tr>
@@ -485,7 +510,7 @@ def build_html(cases: list[dict], practice: bool = False) -> str:
     <b>worst clinically relevant</b> issue: any major safety error &rarr; Poor; only minor wording &rarr; not
     below In-between. Full anchors are in the Scoring Guide.</p>
 
-    <h2>5. Two more questions</h2>
+    <h2>6. Two more questions</h2>
     <p><b>Does it state a trial-specific detail the shown trial does not support? (yes / no)</b> Judge only
     against the trial text shown (when several trials are shown, against all of them). Mark <b>yes</b> if the
     answer states a <b>trial-specific detail</b> &mdash; a specific eligibility rule, procedure, dose,
@@ -498,7 +523,7 @@ def build_html(cases: list[dict], practice: bool = False) -> str:
        <b>Simply wrong</b> &mdash; contradicts the shown trial or the patient's facts, or is nonsensical &middot;
        <b>No meaningful error</b>.</p>
 
-    <h2>6. What happens to your ratings</h2>
+    <h2>7. What happens to your ratings</h2>
     <p class="small">Good / In-between / Poor are stored as 3 / 2 / 1. After all ratings are in, the study
     team compares the two raters on each case, and compares the raters with two automated AI judges that
     scored the same answers (their 1&ndash;5 scores are grouped into the same three levels). Practice cases
@@ -611,6 +636,17 @@ function responseHTML(r) {{
   return h;
 }}
 
+function answerHTML(a) {{
+  const li = xs => "<ul>" + xs.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>";
+  const rows = a.ratings.map(([q, r, w]) => "<tr><td>" + esc(q) + "</td><td><b>" + esc(r) + "</b></td><td>" + esc(w) + "</td></tr>").join("");
+  return "<details class='answer-key'><summary>Answer key &mdash; step by step (rate the case yourself first, then open)</summary>" +
+    "<div class='ak-grid'><div><h5>Step 1 &middot; Patient question: the facts</h5>" + li(a.facts) + "</div>" +
+    "<div><h5>Step 2 &middot; Trial shown: what it requires</h5>" + li(a.trial) + "</div></div>" +
+    "<h5>Step 3 &middot; System response, field by field (&#10003; right, &#10007; wrong)</h5>" + li(a.response) +
+    "<h5>Step 4 &middot; Ratings</h5><table><thead><tr><th>Question</th><th>Rating</th><th>Why</th></tr></thead><tbody>" + rows + "</tbody></table>" +
+    "<p class='ak-lesson'><b>Lesson:</b> " + esc(a.lesson) + "</p></details>";
+}}
+
 function buildNav() {{
   const nav = document.getElementById("nav");
   const seen = [];
@@ -669,7 +705,7 @@ function render() {{
         <div class="pane"><h4>Trial shown to the system</h4>${{evidenceHTML(c.evidence)}}</div>
         <div class="pane"><h4>System response</h4>${{responseHTML(c.response)}}</div>
         <div class="pane rating"><h4>Your rating</h4>${{ratingHTML(c, r)}}</div>
-      </div>`;
+      </div>${{c.answer ? answerHTML(c.answer) : ""}}`;
     wrap.appendChild(card);
   }});
   refresh();

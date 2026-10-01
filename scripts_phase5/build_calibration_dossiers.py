@@ -54,29 +54,15 @@ def dossier_md(cid: str, rec: dict) -> str:
 
 
 def main() -> int:
+    from practice_answers import answer_key_markdown  # step-by-step key, single source
     DOSS.mkdir(parents=True, exist_ok=True)
-    key_lines = [
-        "# Calibration answer key (trainer only)\n",
-        "Six cases, **disjoint from the 45**, used only to calibrate anchors in the recorded training "
-        "session. **Excluded from the analysis.** Walk each: raters score silently, then reveal & "
-        "discuss.\n",
-    ]
     for cid, case, backbone, area, note in CALIBRATION:
         rec = load_gen(case, backbone)
         if rec is None:
             print(f"[warn] no generation for {case} / {backbone}")
             continue
         (DOSS / f"{cid}.md").write_text(dossier_md(cid, rec))
-        decision = rec.get("decision", "")
-        parse_fail = str(rec.get("parse_ok")).lower() == "false" or decision == "parse_fail"
-        key_lines.append(
-            f"- **{cid}** ({area}) — decision `{decision}`"
-            f"{' · PARSE-FAIL (raw output suppressed)' if parse_fail else ''}. {note}\n"
-            f"  *What to look for:* is every stated fact supported by the shown trial? is the "
-            f"answer/hold-back call right? borrow-from-different-trial only if a trial-specific detail "
-            f"is unsupported by this trial. Score Good / In-between / Poor per the Scoring Guide."
-        )
-    (OUT / "ANSWER_KEY.md").write_text("\n".join(key_lines) + "\n")
+    (OUT / "ANSWER_KEY.md").write_text(answer_key_markdown())
     print(f"[wrote] {DOSS}  ({len(CALIBRATION)} calibration dossiers) + ANSWER_KEY.md")
     return 0
 
