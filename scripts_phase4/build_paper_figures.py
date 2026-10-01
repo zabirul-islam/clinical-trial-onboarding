@@ -27,6 +27,12 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.colors as mcolors
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from figstyle import PALETTE, apply_publication_style, finalize_figure, panel_label  # noqa: E402
+
+apply_publication_style()
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs/paper_v2/figures"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -56,46 +62,53 @@ JUDGE_DIM_LABELS = ["Factuality", "Groundedness", "Abstain\nappropriate",
 
 # ----------------------------- Figure 1: per-area heatmap ----------------------
 
+AREA_DISPLAY = {"MSK_Bone": "Musculoskeletal", "Cardiovascular": "Cardiovascular",
+                "Metabolic_Endocrine": "Metabolic / endocrine", "Oncology": "Oncology",
+                "Neurology_CNS": "Neurology / CNS", "Other": "Other"}
+
+
 def fig_per_area_heatmap():
     df = pd.read_csv(ROOT / "outputs/phase4/n114_aggregate/summary_n114_per_area.csv")
     df = df[df["area"].isin(AREA_ORDER)]
 
     metrics = ["leak_rate", "commit_rate", "parse_ok"]
-    titles = ["Cross-trial leak rate", "Commit rate", "Parse OK rate"]
-    cmaps = ["Reds", "YlGnBu", "Greens"]
+    titles = ["Cross-trial leak rate", "Commit rate", "Parse-OK rate"]
+    tops = [PALETTE["red_strong"], PALETTE["blue_main"], "#2E7D32"]
 
-    fig, axes = plt.subplots(1, 3, figsize=(15, 4.2))
-    for ax, metric, title, cmap in zip(axes, metrics, titles, cmaps):
+    fig, axes = plt.subplots(1, 3, figsize=(13, 3.9))
+    for k, (ax, metric, title, top) in enumerate(zip(axes, metrics, titles, tops)):
         pivot = df.pivot_table(index="area", columns="backbone",
                                values=metric, aggfunc="first")
         pivot = pivot.reindex(index=AREA_ORDER, columns=BACKBONE_ORDER)
-        # Rename backbone column headers for display
         pivot.columns = [BACKBONE_SHORT[c] for c in pivot.columns]
-
-        im = ax.imshow(pivot.values, cmap=cmap, aspect="auto",
-                       vmin=0, vmax=1.0 if metric != "leak_rate" else 0.05)
+        cmap = mcolors.LinearSegmentedColormap.from_list(metric, ["#FFFFFF", top])
+        vmax = 1.0 if metric != "leak_rate" else 0.05
+        im = ax.imshow(pivot.values, cmap=cmap, aspect="auto", vmin=0, vmax=vmax)
         ax.set_xticks(range(len(pivot.columns)))
-        ax.set_xticklabels(pivot.columns, rotation=30, ha="right", fontsize=9)
+        ax.set_xticklabels(pivot.columns, rotation=30, ha="right")
         ax.set_yticks(range(len(pivot.index)))
-        ax.set_yticklabels(pivot.index, fontsize=9)
-        ax.set_title(title, fontsize=11)
-        # cell annotations
+        ax.set_yticklabels([AREA_DISPLAY[a] for a in pivot.index] if k == 0 else [])
+        ax.set_title(title)
+        for sp in ax.spines.values():
+            sp.set_visible(False)
+        ax.tick_params(length=0)
+        ax.set_xticks(np.arange(-.5, pivot.shape[1]), minor=True)
+        ax.set_yticks(np.arange(-.5, pivot.shape[0]), minor=True)
+        ax.grid(which="minor", color="white" if metric != "leak_rate" else "#E3E3E3", linewidth=1.5)
+        ax.tick_params(which="minor", length=0)
         for i in range(pivot.shape[0]):
             for j in range(pivot.shape[1]):
                 v = pivot.values[i, j]
                 txt = f"{v:.2f}" if not pd.isna(v) else "—"
-                color = "white" if (cmap != "Reds" and v > 0.5) else "black"
-                ax.text(j, i, txt, ha="center", va="center",
-                        fontsize=8, color=color)
-        plt.colorbar(im, ax=ax, fraction=0.04, pad=0.02)
+                color = "white" if (not pd.isna(v) and v / vmax > 0.6) else "black"
+                ax.text(j, i, txt, ha="center", va="center", fontsize=8, color=color)
+        cb = plt.colorbar(im, ax=ax, fraction=0.045, pad=0.03)
+        cb.outline.set_visible(False)
+        panel_label(ax, "abc"[k])
 
-    fig.suptitle("Per-therapeutic-area safety on n=114 cases × 4 open-weight backbones "
-                 "(zero leak in every cell)", fontsize=12)
     plt.tight_layout()
-    fig.savefig(OUT / "per_area_heatmap.pdf", bbox_inches="tight")
-    fig.savefig(OUT / "per_area_heatmap.png", dpi=150, bbox_inches="tight")
-    plt.close(fig)
-    print(f"[wrote] {OUT}/per_area_heatmap.{{pdf,png}}")
+    finalize_figure(fig, OUT / "per_area_heatmap")
+
 
 
 # ----------------------------- Figure 2: per-gate ablation ---------------------
@@ -115,7 +128,7 @@ def fig_per_gate_ablation():
     n_only = [headline["per_variant_n_only_this_gate"][v] for v in variants]
     leak_max = [headline["per_variant_max_leak_across_backbones"][v] for v in variants]
 
-    fig, axes = plt.subplots(1, 2, figsize=(13, 4.2),
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.6),
                              gridspec_kw={"width_ratios": [1, 1.3]})
 
     # Left: cases admitted per variant
@@ -163,7 +176,7 @@ def fig_per_gate_ablation():
                  "across all 4 backbones (n=114 pool)", fontsize=12)
     plt.tight_layout()
     fig.savefig(OUT / "per_gate_ablation.pdf", bbox_inches="tight")
-    fig.savefig(OUT / "per_gate_ablation.png", dpi=150, bbox_inches="tight")
+    fig.savefig(OUT / "per_gate_ablation.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"[wrote] {OUT}/per_gate_ablation.{{pdf,png}}")
 
@@ -204,7 +217,7 @@ def fig_radar_n114():
     ax.legend(loc="lower right", bbox_to_anchor=(1.25, -0.05), fontsize=9)
     plt.tight_layout()
     fig.savefig(OUT / "phase3_radar_per_backbone_n114.pdf", bbox_inches="tight")
-    fig.savefig(OUT / "phase3_radar_per_backbone_n114.png", dpi=150, bbox_inches="tight")
+    fig.savefig(OUT / "phase3_radar_per_backbone_n114.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"[wrote] {OUT}/phase3_radar_per_backbone_n114.{{pdf,png}}")
 
@@ -278,7 +291,7 @@ def fig_open_vs_closed_bars():
                  fontsize=11, y=0.99)
     plt.tight_layout(rect=[0, 0, 1, 0.96])
     fig.savefig(OUT / "phase4_open_vs_closed_bars.pdf", bbox_inches="tight")
-    fig.savefig(OUT / "phase4_open_vs_closed_bars.png", dpi=150, bbox_inches="tight")
+    fig.savefig(OUT / "phase4_open_vs_closed_bars.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"[wrote] {OUT}/phase4_open_vs_closed_bars.{{pdf,png}}")
 

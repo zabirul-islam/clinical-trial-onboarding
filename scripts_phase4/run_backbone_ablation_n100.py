@@ -171,6 +171,8 @@ def main() -> int:
     ])
     p.add_argument("--no-gate", action="store_true",
                    help="skip selector accept-gate; treat all cases as accepted")
+    p.add_argument("--out-root", type=str, default="outputs/phase4/n100_expansion",
+                   help="output root for gens/ and the raw/summary CSVs (default: frozen n100 path)")
     args = p.parse_args()
 
     root = args.repo_root.resolve()
@@ -240,7 +242,7 @@ def main() -> int:
 
             # --- Phase 3 full dump for LLM judge ---
             slug = bb.replace("/", "__")
-            gen_dir = root / "outputs/phase4/n100_expansion/gens" / slug
+            gen_dir = root / args.out_root / "gens" / slug
             gen_dir.mkdir(parents=True, exist_ok=True)
             (gen_dir / f"{cid}.json").write_text(json.dumps({
                 "case_id": cid,
@@ -270,7 +272,7 @@ def main() -> int:
             torch.cuda.empty_cache()
 
     df = pd.DataFrame(rows)
-    out_dir = root / "outputs/phase4/n100_expansion"
+    out_dir = root / args.out_root
     out_dir.mkdir(parents=True, exist_ok=True)
     df.to_csv(out_dir / "backbone_ablation_n100_raw.csv", index=False)
 

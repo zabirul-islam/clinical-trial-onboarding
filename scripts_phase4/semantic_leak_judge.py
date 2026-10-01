@@ -769,7 +769,14 @@ def main() -> int:
     ap.add_argument("--seed", type=int, default=17)
     ap.add_argument("--summary-only", action="store_true",
                     help="Skip API; rebuild CSV summaries from existing JSONL.")
+    ap.add_argument("--gens-root", type=Path, default=None,
+                    help="Judge only <gens-root>/<backbone_slug>/*.json "
+                         "(default: the frozen GEN_ROOTS).")
     args = ap.parse_args()
+    if args.gens_root:
+        global GEN_ROOTS
+        GEN_ROOTS = [(d.name, args.gens_root) for d in sorted(args.gens_root.iterdir())
+                     if d.is_dir()]
 
     args.out_dir.mkdir(parents=True, exist_ok=True)
 

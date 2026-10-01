@@ -17,6 +17,12 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from figstyle import BACKBONE_COLORS, PALETTE, apply_publication_style, finalize_figure, panel_label  # noqa: E402
+
+apply_publication_style()
+
 REPO = Path(__file__).resolve().parents[1]
 FIG = REPO / "outputs" / "paper_v2" / "figures"
 FIG.mkdir(parents=True, exist_ok=True)
@@ -37,42 +43,35 @@ def fig_abstain_regime_quality():
     short = {
         "Qwen/Qwen2.5-3B-Instruct": "Qwen-2.5-3B",
         "Qwen/Qwen2.5-7B-Instruct": "Qwen-2.5-7B",
-        "meta-llama/Meta-Llama-3.1-8B-Instruct": "Llama-8B",
+        "meta-llama/Meta-Llama-3.1-8B-Instruct": "Llama-3.1-8B",
         "mistralai/Mistral-7B-Instruct-v0.3": "Mistral-7B",
     }
 
-    fig, axes = plt.subplots(1, 2, figsize=(11, 4), sharey=True)
-    for ax, regime in zip(axes, ["accept", "abstain"]):
+    fig, axes = plt.subplots(1, 2, figsize=(11, 3.8), sharey=True)
+    for k, (ax, regime) in enumerate(zip(axes, ["accept", "abstain"])):
         sub = df[df["regime_gate"] == regime]
         x = np.arange(len(DIMS))
         width = 0.2
         for i, bb in enumerate(backbones):
             row = sub[sub["backbone"] == bb].iloc[0]
             vals = [row[d] for d in DIMS]
-            ax.bar(x + i * width - 1.5 * width, vals, width,
-                   label=short.get(bb, bb))
+            name = short.get(bb, bb)
+            ax.bar(x + i * width - 1.5 * width, vals, width, label=name,
+                   color=BACKBONE_COLORS.get(name), edgecolor="white", linewidth=0.5)
         ax.set_xticks(x)
         ax.set_xticklabels(DIM_LABELS)
         n_cases = sub["n_cases"].iloc[0]
-        ax.set_title(
-            f"selector-{regime} regime "
-            f"(n={n_cases} cases × 4 backbones)"
-        )
+        ax.set_title(f"Selector {regime}s (n={n_cases} cases × 4 backbones)")
         ax.set_ylim(0, 5)
-        ax.set_ylabel("Judge-pooled rubric score (1–5)")
-        ax.axhline(4.0, color="grey", linestyle=":", linewidth=0.8,
-                   alpha=0.6)
-    axes[0].legend(loc="upper left", fontsize=8, ncol=2,
-                   frameon=False)
-    fig.suptitle(
-        "Abstain-regime utility: rubric scores when no single trial dominates",
-        fontsize=11,
-    )
-    fig.tight_layout()
-    fig.savefig(FIG / "abstain_regime_quality.pdf", bbox_inches="tight")
-    fig.savefig(FIG / "abstain_regime_quality.png", bbox_inches="tight",
-                dpi=160)
-    plt.close(fig)
+        ax.axhline(4.0, color=PALETTE["neutral"], linestyle="--", linewidth=0.8)
+        ax.yaxis.grid(True, color=PALETTE["neutral"], linewidth=0.5, alpha=0.5)
+        ax.set_axisbelow(True)
+        panel_label(ax, "ab"[k])
+    axes[0].set_ylabel("Judge-pooled rubric score (1–5)")
+    h, l = axes[0].get_legend_handles_labels()
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
+    fig.legend(h, l, loc="upper center", ncol=4, bbox_to_anchor=(0.5, 1.0))
+    finalize_figure(fig, FIG / "abstain_regime_quality")
     print("[wrote]", FIG / "abstain_regime_quality.pdf")
 
 

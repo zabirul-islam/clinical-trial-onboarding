@@ -101,6 +101,9 @@ def main() -> int:
                    default=Path("outputs/tables/selector_signals_cache.csv"))
     p.add_argument("--resume", action="store_true",
                    help="Skip cases already in out CSV (by case_id)")
+    p.add_argument("--save-retrieval-dir", type=Path, default=None,
+                   help="Also copy each case's top passages to <dir>/<case_id>/"
+                        "grounding_evidence_top_passages_raw.csv (semantic-judge pool)")
     args = p.parse_args()
 
     root = args.repo_root.resolve()
@@ -128,6 +131,11 @@ def main() -> int:
         try:
             run_retrieval(q, root, args.top_docs, args.top_passages)
             sig = extract_signals(root)
+            if args.save_retrieval_dir:
+                dst = root / args.save_retrieval_dir / cid
+                dst.mkdir(parents=True, exist_ok=True)
+                shutil.copy(root / "outputs/tables/grounding_evidence_top_passages.csv",
+                            dst / "grounding_evidence_top_passages_raw.csv")
             sig.update({
                 "case_id":  cid,
                 "source":   c.get("source", ""),
