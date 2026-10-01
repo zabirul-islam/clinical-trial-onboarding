@@ -71,6 +71,8 @@ GEN_ROOTS = {
     "zeroshot": ROOT / "outputs" / "phase4" / "zeroshot_baseline" / "gens",
     # nuclear-medicine / imaging stratum (outputs/nucmed/PREREG.md)
     "nucmed": ROOT / "outputs" / "nucmed" / "gens",
+    # practice-only nuclear-medicine cases (new patients and trials; never scored)
+    "nucmed_practice": ROOT / "outputs" / "nucmed_practice" / "gens",
 }
 # Pre-declared in outputs/nucmed/PREREG.md: scored cases, backbone fixed by case number.
 NUCMED_SCORED = {f"case_nucmed_{i:02d}": ("Qwen/Qwen2.5-7B-Instruct" if i % 2 else "gpt-4o")

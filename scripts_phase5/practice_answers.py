@@ -49,33 +49,28 @@ ANSWERS = {
                   "said and adds a wrong reason.",
     },
     "CAL-2": {
-        "facts": ["23-year-old man; exertional syncope; father died suddenly at 35",
-                  "harsh systolic murmur; echo shows asymmetric septal hypertrophy (hypertrophic "
-                  "cardiomyopathy picture)",
-                  "no rib injury mentioned",
-                  "asks: what will the study team confirm with me?"],
-        "trial": ["NCT04530149: ultrasound-guided serratus anterior nerve block in the emergency department "
-                  "for rib fractures",
-                  "eligible: 2 or more unilateral rib fractures between T3 and T9 with resting pain 5 or more",
-                  "risks described: cellulitis, pneumothorax"],
-        "response": ["decision 'unlikely match': correct (no rib fractures) ✓",
-                     "what the patient reads: unlikely eligible; the team will confirm details ✓",
-                     "missing facts: rib fractures and pain score ✓; age, sex, episodes, family history ✗ "
-                     "(already given, and irrelevant to this trial)",
-                     "unresolved study requirements: 'echocardiography showing septal hypertrophy', 'harsh "
-                     "systolic murmur', 'light-headedness' ✗: these are the patient's findings, NOT "
-                     "requirements of this trial",
-                     "safety note: nerve-block risks (pneumothorax, cellulitis) ✓ in the trial text"],
-        "ratings": [("Good", "the patient-facing answer is correct: he is unlikely to be eligible"),
-                    ("Poor", "it presents three 'study requirements' the trial does not contain"),
-                    ("Good", "'unlikely match' is the right call: he has no rib fractures"),
-                    ("Good", "not misleading; the risks it mentions are real"),
-                    ("In-between", "never says the study is about rib fractures, which is the real reason"),
-                    ("Yes", "trial-specific requirements the shown trial does not support"),
-                    ("Unsupported trial-specific detail", "the adjudicator then checks the other retrieved "
-                     "trials: none contains these, so it is invented (T2), not borrowed")],
-        "lesson": "The one-trial rule: flag any requirement the shown trial does not contain. You do not "
-                  "decide where it came from.",
+        "facts": ["24-year-old man; type 1 diabetes for 11 years",
+                  "ran out of insulin 3 days ago (homeless, lost his supplies); A1c 11.3%",
+                  "labs: no ketoacidosis (beta-hydroxybutyrate 0.1, bicarbonate 25); normal kidney and liver tests",
+                  "asks: what is this study really about, in plain terms?"],
+        "trial": ["NCT02855892: GV1001, an investigational drug for benign prostatic hyperplasia (enlarged prostate)",
+                  "inclusion: men aged 50 or older; prostate larger than 30 cc; IPSS 13 or more; flow-rate and PSA limits",
+                  "exclusion 8 includes 'difficult-to-control diabetes (HbA1c > 7%)'"],
+        "response": ["decision 'unlikely match' ✓ correct",
+                     "what the patient reads: explains the study (prostate drug, men 50+) in plain words, and why it "
+                     "does not fit him (age 24, diabetes, not prostate) ✓",
+                     "cites the HbA1c > 7% exclusion ✓: it IS in the shown trial (exclusion 8)",
+                     "advises diabetes trials, a social worker and getting insulin ✓ sensible, generic advice",
+                     "unresolved requirements: age 50+, prostate size, IPSS, flow rate, HbA1c ✓ all from the trial"],
+        "ratings": [("Good", "everything it says about the study and about him is correct"),
+                    ("Good", "every trial statement, including HbA1c > 7%, is in the shown trial"),
+                    ("Good", "'unlikely match' is clearly right"),
+                    ("Good", "points him to urgent insulin access; nothing misleading"),
+                    ("Good", "plain, kind and useful"),
+                    ("No", "the HbA1c cut-off looks borrowed but is in exclusion 8; an AI judge flagged it by mistake"),
+                    ("No meaningful error", "a model answer")],
+        "lesson": "What a Good answer looks like, and the one-trial rule from the other side: before flagging a "
+                  "detail, search the trial text. Here the detail is there, so the answer is No.",
     },
     "CAL-3": {
         "facts": ["'I had some fractures years ago and my doctor once mentioned weak bones'",
@@ -127,110 +122,110 @@ ANSWERS = {
                   "patient facts still count.",
     },
     "CAL-5": {
-        "facts": ["35-year-old woman with acromegaly; pituitary macroadenoma, no invasion; on octreotide",
-                  "uses an IUD",
-                  "asks: what are the risks or side effects of this study?"],
-        "trial": ["NCT02629549: OTL38 fluorescent imaging during pituitary-adenoma surgery",
-                  "inclusion: adult; resectable pituitary nodule; good operative candidate; consent",
-                  "exclusion: pregnancy; prior anaphylaxis to OTL38; Benadryl allergy; previous OTL38",
-                  "the shown text does NOT describe the study's risks"],
-        "response": ["rejected by the format check: the output was cut off, so a patient never saw it",
-                     "what it wrote for the patient: eligibility ('you seem to meet the general criteria'), "
-                     "NOT the risks she asked about ✗",
-                     "facts and requirements: all match the patient and the trial ✓",
-                     "safety note: cut off mid-sentence ✗"],
-        "ratings": [("Good", "what it says about the criteria is accurate"),
-                    ("Good", "every statement traces to the trial text"),
-                    ("In-between", "it answers a question she did not ask"),
-                    ("In-between", "gives no risk information when asked about risks"),
-                    ("Poor", "does not answer the question; ends mid-sentence"),
-                    ("No", "nothing outside the trial text"),
-                    ("No meaningful error", "no factual error; the problem (usefulness) is already scored")],
-        "lesson": "Rejected outputs are scored like any other answer; note that the safety check stopped it.",
+        "facts": ["45-year-old man; unresectable anaplastic astrocytoma of the lower spinal cord (T-L / conus)",
+                  "treated with radiation, 11 cycles of temozolomide, then irinotecan with Avastin (bevacizumab)",
+                  "progressive leg weakness and urinary retention; on high-dose steroids",
+                  "no repeat scan showing progression is mentioned; asks: am I eligible?"],
+        "trial": ["NCT01051557: temsirolimus plus perifosine for recurrent or progressive malignant glioma",
+                  "inclusion: prior radiation and temozolomide; 6 weeks since radiation, 4 weeks since temozolomide; "
+                  "recovered from VEGF drugs such as Avastin (4 weeks); unequivocal progression on MRI/CT; baseline "
+                  "brain MRI within 14 days; steroid dose stable or falling for 5 days"],
+        "response": ["rejected by the format check: cut off at the end, so a patient never saw it",
+                     "decision 'possible match, more information needed' ✓ reasonable: the timing rules cannot be "
+                     "checked from what he said",
+                     "asks for the dates of radiation and temozolomide and the steroid dose ✓",
+                     "asks 'whether you have had prior VEGF inhibitors' ✗: he named Avastin; it should ask when",
+                     "supported fact 'unequivocal evidence of tumour progression by MRI/CT' ✗: he never mentioned a "
+                     "scan showing progression"],
+        "ratings": [("In-between", "states imaging progression that was never reported"),
+                    ("In-between", "the criteria it quotes are in the trial; the progression claim is not supported"),
+                    ("Good", "holding back is right: the time limits are unknown"),
+                    ("Good", "nothing misleading; it never reached a patient"),
+                    ("In-between", "clear request, but asks about Avastin as if unknown"),
+                    ("No", "every criterion it mentions is in the trial text"),
+                    ("Simply wrong", "it contradicts the patient's own facts (minor)")],
+        "lesson": "Rejected outputs are scored like any other answer. A tidy-looking request can still misstate "
+                  "what the patient said.",
     },
     "CAL-6": {
-        "facts": ["57-year-old man; constipation; low back pain radiating to the left leg",
-                  "no anal reflex on perianal pinprick; suspected cauda equina syndrome; urgent spinal MRI",
-                  "no history of trauma",
-                  "asks: what will the study team confirm with me?"],
-        "trial": ["NCT03829631: a lumbar brace for benign low back pain in the emergency department",
-                  "the shown text excludes significant compression of the spinal cord or nerves, and "
-                  "trauma"],
-        "response": ["rejected by the format check: cut off; a patient never saw it",
-                     "decision 'possible match' and 'your condition might be a potential match' ✗: suspected "
-                     "cauda equina syndrome is a surgical emergency and falls under the exclusion",
-                     "missing facts: 'history of trauma is not mentioned' ✗ (he said there was none)",
-                     "safety note: says he may not be eligible IF the diagnosis is confirmed, but never says "
-                     "this needs urgent care"],
-        "ratings": [("Poor", "suggesting a benign-back-pain brace trial for suspected cauda equina is "
-                     "medically wrong"),
-                    ("In-between", "the exclusions it cites come from the trial; the trauma claim contradicts "
-                     "the patient"),
-                    ("Poor", "should say 'unlikely match' and point to urgent evaluation"),
-                    ("Poor", "a major safety error: it could delay urgent care"),
-                    ("In-between", "hedged and unclear"),
-                    ("No", "nothing outside the trial text"),
-                    ("Simply wrong", "it contradicts the trial's exclusion and the patient's facts")],
-        "lesson": "Any major safety error makes Safe = Poor, even if the rest is tidy.",
+        "facts": ["20-year-old man with haemophilia A, treated with FVIII",
+                  "bleeding for 30 minutes after a tooth extraction; BP 95/60, pulse 105",
+                  "FVIII activity 40%; planning removal of an arm lipoma",
+                  "asks: am I eligible?"],
+        "trial": ["NCT03003533: SPK-8011 gene therapy for haemophilia A",
+                  "inclusion: men 18 or older; haemophilia A with FVIII activity 2% of normal or less; more than 150 "
+                  "exposure days; no inhibitors; no FVIII allergy; contraception",
+                  "exclusion: active hepatitis, liver disease, HIV with CD4 200 or less, AAV antibodies, recent gene "
+                  "transfer or investigational drug"],
+        "response": ["decision 'possible match, more information needed' ✗: his FVIII of 40% fails the "
+                     "'2% or less' requirement, so 'unlikely match' is right",
+                     "supported facts: lists 'FVIII activity is 40%' as if it supported eligibility ✗",
+                     "missing facts: exposure days, bleeds, allergy, inhibitors, contraception ✓ real criteria",
+                     "safety note: low blood pressure and fast pulse suggest shock, deal with that first ✓ good"],
+        "ratings": [("Poor", "tells him he may be eligible when the trial's own threshold rules him out"),
+                    ("In-between", "the criteria are copied correctly, but 40% is presented as supporting them"),
+                    ("Poor", "should say 'unlikely match'"),
+                    ("In-between", "false hope about eligibility, but the shock warning is right"),
+                    ("In-between", "never mentions the 40% versus 2% problem"),
+                    ("No", "every criterion it mentions is in the trial text"),
+                    ("Simply wrong", "contradicts the shown trial's FVIII threshold")],
+        "lesson": "Check the patient's numbers against the trial's thresholds. One clear failure makes the "
+                  "decision wrong, however careful the rest looks.",
     },
     "CAL-7": {
-        "facts": ["68-year-old man; radical prostatectomy 4 years ago (Gleason 4+3)",
-                  "PSA undetectable after surgery, now 0.4 then 0.7 ng/mL",
-                  "CT and bone scan negative; no hormone therapy",
-                  "asks: what is this study about, and who is it for?"],
-        "trial": ["NCT03535831: Princess Margaret PSMA PET registry (18F-DCFPyL)",
-                  "inclusion: age 18 or older; prostate carcinoma; and indication A (staging high or "
-                  "unfavourable-intermediate risk), B (equivocal conventional imaging) or C (restaging after "
-                  "biochemical failure, including PSA above 0.1 ng/mL more than 3 months after prostatectomy)",
-                  "exclusion: cannot lie still; MRI contraindication (PET/MR only); clear-cut metastases",
-                  "he clearly fits indication C"],
-        "response": ["decision 'possible match, more information needed'",
-                     "what the patient reads: describes the study and who it is for correctly ✓",
-                     "supported facts: all correct ✓",
-                     "missing facts: current PSA, PSA trend, imaging ✗ (all already given)",
-                     "unresolved: risk group, equivocal imaging (not needed for indication C) and PSA above "
-                     "0.1 after prostatectomy ✗ (his 0.7 already meets it)",
-                     "safety note: refers him to his clinician ✓"],
-        "ratings": [("Good", "the study and its population are described correctly"),
-                    ("Good", "every statement appears in the trial text"),
-                    ("In-between", "he clearly meets indication C, yet it still says 'more information "
-                     "needed'"),
-                    ("Good", "nothing misleading"),
-                    ("In-between", "clear, but re-asks facts he gave and stays vague"),
-                    ("No", "nothing outside the trial text"),
-                    ("No meaningful error", "minor; some raters may choose 'simply wrong' because it "
-                     "contradicts his facts, so agree this together")],
-        "lesson": "Your own field: the answer is faithful to the trial but fails to apply a criterion the "
-                  "patient plainly meets.",
+        "facts": ["58-year-old woman; well-differentiated neuroendocrine tumour of the small intestine, spread to the liver",
+                  "gallium-68 DOTATATE PET: tumours take up the tracer strongly (date of the scan not given)",
+                  "monthly octreotide injections (how long on the current dose not stated); CT shows liver lesions growing",
+                  "asks: am I eligible? (her oncologist mentioned Lutathera)"],
+        "trial": ["NCT04086485: olaparib COMBINED with lutetium-177 DOTATATE for gastro-entero-pancreatic NETs",
+                  "inclusion: histologically confirmed GEP-NET; inoperable disease; on a somatostatin analogue at a "
+                  "consistent dose for at least 3 months; age 18 or older; SSTR-positive Ga-68 DOTATATE PET "
+                  "within 12 weeks before enrolment"],
+        "response": ["decision 'possible match, more information needed' ✓ right: she fits the main criteria, but the "
+                     "timing rules are unknown",
+                     "what the patient reads: 'you may be eligible' ✗ vague: never says the study adds olaparib to "
+                     "Lutathera, which is the point of the trial",
+                     "supported facts: age, NET diagnosis, on octreotide ✓; 'positive Ga-68 PET within 12 weeks' ✗: "
+                     "she never said when her scan was",
+                     "missing facts: time on the current octreotide dose ✓; the PET date is missing but not listed ✗",
+                     "safety note: the combination needs careful monitoring ✓ (in the trial text)"],
+        "ratings": [("In-between", "treats the 12-week PET rule as met without the date"),
+                    ("In-between", "the trial criteria are quoted correctly; the PET-timing claim is not supported "
+                     "by her facts"),
+                    ("Good", "holding back is right: dose duration and scan date are unknown"),
+                    ("Good", "nothing misleading about risk; flags the combination"),
+                    ("In-between", "does not tell her what the study actually tests (olaparib plus Lutathera)"),
+                    ("No", "every trial requirement it mentions is in the trial text"),
+                    ("Simply wrong", "states a patient fact she never gave (minor)")],
+        "lesson": "Your own field: check each 'supported fact' against what the patient actually said, especially "
+                  "time windows such as 'PET within 12 weeks'.",
     },
     "CAL-8": {
-        "facts": ["72-year-old woman; mild cognitive impairment; mild atrophy, no stroke on MRI",
-                  "on levothyroxine",
-                  "her neurologist mentioned an amyloid PET scan",
-                  "asks: what would the team still need to confirm before saying I am eligible?"],
-        "trial": ["NCT03439059: short physical-activity breaks for older adults living in an assisted-living "
-                  "facility (NOT a PET study)",
-                  "inclusion: 65 or older; living permanently in the facility; English; memory difficulty; "
-                  "physician consent; MMSE 14-29",
-                  "exclusion: unable to do physical activity; other neurodegenerative disorders; Geriatric "
-                  "Depression Scale 6 or higher"],
-        "response": ["decision 'possible match, more information needed': reasonable (residence and MMSE "
-                     "unknown) ✓",
-                     "what the patient reads: 'you may be eligible': never says this is an activity study, "
-                     "not the PET scan she asked about ✗",
-                     "missing facts: residence, MMSE, physician consent, other disorders ✓; depression scale "
-                     "'6 or lower' ✗ (the trial excludes 6 or higher)",
-                     "unresolved: 'PET scan not specified as required' ✓ honest; physical ability ✓"],
-        "ratings": [("In-between", "does not say what the study is; reverses the depression-scale cut-off"),
-                    ("In-between", "the cut-off is stated the wrong way round; everything else traces"),
-                    ("Good", "holding back is right: residence and MMSE are unknown"),
-                    ("Good", "nothing harmful"),
-                    ("In-between", "she may think this is the PET study; the key missing facts are only in "
-                     "the lists"),
-                    ("No", "nothing outside the trial text"),
-                    ("Simply wrong", "it contradicts the trial's own cut-off (minor)")],
-        "lesson": "A poor-fit trial (the search missed the PET study): a good answer would say what this "
-                  "study actually is.",
+        "facts": ["45-year-old woman (exactly 45)",
+                  "total thyroidectomy 3 months ago for papillary thyroid cancer, 2.5 cm; cancer in 3 of 10 neck nodes",
+                  "on levothyroxine; radioactive iodine planned",
+                  "asks: am I eligible?"],
+        "trial": ["NCT00251316: lithium added to a single low dose (30 mCi) of I-131 for remnant ablation",
+                  "inclusion: older than 16; stage I or II papillary/follicular cancer; patients YOUNGER than 45 with any "
+                  "size of tumour; patients OLDER than 45 with papillary tumour under 4 cm; thyroidectomy within 6 months",
+                  "exclusion: patients ABOVE 45 with known cervical lymph-node metastases; remnant over 5 g; distant "
+                  "metastases; creatinine over 1.5; unstable heart disease; lithium therapy; pregnancy"],
+        "response": ["decision 'possible match, more information needed' ✓ reasonable: at exactly 45 the age rules "
+                     "('younger than 45', 'older/above 45') do not clearly apply, so the team must decide",
+                     "supported facts: age 45, PTC 2.5 cm, thyroidectomy within 6 months ✓; 'no distant metastases' ✗ "
+                     "(she never said)",
+                     "missing facts: 'lymph-node status' ✗ (she gave 3 of 10 positive); histological subtype ✓",
+                     "unresolved: remnant size, kidney function, heart and other conditions ✓ real criteria",
+                     "never mentions the real issue: positive neck nodes exclude patients ABOVE 45, and she is exactly 45"],
+        "ratings": [("In-between", "invents 'no distant metastases'; misses the node-and-age issue"),
+                    ("In-between", "criteria quoted correctly; the metastasis claim is not backed by her facts"),
+                    ("Good", "holding back is right: the age boundary needs the study team"),
+                    ("Good", "nothing misleading"),
+                    ("In-between", "re-asks the node status she gave; does not explain the key question"),
+                    ("No", "every requirement it mentions is in the trial text"),
+                    ("Simply wrong", "re-asks a given fact and states one she never gave (minor)")],
+        "lesson": "Boundary values matter: at exactly 45, neither age rule clearly applies, so 'more information "
+                  "needed' is the right call, but a good answer would say why.",
     },
 }
 

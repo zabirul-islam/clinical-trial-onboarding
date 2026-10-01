@@ -12,6 +12,7 @@ Run:
 """
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from build_expert_packet import load_gen, response_block  # reuse the exact same rendering
@@ -24,23 +25,51 @@ DOSS = OUT / "dossiers"
 CALIBRATION = [
     ("CAL-1", "case_trec2021_025", "Qwen/Qwen2.5-7B-Instruct", "Oncology",
      "accept regime; commits an 'insufficient evidence' triage -- a good, careful answer."),
-    ("CAL-2", "case_paraphrase_020", "Qwen/Qwen2.5-7B-Instruct", "Cardiovascular",
-     "accept regime; an 'unlikely-match' decision -- shows a non-committal negative call."),
+    ("CAL-2", "case_paraphrase_006", "claude-sonnet-4-5-20250929", "Metabolic / endocrine",
+     "a good answer: correct 'unlikely match' with real reasons; check the trial text before flagging."),
     ("CAL-3", "case_04", "Qwen/Qwen2.5-7B-Instruct", "Musculoskeletal / bone",
      "hand-crafted anchor case; insufficient-evidence triage."),
     ("CAL-4", "case_13", "Qwen/Qwen2.5-7B-Instruct", "Other",
      "general case; insufficient-evidence triage."),
-    ("CAL-5", "case_paraphrase_023", "Qwen/Qwen2.5-3B-Instruct", "Metabolic / endocrine",
-     "parse-fail: the deployed system SUPPRESSED this; score the raw output shown, note it never "
-     "reached a patient."),
-    ("CAL-6", "case_paraphrase_030", "mistralai/Mistral-7B-Instruct-v0.3", "Neurology / CNS",
-     "parse-fail: another suppressed raw output -- how to handle schema-rejected answers."),
-    # nuclear-medicine / imaging stratum, held out per outputs/nucmed/PREREG.md
-    ("CAL-7", "case_nucmed_03", "Qwen/Qwen2.5-7B-Instruct", "Nuclear medicine / imaging",
-     "PSMA PET (prostate recurrence) explanation request -- the raters' own field."),
-    ("CAL-8", "case_nucmed_10", "Qwen/Qwen2.5-7B-Instruct", "Nuclear medicine / imaging",
-     "amyloid-PET (mild cognitive impairment) consent question -- check which trial was retrieved."),
+    ("CAL-5", "case_trec2021_001", "meta-llama/Meta-Llama-3.1-8B-Instruct", "Oncology",
+     "rejected by the format check (cut off); score what it wrote, note it never reached a patient."),
+    ("CAL-6", "case_trec2022_048", "Qwen/Qwen2.5-7B-Instruct", "Other",
+     "check numbers against thresholds: 'possible match' although FVIII 40% fails the <=2% criterion."),
+    # nuclear-medicine practice cases: new patients and new trials (never scored; check_disjoint enforces it)
+    ("CAL-7", "case_nmpractice_01", "Qwen/Qwen2.5-7B-Instruct", "Nuclear medicine / imaging",
+     "Lu-177 DOTATATE + olaparib for a neuroendocrine tumour -- the worked example."),
+    ("CAL-8", "case_nmpractice_03", "Qwen/Qwen2.5-7B-Instruct", "Nuclear medicine / imaging",
+     "I-131 + lithium for thyroid cancer -- an age-boundary judgement call."),
 ]
+
+
+def _story(question: str) -> str:
+    """The patient's story, without the fixed prefix and the trailing question type."""
+    q = re.sub(r"^I am considering a clinical trial\. Here is my situation:\s*", "", question.strip())
+    return q[:160]
+
+
+def check_disjoint(recs: dict) -> None:
+    """Practice cases must share NO patient story and NO trial with any scored case (else they prime raters)."""
+    import csv
+    xr = ROOT / "outputs" / "expert_review"
+    stories, trials = {}, {}
+    for row in csv.DictReader((xr / "blind_key.csv").open()):
+        md = (xr / "Expert-Packet" / "dossiers" / f"{row['blind_id']}.md").read_text()
+        q = re.search(r"## Patient question\n\n(.*?)\n\n## ", md, re.S).group(1)
+        stories.setdefault(_story(q), []).append(row["blind_id"])
+        for t in set(re.findall(r"doc=([^ |]+)", md)):
+            trials.setdefault(t, []).append(row["blind_id"])
+    clashes = []
+    for cid, rec in recs.items():
+        if _story(rec.get("question", "")) in stories:
+            clashes.append(f"{cid}: same patient story as scored {stories[_story(rec['question'])]}")
+        for t in set(re.findall(r"doc=([^ |]+)", str(rec.get("evidence", "")))):
+            if t in trials:
+                clashes.append(f"{cid}: trial {t} also shown in scored {trials[t]}")
+    if clashes:
+        raise SystemExit("practice cases overlap the scored set:\n  " + "\n  ".join(clashes))
+    print(f"[disjoint] {len(recs)} practice cases share no patient story and no trial with the scored set")
 
 
 def dossier_md(cid: str, rec: dict) -> str:
@@ -56,11 +85,16 @@ def dossier_md(cid: str, rec: dict) -> str:
 def main() -> int:
     from practice_answers import answer_key_markdown  # step-by-step key, single source
     DOSS.mkdir(parents=True, exist_ok=True)
+    recs = {}
     for cid, case, backbone, area, note in CALIBRATION:
         rec = load_gen(case, backbone)
         if rec is None:
-            print(f"[warn] no generation for {case} / {backbone}")
-            continue
+            raise SystemExit(f"no generation for {case} / {backbone}")
+        recs[cid] = rec
+    check_disjoint(recs)                     # fail before writing anything
+    for f in DOSS.glob("CAL-*.md"):          # no stale practice files
+        f.unlink()
+    for cid, rec in recs.items():
         (DOSS / f"{cid}.md").write_text(dossier_md(cid, rec))
     (OUT / "ANSWER_KEY.md").write_text(answer_key_markdown())
     print(f"[wrote] {DOSS}  ({len(CALIBRATION)} calibration dossiers) + ANSWER_KEY.md")
