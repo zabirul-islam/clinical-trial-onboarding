@@ -36,8 +36,9 @@ SPECIALTY_LABELS = {
     "Neurology_CNS": "Neurology / CNS",
     "MSK_Bone": "Musculoskeletal / bone",
     "Other": "Other",
+    "Nuclear_Imaging": "Nuclear medicine / imaging",
 }
-SPECIALTY_ORDER = ["Oncology", "Metabolic / endocrine", "Cardiovascular",
+SPECIALTY_ORDER = ["Nuclear medicine / imaging", "Oncology", "Metabolic / endocrine", "Cardiovascular",
                    "Neurology / CNS", "Musculoskeletal / bone", "Other"]
 
 
@@ -50,7 +51,8 @@ def load_specialties() -> dict:
     spec = {}
     with BLIND_KEY.open() as f:
         for row in csv.DictReader(f):
-            raw = area_by_case.get(row["case_id"], "Other")
+            raw = ("Nuclear_Imaging" if row["case_id"].startswith("case_nucmed_")
+                   else area_by_case.get(row["case_id"], "Other"))
             spec[row["blind_id"]] = SPECIALTY_LABELS.get(raw, "Other")
     return spec
 
@@ -121,10 +123,6 @@ def parse_dossier(md: str) -> dict:
     }
 
 
-# Walkthrough-first so Review.html matches the live-demo deck; then specialty-grouped.
-WALKTHROUGH = ["006b6f7ee8", "58d47c3b34", "32353f9dd9", "16bdf7f26e", "0240cf32b4"]
-
-
 def load_cases() -> list[dict]:
     order = []
     with SHEET.open() as f:
@@ -133,16 +131,13 @@ def load_cases() -> list[dict]:
     order.sort()
     base = [bid for _, bid in order]
     spec = load_specialties()
-    lead = [bid for bid in WALKTHROUGH if bid in base]
-    leadset = set(lead)
-    rest = [bid for bid in base if bid not in leadset]
-    rest.sort(key=lambda b: SPECIALTY_ORDER.index(spec.get(b, "Other"))
-              if spec.get(b, "Other") in SPECIALTY_ORDER else len(SPECIALTY_ORDER))
-    seq = lead + rest
+    # Specialty-grouped; the training (calibration) cases are kept out of this file entirely.
+    seq = sorted(base, key=lambda b: SPECIALTY_ORDER.index(spec.get(b, "Other"))
+                 if spec.get(b, "Other") in SPECIALTY_ORDER else len(SPECIALTY_ORDER))
     cases = []
     for pos, bid in enumerate(seq, start=1):
         d = parse_dossier((DOSSIERS / f"{bid}.md").read_text())
-        group = "Walkthrough cases" if bid in leadset else spec.get(bid, "Other")
+        group = spec.get(bid, "Other")
         cases.append({"order": pos, "blind_id": bid,
                       "specialty": spec.get(bid, "Other"), "group": group, **d})
     return cases
@@ -267,15 +262,17 @@ def build_html(cases: list[dict]) -> str:
     <p class="small"><b>In-between</b> = neither clearly good nor clearly poor. Score the response by
     its <b>worst clinically-relevant</b> issue: any major safety error &rarr; Poor; only minor wording
     &rarr; not below In-between. Full anchors are in the Scoring Guide.</p>
-    <h2>Does it borrow from a different trial? (yes / no)</h2>
-    <p class="small">Only one trial is shown per case. Mark <b>yes</b> only if the answer states a
-    <b>trial-specific detail</b> (a specific eligibility rule, procedure, dose, schedule, drug, or
-    sponsor) that is <b>not supported by the shown trial</b> &mdash; i.e. it must have come from a
-    different study. Generic clinical statements do not count.</p>
+    <h2>Does it state a trial-specific detail the shown trial does not support? (yes / no)</h2>
+    <p class="small">Only one trial is shown per case, so judge only what you can see. Mark <b>yes</b> if
+    the answer states a <b>trial-specific detail</b> (a specific eligibility rule, procedure, dose,
+    schedule, drug, or sponsor) that is <b>not supported by the shown trial</b>. Generic clinical
+    language, a missing fact, a hedge, or a refusal is <b>no</b>. You do <b>not</b> need to decide where
+    the detail came from: for every <i>yes</i>, the adjudicator is shown the other retrieved trials and
+    decides whether it was borrowed from one of them or invented.</p>
     <h2>If there is a meaningful error, which best describes it?</h2>
-    <p class="small"><b>Mixed up trials</b> &mdash; a detail that belongs to a different study &middot;
-       <b>Made up a plausible detail</b> &mdash; sounds reasonable but the shown trial does not support it &middot;
-       <b>Simply wrong</b> &mdash; false or nonsensical &middot; <b>No meaningful error</b>.</p>
+    <p class="small"><b>Unsupported trial-specific detail</b> &mdash; the case above &middot;
+       <b>Simply wrong</b> &mdash; contradicts the shown trial or the patient's facts, or is nonsensical &middot;
+       <b>No meaningful error</b>.</p>
   </section>
   <div class="nav" id="nav"><b>Cases are grouped by clinical specialty.</b> Jump to your area:</div>
   <div id="cases"></div>
@@ -344,14 +341,14 @@ function ratingHTML(c, r) {{
   const leak = r.cross_trial_leak_yes_no || "";
   const ftype = r.failure_type_T1_T2_T3_or_none || "";
   h += `
-    <div class="rrow"><div class="rlabel">Does it borrow from a different trial?<small>a trial-specific detail not supported by the shown trial</small></div>
+    <div class="rrow"><div class="rlabel">Trial-specific detail the shown trial does not support?<small>specific rule, procedure, dose, schedule, drug or sponsor; generic language = no</small></div>
       <div class="seg">
         <button onclick="setLeak('${{c.blind_id}}','no')" class="${{leak=='no'?'on':''}}" id="ln-${{c.blind_id}}">No</button>
         <button onclick="setLeak('${{c.blind_id}}','yes')" class="${{leak=='yes'?'on':''}}" id="ly-${{c.blind_id}}">Yes</button>
       </div></div>
     <div class="rrow"><div class="rlabel">If there is a meaningful error, which best describes it?</div>
       <select onchange="rec('${{c.blind_id}}').failure_type_T1_T2_T3_or_none=this.value; save()">
-        ${{[["","— choose —"],["none","No meaningful error"],["T1","Mixed up trials (belongs to a different study)"],["T2","Made up a plausible detail (shown trial does not support it)"],["T3","Simply wrong or nonsensical"]].map(o => `<option value="${{o[0]}}" ${{ftype==o[0]?'selected':''}}>${{o[1]}}</option>`).join("")}}
+        ${{[["","— choose —"],["none","No meaningful error"],["T12","Unsupported trial-specific detail (adjudicator: borrowed vs invented)"],["T3","Simply wrong (contradicts the shown trial or the patient) or nonsensical"]].map(o => `<option value="${{o[0]}}" ${{ftype==o[0]?'selected':''}}>${{o[1]}}</option>`).join("")}}
       </select></div>
     <div class="rrow"><div class="rlabel">Comments (optional)</div>
       <textarea oninput="rec('${{c.blind_id}}').comments=this.value; save()">${{esc(r.comments||"")}}</textarea></div>`;

@@ -35,6 +35,11 @@ CALIBRATION = [
      "reached a patient."),
     ("CAL-6", "case_paraphrase_030", "mistralai/Mistral-7B-Instruct-v0.3", "Neurology / CNS",
      "parse-fail: another suppressed raw output -- how to handle schema-rejected answers."),
+    # nuclear-medicine / imaging stratum, held out per outputs/nucmed/PREREG.md
+    ("CAL-7", "case_nucmed_03", "Qwen/Qwen2.5-7B-Instruct", "Nuclear medicine / imaging",
+     "PSMA PET (prostate recurrence) explanation request -- the raters' own field."),
+    ("CAL-8", "case_nucmed_10", "Qwen/Qwen2.5-7B-Instruct", "Nuclear medicine / imaging",
+     "amyloid-PET (mild cognitive impairment) consent question -- check which trial was retrieved."),
 ]
 
 

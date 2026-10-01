@@ -170,6 +170,14 @@ def analyze_multi(sheets: dict[str, pd.DataFrame], key: pd.DataFrame) -> dict:
     return res
 
 
+def strata(key: pd.DataFrame) -> dict[str, set]:
+    """Pre-declared strata: the frozen 45-case set ('main') and the nuclear-medicine set ('nucmed',
+    outputs/nucmed/PREREG.md). Headline numbers use 'main' only; 'nucmed' is reported separately."""
+    flag = key["flag"].astype(str) if "flag" in key else pd.Series("", index=key.index)
+    nm = flag.eq("nucmed")
+    return {"main": set(key.loc[~nm, "blind_id"]), "nucmed": set(key.loc[nm, "blind_id"])}
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--sheet", type=Path, default=OUT / "scoring_sheet_filled.csv")
@@ -219,9 +227,18 @@ def main() -> int:
         assert abs(krippendorff_alpha_interval([[1, 1], [3, 3], [5, 5]]) - 1.0) < 1e-9
         print("[selftest 2-rater] PASS", {k: m[k] for k in
               ("n_raters", "expert_consensus_leak_rate", "expert_either_leak_rate")})
+
+        # --- strata: nucmed rows never enter the 'main' headline ---
+        key_s = key.assign(flag=["consensus"] * 10 + ["nucmed"] * 2)
+        st = strata(key_s)
+        assert len(st["main"]) == 10 and st["nucmed"] == {"b010", "b011"}
+        res_main = analyze(sheet[sheet["blind_id"].isin(st["main"])], key_s)
+        assert res_main["n"] == 10 and abs(res_main["expert_leak_rate"] - 0.1) < 1e-9
+        print("[selftest strata] PASS", {"main_n": res_main["n"], "nucmed_n": len(st["nucmed"])})
         return 0
 
-    key = pd.read_csv(args.key)
+    key = pd.read_csv(args.key, dtype={"flag": str}, keep_default_na=False)
+    groups = strata(key)
 
     if args.sheets:
         missing = [p for p in args.sheets if not p.exists()]
@@ -229,10 +246,13 @@ def main() -> int:
             print(f"[wait] missing sheets: {[str(p) for p in missing]}")
             return 0
         sheets = {p.stem.replace("scoring_sheet_filled_", ""): pd.read_csv(p) for p in args.sheets}
-        multi = analyze_multi(sheets, key)
-        print("[multi-rater]")
-        for k, v in multi.items():
-            print(f"  {k}: {v}")
+        for name, ids in groups.items():
+            if not ids:
+                continue
+            multi = analyze_multi({r: sh[sh["blind_id"].isin(ids)] for r, sh in sheets.items()}, key)
+            print(f"[multi-rater | stratum={name}]")
+            for k, v in multi.items():
+                print(f"  {k}: {v}")
         sheet = next(iter(sheets.values()))
         print("\n[per-rater, first sheet]", analyze(sheet, key))
         return 0
@@ -241,8 +261,9 @@ def main() -> int:
         print(f"[wait] no filled sheet yet at {args.sheet} — run after experts return data.")
         return 0
     sheet = pd.read_csv(args.sheet)
-    res = analyze(sheet, key)
-    print(res)
+    for name, ids in groups.items():
+        if ids:
+            print(f"[stratum={name}]", analyze(sheet[sheet["blind_id"].isin(ids)], key))
 
     # expert vs LLM-judge per-dim agreement (per case, where the two judges scored).
     # The per-CASE judge rubric lives in judge_manifest.csv files (columns: judge, case_id,

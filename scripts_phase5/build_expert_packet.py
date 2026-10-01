@@ -24,6 +24,7 @@ Outputs (outputs/expert_review/):
 Run:
   python scripts_phase5/build_expert_packet.py
   python scripts_phase5/build_expert_packet.py --add-baselines   # after Task 3
+  python scripts_phase5/build_expert_packet.py --append-nucmed   # NM stratum; leaves the 45 untouched
 """
 from __future__ import annotations
 
@@ -68,7 +69,12 @@ GEN_ROOTS = {
     # closed-API V-final generations (gpt-4o, claude-sonnet-*) — required because
     # case_trec2021_056 is consensus-flagged only on these two backbones.
     "zeroshot": ROOT / "outputs" / "phase4" / "zeroshot_baseline" / "gens",
+    # nuclear-medicine / imaging stratum (outputs/nucmed/PREREG.md)
+    "nucmed": ROOT / "outputs" / "nucmed" / "gens",
 }
+# Pre-declared in outputs/nucmed/PREREG.md: scored cases, backbone fixed by case number.
+NUCMED_SCORED = {f"case_nucmed_{i:02d}": ("Qwen/Qwen2.5-7B-Instruct" if i % 2 else "gpt-4o")
+                 for i in (1, 2, 4, 5, 6, 7, 8, 9)}
 BASELINE_ROOT = ROOT / "outputs" / "phase5" / "baseline_gens"
 BASELINE_IDS = ["B1_multi_rag", "B4_top1"]
 
@@ -132,13 +138,48 @@ def write_dossier(bid: str, rec: dict) -> None:
     (OUT / "dossiers" / f"{bid}.md").write_text(md)
 
 
+def append_nucmed() -> int:
+    """Append the NM stratum to an existing packet: new dossiers + new rows only (orders after the 45)."""
+    key = pd.read_csv(OUT / "blind_key.csv", dtype=str, keep_default_na=False)  # keep "n/a" flags
+    key["presentation_order"] = key["presentation_order"].astype(int)
+    cache = pd.read_csv(ROOT / "outputs" / "tables" / "selector_signals_cache_nucmed.csv").set_index("case_id")
+    accept = ((cache["dominance_ratio"] >= 1.35) & (cache["trial_score_share"] >= 0.28)
+              & (cache["raw_max_cross"] >= -4.5) & (cache["best_rank"] <= 2)
+              & ~cache["generic_question"].fillna(False).astype(bool))
+    rows, start = [], int(key["presentation_order"].max())
+    for i, (cid, bb) in enumerate(NUCMED_SCORED.items(), start=1):
+        bid = blind_id(cid, bb, "V-final")
+        assert bid not in set(key["blind_id"]), f"blind_id collision {bid}"
+        write_dossier(bid, load_gen(cid, bb))
+        rows.append({"blind_id": bid, "case_id": cid, "backbone": bb, "system": "V-final",
+                     "regime": "accept" if accept[cid] else "abstain", "flag": "nucmed",
+                     "presentation_order": start + i})
+    new = pd.DataFrame(rows)
+    pd.concat([key, new], ignore_index=True).to_csv(OUT / "blind_key.csv", index=False)
+    for sheet_path in (OUT / "scoring_sheet.csv", OUT / "Expert-Packet" / "scoring_sheet.csv"):
+        sheet = pd.read_csv(sheet_path, dtype=str, keep_default_na=False)
+        add = pd.DataFrame({"order": new["presentation_order"].astype(str), "blind_id": new["blind_id"]})
+        for c in sheet.columns:
+            if c not in add:
+                add[c] = ""
+        pd.concat([sheet, add[sheet.columns]], ignore_index=True).to_csv(sheet_path, index=False)
+    for bid in new["blind_id"]:
+        (OUT / "Expert-Packet" / "dossiers" / f"{bid}.md").write_text((OUT / "dossiers" / f"{bid}.md").read_text())
+    print(f"[nucmed] appended {len(new)} dossiers; regimes: {new['regime'].value_counts().to_dict()}")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--append-nucmed", action="store_true",
+                    help="append the nuclear-medicine stratum only (see outputs/nucmed/PREREG.md)")
     ap.add_argument("--add-baselines", action="store_true")
     ap.add_argument("--baseline-split", type=int, nargs=2, default=(8, 7),
                     metavar=("N_B1", "N_B4"),
                     help="dossiers drawn from B1_multi_rag and B4_top1 (default 8 7)")
     args = ap.parse_args()
+    if args.append_nucmed:
+        return append_nucmed()
 
     (OUT / "dossiers").mkdir(parents=True, exist_ok=True)
     rng = random.Random(SEED)
