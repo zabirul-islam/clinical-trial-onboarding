@@ -203,10 +203,8 @@ def main() -> int:
                     help="rewrite only the evidence block of existing dossiers (full text, no cap)")
     ap.add_argument("--append-nucmed", action="store_true",
                     help="append the nuclear-medicine stratum only (see outputs/nucmed/PREREG.md)")
-    ap.add_argument("--add-baselines", action="store_true")
-    ap.add_argument("--baseline-split", type=int, nargs=2, default=(8, 7),
-                    metavar=("N_B1", "N_B4"),
-                    help="dossiers drawn from B1_multi_rag and B4_top1 (default 8 7)")
+    ap.add_argument("--add-baselines", action="store_true",
+                    help="add 15 baseline dossiers (B1 6 accept + 2 abstain, B4 6 accept + 1 abstain)")
     args = ap.parse_args()
     if args.refresh_evidence:
         return refresh_evidence()
@@ -241,8 +239,14 @@ def main() -> int:
         rows.append(vrow(r["case_id"], r["backbone"], "consensus"))
 
     # (2) either-judge but non-consensus, open-weight backbones only
+    # accept-weighted (2026-10-01): the accept regime is where the deployed system answers a patient,
+    # so non-consensus draws come from it; the 12 consensus leaks above are kept whatever their regime.
+    from build_calibration_dossiers import CALIBRATION  # training cases must stay out of the scored set
+    cal_ids = {c[1] for c in CALIBRATION}
     either_only = flags[flags["either"] & ~flags["consensus"]
-                        & flags["backbone"].isin(OPEN_BACKBONES)]
+                        & flags["backbone"].isin(OPEN_BACKBONES)
+                        & (flags["case_id"].map(regime_of) == "accept")
+                        & ~flags["case_id"].isin(cal_ids)]
     eo = list(either_only[["case_id", "backbone"]].itertuples(index=False, name=None))
     rng.shuffle(eo)
     for cid, bb in eo[:N_EITHER]:
@@ -255,7 +259,7 @@ def main() -> int:
     #     `cannot_determine` in 1/684, so random sampling almost always misses both.
     flagged_pairs = set(zip(flags[flags["either"]]["case_id"], flags[flags["either"]]["backbone"]))
     clean_pairs = [(c, b) for c, b in zip(raw["case_id"], raw["backbone"])
-                   if (c, b) not in flagged_pairs and b in OPEN_BACKBONES]
+                   if (c, b) not in flagged_pairs and b in OPEN_BACKBONES and c not in cal_ids]
 
     decision_of = {(c, b): d for c, b, d in
                    zip(raw["case_id"], raw["backbone"], raw["decision"])}
@@ -278,16 +282,19 @@ def main() -> int:
         rows.append(vrow(cands[0][0], cands[0][1], "clean"))
         print(f"[seed] decision={want} -> {cands[0][0]} / {cands[0][1].split('/')[-1]}")
 
-    # fill the remaining clean slots, balanced accept/abstain
+    # fill the remaining clean slots from the accept regime (abstain only if accept runs out)
     used_ids = {r["case_id"] for r in rows}
     acc = [p for p in clean_pairs if regime_of[p[0]] == "accept" and p[0] not in used_ids]
     abst = [p for p in clean_pairs if regime_of[p[0]] == "abstain" and p[0] not in used_ids]
     rng.shuffle(acc), rng.shuffle(abst)
-    for i in range(N_CLEAN - len(seeded)):
-        src = acc if (i % 2 == 0 and acc) or not abst else abst
+    for _ in range(N_CLEAN - len(seeded)):
+        src = acc or abst
         if not src:
             break
         cid, bb = src.pop()
+        used_ids.add(cid)
+        acc = [q for q in acc if q[0] != cid]   # one generation per case
+        abst = [q for q in abst if q[0] != cid]
         rows.append(vrow(cid, bb, "clean"))
 
     sel_df = pd.DataFrame(rows)
@@ -297,17 +304,23 @@ def main() -> int:
     if args.add_baselines:
         used = set(sel_df["case_id"])
         base_rows = []
-        for b, n_want in zip(BASELINE_IDS, args.baseline_split):
+        # accept-weighted: B1 6 accept + 2 abstain, B4 6 accept + 1 abstain (12 / 3 overall)
+        regime_split = {"B1_multi_rag": (6, 2), "B4_top1": (6, 1)}
+        for b in BASELINE_IDS:
             cands = []
             for bb in BASELINE_BACKBONES:
                 d = BASELINE_ROOT / b / bb.replace("/", "__")
                 if not d.exists():
                     continue
                 for fp in sorted(d.glob("*.json")):
-                    cands.append((fp.stem, bb))
+                    if fp.stem not in cal_ids:
+                        cands.append((fp.stem, bb))
             rng.shuffle(cands)
-            fresh = [c for c in cands if c[0] not in used]
-            picked = (fresh + [c for c in cands if c not in fresh])[:n_want]
+            picked = []
+            for regime, n_want in zip(("accept", "abstain"), regime_split[b]):
+                pool = [c for c in cands if regime_of.get(c[0]) == regime]
+                fresh = [c for c in pool if c[0] not in used and c[0] not in {p[0] for p in picked}]
+                picked += (fresh + [c for c in pool if c not in fresh and c not in picked])[:n_want]
             for cid, bb in picked:
                 used.add(cid)
                 base_rows.append({"case_id": cid, "backbone": bb, "system": b,

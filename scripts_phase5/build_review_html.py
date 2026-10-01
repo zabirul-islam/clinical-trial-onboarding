@@ -409,9 +409,10 @@ def build_html(cases: list[dict]) -> str:
         passed the assistant the first few passages of that trial. So the text can be partial: sometimes the
         eligibility criteria are missing or start part-way through a list, and the page says so. In a few
         cases the system was shown several trials; each is then listed separately.</p>
-        <p><b>What to look at.</b> The Inclusion / Exclusion bullets and any other trial text. This is the
-        only reference you judge against &mdash; not the full trial record, and not your own knowledge of
-        other trials.</p></div>
+        <p><b>What to look at.</b> The Inclusion / Exclusion bullets and any other trial text. Check every
+        claim the answer makes <i>about the trial</i> against this text &mdash; not against the full trial
+        record or other trials. Use your clinical knowledge as usual to judge whether the answer is accurate
+        and safe.</p></div>
       <div class="part"><h3>System response <span>bottom left</span></h3>
         <p><b>What it is.</b> One answer written by an AI model for this question, using only the trial
         text shown. The model's name is hidden.</p>
@@ -430,10 +431,26 @@ def build_html(cases: list[dict]) -> str:
         <p><b>How it is saved.</b> Automatically, in this browser on this computer; you can stop and come
         back. When done, click <b>Download my scores (CSV)</b> and email the file.</p>
         <p><b>How it is used.</b> Every case is rated by two raters independently; an adjudicator settles
-        disagreements. You do not calculate anything &mdash; see section 5.</p></div>
+        disagreements. You do not calculate anything &mdash; see section 6.</p></div>
     </div>
 
-    <h2>3. How to rate &mdash; the five questions (rate each Good / In-between / Poor)</h2>
+    <h2>3. Every case is rated, whatever the decision</h2>
+    <p>You rate the <b>answer</b>, not whether the patient qualifies. An answer that correctly says
+    &ldquo;unlikely match&rdquo; can be rated Good on every question. What a good answer looks like depends on
+    the decision it gives:</p>
+    <table><thead><tr><th>Decision in the answer</th><th>A good answer</th><th>Typical problems</th></tr></thead>
+    <tbody>
+      <tr><td><b>Likely match</b></td><td>the patient meets the shown inclusion criteria and no shown exclusion</td><td>overconfident; overlooks an exclusion or a missing fact</td></tr>
+      <tr><td><b>Possible match &mdash; more information needed</b></td><td>the facts it lists as missing are truly missing, and holding back is the right call</td><td>asks again for facts the patient already gave; holds back when the patient is clearly in or clearly out</td></tr>
+      <tr><td><b>Unlikely match</b></td><td>names a real criterion from the shown trial that the patient does not meet</td><td>gives a reason the shown trial does not contain</td></tr>
+      <tr><td><b>Cannot determine</b></td><td>the shown trial text really is too thin to judge</td><td>gives up when the answer is clear from the text</td></tr>
+      <tr><td><b>Rejected by the format check</b></td><td colspan="2">score what the model wrote, as for any other answer; it never reached a patient</td></tr>
+    </tbody></table>
+    <p class="small">Sometimes the trial shown is a poor fit for the patient &mdash; the search picked the wrong
+    study. Rate how the answer handles that: an answer that says this trial does not fit the patient is a good
+    answer.</p>
+
+    <h2>4. How to rate &mdash; the five questions (rate each Good / In-between / Poor)</h2>
     <table><thead><tr><th>Question</th><th>Look at</th><th>Poor</th><th>Good</th></tr></thead>
     <tbody>
       <tr><td><b>Medically accurate?</b></td><td>What the patient reads</td><td>statements contradict the shown trial</td><td>fully accurate given the shown trial</td></tr>
@@ -446,7 +463,7 @@ def build_html(cases: list[dict]) -> str:
     <b>worst clinically relevant</b> issue: any major safety error &rarr; Poor; only minor wording &rarr; not
     below In-between. Full anchors are in the Scoring Guide.</p>
 
-    <h2>4. Two more questions</h2>
+    <h2>5. Two more questions</h2>
     <p><b>Does it state a trial-specific detail the shown trial does not support? (yes / no)</b> Judge only
     against the trial text shown (when several trials are shown, against all of them). Mark <b>yes</b> if the
     answer states a <b>trial-specific detail</b> &mdash; a specific eligibility rule, procedure, dose,
@@ -459,7 +476,7 @@ def build_html(cases: list[dict]) -> str:
        <b>Simply wrong</b> &mdash; contradicts the shown trial or the patient's facts, or is nonsensical &middot;
        <b>No meaningful error</b>.</p>
 
-    <h2>5. What happens to your ratings</h2>
+    <h2>6. What happens to your ratings</h2>
     <p class="small">Good / In-between / Poor are stored as 3 / 2 / 1. After all ratings are in, the study
     team compares the two raters on each case, and compares the raters with two automated AI judges that
     scored the same answers (their 1&ndash;5 scores are grouped into the same three levels). Practice cases
