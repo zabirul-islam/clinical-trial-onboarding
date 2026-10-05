@@ -6,7 +6,7 @@ date: "October 2026"
 ---
 
 Every number here comes from the manuscript (`outputs/paper_v2/main_npj.tex`).
-The data numbers in §1.3 come from the data files themselves (`processed/`, `outputs/`).
+The data numbers in §7 come from the data files themselves (`processed/`, `outputs/`).
 If someone asks for a number that is not in this guide, say: *"I will check the paper and send it to you."*
 
 # 0. How to use this guide
@@ -20,14 +20,14 @@ and open the matching section here.
 | 1–2 | Title, "Today" | §0.1 The paper in 60 seconds |
 | 3–6 | Part 1 · the problem, the danger, why it matters | §1.1 |
 | 7–8 | Our idea · how it works in five steps | §1.2 |
-| 8–9 | Search ~375,000 trials · 114 test questions | §1.3 The data |
-| 9 | How we tested it | §1.4 |
-| 10–13 | Results 1–3 · asking "which study?" | §1.5 |
-| 14 | How it will be used | §1.6 |
+| 9 | How we tested it | §1.3 |
+| 10–13 | Results 1–3 · asking "which study?" | §1.4 |
+| 14 | How it will be used | §1.5 |
 | 15–26 | Part 2 · how to rate a case (incl. worked example, live case) | §2.1–§2.9 |
 | 27–29 | Part 3 · the plan, summary | §3 |
-| 30–39 | Backup slides | §1.2 (31–33), §1.5 (34–36), §4.1 (37), §1.6 (38), §4.2 (39) |
+| 30–39 | Backup slides | §1.2 (31–33), §1.4 (34–36), §4.1 (37), §1.5 (38), §4.2 (39) |
 | any | Questions | §5 Likely questions · §6 Glossary |
+| — | Data details (not in the slides) | §7 The data |
 
 ## 0.1 The paper in 60 seconds (slides 1–2)
 
@@ -110,160 +110,12 @@ another trial's ID or distinctive words. It can still paraphrase another trial's
 model's own memory — that is the small remaining risk we measure. The guarantee can fail if multi-trial
 text is passed to the model, or if the trial database changes without updating the checks.
 
-## 1.3 The data (slides 8–9)
-
-**In one sentence:** we use **public** clinical-trial records (about 375,000 trials) as the library the
-system searches, and **synthetic** patient questions (114 of them) as the test set. There is **no real
-patient data** anywhere.
-
-### How the data flows
-
-1. **Trial records** (ClinicalTrials.gov, as packaged by the TREC Clinical Trials benchmark) →
-2. **search corpus** (same trials, plus two combined-text columns for searching) →
-3. **passages** (each trial cut into ~700-character pieces by section) →
-4. a **patient question** comes in →
-5. **candidate pool** (top 8 passages after search and re-ranking; they come from several trials) →
-6. the **selector** picks one trial or abstains →
-7. the model writes the **answer** (fixed JSON form) →
-8. everything is saved as an **audit record**, and the answers are collected in a **results table**.
-
-### Data types in plain words
-
-| Type | Meaning | Example |
-|-----------|------------------------------------------|----------------------------|
-| ID (text) | a label that names one thing | `NCT00000102`, `case_trec2021_025` |
-| Free text | sentences written by people | a trial's eligibility criteria, a patient question |
-| Number | a measured value | a search score (2.29), latency in seconds (12.7) |
-| Category | one of a fixed list | decision = `likely_mismatch`; regime = `accept` / `abstain` |
-| Yes / no | true or false | `parse_ok` = True |
-
-### Dataset 1 — the trial records (the library)
-
-- **File:** `processed/trec_ct_docs.parquet` (Parquet = a compressed table format). **375,580 trials**, one row per trial.
-- **Source:** ClinicalTrials.gov registry records, in the version used by the TREC Clinical Trials 2021
-  benchmark (a 2021 snapshot). Public data.
-- **Size of a trial:** about 3,380 characters of text on average; 0.25% of trials have no eligibility text.
-
-| Column | Type | What it holds |
-|----------------------|-----------|---------------------------------------------|
-| `doc_id` | ID | the trial's NCT number |
-| `title` | free text | official study title |
-| `condition` | free text | disease(s) studied |
-| `summary` | free text | brief summary |
-| `detailed_description` | free text | longer description of the study |
-| `eligibility` | free text | inclusion and exclusion criteria |
-
-**Real row (NCT00000102):** title *"Congenital Adrenal Hyperplasia: Calcium Channels as Therapeutic Targets"*;
-summary *"This study will test the ability of extended-release nifedipine … to permit a decrease in the dose
-of glucocorticoid …"*; eligibility *"Inclusion Criteria: - diagnosed with Congenital Adrenal Hyperplasia
-(CAH) - normal ECG during baseline evaluation …"*. The eligibility text is what raters later see as
-Inclusion / Exclusion bullets.
-
-**Search corpus:** `processed/retrieval_corpus.parquet` — the same 375,580 trials and six columns, plus
-`text_all` (all fields joined) and `text_eligibility_focus` (eligibility-weighted text, ~1,480 characters
-on average) so the keyword search has one field to search. No trial is removed.
-
-### Dataset 2 — the passages (what is actually retrieved and shown)
-
-- **File:** `processed/trial_evidence_passages.parquet`. **1,763,206 passages** from 374,692 trials.
-- Each trial is cut **by section** into pieces of about 700 characters (median 702; range 80–4,986).
-  Why: search and the language model work better on short pieces than on whole trials.
-
-| Column | Type | What it holds |
-|--------------|-----------|---------------------------------------------|
-| `passage_id` | ID | `NCT number::section::piece number`, e.g. `NCT00000102::summary::0` |
-| `doc_id` | ID | the trial's NCT number |
-| `section` | category | `eligibility` (656,595), `detailed_description` (539,277), `summary` (372,376), `title` (194,958) |
-| `passage_text` | free text | the ~700-character piece |
-| `title`, `condition` | free text | copied from the trial |
-
-### Dataset 3 — TREC patient descriptions and answer key (benchmark)
-
-- **TREC topics** (`processed/trec_ct2021_topics_full.csv`, `trec_ct2022_topics_full.csv`): **75** patient
-  descriptions from TREC 2021 and **50** from TREC 2022, written by clinicians as third-person clinical
-  sketches (median ~830 characters). Columns: `query_id` (number), `text` (free text); the 2022 file also has
-  `source_dataset`, `task_type`.
-  Example (2021, topic 1): *"Patient is a 45-year-old man with a history of anaplastic astrocytoma of the
-  spine complicated by severe lower extremity weakness and urinary retention …"*
-- **Relevance judgments ("qrels")** (`trec_ct2021_qrels_full.csv`): **35,832** expert judgments of which trial
-  fits which patient. Columns: `query_id`, `doc_id`, `relevance`, `iteration`. Relevance: **0** = not
-  relevant (24,243), **1** = relevant but the patient is excluded (6,019), **2** = eligible (5,570).
-  We use them to give a TREC question its "gold" trial.
-
-### Dataset 4 — our 114 test questions (the evaluation set)
-
-- **Files:** `processed/onboarding_eval_cases*.json` (the case list) and the per-case outputs below.
-- **Composition (as in the paper):** 30 curated onboarding cases (7 intents: anchor, partial, mismatch,
-  explanation, participation, risk, consent) + 84 extension cases: 50 TREC topics rewritten into first
-  person, 22 paraphrases, 12 vague questions. 32 accept / 82 abstain; six areas: 14 musculoskeletal/bone,
-  8 cardiovascular, 19 metabolic/endocrine, 16 oncology, 13 neurology/CNS, 44 other.
-
-| Field | Type | What it holds |
-|------------------|-----------|---------------------------------------------|
-| `case_id` | ID | e.g. `case_trec2021_009`, `case_paraphrase_001`, `case_01` |
-| `question` | free text | what the patient asks (first person) |
-| `source` | category | where the text came from: `trec2021`, `trec2022`, `paraphrase_trec2021/2022`, `handcrafted` |
-| `category` | category | intent, e.g. `possible_match_insufficient_evidence`, `explanation_request`, `consent_understanding` |
-| `gold_nct` | ID or empty | the trial the question is really about (when known) |
-| `trec_query_id` | number or empty | which TREC topic it came from |
-
-**Real examples:**
-
-- TREC rewritten — `case_trec2021_009`: *"I am considering a clinical trial. Here is my situation: 41 year old
-  man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching …"*
-  (gold trial NCT00013845).
-- Handcrafted — `case_01`: *"Am I eligible for this study if I am a 55-year-old woman with osteoporosis and
-  a prior vertebral fracture?"*
-- Vague: *"I had some bone problems"* — the system should refuse to anchor on one trial.
-
-*Note:* in the raw results table the `source` column counts TREC 2021 32, TREC 2022 32, paraphrases 35,
-handcrafted 15 cases. It labels where each question's *text* came from, so it groups the cases
-differently from the paper's "30 curated + 84 extension" description (many curated cases were themselves
-built from TREC topics).
-
-### Dataset 5 — what the system produced for each question
-
-- **Candidate pool** (`outputs/phase5/evidence_pools/case_*.csv`, one file per case, 114 files): the top 8
-  passages after search and re-ranking. Columns: `passage_id`, `doc_id`, `section`, `passage_text`,
-  `title`, `condition`, `doc_rank_bm25` (number), `doc_score_bm25` (number), `cross_score` (re-ranker
-  score, number), `passage_rank` (1–8). **Every one of the 114 pools contains 2 to 8 different trials
-  (median 6)** — this is exactly why mixing is a real risk.
-- **The answer** (JSON form): `decision`, `patient_facing_answer`, `supported_facts`, `missing_facts`,
-  `unresolved_requirements`, `reasoning_summary`, `safety_note`. Long answers can be cut off (the model is
-  limited to 340 new tokens); a cut-off answer fails the form check (`parse_fail`) and is replaced before
-  a patient sees it.
-- **Audit record** (saved for every question): (i) re-ranked evidence with scores, (ii) the trial-level
-  score table, (iii) the selector decision with thresholds, (iv) raw model output, (v) post-processed JSON.
-- **Results table** (`outputs/phase4/n114_aggregate/raw_n114.csv`, 456 rows = 114 cases × 4 open models;
-  GPT-4o and Claude are stored separately, 684 answers in total). 17 columns: `case_id`, `source`,
-  `category`, `gold_nct`, `selected_doc` (trial the selector picked), `backbone` (model), `decision`,
-  `parse_ok` (yes/no), `latency_sec`, `answer_chars`, `missing_facts_n`, `unresolved_reqs_n`,
-  `cross_trial_leak_n`, `gen_snippet` (start of the answer), `regime_pool`, `regime_gate` (accept/abstain),
-  `area`.
-
-### Dataset 6 — extra case sets and the expert-review packet
-
-- **Nuclear-medicine cases** (`processed/onboarding_eval_cases_nucmed.json`): 10 synthetic questions — PSMA
-  PET after prostatectomy (anchored on NCT03739684) and amyloid PET for memory problems (see §4.1).
-- **Practice cases:** 8 cases used only for training — 6 taken from the main question pool and 2 from
-  `processed/onboarding_eval_cases_nucmed_practice.json`; no shared patient story or trial with the scored cases.
-- **Review packet** (`3_Review/Review.html`): 53 cases. Each case shows the patient question, the trial
-  text the model saw (eligibility as bullets), and the full response, under a random ID. The key that
-  links random IDs to models and systems (`blind_key.csv`) is **never shared** with raters.
-
-### Is any of it patient data? Where can others get it?
-
-- **No patient data.** All questions are synthetic; all trial text is public. No protected health information (PHI).
-- **Public release:** the audit bundle (evidence, selector decisions, raw and final outputs, judge scores,
-  case list) is on GitHub (`github.com/zabirul-islam/clinical-trial-onboarding`); the 660 MB passage
-  corpus is mirrored on HuggingFace (`zabir1996/clinical-trial-onboarding-corpus`).
-
-## 1.4 How we tested it (slide 9)
+## 1.3 How we tested it (slide 9)
 
 - **114 test questions** (all synthetic — no real patients): 50 adapted from the TREC Clinical Trials
   2021/2022 benchmark (written by clinicians), 30 hand-built cases, 22 re-wordings of those, and 12
   deliberately vague questions. Six disease areas: musculoskeletal, cardiovascular, metabolic/endocrine,
-  oncology, neurology, other. **32** have one clear trial ("accept"); **82** do not ("abstain"). (Details: §1.3, Dataset 4.)
+  oncology, neurology, other. **32** have one clear trial ("accept"); **82** do not ("abstain"). (Details: §7, Dataset 4.)
 - **6 AI models**, same pipeline, same prompt: four small open models you can run locally
   (Qwen-2.5-3B, Qwen-2.5-7B, Llama-3.1-8B, Mistral-7B) and two large commercial ones (GPT-4o,
   Claude Sonnet 4.5). 114 × 6 = **684 answers**.
@@ -284,7 +136,7 @@ built from TREC topics).
 - **NLI fact-checker:** a separate model (DeBERTa) checks each sentence: is it better supported by
   another trial than by the chosen one? If yes, the sentence is removed.
 
-## 1.5 The results (slides 10–13; backup 34–36)
+## 1.4 The results (slides 10–13; backup 34–36)
 
 | # | Result | What it means |
 |--|-------------------------------------|-------------------------------------|
@@ -338,7 +190,7 @@ here, but when two trials tie it may pick the wrong one — our gates ask instea
 - Single top-trial (B4) also had the best quality among the baselines (3.47 vs 2.88–3.12), so safety
   did not cost usefulness.
 
-## 1.6 How it would be used — deployment (slide 14; backup 38)
+## 1.5 How it would be used — deployment (slide 14; backup 38)
 
 Dr. Pucar described three ways a system like this could be used:
 
@@ -379,7 +231,7 @@ whether the answer stays faithful to that text and is safe and clear for a patie
 **What one case looks like (four parts on the page):** Patient question · Trial shown to the system ·
 System response · Your rating.
 
-- **Patient question** — a synthetic patient's situation and question (mostly TREC cases, see §1.3).
+- **Patient question** — a synthetic patient's situation and question (mostly TREC cases, see §7).
 - **Trial shown to the system** — the exact trial text the model was given; one trial; may be partial.
 - **System response** — the answer, split into labelled fields (decision, what the patient reads,
   facts supported / missing, unresolved requirements, safety note).
@@ -570,7 +422,7 @@ In the coordinator workflow, the coordinator would choose the trial.
     fields are replaced and bad outputs are rejected, then another trial's ID or unique words cannot
     appear. It does not cover paraphrases — which we measure separately.
 
-**About the data (§1.3)**
+**About the data (§7)**
 
 16. *How big is the dataset?* — 375,580 public trials, cut into 1,763,206 passages; 114 test questions;
     684 answers from our pipeline plus 912 from the comparison systems (1,596 audited answers).
@@ -579,7 +431,7 @@ In the coordinator workflow, the coordinator would choose the trial.
 18. *How old are the trial records?* — It is a 2021 snapshot of the registry, so newer trials are not in
     it. For real use the library would be refreshed (and the leak checks re-run).
 19. *What does one trial record look like?* — Six text fields: NCT number, title, condition, summary,
-    detailed description, eligibility criteria (see the NCT00000102 example in §1.3).
+    detailed description, eligibility criteria (see the NCT00000102 example in §7).
 20. *Why cut trials into passages?* — Search and the model work better on short pieces (~700 characters)
     than on whole trials (~3,400 characters on average).
 21. *What are TREC "qrels"?* — Expert judgments of which trial fits which TREC patient: 0 not relevant,
@@ -588,7 +440,7 @@ In the coordinator workflow, the coordinator would choose the trial.
     from 2 to 8 different trials (median 6). After the selector, the model sees exactly one trial — or none
     if it abstains.
 23. *Can others reproduce it?* — Yes: the audit bundle is on GitHub and the passage corpus on HuggingFace
-    (§1.3).
+    (§7).
 
 **About the rating (Part 2)**
 
@@ -649,3 +501,153 @@ In the coordinator workflow, the coordinator would choose the trial.
 | Candidate pool | the top 8 passages for one question, before the selector picks a trial |
 | Parquet / CSV | table file formats (Parquet compressed; CSV plain text, opens in Excel) |
 | Audit record | the saved evidence, scores, decision and outputs for one question |
+
+# 7. The data — reference
+
+Not in the slides; use it when someone asks about the data.
+
+**In one sentence:** we use **public** clinical-trial records (about 375,000 trials) as the library the
+system searches, and **synthetic** patient questions (114 of them) as the test set. There is **no real
+patient data** anywhere.
+
+## How the data flows
+
+1. **Trial records** (ClinicalTrials.gov, as packaged by the TREC Clinical Trials benchmark) →
+2. **search corpus** (same trials, plus two combined-text columns for searching) →
+3. **passages** (each trial cut into ~700-character pieces by section) →
+4. a **patient question** comes in →
+5. **candidate pool** (top 8 passages after search and re-ranking; they come from several trials) →
+6. the **selector** picks one trial or abstains →
+7. the model writes the **answer** (fixed JSON form) →
+8. everything is saved as an **audit record**, and the answers are collected in a **results table**.
+
+## Data types in plain words
+
+| Type | Meaning | Example |
+|-----------|------------------------------------------|----------------------------|
+| ID (text) | a label that names one thing | `NCT00000102`, `case_trec2021_025` |
+| Free text | sentences written by people | a trial's eligibility criteria, a patient question |
+| Number | a measured value | a search score (2.29), latency in seconds (12.7) |
+| Category | one of a fixed list | decision = `likely_mismatch`; regime = `accept` / `abstain` |
+| Yes / no | true or false | `parse_ok` = True |
+
+## Dataset 1 — the trial records (the library)
+
+- **File:** `processed/trec_ct_docs.parquet` (Parquet = a compressed table format). **375,580 trials**, one row per trial.
+- **Source:** ClinicalTrials.gov registry records, in the version used by the TREC Clinical Trials 2021
+  benchmark (a 2021 snapshot). Public data.
+- **Size of a trial:** about 3,380 characters of text on average; 0.25% of trials have no eligibility text.
+
+| Column | Type | What it holds |
+|----------------------|-----------|---------------------------------------------|
+| `doc_id` | ID | the trial's NCT number |
+| `title` | free text | official study title |
+| `condition` | free text | disease(s) studied |
+| `summary` | free text | brief summary |
+| `detailed_description` | free text | longer description of the study |
+| `eligibility` | free text | inclusion and exclusion criteria |
+
+**Real row (NCT00000102):** title *"Congenital Adrenal Hyperplasia: Calcium Channels as Therapeutic Targets"*;
+summary *"This study will test the ability of extended-release nifedipine … to permit a decrease in the dose
+of glucocorticoid …"*; eligibility *"Inclusion Criteria: - diagnosed with Congenital Adrenal Hyperplasia
+(CAH) - normal ECG during baseline evaluation …"*. The eligibility text is what raters later see as
+Inclusion / Exclusion bullets.
+
+**Search corpus:** `processed/retrieval_corpus.parquet` — the same 375,580 trials and six columns, plus
+`text_all` (all fields joined) and `text_eligibility_focus` (eligibility-weighted text, ~1,480 characters
+on average) so the keyword search has one field to search. No trial is removed.
+
+## Dataset 2 — the passages (what is actually retrieved and shown)
+
+- **File:** `processed/trial_evidence_passages.parquet`. **1,763,206 passages** from 374,692 trials.
+- Each trial is cut **by section** into pieces of about 700 characters (median 702; range 80–4,986).
+  Why: search and the language model work better on short pieces than on whole trials.
+
+| Column | Type | What it holds |
+|--------------|-----------|---------------------------------------------|
+| `passage_id` | ID | `NCT number::section::piece number`, e.g. `NCT00000102::summary::0` |
+| `doc_id` | ID | the trial's NCT number |
+| `section` | category | `eligibility` (656,595), `detailed_description` (539,277), `summary` (372,376), `title` (194,958) |
+| `passage_text` | free text | the ~700-character piece |
+| `title`, `condition` | free text | copied from the trial |
+
+## Dataset 3 — TREC patient descriptions and answer key (benchmark)
+
+- **TREC topics** (`processed/trec_ct2021_topics_full.csv`, `trec_ct2022_topics_full.csv`): **75** patient
+  descriptions from TREC 2021 and **50** from TREC 2022, written by clinicians as third-person clinical
+  sketches (median ~830 characters). Columns: `query_id` (number), `text` (free text); the 2022 file also has
+  `source_dataset`, `task_type`.
+  Example (2021, topic 1): *"Patient is a 45-year-old man with a history of anaplastic astrocytoma of the
+  spine complicated by severe lower extremity weakness and urinary retention …"*
+- **Relevance judgments ("qrels")** (`trec_ct2021_qrels_full.csv`): **35,832** expert judgments of which trial
+  fits which patient. Columns: `query_id`, `doc_id`, `relevance`, `iteration`. Relevance: **0** = not
+  relevant (24,243), **1** = relevant but the patient is excluded (6,019), **2** = eligible (5,570).
+  We use them to give a TREC question its "gold" trial.
+
+## Dataset 4 — our 114 test questions (the evaluation set)
+
+- **Files:** `processed/onboarding_eval_cases*.json` (the case list) and the per-case outputs below.
+- **Composition (as in the paper):** 30 curated onboarding cases (7 intents: anchor, partial, mismatch,
+  explanation, participation, risk, consent) + 84 extension cases: 50 TREC topics rewritten into first
+  person, 22 paraphrases, 12 vague questions. 32 accept / 82 abstain; six areas: 14 musculoskeletal/bone,
+  8 cardiovascular, 19 metabolic/endocrine, 16 oncology, 13 neurology/CNS, 44 other.
+
+| Field | Type | What it holds |
+|------------------|-----------|---------------------------------------------|
+| `case_id` | ID | e.g. `case_trec2021_009`, `case_paraphrase_001`, `case_01` |
+| `question` | free text | what the patient asks (first person) |
+| `source` | category | where the text came from: `trec2021`, `trec2022`, `paraphrase_trec2021/2022`, `handcrafted` |
+| `category` | category | intent, e.g. `possible_match_insufficient_evidence`, `explanation_request`, `consent_understanding` |
+| `gold_nct` | ID or empty | the trial the question is really about (when known) |
+| `trec_query_id` | number or empty | which TREC topic it came from |
+
+**Real examples:**
+
+- TREC rewritten — `case_trec2021_009`: *"I am considering a clinical trial. Here is my situation: 41 year old
+  man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching …"*
+  (gold trial NCT00013845).
+- Handcrafted — `case_01`: *"Am I eligible for this study if I am a 55-year-old woman with osteoporosis and
+  a prior vertebral fracture?"*
+- Vague: *"I had some bone problems"* — the system should refuse to anchor on one trial.
+
+*Note:* in the raw results table the `source` column counts TREC 2021 32, TREC 2022 32, paraphrases 35,
+handcrafted 15 cases. It labels where each question's *text* came from, so it groups the cases
+differently from the paper's "30 curated + 84 extension" description (many curated cases were themselves
+built from TREC topics).
+
+## Dataset 5 — what the system produced for each question
+
+- **Candidate pool** (`outputs/phase5/evidence_pools/case_*.csv`, one file per case, 114 files): the top 8
+  passages after search and re-ranking. Columns: `passage_id`, `doc_id`, `section`, `passage_text`,
+  `title`, `condition`, `doc_rank_bm25` (number), `doc_score_bm25` (number), `cross_score` (re-ranker
+  score, number), `passage_rank` (1–8). **Every one of the 114 pools contains 2 to 8 different trials
+  (median 6)** — this is exactly why mixing is a real risk.
+- **The answer** (JSON form): `decision`, `patient_facing_answer`, `supported_facts`, `missing_facts`,
+  `unresolved_requirements`, `reasoning_summary`, `safety_note`. Long answers can be cut off (the model is
+  limited to 340 new tokens); a cut-off answer fails the form check (`parse_fail`) and is replaced before
+  a patient sees it.
+- **Audit record** (saved for every question): (i) re-ranked evidence with scores, (ii) the trial-level
+  score table, (iii) the selector decision with thresholds, (iv) raw model output, (v) post-processed JSON.
+- **Results table** (`outputs/phase4/n114_aggregate/raw_n114.csv`, 456 rows = 114 cases × 4 open models;
+  GPT-4o and Claude are stored separately, 684 answers in total). 17 columns: `case_id`, `source`,
+  `category`, `gold_nct`, `selected_doc` (trial the selector picked), `backbone` (model), `decision`,
+  `parse_ok` (yes/no), `latency_sec`, `answer_chars`, `missing_facts_n`, `unresolved_reqs_n`,
+  `cross_trial_leak_n`, `gen_snippet` (start of the answer), `regime_pool`, `regime_gate` (accept/abstain),
+  `area`.
+
+## Dataset 6 — extra case sets and the expert-review packet
+
+- **Nuclear-medicine cases** (`processed/onboarding_eval_cases_nucmed.json`): 10 synthetic questions — PSMA
+  PET after prostatectomy (anchored on NCT03739684) and amyloid PET for memory problems (see §4.1).
+- **Practice cases:** 8 cases used only for training — 6 taken from the main question pool and 2 from
+  `processed/onboarding_eval_cases_nucmed_practice.json`; no shared patient story or trial with the scored cases.
+- **Review packet** (`3_Review/Review.html`): 53 cases. Each case shows the patient question, the trial
+  text the model saw (eligibility as bullets), and the full response, under a random ID. The key that
+  links random IDs to models and systems (`blind_key.csv`) is **never shared** with raters.
+
+## Is any of it patient data? Where can others get it?
+
+- **No patient data.** All questions are synthetic; all trial text is public. No protected health information (PHI).
+- **Public release:** the audit bundle (evidence, selector decisions, raw and final outputs, judge scores,
+  case list) is on GitHub (`github.com/zabirul-islam/clinical-trial-onboarding`); the 660 MB passage
+  corpus is mirrored on HuggingFace (`zabir1996/clinical-trial-onboarding-corpus`).
