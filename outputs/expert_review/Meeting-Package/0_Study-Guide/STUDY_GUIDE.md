@@ -197,9 +197,10 @@ that determination. **No scoring starts until it arrives.**
 
 **The meeting plan:**
 
-- **Monday 10/5 (Dr. Pucar, Teams):** Deck A (≈15 min) → live demo of one practice case → his questions.
-- **Wednesday 10/7 (Dr. Pucar, Teams):** Deck B (≈10 min) → he rates practice cases with you → agree
-  how to rate → first real cases.
+- **Monday 10/5 (Dr. Pucar, Teams):** the presentation in one go (≈30–35 min): Part 1 the project →
+  Part 2 how to rate, with practice case 7 live → Part 3 next steps → his questions.
+- **Wednesday 10/7 (Dr. Pucar, Teams):** he rates practice cases with you → agree how to rate → first
+  real cases.
 - **Dr. Whitlow:** the same two sessions, scheduled separately.
 
 # 8. Limitations — say these openly

@@ -5,8 +5,8 @@ Goal: everyone rates the same way before formal scoring.
 
 | Session | Deck | What happens |
 |---|---|---|
-| 1 — overview (Dr. Pucar: Mon 10/5, after 3 PM) | `A_Project_overview.pdf` (14 slides, ~15 min; backup slides only if asked) | the project in plain words → one practice case live (CAL-7 in `Practice.html`) → his questions |
-| 2 — rating (Dr. Pucar: Wed 10/7) | `B_How_to_rate.pdf` (12 slides, ~10 min) | agenda items 2–5 below: he rates practice cases with you, agree the anchors, first real cases |
+| 1 — presentation (Dr. Pucar: Mon 10/5, after 3 PM) | `Presentation.pdf` (29 slides, ~30–35 min; backup slides only if asked) | Part 1 the project → Part 2 how to rate, with the worked example and CAL-7 live in `Practice.html` → Part 3 next steps → his questions |
+| 2 — rating (Dr. Pucar: Wed 10/7) | `Presentation.pdf` Part 2, recap only | agenda items 3–5 below: he rates practice cases with you, agree the anchors, first real cases |
 
 **Materials to have open:** the deck, `Practice.html`, `Review.html`, `SCORING_GUIDE.pdf`, this page.
 Background for you: `0_Study-Guide/STUDY_GUIDE.pdf` and `CHEAT_SHEET.pdf`.
@@ -16,7 +16,7 @@ Background for you: `0_Study-Guide/STUDY_GUIDE.pdf` and `CHEAT_SHEET.pdf`.
 ## Agenda
 
 1. **Field + project overview (5 min).** Why cross-trial conflation matters; what the system does;
-   coordinator-in-the-loop deployment. *(Deck A, session 1.)*
+   coordinator-in-the-loop deployment. *(Presentation Part 1, session 1.)*
 2. **Interface demo (5 min).** Open `Review.html`; show the **4 panes** (patient · trial · response ·
    rating), the **Inclusion/Exclusion bullets**, and the **Good / In-between / Poor** controls.
 3. **Walk the calibration cases (15–25 min)** in `meeting/calibration/Practice.html` (same layout as Review.html, not scored). Start with the worked example, **CAL-7** (neuroendocrine tumour, Lu-177 DOTATATE + olaparib; deck slides “Worked example”), then the others. Each rater scores the case *silently first*, then we
@@ -47,7 +47,7 @@ Every practice case shares **no patient story and no trial** with the 53 scored 
 in `Practice.html`.
 
 > Dossiers: `meeting/calibration/dossiers/CAL-1..8.md`; trainer notes in `ANSWER_KEY.md`.
-> Deck B walks CAL-7; the full technical deck's appendix also walks CAL-2, CAL-1, CAL-3 and CAL-5 (none is in the scored set).
+> The presentation (Part 2) walks CAL-7; the full technical deck's appendix also walks CAL-2, CAL-1, CAL-3 and CAL-5 (none is in the scored set).
 
 ---
 

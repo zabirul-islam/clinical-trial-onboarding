@@ -1,0 +1,126 @@
+% Backup slides for meeting_deck.tex (shown only if asked).
+\begin{frame}[plain]
+\vfill\centering{\Large\color{cfgrey}\textbf{Backup slides --- only if asked}}\vfill
+\end{frame}
+
+\begin{frame}{Backup: system architecture}
+\centering
+\includegraphics[height=0.72\textheight]{pipeline_architecture.png}\\
+\small Keyword search (BM25) $\rightarrow$ re-ranker (cross-encoder) $\rightarrow$ selector $\rightarrow$
+single-trial answer modules $\rightarrow$ audit record.
+\end{frame}
+
+\begin{frame}{Backup: the five selector gates}
+\small
+Accept one trial only if all five hold; otherwise ask the patient.\\[6pt]
+\centering
+\setlength{\tabcolsep}{8pt}\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Gate} & \textbf{Plain meaning} & \textbf{Threshold} \\
+\midrule
+dominance ratio $\rho$ & top trial clearly beats the second & $\ge 1.35$ \\
+score share $\tau$ & top trial holds enough of the total score & $\ge 0.28$ \\
+re-ranker score $\mu$ & its best passage is a strong match & $\ge -4.5$ \\
+best rank $\kappa$ & that passage is near the top & $\le 2$ \\
+generic flag & question is not too vague & must not fire \\
+\bottomrule
+\end{tabular}
+
+\vspace{8pt}
+\raggedright Dropping any one gate still gave 0 lexical leaks (dropping $\mu$ admitted 27 more cases,
+$\rho$ 10, generic flag 6) --- safety comes from the gates \textbf{together}.
+\end{frame}
+
+\begin{frame}{Backup: Theorem 1, in plain words}
+\begin{block}{If all three hold \dots}
+\textbf{C1} the model sees only one trial;\quad \textbf{C2} any field without supporting text becomes a
+fixed fallback message;\quad \textbf{C3} any output that breaks the form is rejected.
+\end{block}
+\begin{itemize}\setlength{\itemsep}{6pt}
+  \item \dots then another trial's ID or distinctive words \textbf{cannot} appear (zero \emph{lexical} leak).
+  \item It does \textbf{not} cover paraphrases from the model's memory --- that is the 12 / 684 we measure separately.
+  \item It can fail if multi-trial text is passed to the model, or the trial database changes without updating the checks.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Backup: the six models}
+\small\centering
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Model} & \textbf{Type} & \textbf{Valid form} & \textbf{Lexical leak} & \textbf{Semantic leak} \\
+\midrule
+Qwen-2.5-3B & small, open & 0.63 & 0 & 0.035 \\
+Qwen-2.5-7B & small, open & 0.89 & 0 & 0.018 \\
+Llama-3.1-8B & small, open & 0.39 & 0 & 0.018 \\
+Mistral-7B & small, open & 0.12 & 0 & 0.018 \\
+GPT-4o & large, commercial & 1.00 & 0 & 0.009 \\
+Claude Sonnet 4.5 & large, commercial & 1.00 & 0 & 0.009 \\
+\bottomrule
+\end{tabular}
+
+\vspace{8pt}
+\raggedright Quality: Qwen-2.5-7B best, 3.95 / 5 (95\% CI 3.76--4.14). Qwen-2.5-3B 44\% faster
+(11.0 s vs 19.8 s). For real use: a large model, hosted locally or under a BAA with no data retention.
+\end{frame}
+
+\begin{frame}{Backup: how much the two AI judges agree}
+\begin{itemize}\setlength{\itemsep}{8pt}
+  \item Leak flag: agreed on \textbf{86.5\%} of answers, but Cohen's $\kappa$ = \textbf{0.16} --- leaks are
+        rare, which pulls $\kappa$ down. Either judge alone: 104 / 684; both: 12 / 684.
+  \item Manual review of the 12: 8 genuine, 2 mixed attribution, 2 judge over-flags.
+  \item Only 7 of the 12 would reach a patient (1.0\%); 5 failed the form check and were replaced.
+  \item Quality scores: moderate agreement (Spearman 0.52--0.56).
+  \item Lexical 0 / 684: true rate at most 0.54\% (Clopper--Pearson; 3.2\% clustered).
+  \item The selector score is not a probability (negative Brier skill); only its yes/no is used.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Backup: the four comparison systems}
+\small\centering
+\begin{tabular}{@{}llcc@{}}
+\toprule
+\textbf{System} & \textbf{What changes} & \textbf{Lexical} & \textbf{Semantic} \\
+\midrule
+B1 normal RAG & model sees several trials & 2.2\% & 58.3\% \\
+B2 prompt-only & + ``use only one trial'' & 5.3\% & 50.9\% \\
+B3 citation rule & + cite every sentence & 21.1\% & 59.0\% \\
+B4 top-1 & always the top trial, no gates & 0\% & 1.3\% \\
+\ours{Ours} & one trial or ask & 0\% & 1.8\% \\
+\bottomrule
+\end{tabular}
+
+\vspace{8pt}
+\raggedright B1--B3 errors are mostly \textbf{borrowed from another trial} (T1: 107--125 each); B4 has
+none. B4 also had the best quality of the baselines (3.47 vs 2.88--3.12). B4 is as safe here, but when two
+trials tie it may pick the wrong one --- our gates ask instead.
+\end{frame}
+
+\begin{frame}{Backup: nuclear-medicine / imaging cases}
+\begin{itemize}\setlength{\itemsep}{8pt}
+  \item 10 synthetic questions: PSMA PET after prostatectomy (anchored on NCT03739684); amyloid PET for
+        memory problems. 8 are scored in the review, 2 kept aside.
+  \item The selector \textbf{asked for clarification on all 10} --- many near-identical PSMA and amyloid studies.
+  \item Forced past the gate: 0 / 40 lexical, 4 / 40 semantic flags; quality 3.41 (Qwen-3B), 3.91 (Qwen-7B),
+        4.54 (GPT-4o), 4.89 (Claude).
+  \item In the coordinator workflow, the coordinator would choose the trial.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Backup: deployment workflow}
+\centering
+\includegraphics[height=0.72\textheight]{deployment_workflow.png}\\
+\small Patient, pipeline, study coordinator, audit/governance. The coordinator keeps the decision.
+\end{frame}
+
+\begin{frame}{Backup: limitations}
+\begin{enumerate}\setlength{\itemsep}{4pt}
+  \item All questions are synthetic; real patient wording is messier.
+  \item Safety so far judged by AI judges --- clinician review in progress.
+  \item Not yet tested with patients or coordinators (understanding, workload, enrolment).
+  \item A finite test: 114 questions, one trial database, English only.
+  \item The paraphrase channel is reduced, not zero; the fact-checker costs 15\% of sentences.
+  \item The selector score is not a calibrated probability.
+  \item Real use needs a large model and a privacy-safe hosting choice.
+\end{enumerate}
+\end{frame}
+
