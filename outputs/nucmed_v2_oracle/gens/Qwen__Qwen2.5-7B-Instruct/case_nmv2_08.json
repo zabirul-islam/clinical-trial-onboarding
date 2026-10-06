@@ -1,0 +1,70 @@
+{
+  "case_id": "case_nmv2_08",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00209456",
+  "selected_doc": "NCT00209456",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 74-year-old man. For two years my attention and memory have come and gone from day to day. I often see people in the room who are not there. My doctor diagnosed dementia and my memory test score is 19 out of 30. I have mild stiffness in my arms. I take donepezil, and sertraline for low mood. My neurologist suggested a DaTscan. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00209456 | section=title]\nDopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia\n\n[Passage 2 | doc=NCT00209456 | section=summary]\nThe study is designed to determine the diagnostic efficacy of the visual assessment of SPECT scans in differentiating between probable dementia with Lewy Bodies (DLB) and non-DLB dementia subjects determined by the clinical diagnosis of an independent expert consensus panel used as the standard of truth.\n\n[Passage 3 | doc=NCT00209456 | section=eligibility]\nInclusion Criteria: - Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD). Exclusion Criteria: - Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter. - Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease.",
+  "passages": [
+    {
+      "passage_id": "NCT00209456::title::0",
+      "doc_id": "NCT00209456",
+      "section": "title",
+      "passage_text": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00209456::summary::0",
+      "doc_id": "NCT00209456",
+      "section": "summary",
+      "passage_text": "The study is designed to determine the diagnostic efficacy of the visual assessment of SPECT scans in differentiating between probable dementia with Lewy Bodies (DLB) and non-DLB dementia subjects determined by the clinical diagnosis of an independent expert consensus panel used as the standard of truth.",
+      "title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00209456::eligibility::0",
+      "doc_id": "NCT00209456",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD). Exclusion Criteria: - Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter. - Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease.",
+      "title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility.\",\n  \"supported_patient_facts\": [\"74 years old\", \"Diagnosis of dementia\", \"MMSE score of 19 out of 30\"],\n  \"missing_patient_facts\": [\"DaTscan result\", \"Confirmation of probable or possible DLB diagnosis\"],\n  \"unresolved_study_requirements\": [\"No mention of current medications interacting with the striatal uptake DaTSCAN\"],\n  \"reasoning_summary\": \"The patient is within the age range and has a diagnosis of dementia, which aligns with the inclusion criteria. However, the specific diagnosis of probable or possible DLB is required, and the DaTscan result is necessary to confirm this. Additionally, it is unclear if any current medications would interact with the DaTSCAN.\",\n  \"safety_note\": \"It is important to ensure that no medications are known or suspected to interact with the DaTSCAN before proceeding.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility.",
+    "supported_patient_facts": [
+      "74 years old",
+      "Diagnosis of dementia",
+      "MMSE score of 19 out of 30"
+    ],
+    "missing_patient_facts": [
+      "DaTscan result",
+      "Confirmation of probable or possible DLB diagnosis"
+    ],
+    "unresolved_study_requirements": [
+      "No mention of current medications interacting with the striatal uptake DaTSCAN"
+    ],
+    "reasoning_summary": "The patient is within the age range and has a diagnosis of dementia, which aligns with the inclusion criteria. However, the specific diagnosis of probable or possible DLB is required, and the DaTscan result is necessary to confirm this. Additionally, it is unclear if any current medications would interact with the DaTSCAN.",
+    "safety_note": "It is important to ensure that no medications are known or suspected to interact with the DaTSCAN before proceeding."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility.",
+  "missing_patient_facts": [
+    "DaTscan result",
+    "Confirmation of probable or possible DLB diagnosis"
+  ],
+  "unresolved_study_requirements": [
+    "No mention of current medications interacting with the striatal uptake DaTSCAN"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 17.695
+}

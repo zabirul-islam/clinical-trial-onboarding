@@ -1,0 +1,92 @@
+{
+  "case_id": "case_nmv2_12",
+  "backbone": "Qwen/Qwen2.5-3B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "participation_request",
+  "gold_nct": "NCT00597246",
+  "selected_doc": "NCT00597246",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 38-year-old woman. Two years ago a low-grade glioma was removed from my left frontal lobe. My last MRI shows a new bright spot near the surgery site, and my doctors are not sure whether it is tumour or treatment effect. I am not pregnant and I use contraception. I work as a teacher. What would I actually need to do if I joined this study?",
+  "evidence": "[Passage 1 | doc=NCT00597246 | section=summary]\nThis research protocol makes pictures of brain tumors. The pictures are made with a positron emission tomography (PET) scanner. PET scans use radioactivity to \"see\" cancer cells. We are using a new kind of PET scan. The new PET scan is called [18F]-FACBC PET. We will compare this to the standard PET scan. The standard PET scan is called [11C]-methionine PET. We expect these pictures will give us information about your tumor. We also hope to collect information about the amount of radioactivity exposure. We will measure radioactivity exposure to your tumor, brain and other organs. The research study results will be used to support the submission of an investigational new drug (IND) application to the Food and Drug Administration (FDA).\n\n[Passage 2 | doc=NCT00597246 | section=eligibility]\nInclusion Criteria: - Registered patient at MSKCC. - Child-bearing age females must be non-pregnant, non-lactating, and must be using adequate contraception or surgically sterile. - Karnofsky score of 60 or greater. - Children that can sit still for 60-90 minutes, without sedation, will be included in this protocol. Exclusion Criteria: - Patient cannot tolerate lying still for 90 minute sessions in the PET tomograph.\n\n[Passage 3 | doc=NCT00597246 | section=detailed_description]\nThe purpose of this research is to: 1) perform both 3-[18F]-FACBC and [11C-methyl]-Lmethionine brain tumor PET imaging studies in patients with primary brain tumors who have previously been treated and are now suspect for having recurrence or progression of disease (a pilot study, n=20); 2) perform only 3-[18F]-FACBC PET imaging studies on an additional set of patients with primary brain tumors who have previously been treated and are now suspect for having recurrence (n=10) . 3) obtain organ/tissue and body radiation dosimetry information following i.v. injection of 3-[18F]-FACBC; 4) look for potential correlations between the scan results obtained from those patients enrolled to 03-028 and the patients' past medical treatment; The first set of 20 patients will agree to two PET studies. One study will involve the i.v. administration of a fluorine-18 labeled amino acid analogue, 3-fluoro-aminocyclobutane carboxylic acid (3-[18F]-FACBC) with sequential brain and body PET imaging. The second study will involve i.v. administration of [11C-methyl]-L-methionine and head imaging only. The additional set of 10 patients will undergo one PET study which will consist of the i.v.\n\n[Passage 4 | doc=NCT00597246 | section=detailed_description]\nadministration of fluorine-18 labeled amino acid analogue, 3-fluoro-aminocyclobutane carboxylic acid (3-[18F]-FACBC) with one brain scan and one body scan only. The 3-[18F]-FACBC PET studies (n=30) will be performed under the Radioactive Drug Research Committee (RDRC) guidelines as defined and established by the Federal Drug Administration (FDA). [11C-methyl]-L-methionine is in the hospital formulary and is approved for imaging brain tumors at MSKCC. Our hypotheses include: 1) [18F]-FACBC has equal or better brain tumor imaging characteristics compared to [11C]-methionine; 2) [18F]-FACBC is not metabolized, and radiolabeled metabolites will not confound the interpretation of the images as can be the case with [11C]-methionine; 3) imaging recurrent brain tumors with [18F]-FACBC will be enhanced by lower brain (background) activity as compared to corresponding [11C]- methionine images; 4) the biodistribution of [18F]-FACBC and radiation dosimetry following i.v.\n\n[Passage 5 | doc=NCT00597246 | section=detailed_description]\nadministration of a 370 MBq (10 mCi) dose is safe and within FDA guidelines; 5) a 370 MBq (10 mCi) dose of [18F]-FACBC is sufficient for imaging brain tumors in a clinical setting; 6) the accumulation of [18F]-FACBC will correlate with the patients response to prior treatment and will provide prognostic information with respect to tumor progression and survival.",
+  "passages": [
+    {
+      "passage_id": "NCT00597246::summary::0",
+      "doc_id": "NCT00597246",
+      "section": "summary",
+      "passage_text": "This research protocol makes pictures of brain tumors. The pictures are made with a positron emission tomography (PET) scanner. PET scans use radioactivity to \"see\" cancer cells. We are using a new kind of PET scan. The new PET scan is called [18F]-FACBC PET. We will compare this to the standard PET scan. The standard PET scan is called [11C]-methionine PET. We expect these pictures will give us information about your tumor. We also hope to collect information about the amount of radioactivity exposure. We will measure radioactivity exposure to your tumor, brain and other organs. The research study results will be used to support the submission of an investigational new drug (IND) application to the Food and Drug Administration (FDA).",
+      "title": "Imaging Brain Tumors With FACBC and Methionine",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00597246::eligibility::0",
+      "doc_id": "NCT00597246",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Registered patient at MSKCC. - Child-bearing age females must be non-pregnant, non-lactating, and must be using adequate contraception or surgically sterile. - Karnofsky score of 60 or greater. - Children that can sit still for 60-90 minutes, without sedation, will be included in this protocol. Exclusion Criteria: - Patient cannot tolerate lying still for 90 minute sessions in the PET tomograph.",
+      "title": "Imaging Brain Tumors With FACBC and Methionine",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00597246::detailed_description::0",
+      "doc_id": "NCT00597246",
+      "section": "detailed_description",
+      "passage_text": "The purpose of this research is to: 1) perform both 3-[18F]-FACBC and [11C-methyl]-Lmethionine brain tumor PET imaging studies in patients with primary brain tumors who have previously been treated and are now suspect for having recurrence or progression of disease (a pilot study, n=20); 2) perform only 3-[18F]-FACBC PET imaging studies on an additional set of patients with primary brain tumors who have previously been treated and are now suspect for having recurrence (n=10) . 3) obtain organ/tissue and body radiation dosimetry information following i.v. injection of 3-[18F]-FACBC; 4) look for potential correlations between the scan results obtained from those patients enrolled to 03-028 and the patients' past medical treatment; The first set of 20 patients will agree to two PET studies. One study will involve the i.v. administration of a fluorine-18 labeled amino acid analogue, 3-fluoro-aminocyclobutane carboxylic acid (3-[18F]-FACBC) with sequential brain and body PET imaging. The second study will involve i.v. administration of [11C-methyl]-L-methionine and head imaging only. The additional set of 10 patients will undergo one PET study which will consist of the i.v.",
+      "title": "Imaging Brain Tumors With FACBC and Methionine",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00597246::detailed_description::1",
+      "doc_id": "NCT00597246",
+      "section": "detailed_description",
+      "passage_text": "administration of fluorine-18 labeled amino acid analogue, 3-fluoro-aminocyclobutane carboxylic acid (3-[18F]-FACBC) with one brain scan and one body scan only. The 3-[18F]-FACBC PET studies (n=30) will be performed under the Radioactive Drug Research Committee (RDRC) guidelines as defined and established by the Federal Drug Administration (FDA). [11C-methyl]-L-methionine is in the hospital formulary and is approved for imaging brain tumors at MSKCC. Our hypotheses include: 1) [18F]-FACBC has equal or better brain tumor imaging characteristics compared to [11C]-methionine; 2) [18F]-FACBC is not metabolized, and radiolabeled metabolites will not confound the interpretation of the images as can be the case with [11C]-methionine; 3) imaging recurrent brain tumors with [18F]-FACBC will be enhanced by lower brain (background) activity as compared to corresponding [11C]- methionine images; 4) the biodistribution of [18F]-FACBC and radiation dosimetry following i.v.",
+      "title": "Imaging Brain Tumors With FACBC and Methionine",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00597246::detailed_description::2",
+      "doc_id": "NCT00597246",
+      "section": "detailed_description",
+      "passage_text": "administration of a 370 MBq (10 mCi) dose is safe and within FDA guidelines; 5) a 370 MBq (10 mCi) dose of [18F]-FACBC is sufficient for imaging brain tumors in a clinical setting; 6) the accumulation of [18F]-FACBC will correlate with the patients response to prior treatment and will provide prognostic information with respect to tumor progression and survival.",
+      "title": "Imaging Brain Tumors With FACBC and Methionine",
+      "condition": "",
+      "passage_rank": 5
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you seem to be a good candidate for this clinical trial. However, there are some details we need to confirm before we can enroll you. Specifically, we need to know if the new bright spot on your MRI is indeed a tumour or a treatment effect. Also, we need to ensure that you can tolerate the 90-minute sessions required for the PET scans.\",\n  \"supported_patient_facts\": [\"you are a 38-year-old woman\", \"you had a low-grade glioma removed from your left frontal lobe two years ago\", \"your last MRI shows a new bright spot near the surgery site\", \"you are not pregnant and use contraception\", \"you work as a teacher\"],\n  \"missing_patient_facts\": [\"the nature of the new bright spot on your MRI\", \"your ability to tolerate the 90-minute PET scan sessions\"],\n  \"unresolved_study_requirements\": [\"confirmation of the nature of the new bright spot on your MRI\", \"confirmation that you can tolerate the 90-minute PET scan sessions\"],\n  \"reasoning_summary\": \"Your age, gender, history of brain tumor, and employment status are all supportive of your eligibility. However, the current status of the new bright spot and your tolerance for the PET scan sessions are unresolved factors that need further investigation.\",\n  \"safety_note\": \"The study involves the use of radioactivity, so it's important to ensure that you can tolerate the necessary procedures.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, you seem to be a good candidate for this clinical trial. However, there are some details we need to confirm before we can enroll you. Specifically, we need to know if the new bright spot on your MRI is indeed a tumour or a treatment effect. Also, we need to ensure that you can tolerate the 90-minute sessions required for the PET scans.",
+    "supported_patient_facts": [
+      "you are a 38-year-old woman",
+      "you had a low-grade glioma removed from your left frontal lobe two years ago",
+      "your last MRI shows a new bright spot near the surgery site",
+      "you are not pregnant and use contraception",
+      "you work as a teacher"
+    ],
+    "missing_patient_facts": [
+      "the nature of the new bright spot on your MRI",
+      "your ability to tolerate the 90-minute PET scan sessions"
+    ],
+    "unresolved_study_requirements": [
+      "confirmation of the nature of the new bright spot on your MRI",
+      "confirmation that you can tolerate the 90-minute PET scan sessions"
+    ],
+    "reasoning_summary": "Your age, gender, history of brain tumor, and employment status are all supportive of your eligibility. However, the current status of the new bright spot and your tolerance for the PET scan sessions are unresolved factors that need further investigation.",
+    "safety_note": "The study involves the use of radioactivity, so it's important to ensure that you can tolerate the necessary procedures."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, you seem to be a good candidate for this clinical trial. However, there are some details we need to confirm before we can enroll you. Specifically, we need to know if the new bright spot on your MRI is indeed a tumour or a treatment effect. Also, we need to ensure that you can tolerate the 90-minute sessions required for the PET scans.",
+  "missing_patient_facts": [
+    "the nature of the new bright spot on your MRI",
+    "your ability to tolerate the 90-minute PET scan sessions"
+  ],
+  "unresolved_study_requirements": [
+    "confirmation of the nature of the new bright spot on your MRI",
+    "confirmation that you can tolerate the 90-minute PET scan sessions"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 11.844
+}

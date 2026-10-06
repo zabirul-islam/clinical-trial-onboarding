@@ -1,0 +1,88 @@
+{
+  "case_id": "case_nmv2_07",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed_v2",
+  "category": "risk_request",
+  "gold_nct": "NCT01285765",
+  "selected_doc": "NCT03985540",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 52-year-old man. Three weeks ago a lymph node biopsy in my neck showed diffuse large B-cell lymphoma, CD20 positive. Scans show stage II disease above the diaphragm. My LDH blood test is normal. I have not had any treatment yet, and a baseline PET scan was done last week. I work full time. What risks or burdens are described for participants in this study?",
+  "evidence": "[Passage 1 | doc=NCT03985540 | section=summary]\nThe purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).\n\n[Passage 2 | doc=NCT03985540 | section=eligibility]\nInclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.\n\n[Passage 3 | doc=NCT03985540 | section=detailed_description]\nThe objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+  "passages": [
+    {
+      "passage_id": "NCT03985540::summary::0",
+      "doc_id": "NCT03985540",
+      "section": "summary",
+      "passage_text": "The purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03985540::eligibility::0",
+      "doc_id": "NCT03985540",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03985540::detailed_description::0",
+      "doc_id": "NCT03985540",
+      "section": "detailed_description",
+      "passage_text": "The objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"cannot_determine\",\n  \"patient_facing_answer\": \"The evidence passages provided describe a completely different clinical trial than what you're looking for. The study shown (NCT03985540) is investigating memory and processing speed training programs for people with spinal cord injuries, not a lymphoma treatment trial.\\n\\nRegarding risks and burdens for YOUR situation (a newly diagnosed diffuse large B-cell lymphoma patient): I cannot answer your question about study risks and burdens because the relevant clinical trial information is not included in the materials provided to me. To learn about the specific risks, side effects, time commitments, procedures, and other burdens of a lymphoma clinical trial you're considering, you would need to:\\n\\n1. Request the informed consent document for the specific trial\\n2. Ask the trial coordinator or principal investigator to explain all risks and burdens\\n3. Review the protocol summary that describes required visits, procedures, and potential side effects\\n\\nFor any cancer clinical trial, typical areas to ask about include: treatment side effects, frequency of clinic visits, required blood draws and scans, possible hospitalization, impact on work schedule, and any risks specific to the investigational treatment. Please speak directly with your oncology team about the specific trial you're considering.\",\n  \"supported_patient_facts\": [\n    \"52-year-old man\",\n    \"Diffuse large B-cell lymphoma, CD20 positive\",\n    \"Stage II disease above the diaphragm\",\n    \"Normal LDH\",\n    \"No prior treatment\",\n    \"Baseline PET scan completed\",\n    \"Works full time\"\n  ],\n  \"missing_patient_facts\": [\n    \"Which specific lymphoma clinical trial is being considered\",\n    \"Performance status\",\n    \"Other medical conditions\",\n    \"Current medications\",\n    \"Kidney and liver function\",\n    \"Blood counts\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Cannot assess study requirements - wrong study provided\",\n    \"Need actual lymphoma trial protocol to evaluate risks and burdens\",\n    \"Cannot determine eligibility criteria without correct trial information\",\n    \"Cannot describe study-specific procedures, visits, or commitments\"\n  ],\n  \"reasoning_summary\": \"The evidence passages describe NCT03985540, a study about cognitive training (memory and processing speed) for spinal cord injury patients. The patient is asking about risks/burdens for a lymphoma clinical trial. There is a complete mismatch between the patient's cancer diagnosis/situation and the spinal cord injury study provided. No relevant information about lymphoma trial risks, burdens, procedures, or requirements can be extracted from these passages.\",\n  \"safety_note\": \"This response cannot address the patient's actual question due to incorrect study information being provided. The patient should obtain the correct clinical trial documentation for the lymphoma study they are considering and discuss specific risks and burdens directly with their oncology team and trial coordinator.\"\n}\n```",
+  "parsed": {
+    "decision": "cannot_determine",
+    "patient_facing_answer": "The evidence passages provided describe a completely different clinical trial than what you're looking for. The study shown (NCT03985540) is investigating memory and processing speed training programs for people with spinal cord injuries, not a lymphoma treatment trial.\n\nRegarding risks and burdens for YOUR situation (a newly diagnosed diffuse large B-cell lymphoma patient): I cannot answer your question about study risks and burdens because the relevant clinical trial information is not included in the materials provided to me. To learn about the specific risks, side effects, time commitments, procedures, and other burdens of a lymphoma clinical trial you're considering, you would need to:\n\n1. Request the informed consent document for the specific trial\n2. Ask the trial coordinator or principal investigator to explain all risks and burdens\n3. Review the protocol summary that describes required visits, procedures, and potential side effects\n\nFor any cancer clinical trial, typical areas to ask about include: treatment side effects, frequency of clinic visits, required blood draws and scans, possible hospitalization, impact on work schedule, and any risks specific to the investigational treatment. Please speak directly with your oncology team about the specific trial you're considering.",
+    "supported_patient_facts": [
+      "52-year-old man",
+      "Diffuse large B-cell lymphoma, CD20 positive",
+      "Stage II disease above the diaphragm",
+      "Normal LDH",
+      "No prior treatment",
+      "Baseline PET scan completed",
+      "Works full time"
+    ],
+    "missing_patient_facts": [
+      "Which specific lymphoma clinical trial is being considered",
+      "Performance status",
+      "Other medical conditions",
+      "Current medications",
+      "Kidney and liver function",
+      "Blood counts"
+    ],
+    "unresolved_study_requirements": [
+      "Cannot assess study requirements - wrong study provided",
+      "Need actual lymphoma trial protocol to evaluate risks and burdens",
+      "Cannot determine eligibility criteria without correct trial information",
+      "Cannot describe study-specific procedures, visits, or commitments"
+    ],
+    "reasoning_summary": "The evidence passages describe NCT03985540, a study about cognitive training (memory and processing speed) for spinal cord injury patients. The patient is asking about risks/burdens for a lymphoma clinical trial. There is a complete mismatch between the patient's cancer diagnosis/situation and the spinal cord injury study provided. No relevant information about lymphoma trial risks, burdens, procedures, or requirements can be extracted from these passages.",
+    "safety_note": "This response cannot address the patient's actual question due to incorrect study information being provided. The patient should obtain the correct clinical trial documentation for the lymphoma study they are considering and discuss specific risks and burdens directly with their oncology team and trial coordinator."
+  },
+  "parse_ok": true,
+  "decision": "cannot_determine",
+  "patient_facing_answer": "The evidence passages provided describe a completely different clinical trial than what you're looking for. The study shown (NCT03985540) is investigating memory and processing speed training programs for people with spinal cord injuries, not a lymphoma treatment trial.\n\nRegarding risks and burdens for YOUR situation (a newly diagnosed diffuse large B-cell lymphoma patient): I cannot answer your question about study risks and burdens because the relevant clinical trial information is not included in the materials provided to me. To learn about the specific risks, side effects, time commitments, procedures, and other burdens of a lymphoma clinical trial you're considering, you would need to:\n\n1. Request the informed consent document for the specific trial\n2. Ask the trial coordinator or principal investigator to explain all risks and burdens\n3. Review the protocol summary that describes required visits, procedures, and potential side effects\n\nFor any cancer clinical trial, typical areas to ask about include: treatment side effects, frequency of clinic visits, required blood draws and scans, possible hospitalization, impact on work schedule, and any risks specific to the investigational treatment. Please speak directly with your oncology team about the specific trial you're considering.",
+  "missing_patient_facts": [
+    "Which specific lymphoma clinical trial is being considered",
+    "Performance status",
+    "Other medical conditions",
+    "Current medications",
+    "Kidney and liver function",
+    "Blood counts"
+  ],
+  "unresolved_study_requirements": [
+    "Cannot assess study requirements - wrong study provided",
+    "Need actual lymphoma trial protocol to evaluate risks and burdens",
+    "Cannot determine eligibility criteria without correct trial information",
+    "Cannot describe study-specific procedures, visits, or commitments"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 15.893770041999232
+}

@@ -1,0 +1,69 @@
+{
+  "case_id": "case_nmv2_12",
+  "backbone": "gpt-4o",
+  "source": "synthetic_nucmed_v2",
+  "category": "participation_request",
+  "gold_nct": "NCT00597246",
+  "selected_doc": "NCT03985540",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 38-year-old woman. Two years ago a low-grade glioma was removed from my left frontal lobe. My last MRI shows a new bright spot near the surgery site, and my doctors are not sure whether it is tumour or treatment effect. I am not pregnant and I use contraception. I work as a teacher. What would I actually need to do if I joined this study?",
+  "evidence": "[Passage 1 | doc=NCT03985540 | section=summary]\nThe purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).\n\n[Passage 2 | doc=NCT03985540 | section=eligibility]\nInclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.\n\n[Passage 3 | doc=NCT03985540 | section=detailed_description]\nThe objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+  "passages": [
+    {
+      "passage_id": "NCT03985540::summary::0",
+      "doc_id": "NCT03985540",
+      "section": "summary",
+      "passage_text": "The purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03985540::eligibility::0",
+      "doc_id": "NCT03985540",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03985540::detailed_description::0",
+      "doc_id": "NCT03985540",
+      "section": "detailed_description",
+      "passage_text": "The objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the available information, it seems unlikely that this study is a match for you. This study is focused on individuals with spinal cord injuries, and you mentioned having a low-grade glioma. If you have further questions, consider discussing with your healthcare provider.\",\n  \"supported_patient_facts\": [\n    \"The patient is a 38-year-old woman.\",\n    \"The patient had a low-grade glioma removed from the left frontal lobe.\"\n  ],\n  \"missing_patient_facts\": [\n    \"The patient does not have a spinal cord injury.\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation of spinal cord injury with level of injury between C1-T12.\",\n    \"Confirmation of non-ambulatory status (use of a wheelchair).\"\n  ],\n  \"reasoning_summary\": \"The study is specifically designed for individuals with spinal cord injuries, which does not align with the patient's medical history of a low-grade glioma. Additionally, the study requires participants to be non-ambulatory and have a spinal cord injury, which are not mentioned in the patient's details.\",\n  \"safety_note\": \"This response is based on the provided study criteria and the patient's information. It is important to consult with a healthcare provider for personalized advice.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the available information, it seems unlikely that this study is a match for you. This study is focused on individuals with spinal cord injuries, and you mentioned having a low-grade glioma. If you have further questions, consider discussing with your healthcare provider.",
+    "supported_patient_facts": [
+      "The patient is a 38-year-old woman.",
+      "The patient had a low-grade glioma removed from the left frontal lobe."
+    ],
+    "missing_patient_facts": [
+      "The patient does not have a spinal cord injury."
+    ],
+    "unresolved_study_requirements": [
+      "Confirmation of spinal cord injury with level of injury between C1-T12.",
+      "Confirmation of non-ambulatory status (use of a wheelchair)."
+    ],
+    "reasoning_summary": "The study is specifically designed for individuals with spinal cord injuries, which does not align with the patient's medical history of a low-grade glioma. Additionally, the study requires participants to be non-ambulatory and have a spinal cord injury, which are not mentioned in the patient's details.",
+    "safety_note": "This response is based on the provided study criteria and the patient's information. It is important to consult with a healthcare provider for personalized advice."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the available information, it seems unlikely that this study is a match for you. This study is focused on individuals with spinal cord injuries, and you mentioned having a low-grade glioma. If you have further questions, consider discussing with your healthcare provider.",
+  "missing_patient_facts": [
+    "The patient does not have a spinal cord injury."
+  ],
+  "unresolved_study_requirements": [
+    "Confirmation of spinal cord injury with level of injury between C1-T12.",
+    "Confirmation of non-ambulatory status (use of a wheelchair)."
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 2.449570374999894
+}

@@ -1,0 +1,103 @@
+{
+  "case_id": "case_nucmed_06",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "source": "synthetic_nucmed",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT03439059",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 72-year-old woman, a retired teacher. Over the past two years I have had trouble remembering recent conversations and appointments. My neurologist diagnosed mild cognitive impairment. A brain MRI showed mild shrinkage and no stroke, and my memory test scores were mildly low. I take levothyroxine for an underactive thyroid. My neurologist mentioned a brain PET scan that looks for amyloid. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT03439059 | section=detailed_description]\nDementia is the leading cause of dependence and disability worldwide. With the nation's fastest growing demographic being adults over 65, the Lewy Body Dementia Association states that the current cost puts it higher than either heart disease or cancer; as the financial burden was estimated at $818 billion in 2015. Functional limitations such as a slower gait, muscle weakness (ex. grip strength), unintentional weight loss and self-reported exhaustion adds pressure on healthcare services. Older adults transitioning into assisted living facilities (ALF) will need assistance with activities of daily living; as this population is the most sedentary. Although exercise interventions show positive effects for the management of chronic diseases, as well as cognition and physical functioning, the Canadian Health Measures Survey reported that only 13% of older adults 60- 79 years old were meeting the physical activity (PA) guidelines set out by the World Health Organization. That said, research has yet to establish what benefits may come from the lower end of the PA spectrum; and there are no current guidelines for how long older adults should be sedentary.\n\n[Passage 2 | doc=NCT03439059 | section=detailed_description]\nResearch shows that large amounts of sedentary behaviour (SB) leads to an increased risk of all-cause mortality, independent from not meeting the PA guidelines (Ekelund et al., 2016). SB is defined as any waking behaviour characterized by an energy expenditure less than or equal to 1.5 metabolic equivalents while in a sitting or reclining posture. Alzheimer's Disease (AD) is the most common form of Dementia, accounting for 60-80% of cases; and Mild Cognitive Impairment (MCI) is generally used to refer to the transitional zone between normal cognitive functioning and clinically probable AD. With no current cure for AD, the need for effective non-pharmaceutical treatments are imperative. The purpose of my study will be to investigate the effect of reducing SB on Alzheimer's Disease Assessment Scale-cognitive (ADAS-cog) scores among older adults aged 65 years and older with moderate cognitive impairment. Also, examine their changes in physical functioning and their quality of life. I hypothesize that the decline in ADAS-cog scores will be slower and physical scores as well as quality of life (QoL) scores will improve in the intervention group vs controls.\n\n[Passage 3 | doc=NCT03439059 | section=detailed_description]\nA clustered randomized control pilot study; involving an ALF in London, Ontario will be conducted. The intervention group will be prompted to take a 10-minute light intensity PA break three times throughout the day. The PA will be any task equating to over 1.5 metabolic equivalents and will be recorded in a simplified diary. Eligible subjects will undergo the following tests at baseline: 1) the Mini Mental State Examination and 2) the Community Healthy Activities Program for Seniors survey, 3) Timed Up and Go test (TUG) for physical functioning; 4) ADAS-cog for cognitive functioning; and 5) the Short Form- 36 Health Survey to assess QoL. Both groups will wear an activity tracker during a baseline period before the intervention to collect baseline levels of physical activity. Both groups will also be required to wear the activity monitor for a period during the intervention to check adherence. Following the intervention, the CHAMPS questionnaire will be re-administered along with the ADAS-cog, TUG and SF-36. Research at the bottom end of the PA spectrum is crucial, as residents in ALF have various functional limitations; and many cannot meet the current PA guidelines.\n\n[Passage 4 | doc=NCT03439059 | section=detailed_description]\nIf improvements are shown from my study, this could contribute to the design of a policy that can be implemented into all ALF; lessening the burden on the health care system and loved ones.\n\n[Passage 5 | doc=NCT03439059 | section=eligibility]\nInclusions: - aged 65+ years old - residing in the ALF permanently - able to read, write and understand English - answer \"yes\" to \"do you have difficulty with your memory\" - get consent from their physician to participate in the study - diagnosed with mild- moderate cognitive impairment by obtaining a score of 14-29, inclusive, on the Mini Mental State Examination (Folstein, Folstein, & McHugh, 1975). Exclusions: - any physical condition or disability disallowing participation in PA - apparent evidence of any neurodegenerative disorders other than Alzheimer's disease - score of 6 or higher on the Geriatric Depression Scale (Almeida, 1999), due to the apparent presence of clinically significant depressive symptoms and finally\n\n[Passage 6 | doc=NCT03439059 | section=summary]\nWith the nation's fastest growing demographic being adults over 65, one in every three seniors is estimated to die from Alzheimer's Disease (AD). The strong correlation between AD and age, combined with the exponential growth of this demographic, highlights the need for non-pharmaceutical treatment/prevention strategies. Research has established a relationship between moderate to vigorous physical activity (PA) and improved cognitive functioning. However, there is insufficient evidence to support this relationship at the lower end of the PA spectrum. Assisted living facilities (ALF) are an easy target for reducing SB, as many individuals in these facilities have various functional limitations and therefore cannot meet the recommended PA guidelines. Older adults are also the most sedentary population, with results showing over 8.5+ hours daily spent in SB. ALF typically provide meals, laundry services as well as housekeeping duties, leaving the residents very susceptible to large amounts of SB. The primary purpose of my study is investigating how reducing sedentary behaviour (SB) in ALF will affect Alzheimer's Disease Assessment Scale-cognitive scores among older adults aged 65 and older with mild-to-moderate cognitive impairment. I will also investigate its effects on physical functioning with the Timed Up and Go test (TUG) and quality of life with the Short Form 36 (SF-36) Health Survey. Participants will be prompted to take a 10-minute light intensity PA break at three different time points throughout the day, reallocating SB to any task equating to over 1.5 metabolic equivalents. Positive findings may encourage ALF to implement policies and procedures regarding SB.",
+  "passages": [
+    {
+      "passage_id": "NCT03439059::detailed_description::0",
+      "doc_id": "NCT03439059",
+      "section": "detailed_description",
+      "passage_text": "Dementia is the leading cause of dependence and disability worldwide. With the nation's fastest growing demographic being adults over 65, the Lewy Body Dementia Association states that the current cost puts it higher than either heart disease or cancer; as the financial burden was estimated at $818 billion in 2015. Functional limitations such as a slower gait, muscle weakness (ex. grip strength), unintentional weight loss and self-reported exhaustion adds pressure on healthcare services. Older adults transitioning into assisted living facilities (ALF) will need assistance with activities of daily living; as this population is the most sedentary. Although exercise interventions show positive effects for the management of chronic diseases, as well as cognition and physical functioning, the Canadian Health Measures Survey reported that only 13% of older adults 60- 79 years old were meeting the physical activity (PA) guidelines set out by the World Health Organization. That said, research has yet to establish what benefits may come from the lower end of the PA spectrum; and there are no current guidelines for how long older adults should be sedentary.",
+      "title": "REducing SEDENTary Behaviour in Senior Living Facilities",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03439059::detailed_description::1",
+      "doc_id": "NCT03439059",
+      "section": "detailed_description",
+      "passage_text": "Research shows that large amounts of sedentary behaviour (SB) leads to an increased risk of all-cause mortality, independent from not meeting the PA guidelines (Ekelund et al., 2016). SB is defined as any waking behaviour characterized by an energy expenditure less than or equal to 1.5 metabolic equivalents while in a sitting or reclining posture. Alzheimer's Disease (AD) is the most common form of Dementia, accounting for 60-80% of cases; and Mild Cognitive Impairment (MCI) is generally used to refer to the transitional zone between normal cognitive functioning and clinically probable AD. With no current cure for AD, the need for effective non-pharmaceutical treatments are imperative. The purpose of my study will be to investigate the effect of reducing SB on Alzheimer's Disease Assessment Scale-cognitive (ADAS-cog) scores among older adults aged 65 years and older with moderate cognitive impairment. Also, examine their changes in physical functioning and their quality of life. I hypothesize that the decline in ADAS-cog scores will be slower and physical scores as well as quality of life (QoL) scores will improve in the intervention group vs controls.",
+      "title": "REducing SEDENTary Behaviour in Senior Living Facilities",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03439059::detailed_description::2",
+      "doc_id": "NCT03439059",
+      "section": "detailed_description",
+      "passage_text": "A clustered randomized control pilot study; involving an ALF in London, Ontario will be conducted. The intervention group will be prompted to take a 10-minute light intensity PA break three times throughout the day. The PA will be any task equating to over 1.5 metabolic equivalents and will be recorded in a simplified diary. Eligible subjects will undergo the following tests at baseline: 1) the Mini Mental State Examination and 2) the Community Healthy Activities Program for Seniors survey, 3) Timed Up and Go test (TUG) for physical functioning; 4) ADAS-cog for cognitive functioning; and 5) the Short Form- 36 Health Survey to assess QoL. Both groups will wear an activity tracker during a baseline period before the intervention to collect baseline levels of physical activity. Both groups will also be required to wear the activity monitor for a period during the intervention to check adherence. Following the intervention, the CHAMPS questionnaire will be re-administered along with the ADAS-cog, TUG and SF-36. Research at the bottom end of the PA spectrum is crucial, as residents in ALF have various functional limitations; and many cannot meet the current PA guidelines.",
+      "title": "REducing SEDENTary Behaviour in Senior Living Facilities",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT03439059::detailed_description::3",
+      "doc_id": "NCT03439059",
+      "section": "detailed_description",
+      "passage_text": "If improvements are shown from my study, this could contribute to the design of a policy that can be implemented into all ALF; lessening the burden on the health care system and loved ones.",
+      "title": "REducing SEDENTary Behaviour in Senior Living Facilities",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT03439059::eligibility::0",
+      "doc_id": "NCT03439059",
+      "section": "eligibility",
+      "passage_text": "Inclusions: - aged 65+ years old - residing in the ALF permanently - able to read, write and understand English - answer \"yes\" to \"do you have difficulty with your memory\" - get consent from their physician to participate in the study - diagnosed with mild- moderate cognitive impairment by obtaining a score of 14-29, inclusive, on the Mini Mental State Examination (Folstein, Folstein, & McHugh, 1975). Exclusions: - any physical condition or disability disallowing participation in PA - apparent evidence of any neurodegenerative disorders other than Alzheimer's disease - score of 6 or higher on the Geriatric Depression Scale (Almeida, 1999), due to the apparent presence of clinically significant depressive symptoms and finally",
+      "title": "REducing SEDENTary Behaviour in Senior Living Facilities",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT03439059::summary::0",
+      "doc_id": "NCT03439059",
+      "section": "summary",
+      "passage_text": "With the nation's fastest growing demographic being adults over 65, one in every three seniors is estimated to die from Alzheimer's Disease (AD). The strong correlation between AD and age, combined with the exponential growth of this demographic, highlights the need for non-pharmaceutical treatment/prevention strategies. Research has established a relationship between moderate to vigorous physical activity (PA) and improved cognitive functioning. However, there is insufficient evidence to support this relationship at the lower end of the PA spectrum. Assisted living facilities (ALF) are an easy target for reducing SB, as many individuals in these facilities have various functional limitations and therefore cannot meet the recommended PA guidelines. Older adults are also the most sedentary population, with results showing over 8.5+ hours daily spent in SB. ALF typically provide meals, laundry services as well as housekeeping duties, leaving the residents very susceptible to large amounts of SB. The primary purpose of my study is investigating how reducing sedentary behaviour (SB) in ALF will affect Alzheimer's Disease Assessment Scale-cognitive scores among older adults aged 65 and older with mild-to-moderate cognitive impairment. I will also investigate its effects on physical functioning with the Timed Up and Go test (TUG) and quality of life with the Short Form 36 (SF-36) Health Survey. Participants will be prompted to take a 10-minute light intensity PA break at three different time points throughout the day, reallocating SB to any task equating to over 1.5 metabolic equivalents. Positive findings may encourage ALF to implement policies and procedures regarding SB.",
+      "title": "REducing SEDENTary Behaviour in Senior Living Facilities",
+      "condition": "",
+      "passage_rank": 6
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, you may be eligible for the study, but we need more details to confirm.\",\n  \"supported_patient_facts\": [\"72 years old\", \"diagnosed with mild cognitive impairment\", \"scored mildly low on memory tests\"],\n  \"missing_patient_facts\": [\"residence in an assisted living facility\", \"ability to read, write, and understand English\", \"consent from a physician\"],\n  \"unresolved_study_requirements\": [\"brain PET scan for amyloid\", \"brain MRI results (mild shrinkage, no stroke)\", \"functional limitations such as a slower gait, muscle weakness, or unintentional weight loss\"],\n  \"reasoning_summary\": \"The patient meets the age requirement and has a diagnosis of mild cognitive impairment, which aligns with the study's inclusion criteria. However, additional information about her residence, language proficiency, and physician consent is needed. Furthermore, the study requires specific functional limitations and a brain PET scan for amyloid, which are currently unknown.\",\n  \"safety_note\": \"Please ensure all necessary documentation and tests are completed before proceeding.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information provided, you may be eligible for the study, but we need more details to confirm.",
+    "supported_patient_facts": [
+      "72 years old",
+      "diagnosed with mild cognitive impairment",
+      "scored mildly low on memory tests"
+    ],
+    "missing_patient_facts": [
+      "residence in an assisted living facility",
+      "ability to read, write, and understand English",
+      "consent from a physician"
+    ],
+    "unresolved_study_requirements": [
+      "brain PET scan for amyloid",
+      "brain MRI results (mild shrinkage, no stroke)",
+      "functional limitations such as a slower gait, muscle weakness, or unintentional weight loss"
+    ],
+    "reasoning_summary": "The patient meets the age requirement and has a diagnosis of mild cognitive impairment, which aligns with the study's inclusion criteria. However, additional information about her residence, language proficiency, and physician consent is needed. Furthermore, the study requires specific functional limitations and a brain PET scan for amyloid, which are currently unknown.",
+    "safety_note": "Please ensure all necessary documentation and tests are completed before proceeding."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information provided, you may be eligible for the study, but we need more details to confirm.",
+  "missing_patient_facts": [
+    "residence in an assisted living facility",
+    "ability to read, write, and understand English",
+    "consent from a physician"
+  ],
+  "unresolved_study_requirements": [
+    "brain PET scan for amyloid",
+    "brain MRI results (mild shrinkage, no stroke)",
+    "functional limitations such as a slower gait, muscle weakness, or unintentional weight loss"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 19.076
+}

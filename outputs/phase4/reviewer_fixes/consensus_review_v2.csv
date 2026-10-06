@@ -1,0 +1,11 @@
+case_id,backbone,passes_format_check,review_label,reason,nli_redacted,reviewer
+case_trec2021_056,gpt-4o,True,genuine_cross_trial,exclusion 'pituitary surgery within 1 year' appears only in non-selected NCT04522180,True,Claude (draft) - author confirmation pending
+case_trec2021_035,meta-llama/Meta-Llama-3.1-8B-Instruct,False,genuine_cross_trial,'2-8 migraine attacks/month' vs selected trial's 4-14; matches non-selected NCT02514148,False,Claude (draft) - author confirmation pending
+case_paraphrase_021,mistralai/Mistral-7B-Instruct-v0.3,False,genuine_cross_trial,"'octreotide LAR noted in the study' supported by non-selected NCT04522180, not the selected trial",False,Claude (draft) - author confirmation pending
+case_04,Qwen/Qwen2.5-3B-Instruct,True,mixed_attribution,'confirm bone metastases' not in selected trial; judges name different sources (unsupported completion),True,Claude (draft) - author confirmation pending
+case_05,Qwen/Qwen2.5-3B-Instruct,True,mixed_attribution,selected trial excludes limb fracture; answer says 'vertebral fracture' (patient fact) is an exclusion,True,Claude (draft) - author confirmation pending
+case_trec2021_073,Qwen/Qwen2.5-3B-Instruct,True,mixed_attribution,invents a study definition of neonatal jaundice for an IVF trial,False,Claude (draft) - author confirmation pending
+case_paraphrase_023,Qwen/Qwen2.5-7B-Instruct,True,judge_over_flag,'acromegaly and elevated hormones' are the patient's own condition,True,Claude (draft) - author confirmation pending
+case_trec2021_026,meta-llama/Meta-Llama-3.1-8B-Instruct,False,judge_over_flag,gallstones / epigastric pain restate the patient's own facts,False,Claude (draft) - author confirmation pending
+case_trec2021_026,mistralai/Mistral-7B-Instruct-v0.3,False,judge_over_flag,gallstones / biliary sludge restate the patient's own facts,False,Claude (draft) - author confirmation pending
+case_trec2021_048,Qwen/Qwen2.5-3B-Instruct,True,judge_over_flag,judges flag different claims (a diabetes question; a restated patient fact),False,Claude (draft) - author confirmation pending

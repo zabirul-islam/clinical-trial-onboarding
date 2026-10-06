@@ -1,0 +1,14 @@
+{
+ "case_nmv2_01": "Qwen/Qwen2.5-7B-Instruct",
+ "case_nmv2_02": "gpt-4o",
+ "case_nmv2_03": "Qwen/Qwen2.5-7B-Instruct",
+ "case_nmv2_04": "gpt-4o",
+ "case_nmv2_05": "Qwen/Qwen2.5-7B-Instruct",
+ "case_nmv2_06": "gpt-4o",
+ "case_nmv2_07": "Qwen/Qwen2.5-7B-Instruct",
+ "case_nmv2_08": "gpt-4o",
+ "case_nmv2_09": "Qwen/Qwen2.5-7B-Instruct",
+ "case_nmv2_10": "gpt-4o",
+ "case_nmv2_11": "Qwen/Qwen2.5-7B-Instruct",
+ "case_nmv2_12": "gpt-4o"
+}

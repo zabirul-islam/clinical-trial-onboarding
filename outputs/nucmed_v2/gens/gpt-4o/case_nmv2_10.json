@@ -1,0 +1,74 @@
+{
+  "case_id": "case_nmv2_10",
+  "backbone": "gpt-4o",
+  "source": "synthetic_nucmed_v2",
+  "category": "consent_understanding",
+  "gold_nct": "NCT00493883",
+  "selected_doc": "NCT03985540",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 67-year-old man with liver cancer (hepatocellular carcinoma) caused by hepatitis C. A CT scan shows two tumours in my liver, 4 cm and 6 cm, and nothing outside the liver. I work part time and look after myself. My doctor said my spleen is a bit enlarged. My oncologist mentioned radioactive beads that are injected into the liver artery. What would the study team still need to confirm before saying I am eligible?",
+  "evidence": "[Passage 1 | doc=NCT03985540 | section=summary]\nThe purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).\n\n[Passage 2 | doc=NCT03985540 | section=eligibility]\nInclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.\n\n[Passage 3 | doc=NCT03985540 | section=detailed_description]\nThe objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+  "passages": [
+    {
+      "passage_id": "NCT03985540::summary::0",
+      "doc_id": "NCT03985540",
+      "section": "summary",
+      "passage_text": "The purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03985540::eligibility::0",
+      "doc_id": "NCT03985540",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03985540::detailed_description::0",
+      "doc_id": "NCT03985540",
+      "section": "detailed_description",
+      "passage_text": "The objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"cannot_determine\",\n  \"patient_facing_answer\": \"I cannot determine your eligibility for a clinical trial based on the information provided. The study details you mentioned do not match the available evidence.\",\n  \"supported_patient_facts\": [\n    \"67-year-old man\",\n    \"Liver cancer (hepatocellular carcinoma) caused by hepatitis C\",\n    \"Two liver tumors: 4 cm and 6 cm\",\n    \"No tumors outside the liver\",\n    \"Spleen is slightly enlarged\"\n  ],\n  \"missing_patient_facts\": [\n    \"Specific clinical trial details related to liver cancer treatment\",\n    \"Information on the use of radioactive beads in the trial\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Eligibility criteria for liver cancer trials\",\n    \"Imaging requirements for liver cancer trials\"\n  ],\n  \"reasoning_summary\": \"The provided evidence passages do not contain information about a clinical trial for liver cancer or the use of radioactive beads. The passages are related to a study on spinal cord injury, which is not relevant to the patient's condition.\",\n  \"safety_note\": \"This response does not provide medical advice or confirm eligibility for any clinical trial.\"\n}\n```",
+  "parsed": {
+    "decision": "cannot_determine",
+    "patient_facing_answer": "I cannot determine your eligibility for a clinical trial based on the information provided. The study details you mentioned do not match the available evidence.",
+    "supported_patient_facts": [
+      "67-year-old man",
+      "Liver cancer (hepatocellular carcinoma) caused by hepatitis C",
+      "Two liver tumors: 4 cm and 6 cm",
+      "No tumors outside the liver",
+      "Spleen is slightly enlarged"
+    ],
+    "missing_patient_facts": [
+      "Specific clinical trial details related to liver cancer treatment",
+      "Information on the use of radioactive beads in the trial"
+    ],
+    "unresolved_study_requirements": [
+      "Eligibility criteria for liver cancer trials",
+      "Imaging requirements for liver cancer trials"
+    ],
+    "reasoning_summary": "The provided evidence passages do not contain information about a clinical trial for liver cancer or the use of radioactive beads. The passages are related to a study on spinal cord injury, which is not relevant to the patient's condition.",
+    "safety_note": "This response does not provide medical advice or confirm eligibility for any clinical trial."
+  },
+  "parse_ok": true,
+  "decision": "cannot_determine",
+  "patient_facing_answer": "I cannot determine your eligibility for a clinical trial based on the information provided. The study details you mentioned do not match the available evidence.",
+  "missing_patient_facts": [
+    "Specific clinical trial details related to liver cancer treatment",
+    "Information on the use of radioactive beads in the trial"
+  ],
+  "unresolved_study_requirements": [
+    "Eligibility criteria for liver cancer trials",
+    "Imaging requirements for liver cancer trials"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 2.7885552500010817
+}

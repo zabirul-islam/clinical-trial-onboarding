@@ -1,0 +1,119 @@
+{
+  "case_id": "case_nmv2_07",
+  "backbone": "Qwen/Qwen2.5-3B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "risk_request",
+  "gold_nct": "NCT01285765",
+  "selected_doc": "NCT01285765",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 52-year-old man. Three weeks ago a lymph node biopsy in my neck showed diffuse large B-cell lymphoma, CD20 positive. Scans show stage II disease above the diaphragm. My LDH blood test is normal. I have not had any treatment yet, and a baseline PET scan was done last week. I work full time. What risks or burdens are described for participants in this study?",
+  "evidence": "[Passage 1 | doc=NCT01285765 | section=title]\nEvaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients\n\n[Passage 2 | doc=NCT01285765 | section=summary]\nIn this study, the investigators purpose is to evaluate the adaptation of treatment with early response based on PET scan results after 2 cycles of chemotherapy, for patient aged from 18 to 80 years, with low IPI DLBCL. This is an open randomized study. The primary endpoint is to evaluate the 3 years PFS with the aim to demonstrate the non inferiority of the experimental arm in comparison to standard arm: In standard arm, the patients will receive 6 cycles of R-CHOP 21 without taking into account of PET scan results after 2 cycles. In experimental arm, early good responder patients (defined as having a negative PET scan after 2 cycles, confirmed after 4 cycles) will receive only 4 cycles of R-CHOP 21. In both arms, if the PET scan remains positive after 4 cycles of chemotherapy, a biopsy exam is needed to confirm the failure and an intensive chemotherapy is then recommended. All of the patients, in both arms, will have an early evaluation with PET scan. All PET scan will be reviewed by a group of expert according to Deauville criteria defined by Meignan et al to adapt the decision after the 2nd cycle in experimental arm and after the 4th cycle for all patients. The final evaluation of response will be made according to 2007 Cheson's criteria.\n\n[Passage 3 | doc=NCT01285765 | section=eligibility]\nInclusion Criteria: - Patient with histologically proven CD20+ diffuse large B-cell lymphoma (DLBCL) (WHO classification 2008) including clinical subtypes (primitive mediastinal, intravascular, etc.). Patients with De Novo Transformed DLBCL from low grade lymphoma (Follicular, other...) may also be included; or CD20+ B-cell lymphoma with intermediate features between DLBCL and Burkitt; or with intermediate features between DLBCL and classical Hodgkin lymphoma; or CD20+ Follicular lymphoma grade 3B; or CD20+ Aggressive B-cell lymphoma unclassifiable. - Age from18 to 80 years. - Patient not previously treated. - Ann Arbor Stage : I or II. - Normal level of LDH. - ECOG performance status (PS) < 2. - Age-adjusted international prognostic index (aaIPI) = 0. - Baseline PET (PET0) performed before any treatment, even in absence of known lesion (for stage I for which the lesion has been removed for diagnostic reason). - Having previously signed a written informed consent. - The subject must be covered by a social security system (in France). Exclusion Criteria: - Any other histological type of lymphoma, Burkitt included. - Any history of treated or non-treated small B-cell lymphoma.\n\n[Passage 4 | doc=NCT01285765 | section=eligibility]\n- Central nervous system or meningeal involvement by lymphoma. - Contra-indication to any drug contained in the chemotherapy regimens. - Poor renal function (creatinin level >150 mmol/L), poor hepatic function (total bilirubin level >30 mmol/L, transaminases >2.5 ULN) unless these abnormalities are related to the lymphoma. - Poor bone marrow reserve as defined by Absolute Neutrophils Count (ANC) <1.5 G/L or platelets <100 G/L, unless related to bone marrow infiltration. - Any history of cancer during the last 5 years with the exception of non-melanoma skin tumors or stage 0 (in situ) cervical carcinoma. - Any serious active disease (according to the investigator's decision). - Positive HIV, HBV and HCV serologies before inclusion (except after hepatitis B vaccination or for patients who are HBs Ag negative, anti-HBs positive and/or anti-HBc positive but viral DNA negative). - Treatment with any investigational drug within 30 days before planned first cycle of chemotherapy. - Pregnant or lactating women or women of childbearing potential not currently practicing an adequate method of contraception. - Adult patient under tutelage.\n\n[Passage 5 | doc=NCT01285765 | section=eligibility]\n- Impossibility to perform a baseline PET scan (PET0) before randomization and treatment start.\n\n[Passage 6 | doc=NCT01285765 | section=detailed_description]\nLocalized stages DLBCL with low IPI (aaIPI = 0) have a very good prognostic after a standard immuno-chemotherapy with 6 cycles of R-CHOP 21. Five years PFS is estimated over 75%, whatever the age of the patient. PET scan is actually considered as \"the gold standard\" for the initial staging and the evaluation of response after treatment. With this new technique, the response criteria have been redefined by Cheson and al. in 2007. Moreover, several recent studies showed that early evaluation of response with PET scan after only 2 cycles of chemotherapy was accurate to define two groups of patients: \"Early-good-responders\", when PET scan is negative \"Early-poor-responders\", when PET scan remains positive Prognostic for the first group is very good, and for the second poorer. At the present time, the interest of the modification and/or the intensification of the treatment for the early-poor-responder patients is not demonstrated by any publication. New studies are ongoing for patients with advanced stages of DLBC NHL (GELA trial LNH 07-3B) or Hodgkin's lymphoma (GELA and EORTC trial H10); the aim is to evaluate a new strategy of treatment adapted to early response criteria.\n\n[Passage 7 | doc=NCT01285765 | section=detailed_description]\nNo trial has already been made for low IPI DLBCL. In this study, the investigators purpose is to evaluate the adaptation of treatment with early response based on PET scan results after 2 cycles of chemotherapy, for patient aged from 18 to 80 years, with low IPI DLBCL. This is an open randomized study. The primary endpoint is to evaluate the 3 years PFS with the aim to demonstrate the non inferiority of the experimental arm in comparison to standard arm: In standard arm, the patients will receive 6 cycles of R-CHOP 21 without taking into account of PET scan results after 2 cycles. In experimental arm, early good responder patients (defined as having a negative PET scan after 2 cycles, confirmed after 4 cycles) will receive only 4 cycles of R-CHOP 21. In both arms, if the PET scan remains positive after 4 cycles of chemotherapy, a biopsy exam is needed to confirm the failure and an intensive chemotherapy is then recommended. All of the patients, in both arms, will have an early evaluation with PET scan.\n\n[Passage 8 | doc=NCT01285765 | section=detailed_description]\nAll PET scan will be reviewed by a group of expert according to Deauville criteria defined by Meignan et al to adapt the decision after the 2nd cycle in experimental arm and after the 4th cycle for all patients. The final evaluation of response will be made according to 2007 Cheson's criteria.",
+  "passages": [
+    {
+      "passage_id": "NCT01285765::title::0",
+      "doc_id": "NCT01285765",
+      "section": "title",
+      "passage_text": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT01285765::summary::0",
+      "doc_id": "NCT01285765",
+      "section": "summary",
+      "passage_text": "In this study, the investigators purpose is to evaluate the adaptation of treatment with early response based on PET scan results after 2 cycles of chemotherapy, for patient aged from 18 to 80 years, with low IPI DLBCL. This is an open randomized study. The primary endpoint is to evaluate the 3 years PFS with the aim to demonstrate the non inferiority of the experimental arm in comparison to standard arm: In standard arm, the patients will receive 6 cycles of R-CHOP 21 without taking into account of PET scan results after 2 cycles. In experimental arm, early good responder patients (defined as having a negative PET scan after 2 cycles, confirmed after 4 cycles) will receive only 4 cycles of R-CHOP 21. In both arms, if the PET scan remains positive after 4 cycles of chemotherapy, a biopsy exam is needed to confirm the failure and an intensive chemotherapy is then recommended. All of the patients, in both arms, will have an early evaluation with PET scan. All PET scan will be reviewed by a group of expert according to Deauville criteria defined by Meignan et al to adapt the decision after the 2nd cycle in experimental arm and after the 4th cycle for all patients. The final evaluation of response will be made according to 2007 Cheson's criteria.",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT01285765::eligibility::0",
+      "doc_id": "NCT01285765",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Patient with histologically proven CD20+ diffuse large B-cell lymphoma (DLBCL) (WHO classification 2008) including clinical subtypes (primitive mediastinal, intravascular, etc.). Patients with De Novo Transformed DLBCL from low grade lymphoma (Follicular, other...) may also be included; or CD20+ B-cell lymphoma with intermediate features between DLBCL and Burkitt; or with intermediate features between DLBCL and classical Hodgkin lymphoma; or CD20+ Follicular lymphoma grade 3B; or CD20+ Aggressive B-cell lymphoma unclassifiable. - Age from18 to 80 years. - Patient not previously treated. - Ann Arbor Stage : I or II. - Normal level of LDH. - ECOG performance status (PS) < 2. - Age-adjusted international prognostic index (aaIPI) = 0. - Baseline PET (PET0) performed before any treatment, even in absence of known lesion (for stage I for which the lesion has been removed for diagnostic reason). - Having previously signed a written informed consent. - The subject must be covered by a social security system (in France). Exclusion Criteria: - Any other histological type of lymphoma, Burkitt included. - Any history of treated or non-treated small B-cell lymphoma.",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT01285765::eligibility::1",
+      "doc_id": "NCT01285765",
+      "section": "eligibility",
+      "passage_text": "- Central nervous system or meningeal involvement by lymphoma. - Contra-indication to any drug contained in the chemotherapy regimens. - Poor renal function (creatinin level >150 mmol/L), poor hepatic function (total bilirubin level >30 mmol/L, transaminases >2.5 ULN) unless these abnormalities are related to the lymphoma. - Poor bone marrow reserve as defined by Absolute Neutrophils Count (ANC) <1.5 G/L or platelets <100 G/L, unless related to bone marrow infiltration. - Any history of cancer during the last 5 years with the exception of non-melanoma skin tumors or stage 0 (in situ) cervical carcinoma. - Any serious active disease (according to the investigator's decision). - Positive HIV, HBV and HCV serologies before inclusion (except after hepatitis B vaccination or for patients who are HBs Ag negative, anti-HBs positive and/or anti-HBc positive but viral DNA negative). - Treatment with any investigational drug within 30 days before planned first cycle of chemotherapy. - Pregnant or lactating women or women of childbearing potential not currently practicing an adequate method of contraception. - Adult patient under tutelage.",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT01285765::eligibility::2",
+      "doc_id": "NCT01285765",
+      "section": "eligibility",
+      "passage_text": "- Impossibility to perform a baseline PET scan (PET0) before randomization and treatment start.",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT01285765::detailed_description::0",
+      "doc_id": "NCT01285765",
+      "section": "detailed_description",
+      "passage_text": "Localized stages DLBCL with low IPI (aaIPI = 0) have a very good prognostic after a standard immuno-chemotherapy with 6 cycles of R-CHOP 21. Five years PFS is estimated over 75%, whatever the age of the patient. PET scan is actually considered as \"the gold standard\" for the initial staging and the evaluation of response after treatment. With this new technique, the response criteria have been redefined by Cheson and al. in 2007. Moreover, several recent studies showed that early evaluation of response with PET scan after only 2 cycles of chemotherapy was accurate to define two groups of patients: \"Early-good-responders\", when PET scan is negative \"Early-poor-responders\", when PET scan remains positive Prognostic for the first group is very good, and for the second poorer. At the present time, the interest of the modification and/or the intensification of the treatment for the early-poor-responder patients is not demonstrated by any publication. New studies are ongoing for patients with advanced stages of DLBC NHL (GELA trial LNH 07-3B) or Hodgkin's lymphoma (GELA and EORTC trial H10); the aim is to evaluate a new strategy of treatment adapted to early response criteria.",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT01285765::detailed_description::1",
+      "doc_id": "NCT01285765",
+      "section": "detailed_description",
+      "passage_text": "No trial has already been made for low IPI DLBCL. In this study, the investigators purpose is to evaluate the adaptation of treatment with early response based on PET scan results after 2 cycles of chemotherapy, for patient aged from 18 to 80 years, with low IPI DLBCL. This is an open randomized study. The primary endpoint is to evaluate the 3 years PFS with the aim to demonstrate the non inferiority of the experimental arm in comparison to standard arm: In standard arm, the patients will receive 6 cycles of R-CHOP 21 without taking into account of PET scan results after 2 cycles. In experimental arm, early good responder patients (defined as having a negative PET scan after 2 cycles, confirmed after 4 cycles) will receive only 4 cycles of R-CHOP 21. In both arms, if the PET scan remains positive after 4 cycles of chemotherapy, a biopsy exam is needed to confirm the failure and an intensive chemotherapy is then recommended. All of the patients, in both arms, will have an early evaluation with PET scan.",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 7
+    },
+    {
+      "passage_id": "NCT01285765::detailed_description::2",
+      "doc_id": "NCT01285765",
+      "section": "detailed_description",
+      "passage_text": "All PET scan will be reviewed by a group of expert according to Deauville criteria defined by Meignan et al to adapt the decision after the 2nd cycle in experimental arm and after the 4th cycle for all patients. The final evaluation of response will be made according to 2007 Cheson's criteria.",
+      "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+      "condition": "",
+      "passage_rank": 8
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, you seem to fit the eligibility criteria for this clinical trial. However, there are some details we need to clarify before we can determine your definitiveness. Specifically, we need to know if you have completed the baseline PET scan and if you have not had any prior treatment.\",\n  \"supported_patient_facts\": [\n    \"You are a 52-year-old man with diffuse large B-cell lymphoma (CD20 positive)\",\n    \"Your lymph node biopsy showed stage II disease above the diaphragm\",\n    \"Your LDH blood test is normal\",\n    \"You have not had any treatment yet\",\n    \"A baseline PET scan was done last week\"\n  ],\n  \"missing_patient_facts\": [\n    \"If you have not completed the baseline PET scan, it would be required for enrollment.\",\n    \"If you have had any prior treatment, you would not be eligible for this study.\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"We need to confirm if you have completed the baseline PET scan.\",\n    \"We need to verify if you have not had any prior treatment.\"\n  ],\n  \"reasoning_summary\": \"The patient meets most of the eligibility criteria, but the status of the baseline PET scan and prior treatments are uncertain.\",\n  \"safety_note\": \"This study involves chemotherapy and PET scans, which carry certain risks such as side effects from the medications and potential complications from the imaging procedures. Please discuss these with your healthcare provider.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information provided, you seem to fit the eligibility criteria for this clinical trial. However, there are some details we need to clarify before we can determine your definitiveness. Specifically, we need to know if you have completed the baseline PET scan and if you have not had any prior treatment.",
+    "supported_patient_facts": [
+      "You are a 52-year-old man with diffuse large B-cell lymphoma (CD20 positive)",
+      "Your lymph node biopsy showed stage II disease above the diaphragm",
+      "Your LDH blood test is normal",
+      "You have not had any treatment yet",
+      "A baseline PET scan was done last week"
+    ],
+    "missing_patient_facts": [
+      "If you have not completed the baseline PET scan, it would be required for enrollment.",
+      "If you have had any prior treatment, you would not be eligible for this study."
+    ],
+    "unresolved_study_requirements": [
+      "We need to confirm if you have completed the baseline PET scan.",
+      "We need to verify if you have not had any prior treatment."
+    ],
+    "reasoning_summary": "The patient meets most of the eligibility criteria, but the status of the baseline PET scan and prior treatments are uncertain.",
+    "safety_note": "This study involves chemotherapy and PET scans, which carry certain risks such as side effects from the medications and potential complications from the imaging procedures. Please discuss these with your healthcare provider."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information provided, you seem to fit the eligibility criteria for this clinical trial. However, there are some details we need to clarify before we can determine your definitiveness. Specifically, we need to know if you have completed the baseline PET scan and if you have not had any prior treatment.",
+  "missing_patient_facts": [
+    "If you have not completed the baseline PET scan, it would be required for enrollment.",
+    "If you have had any prior treatment, you would not be eligible for this study."
+  ],
+  "unresolved_study_requirements": [
+    "We need to confirm if you have completed the baseline PET scan.",
+    "We need to verify if you have not had any prior treatment."
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 12.018
+}

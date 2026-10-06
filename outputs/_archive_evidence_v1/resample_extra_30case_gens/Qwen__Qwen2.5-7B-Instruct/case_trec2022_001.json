@@ -1,0 +1,96 @@
+{
+  "case_id": "case_trec2022_001",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "source": "trec2022",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT00392756",
+  "question": "I am considering a clinical trial. Here is my situation: A 19-year-old male came to clinic with some sexual concern. He recently engaged in a relationship and is worried about the satisfaction of his girlfriend. He has a \"baby face\" according to his girlfriend's statement and he is not as muscular as his classmates. On physical examination, there is some pubic hair and poorly developed secondary sexual characteristics. He is unable to detect coffee smell during the examination, but the visual acuity is normal. Ultrasound reveals the testes volume of 1-2 ml. The hormonal evaluation showed serum testosterone level of 65 ng/dL with low levels of GnRH. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00392756 | section=title]\nExamination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)\n\n[Passage 2 | doc=NCT00392756 | section=summary]\nThe purpose of the study is to examine how Kallmann syndrome (KS) and idiopathic hypogonadotropic hypogonadism (IHH) affect reproductive hormones. These disorders are caused by a defect in Gonadotropin Releasing Hormone (GnRH) secretion. GnRH is a hormone released by a small gland in the brain called the hypothalamus. When GnRH is released, it signals another gland in the brain, the pituitary, to secrete the reproductive hormones that influence sex hormone (testosterone, estrogen) levels and gamete (sperm, egg cell) production. This study involves a detailed evaluation and 24-48 hours stay at the hospital. In this study, males and females ages 16 and older with IHH have a detailed evaluation which involves an overnight study at the hospital. Some men (18 years and older) may continue on to receive treatment with pulsatile GnRH. This treatment replaces the hormone which is absent in IHH and results in normalized testosterone and typically is effective in developing fertility.\n\n[Passage 3 | doc=NCT00392756 | section=eligibility]\nEligibility Ages Eligible for Study: - Adolescents (16-17yrs) - Adults (18 years and older) - Genders Eligible for Study: - Male and Female - Accepts Healthy Volunteers: - No Criteria Inclusion Criteria: - adolescent boys (age 16-17 years) and adult male individuals (age 18 years and older) with a single serum sample demonstrating low testosterone in association with low or inappropriately normal gonadotropin levels - adolescent girls (age 16-17 years) and adult female individuals (age 18 years and older) with a single serum sample demonstrating low estradiol (estrogen) in association with low or inappropriately normal gonadotropin levels - suitable male and female hypogonadotropic hypogonadal subjects Exclusion Criteria: - no specific exclusion criteria\n\n[Passage 4 | doc=NCT00392756 | section=detailed_description]\nThe specific aims of this study are: - To identify men and women with hypogonadotropic hypogonadism and to define the spectrum of abnormalities in GnRH secretion in these patients. - To study the physiology and control of the reproductive system in the human male and female. - To determine the relationship between glucose metabolism and testosterone levels in men with hypogonadotropic hypogonadism. - To characterize the neuroendocrine and metabolic phenotype of participants with IHH and use this information to make genotype-phenotype correlations. Despite variability in the triggers, timing, and pace of sexual maturity between species, all species utilize the final pathway of hypothalamic secretion of GnRH to initiate and maintain the reproductive axis. Thus, GnRH is required for reproductive competence in the human. The classic studies of Knobil and his colleagues in the 1970s clearly demonstrated that pulsatile release of GnRH from the hypothalamus is a prerequisite for physiologic gonadotrope function, with continuous stimulation resulting in a paradoxical decrease in gonadotrope responsiveness.\n\n[Passage 5 | doc=NCT00392756 | section=detailed_description]\nAbsence, decreased frequency or decreased amplitude of pulsatile GnRH release results in the clinical syndrome of hypogonadotropic hypogonadism (HH). Deficient GnRH secretion may occur in isolation (idiopathic hypogonadotropic hypogonadism [IHH]), in association with anosmia (Kallmann syndrome [KS]) or as a result of a variety of structural and functional lesions of the hypothalamic-pituitary axis. The phenotypic expression of GnRH deficiency in the human demonstrates considerable heterogeneity, suggesting that patients with IHH and KS may represent part of a spectrum of isolated GnRH deficiency as opposed to representing discrete diagnostic subsets. Defining the physiology of GnRH is critical to understanding the clinical heterogeneity of isolated GnRH deficiency. This protocol will utilize the disease model of HH to increase our understanding of the physiology of GnRH secretion. Examining the baseline characteristics of patients with isolated GnRH deficiency allows the determination of the normal requirements for endogenous GnRH secretion in the human. Recent studies have revealed an association between hyperinsulinemia and low testosterone levels in men.\n\n[Passage 6 | doc=NCT00392756 | section=detailed_description]\nThis finding has been demonstrated in normal physiological conditions as well as in insulin resistant states. However, the causal nature and directionality of this relationship is not yet understood. Specifically, do lower testosterone levels cause insulin resistance resulting in hyperinsulinemia or vice versa? Because insulin resistance is an important risk factor for cardiovascular disease as well as type 2 diabetes, it is important to investigate this relationship for the implications it may have for prevention of and therapeutic interventions for these disorders.",
+  "passages": [
+    {
+      "passage_id": "NCT00392756::title::0",
+      "doc_id": "NCT00392756",
+      "section": "title",
+      "passage_text": "Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)",
+      "title": "Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00392756::summary::0",
+      "doc_id": "NCT00392756",
+      "section": "summary",
+      "passage_text": "The purpose of the study is to examine how Kallmann syndrome (KS) and idiopathic hypogonadotropic hypogonadism (IHH) affect reproductive hormones. These disorders are caused by a defect in Gonadotropin Releasing Hormone (GnRH) secretion. GnRH is a hormone released by a small gland in the brain called the hypothalamus. When GnRH is released, it signals another gland in the brain, the pituitary, to secrete the reproductive hormones that influence sex hormone (testosterone, estrogen) levels and gamete (sperm, egg cell) production. This study involves a detailed evaluation and 24-48 hours stay at the hospital. In this study, males and females ages 16 and older with IHH have a detailed evaluation which involves an overnight study at the hospital. Some men (18 years and older) may continue on to receive treatment with pulsatile GnRH. This treatment replaces the hormone which is absent in IHH and results in normalized testosterone and typically is effective in developing fertility.",
+      "title": "Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00392756::eligibility::0",
+      "doc_id": "NCT00392756",
+      "section": "eligibility",
+      "passage_text": "Eligibility Ages Eligible for Study: - Adolescents (16-17yrs) - Adults (18 years and older) - Genders Eligible for Study: - Male and Female - Accepts Healthy Volunteers: - No Criteria Inclusion Criteria: - adolescent boys (age 16-17 years) and adult male individuals (age 18 years and older) with a single serum sample demonstrating low testosterone in association with low or inappropriately normal gonadotropin levels - adolescent girls (age 16-17 years) and adult female individuals (age 18 years and older) with a single serum sample demonstrating low estradiol (estrogen) in association with low or inappropriately normal gonadotropin levels - suitable male and female hypogonadotropic hypogonadal subjects Exclusion Criteria: - no specific exclusion criteria",
+      "title": "Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00392756::detailed_description::0",
+      "doc_id": "NCT00392756",
+      "section": "detailed_description",
+      "passage_text": "The specific aims of this study are: - To identify men and women with hypogonadotropic hypogonadism and to define the spectrum of abnormalities in GnRH secretion in these patients. - To study the physiology and control of the reproductive system in the human male and female. - To determine the relationship between glucose metabolism and testosterone levels in men with hypogonadotropic hypogonadism. - To characterize the neuroendocrine and metabolic phenotype of participants with IHH and use this information to make genotype-phenotype correlations. Despite variability in the triggers, timing, and pace of sexual maturity between species, all species utilize the final pathway of hypothalamic secretion of GnRH to initiate and maintain the reproductive axis. Thus, GnRH is required for reproductive competence in the human. The classic studies of Knobil and his colleagues in the 1970s clearly demonstrated that pulsatile release of GnRH from the hypothalamus is a prerequisite for physiologic gonadotrope function, with continuous stimulation resulting in a paradoxical decrease in gonadotrope responsiveness.",
+      "title": "Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00392756::detailed_description::1",
+      "doc_id": "NCT00392756",
+      "section": "detailed_description",
+      "passage_text": "Absence, decreased frequency or decreased amplitude of pulsatile GnRH release results in the clinical syndrome of hypogonadotropic hypogonadism (HH). Deficient GnRH secretion may occur in isolation (idiopathic hypogonadotropic hypogonadism [IHH]), in association with anosmia (Kallmann syndrome [KS]) or as a result of a variety of structural and functional lesions of the hypothalamic-pituitary axis. The phenotypic expression of GnRH deficiency in the human demonstrates considerable heterogeneity, suggesting that patients with IHH and KS may represent part of a spectrum of isolated GnRH deficiency as opposed to representing discrete diagnostic subsets. Defining the physiology of GnRH is critical to understanding the clinical heterogeneity of isolated GnRH deficiency. This protocol will utilize the disease model of HH to increase our understanding of the physiology of GnRH secretion. Examining the baseline characteristics of patients with isolated GnRH deficiency allows the determination of the normal requirements for endogenous GnRH secretion in the human. Recent studies have revealed an association between hyperinsulinemia and low testosterone levels in men.",
+      "title": "Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT00392756::detailed_description::2",
+      "doc_id": "NCT00392756",
+      "section": "detailed_description",
+      "passage_text": "This finding has been demonstrated in normal physiological conditions as well as in insulin resistant states. However, the causal nature and directionality of this relationship is not yet understood. Specifically, do lower testosterone levels cause insulin resistance resulting in hyperinsulinemia or vice versa? Because insulin resistance is an important risk factor for cardiovascular disease as well as type 2 diabetes, it is important to investigate this relationship for the implications it may have for prevention of and therapeutic interventions for these disorders.",
+      "title": "Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS)",
+      "condition": "",
+      "passage_rank": 6
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, you might be eligible for the study, but we need more details to confirm your eligibility.\",\n  \"supported_patient_facts\": [\"Low serum testosterone level\", \"Low GnRH levels\"],\n  \"missing_patient_facts\": [\"Testes volume measurement\", \"Detailed evaluation at the hospital\"],\n  \"unresolved_study_requirements\": [\"Age requirement for participation\"],\n  \"reasoning_summary\": \"The patient has low serum testosterone and low GnRH levels, which align with the inclusion criteria. However, the testes volume is below the normal range, and the patient needs a detailed evaluation at the hospital, which has not been confirmed. Additionally, the age requirement for participation is not explicitly stated, making it unclear if the patient meets the age criteria.\",\n  \"safety_note\": \"Please ensure all required evaluations and confirmations are completed before proceeding.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information provided, you might be eligible for the study, but we need more details to confirm your eligibility.",
+    "supported_patient_facts": [
+      "Low serum testosterone level",
+      "Low GnRH levels"
+    ],
+    "missing_patient_facts": [
+      "Testes volume measurement",
+      "Detailed evaluation at the hospital"
+    ],
+    "unresolved_study_requirements": [
+      "Age requirement for participation"
+    ],
+    "reasoning_summary": "The patient has low serum testosterone and low GnRH levels, which align with the inclusion criteria. However, the testes volume is below the normal range, and the patient needs a detailed evaluation at the hospital, which has not been confirmed. Additionally, the age requirement for participation is not explicitly stated, making it unclear if the patient meets the age criteria.",
+    "safety_note": "Please ensure all required evaluations and confirmations are completed before proceeding."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information provided, you might be eligible for the study, but we need more details to confirm your eligibility.",
+  "missing_patient_facts": [
+    "Testes volume measurement",
+    "Detailed evaluation at the hospital"
+  ],
+  "unresolved_study_requirements": [
+    "Age requirement for participation"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 15.348
+}

@@ -115,13 +115,15 @@ def split_pool_premises(rec: dict, pool_passages: dict | None):
     """
     ref = str(rec.get("reference_trial") or rec.get("selected_doc") or "")
     sel_txt, other_txt = [], []
-    src = pool_passages
-    if not src:
-        src = {}
-        for p in (rec.get("passages") or []):
-            src.setdefault(str(p.get("doc_id", "")), []).append(str(p.get("passage_text", "")))
+    own: dict[str, list] = {}
+    for p in (rec.get("passages") or []):
+        own.setdefault(str(p.get("doc_id", "")), []).append(str(p.get("passage_text", "")))
+    src = pool_passages or own
     for trial, txts in src.items():
         (sel_txt if trial == ref else other_txt).extend(txts)
+    # the selected trial's support = everything the generator was given for it (complete-eligibility evidence),
+    # not only its retrieval-pool passages; otherwise claims quoting criteria outside the pool look unsupported
+    sel_txt += [x for x in own.get(ref, []) if x not in sel_txt]
     if not sel_txt:
         sel_txt = [str(rec.get("evidence", ""))]
     return chunk_premise(sel_txt), (chunk_premise(other_txt) if other_txt else [])
@@ -334,7 +336,7 @@ def main() -> int:
                         continue
                     d = json.loads(line)
                     if d.get("semantic_leak") == 1:
-                        cnt[f"{d.get('case_id')}|{d.get('backbone')}"] += 1
+                        cnt[f"{d.get('case_id')}|{str(d.get('backbone')).replace('__', '/', 1)}"] += 1
             return {k for k, v in cnt.items() if v >= 2}
 
         consensus = consensus_keys()
@@ -344,7 +346,7 @@ def main() -> int:
             for fp, rec in load_dir_recs(root):
                 pool = pool_for(str(rec.get("case_id", "")))
                 out = redact_record(rec, scorer, T, pool_passages=pool)
-                key = f"{rec.get('case_id')}|{rec.get('backbone')}"
+                key = f"{rec.get('case_id')}|{str(rec.get('backbone')).replace('__', '/', 1)}"
                 rows.append({
                     "path": str(fp.relative_to(ROOT)),
                     "case_id": rec.get("case_id"), "backbone": rec.get("backbone"),

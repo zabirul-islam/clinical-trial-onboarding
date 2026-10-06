@@ -1,0 +1,41 @@
+{
+ "round": 3,
+ "ts": "2026-10-06T04:59:48+00:00",
+ "artifact": "outputs/paper_v2/main.tex#Results+Methods",
+ "mode": "score",
+ "scores": {
+  "codex": {
+   "novelty": 7,
+   "scientific_contribution": 6,
+   "logical_coherence": 5,
+   "methodological_credibility": 5,
+   "experimental_adequacy": 5,
+   "data_quality": 5,
+   "clarity": 6,
+   "completeness_relevance": 5
+  },
+  "claude": {
+   "novelty": 6,
+   "scientific_contribution": 6,
+   "logical_coherence": 4,
+   "methodological_credibility": 5,
+   "experimental_adequacy": 6,
+   "data_quality": 5,
+   "clarity": 5,
+   "completeness_relevance": 5
+  }
+ },
+ "effective_min": {
+  "novelty": 6,
+  "scientific_contribution": 6,
+  "logical_coherence": 4,
+  "methodological_credibility": 5,
+  "experimental_adequacy": 5,
+  "data_quality": 5,
+  "clarity": 5,
+  "completeness_relevance": 5
+ },
+ "cross_model": true,
+ "verdict": "floor",
+ "note": "after evidence-fix re-run; claude scorer = independent subagent; wording-level fixes applied after scoring, not re-scored"
+}

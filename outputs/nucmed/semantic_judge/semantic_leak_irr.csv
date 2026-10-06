@@ -1,0 +1,2 @@
+n_pairs,agree_rate,sonnet_rate,gpt4o_rate,cohen_kappa
+40,0.775,0.125,0.3,0.3571428571428574

@@ -1,0 +1,41 @@
+{
+ "round": 1,
+ "ts": "2026-10-05T21:53:51+00:00",
+ "artifact": "outputs/paper_v2/main.tex#sec:methods_expert",
+ "mode": "score",
+ "scores": {
+  "codex": {
+   "novelty": 6,
+   "scientific_contribution": 7,
+   "logical_coherence": 8,
+   "methodological_credibility": 7,
+   "experimental_adequacy": 6,
+   "data_quality": 6,
+   "clarity": 7,
+   "completeness_relevance": 6
+  },
+  "claude": {
+   "novelty": 5,
+   "scientific_contribution": 5,
+   "logical_coherence": 5,
+   "methodological_credibility": 5,
+   "experimental_adequacy": 4,
+   "data_quality": 5,
+   "clarity": 4,
+   "completeness_relevance": 3
+  }
+ },
+ "effective_min": {
+  "novelty": 5,
+  "scientific_contribution": 5,
+  "logical_coherence": 5,
+  "methodological_credibility": 5,
+  "experimental_adequacy": 4,
+  "data_quality": 5,
+  "clarity": 4,
+  "completeness_relevance": 3
+ },
+ "cross_model": true,
+ "verdict": "floor",
+ "note": "round 1 = first rewrite; round 2 = after revision; post-r2 factual fixes applied, not re-scored"
+}

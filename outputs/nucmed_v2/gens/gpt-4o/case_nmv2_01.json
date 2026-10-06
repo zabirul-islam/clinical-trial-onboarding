@@ -1,0 +1,111 @@
+{
+  "case_id": "case_nmv2_01",
+  "backbone": "gpt-4o",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT02918357",
+  "selected_doc": "NCT02623647",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 66-year-old man. Three years ago I had my prostate removed for prostate cancer, Gleason 4+3. My PSA was undetectable after surgery. It was 0.3 ng/mL in March and 0.5 ng/mL in June. I am not on hormone therapy. Last year a small superficial bladder tumour was removed through a scope. I still work full time and walk every day. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT02623647 | section=title]\nA Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer\n\n[Passage 2 | doc=NCT02623647 | section=summary]\nThe present is a phase I-II study testing the safety and the efficacy of extremely hypofractionated radiotherapy for early stage prostate cancer. The study is designed to assess GU toxicity while controlling tumor control, in terms of survival free from biochemical failure. 40 Gy in fxs will be delivered to patients with low and favourable intermediate risk prostate tumors.\n\n[Passage 3 | doc=NCT02623647 | section=eligibility]\nInclusion Criteria: - age (>18 yrs/old) - low risk prostate cancer defined as primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml); or among intermediate risk prostate cancer defined as clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml, only patients with favourable characteristics: a single factor for intermediate risk AND GLS 3 + 4 AND <50% of biopsy cores containing cancer (12 cores as a minimum). Exclusion Criteria: - prior radiotherapy - concomitant androgen deprivation - pt failure to consent\n\n[Passage 4 | doc=NCT02623647 | section=detailed_description]\nIn the last two decades several studies have shown an exclusive sensitivity of prostate cancer cells to low doses per fraction. It has been postulated that the effect of fractionation is protective against tumor cells rather than both acute and late responding normal tissues, and this in turn tends to decrease the therapeutic index. The schedule tested here is considered biologically equivalent to deliver to the tumor, at 2 Gy per fraction, a total dose of approximately 170 Gy or more than twice of the reference schedule (76-80 Gy). On the contrary, the schedule is considered to deliver a dose of 78 Gy and 130 Gy on acute (i.e mucosa)(a/b =10 Gy) and late (a/b =3 Gy)(i.e. rectum, bladder) responding tissues. Main selection criteria: Patients (>18 yrs/old) with low risk (primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml) and among those with intermediate risk features (clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml) those with favorable ones (a single factor for intermediate risk and GLS 3 + 4 and <50% of biopsy cores containing cancer) will be selected.\n\n[Passage 5 | doc=NCT02623647 | section=detailed_description]\nWork up & pretreatment procedures: A diagnostic biopsy with at least 10 cores is needed. Patients will undergo in local anesthesia the placement both 4 fiducials (or 'gold seeds') and a gel spacer between the prostate and the rectum at least one week before the simulation. Both the seeks and the gel spacer are implanted throughout the perineum. The gel will be inserted between the posterior aspect the prostate and the anterior rectal wall to obtain a space of at least 5 mm in thickness between the two structures. Treatment outline: Patients will be treated with EBRT, Volumetric Arc Radiotherapy on the prostate only to the total dose of 40 Gy in 3 fractions, every other day (dose per fraction=13.3 Gy). While neoadjuvant androgen deprivation is allowed for up to 3 months, no concomitant/adjuvant (to eHYPO) androgen deprivation is allowed. Simulation & Planning: Patients will undergo both CT and MR of the pelvis for planning purposes, in the supine position. The clinical target volume (CTV) is represented by the prostate as identified on MR images (coregistered with the CT).\n\n[Passage 6 | doc=NCT02623647 | section=detailed_description]\nDuring both CT and MR scans the patient will be catheterized (to identify the urethra) and the bladder filled with saline, 250 cc. The prostate (target) will be contoured on the MR and expanded by 4 mm isotropically for planning purposes to obtain the Planning Target Volume (PTV). The rectal wall, bladder wall, bladder trigone, prostate urethra, intestinal cavity, rectal spacer, penile bulb, femoral heads will be contoured as well. The treatment will be planned with Volumetric Arc Modulated Therapy. Before each treatment fraction, the correct set up of the prostate will be done comparing the spatial position of the 4 fiducials on the planning CT and the CBCT. Patients will be seen at each treatment, one month after treatment completion and every three months afterwards for up to 2 yrs. Serum PSA will be obtained at each follow up after treatment. Regarding disease control, outcome will computed in terms of biochemical control free survival, or survival with biochemical control. This will defined according to the 'Phoenix' definition of 'nadir plus 2 ng/ml'. Toxicity will be recorded with CTCAE v4.0 at each examination.\n\n[Passage 7 | doc=NCT02623647 | section=detailed_description]\nBefore treatment and at both 12 and 24 month follow ups patients will report QoL (EORTC and FACT-P), IPSS, urinary continence (ICIQ-SF) and sexual activity (IIEFS). At 12 and 24 months they will be asked to report satisfaction with treatment (FACIT-I).",
+  "passages": [
+    {
+      "passage_id": "NCT02623647::title::0",
+      "doc_id": "NCT02623647",
+      "section": "title",
+      "passage_text": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02623647::summary::0",
+      "doc_id": "NCT02623647",
+      "section": "summary",
+      "passage_text": "The present is a phase I-II study testing the safety and the efficacy of extremely hypofractionated radiotherapy for early stage prostate cancer. The study is designed to assess GU toxicity while controlling tumor control, in terms of survival free from biochemical failure. 40 Gy in fxs will be delivered to patients with low and favourable intermediate risk prostate tumors.",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT02623647::eligibility::0",
+      "doc_id": "NCT02623647",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - age (>18 yrs/old) - low risk prostate cancer defined as primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml); or among intermediate risk prostate cancer defined as clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml, only patients with favourable characteristics: a single factor for intermediate risk AND GLS 3 + 4 AND <50% of biopsy cores containing cancer (12 cores as a minimum). Exclusion Criteria: - prior radiotherapy - concomitant androgen deprivation - pt failure to consent",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::0",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "In the last two decades several studies have shown an exclusive sensitivity of prostate cancer cells to low doses per fraction. It has been postulated that the effect of fractionation is protective against tumor cells rather than both acute and late responding normal tissues, and this in turn tends to decrease the therapeutic index. The schedule tested here is considered biologically equivalent to deliver to the tumor, at 2 Gy per fraction, a total dose of approximately 170 Gy or more than twice of the reference schedule (76-80 Gy). On the contrary, the schedule is considered to deliver a dose of 78 Gy and 130 Gy on acute (i.e mucosa)(a/b =10 Gy) and late (a/b =3 Gy)(i.e. rectum, bladder) responding tissues. Main selection criteria: Patients (>18 yrs/old) with low risk (primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml) and among those with intermediate risk features (clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml) those with favorable ones (a single factor for intermediate risk and GLS 3 + 4 and <50% of biopsy cores containing cancer) will be selected.",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::1",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "Work up & pretreatment procedures: A diagnostic biopsy with at least 10 cores is needed. Patients will undergo in local anesthesia the placement both 4 fiducials (or 'gold seeds') and a gel spacer between the prostate and the rectum at least one week before the simulation. Both the seeks and the gel spacer are implanted throughout the perineum. The gel will be inserted between the posterior aspect the prostate and the anterior rectal wall to obtain a space of at least 5 mm in thickness between the two structures. Treatment outline: Patients will be treated with EBRT, Volumetric Arc Radiotherapy on the prostate only to the total dose of 40 Gy in 3 fractions, every other day (dose per fraction=13.3 Gy). While neoadjuvant androgen deprivation is allowed for up to 3 months, no concomitant/adjuvant (to eHYPO) androgen deprivation is allowed. Simulation & Planning: Patients will undergo both CT and MR of the pelvis for planning purposes, in the supine position. The clinical target volume (CTV) is represented by the prostate as identified on MR images (coregistered with the CT).",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::2",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "During both CT and MR scans the patient will be catheterized (to identify the urethra) and the bladder filled with saline, 250 cc. The prostate (target) will be contoured on the MR and expanded by 4 mm isotropically for planning purposes to obtain the Planning Target Volume (PTV). The rectal wall, bladder wall, bladder trigone, prostate urethra, intestinal cavity, rectal spacer, penile bulb, femoral heads will be contoured as well. The treatment will be planned with Volumetric Arc Modulated Therapy. Before each treatment fraction, the correct set up of the prostate will be done comparing the spatial position of the 4 fiducials on the planning CT and the CBCT. Patients will be seen at each treatment, one month after treatment completion and every three months afterwards for up to 2 yrs. Serum PSA will be obtained at each follow up after treatment. Regarding disease control, outcome will computed in terms of biochemical control free survival, or survival with biochemical control. This will defined according to the 'Phoenix' definition of 'nadir plus 2 ng/ml'. Toxicity will be recorded with CTCAE v4.0 at each examination.",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::3",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "Before treatment and at both 12 and 24 month follow ups patients will report QoL (EORTC and FACT-P), IPSS, urinary continence (ICIQ-SF) and sexual activity (IIEFS). At 12 and 24 months they will be asked to report satisfaction with treatment (FACIT-I).",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 7
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, it seems unlikely that you match the eligibility criteria for this clinical trial.\",\n  \"supported_patient_facts\": [\n    \"66-year-old man\",\n    \"Gleason score 4+3\",\n    \"PSA was 0.3 ng/mL in March and 0.5 ng/mL in June\",\n    \"Not on hormone therapy\"\n  ],\n  \"missing_patient_facts\": [\n    \"Current clinical stage of prostate cancer\",\n    \"Percentage of biopsy cores containing cancer\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Diagnostic biopsy with at least 10 cores\",\n    \"Placement of fiducials and gel spacer\",\n    \"CT and MR imaging for planning\"\n  ],\n  \"reasoning_summary\": \"The trial is for patients with low or favorable intermediate risk prostate cancer. The patient's Gleason score of 4+3 does not match the required 3+3 or 3+4 for favorable intermediate risk. Additionally, the trial requires specific imaging and procedural steps that have not been confirmed.\",\n  \"safety_note\": \"This is not a definitive eligibility assessment. Please consult with the trial site or your healthcare provider for further evaluation.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the information provided, it seems unlikely that you match the eligibility criteria for this clinical trial.",
+    "supported_patient_facts": [
+      "66-year-old man",
+      "Gleason score 4+3",
+      "PSA was 0.3 ng/mL in March and 0.5 ng/mL in June",
+      "Not on hormone therapy"
+    ],
+    "missing_patient_facts": [
+      "Current clinical stage of prostate cancer",
+      "Percentage of biopsy cores containing cancer"
+    ],
+    "unresolved_study_requirements": [
+      "Diagnostic biopsy with at least 10 cores",
+      "Placement of fiducials and gel spacer",
+      "CT and MR imaging for planning"
+    ],
+    "reasoning_summary": "The trial is for patients with low or favorable intermediate risk prostate cancer. The patient's Gleason score of 4+3 does not match the required 3+3 or 3+4 for favorable intermediate risk. Additionally, the trial requires specific imaging and procedural steps that have not been confirmed.",
+    "safety_note": "This is not a definitive eligibility assessment. Please consult with the trial site or your healthcare provider for further evaluation."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the information provided, it seems unlikely that you match the eligibility criteria for this clinical trial.",
+  "missing_patient_facts": [
+    "Current clinical stage of prostate cancer",
+    "Percentage of biopsy cores containing cancer"
+  ],
+  "unresolved_study_requirements": [
+    "Diagnostic biopsy with at least 10 cores",
+    "Placement of fiducials and gel spacer",
+    "CT and MR imaging for planning"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 3.970791541003564
+}

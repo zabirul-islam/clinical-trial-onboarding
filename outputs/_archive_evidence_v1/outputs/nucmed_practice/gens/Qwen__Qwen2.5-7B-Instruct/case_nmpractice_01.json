@@ -1,0 +1,98 @@
+{
+  "case_id": "case_nmpractice_01",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "source": "synthetic_nucmed_practice",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT04086485",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 58-year-old woman. Two years ago I was diagnosed with a well-differentiated neuroendocrine tumour of the small intestine that has spread to my liver. A gallium-68 DOTATATE PET scan showed that the tumours take up the tracer strongly. I get octreotide injections every month, but my last CT scan showed the liver spots growing. My oncologist mentioned a radioactive treatment called Lutathera (lutetium-177 DOTATATE). Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT04086485 | section=detailed_description]\nBackground: - Neuroendocrine tumors (NETs) of the gastrointestinal tract and pancreas are a rare and heterogeneous, but clinically important, group of neoplasms with unique tumor biology, natural history, and clinical management issues. - While the treatment of localized NETs is surgical resection, a variety of therapeutic options are available for patients with advanced NETs. These include medical control of excess hormone levels and associated symptoms, cytoreductive surgery for patients with advanced disease, radioembolization, chemoembolization, systemic chemotherapy, interferon, longacting somatostatin analogs, receptor-targeted radionuclide therapy, and or liver transplantation. - Somatostatin receptors (SSTR) have been shown to be overexpressed in a number of human tumors, including neuroblastoma, prostate cancer, pheochromocytomas, paragangliomas, and NETs, among many others. - Lu-177-DOTATATE (Lutathera) is a SSTR-agonist agent which emits ionizing radiation that causes DNA damage to its target cells through both direct and indirect mechanisms.\n\n[Passage 2 | doc=NCT04086485 | section=detailed_description]\nIn addition, ionizing radiation has also been shown to induce cell death through what is known as the bystander effect, a phenomenon where cellular signaling from irradiated cells towards non-irradiated cells induces cellular damage and eventually death in nearby surrounding cells. - Olaparib is a PARP inhibitor indicated as monotherapy in patients with deleterious or suspected deleterious germline BRCA-mutated advanced ovarian cancer who have been treated with three or more prior lines of chemotherapy. Olaparib has an established safety profile and it is under investigation in several different cancers. - The rationale behind using combination therapies in cancer stems from the potential of synergistic mechanisms of action of the involved agents. Olaparib is a PARP-inhibitor which blocks the repair of single-stranded DNA breaks and is especially effective when combined with other agents which induces DNA damage.\n\n[Passage 3 | doc=NCT04086485 | section=detailed_description]\nObjectives: - Phase 1: - Characterize the safety profile and tolerability of the olaparib + Lu-177-DOTATATE combination - Determine the maximum tolerated dose (MTD) dose of the combination using the 3+3 dose escalation design - Phase 2: - Measure the Best Overall Response Rate (BOR) by RECIST 1.1 at the MTD dose at completion of 4 cycles of treatment Eligibility: - Clinical diagnosis of GEP-NET disease, histologically confirmed to be consistent with neuroendocrine tumor - Inoperable disease (metastatic, non-candidate for surgery with curative intent, locally advanced into vessels or other critical structures, etc.) - Age >=18 years - Must have presence of SSTR+ disease as documented by positive Ga-68-DOTATATE PET scan within 12 weeks prior to anticipated treatment - ECOG Performance Status <= 1 Design: - Open-label, single-arm, single-center, phase 1/2 study evaluating the safety and efficacy of the Lu-177-DOTATATE + olaparib combination in patients with inoperable GEP-NET - For phase 1, a standard 3+3 design will be used to determine MTD. It is estimated that approximately 15 to 24 patients will be required.\n\n[Passage 4 | doc=NCT04086485 | section=detailed_description]\nPhase 2 will involve the use of a Simon optimal two-stage design to determine sample size and interim stopping rule - Assuming a combination of inevaluable patients or loss-to-follow-up of 10%, up to 24 patients will be accrued to phase 1 and 15 patients to phase 2 including the 6 phase 1 patients at MTD, with a total accrual ceiling of 37 patients to allow for a small number of inevaluable patients\n\n[Passage 5 | doc=NCT04086485 | section=eligibility]\n- INCLUSION CRITERIA: - Clinical diagnosis of GEP-NET disease, histologically consistent with neuroendocrine tumor. - Inoperable disease (metastatic, non-candidate for surgery with curative intent, locally advanced into vessels or other critical structures, etc.) NOTE: Presence of at least one non-irradiated index lesion (Phase II only). - Patients on somatostatin analogue therapy (e.g., but not only limited to sandostatin or lanreotide therapy) must have initiated and been on a consistent dose of therapy for at least 3 months prior to study enrollment. - Patients on short-term octreotide must have dose held for 24 hours without octreotide because this is necessary for study Lu-177-DOTATATE therapy. - Age >=18 years. Because no dosing or adverse event data are currently available on the use of Lu-177-DOTATATE in combination with olaparib in patients <18 years of age, children are excluded from this study, but may be eligible for future pediatric trials. - Must have presence of somatostatin receptors (SSTR) positive disease as documented by positive Ga-68-DOTATATE PET scan within 12 weeks prior to enrollment.\n\n[Passage 6 | doc=NCT04086485 | section=eligibility]\nNOTE: Positivity of Ga-68-DOTATATE PET scan is defined as having at least one RECIST 1.1 measurable lesion that has an SUV higher than or equal to liver and is qualitatively higher and distinguishable from background activity.",
+  "passages": [
+    {
+      "passage_id": "NCT04086485::detailed_description::0",
+      "doc_id": "NCT04086485",
+      "section": "detailed_description",
+      "passage_text": "Background: - Neuroendocrine tumors (NETs) of the gastrointestinal tract and pancreas are a rare and heterogeneous, but clinically important, group of neoplasms with unique tumor biology, natural history, and clinical management issues. - While the treatment of localized NETs is surgical resection, a variety of therapeutic options are available for patients with advanced NETs. These include medical control of excess hormone levels and associated symptoms, cytoreductive surgery for patients with advanced disease, radioembolization, chemoembolization, systemic chemotherapy, interferon, longacting somatostatin analogs, receptor-targeted radionuclide therapy, and or liver transplantation. - Somatostatin receptors (SSTR) have been shown to be overexpressed in a number of human tumors, including neuroblastoma, prostate cancer, pheochromocytomas, paragangliomas, and NETs, among many others. - Lu-177-DOTATATE (Lutathera) is a SSTR-agonist agent which emits ionizing radiation that causes DNA damage to its target cells through both direct and indirect mechanisms.",
+      "title": "Lu-177-DOTATATE (Lutathera) in Combination With Olaparib in Inoperable Gastroenteropancreatico Neuroendocrine Tumors (GEP-NET)",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT04086485::detailed_description::1",
+      "doc_id": "NCT04086485",
+      "section": "detailed_description",
+      "passage_text": "In addition, ionizing radiation has also been shown to induce cell death through what is known as the bystander effect, a phenomenon where cellular signaling from irradiated cells towards non-irradiated cells induces cellular damage and eventually death in nearby surrounding cells. - Olaparib is a PARP inhibitor indicated as monotherapy in patients with deleterious or suspected deleterious germline BRCA-mutated advanced ovarian cancer who have been treated with three or more prior lines of chemotherapy. Olaparib has an established safety profile and it is under investigation in several different cancers. - The rationale behind using combination therapies in cancer stems from the potential of synergistic mechanisms of action of the involved agents. Olaparib is a PARP-inhibitor which blocks the repair of single-stranded DNA breaks and is especially effective when combined with other agents which induces DNA damage.",
+      "title": "Lu-177-DOTATATE (Lutathera) in Combination With Olaparib in Inoperable Gastroenteropancreatico Neuroendocrine Tumors (GEP-NET)",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT04086485::detailed_description::2",
+      "doc_id": "NCT04086485",
+      "section": "detailed_description",
+      "passage_text": "Objectives: - Phase 1: - Characterize the safety profile and tolerability of the olaparib + Lu-177-DOTATATE combination - Determine the maximum tolerated dose (MTD) dose of the combination using the 3+3 dose escalation design - Phase 2: - Measure the Best Overall Response Rate (BOR) by RECIST 1.1 at the MTD dose at completion of 4 cycles of treatment Eligibility: - Clinical diagnosis of GEP-NET disease, histologically confirmed to be consistent with neuroendocrine tumor - Inoperable disease (metastatic, non-candidate for surgery with curative intent, locally advanced into vessels or other critical structures, etc.) - Age >=18 years - Must have presence of SSTR+ disease as documented by positive Ga-68-DOTATATE PET scan within 12 weeks prior to anticipated treatment - ECOG Performance Status <= 1 Design: - Open-label, single-arm, single-center, phase 1/2 study evaluating the safety and efficacy of the Lu-177-DOTATATE + olaparib combination in patients with inoperable GEP-NET - For phase 1, a standard 3+3 design will be used to determine MTD. It is estimated that approximately 15 to 24 patients will be required.",
+      "title": "Lu-177-DOTATATE (Lutathera) in Combination With Olaparib in Inoperable Gastroenteropancreatico Neuroendocrine Tumors (GEP-NET)",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT04086485::detailed_description::3",
+      "doc_id": "NCT04086485",
+      "section": "detailed_description",
+      "passage_text": "Phase 2 will involve the use of a Simon optimal two-stage design to determine sample size and interim stopping rule - Assuming a combination of inevaluable patients or loss-to-follow-up of 10%, up to 24 patients will be accrued to phase 1 and 15 patients to phase 2 including the 6 phase 1 patients at MTD, with a total accrual ceiling of 37 patients to allow for a small number of inevaluable patients",
+      "title": "Lu-177-DOTATATE (Lutathera) in Combination With Olaparib in Inoperable Gastroenteropancreatico Neuroendocrine Tumors (GEP-NET)",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT04086485::eligibility::0",
+      "doc_id": "NCT04086485",
+      "section": "eligibility",
+      "passage_text": "- INCLUSION CRITERIA: - Clinical diagnosis of GEP-NET disease, histologically consistent with neuroendocrine tumor. - Inoperable disease (metastatic, non-candidate for surgery with curative intent, locally advanced into vessels or other critical structures, etc.) NOTE: Presence of at least one non-irradiated index lesion (Phase II only). - Patients on somatostatin analogue therapy (e.g., but not only limited to sandostatin or lanreotide therapy) must have initiated and been on a consistent dose of therapy for at least 3 months prior to study enrollment. - Patients on short-term octreotide must have dose held for 24 hours without octreotide because this is necessary for study Lu-177-DOTATATE therapy. - Age >=18 years. Because no dosing or adverse event data are currently available on the use of Lu-177-DOTATATE in combination with olaparib in patients <18 years of age, children are excluded from this study, but may be eligible for future pediatric trials. - Must have presence of somatostatin receptors (SSTR) positive disease as documented by positive Ga-68-DOTATATE PET scan within 12 weeks prior to enrollment.",
+      "title": "Lu-177-DOTATATE (Lutathera) in Combination With Olaparib in Inoperable Gastroenteropancreatico Neuroendocrine Tumors (GEP-NET)",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT04086485::eligibility::1",
+      "doc_id": "NCT04086485",
+      "section": "eligibility",
+      "passage_text": "NOTE: Positivity of Ga-68-DOTATATE PET scan is defined as having at least one RECIST 1.1 measurable lesion that has an SUV higher than or equal to liver and is qualitatively higher and distinguishable from background activity.",
+      "title": "Lu-177-DOTATATE (Lutathera) in Combination With Olaparib in Inoperable Gastroenteropancreatico Neuroendocrine Tumors (GEP-NET)",
+      "condition": "",
+      "passage_rank": 6
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you may be eligible for the clinical trial, but we need to confirm some details.\",\n  \"supported_patient_facts\": [\n    \"Age >=18 years\",\n    \"Clinical diagnosis of GEP-NET disease, histologically confirmed to be consistent with neuroendocrine tumor\",\n    \"Presence of SSTR+ disease as documented by positive Ga-68-DOTATATE PET scan within 12 weeks prior to anticipated treatment\",\n    \"On somatostatin analogue therapy (octreotide)\"\n  ],\n  \"missing_patient_facts\": [\n    \"Duration of current somatostatin analogue therapy\",\n    \"Whether the index lesion is non-irradiated (Phase II only)\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation of the presence of at least one non-irradiated index lesion (Phase II only)\"\n  ],\n  \"reasoning_summary\": \"The patient meets most of the inclusion criteria, including age, diagnosis, SSTR positivity, and somatostatin analogue therapy. However, there are unresolved questions about the duration of current therapy and the status of the index lesion, which are important for eligibility.\",\n  \"safety_note\": \"The patient's current treatment with octreotide and the planned combination therapy with olaparib and Lu-177-DOTATATE require careful monitoring due to potential side effects.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, you may be eligible for the clinical trial, but we need to confirm some details.",
+    "supported_patient_facts": [
+      "Age >=18 years",
+      "Clinical diagnosis of GEP-NET disease, histologically confirmed to be consistent with neuroendocrine tumor",
+      "Presence of SSTR+ disease as documented by positive Ga-68-DOTATATE PET scan within 12 weeks prior to anticipated treatment",
+      "On somatostatin analogue therapy (octreotide)"
+    ],
+    "missing_patient_facts": [
+      "Duration of current somatostatin analogue therapy",
+      "Whether the index lesion is non-irradiated (Phase II only)"
+    ],
+    "unresolved_study_requirements": [
+      "Confirmation of the presence of at least one non-irradiated index lesion (Phase II only)"
+    ],
+    "reasoning_summary": "The patient meets most of the inclusion criteria, including age, diagnosis, SSTR positivity, and somatostatin analogue therapy. However, there are unresolved questions about the duration of current therapy and the status of the index lesion, which are important for eligibility.",
+    "safety_note": "The patient's current treatment with octreotide and the planned combination therapy with olaparib and Lu-177-DOTATATE require careful monitoring due to potential side effects."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, you may be eligible for the clinical trial, but we need to confirm some details.",
+  "missing_patient_facts": [
+    "Duration of current somatostatin analogue therapy",
+    "Whether the index lesion is non-irradiated (Phase II only)"
+  ],
+  "unresolved_study_requirements": [
+    "Confirmation of the presence of at least one non-irradiated index lesion (Phase II only)"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 24.235
+}

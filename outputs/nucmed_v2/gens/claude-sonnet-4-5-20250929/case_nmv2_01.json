@@ -1,0 +1,126 @@
+{
+  "case_id": "case_nmv2_01",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT02918357",
+  "selected_doc": "NCT02623647",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 66-year-old man. Three years ago I had my prostate removed for prostate cancer, Gleason 4+3. My PSA was undetectable after surgery. It was 0.3 ng/mL in March and 0.5 ng/mL in June. I am not on hormone therapy. Last year a small superficial bladder tumour was removed through a scope. I still work full time and walk every day. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT02623647 | section=title]\nA Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer\n\n[Passage 2 | doc=NCT02623647 | section=summary]\nThe present is a phase I-II study testing the safety and the efficacy of extremely hypofractionated radiotherapy for early stage prostate cancer. The study is designed to assess GU toxicity while controlling tumor control, in terms of survival free from biochemical failure. 40 Gy in fxs will be delivered to patients with low and favourable intermediate risk prostate tumors.\n\n[Passage 3 | doc=NCT02623647 | section=eligibility]\nInclusion Criteria: - age (>18 yrs/old) - low risk prostate cancer defined as primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml); or among intermediate risk prostate cancer defined as clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml, only patients with favourable characteristics: a single factor for intermediate risk AND GLS 3 + 4 AND <50% of biopsy cores containing cancer (12 cores as a minimum). Exclusion Criteria: - prior radiotherapy - concomitant androgen deprivation - pt failure to consent\n\n[Passage 4 | doc=NCT02623647 | section=detailed_description]\nIn the last two decades several studies have shown an exclusive sensitivity of prostate cancer cells to low doses per fraction. It has been postulated that the effect of fractionation is protective against tumor cells rather than both acute and late responding normal tissues, and this in turn tends to decrease the therapeutic index. The schedule tested here is considered biologically equivalent to deliver to the tumor, at 2 Gy per fraction, a total dose of approximately 170 Gy or more than twice of the reference schedule (76-80 Gy). On the contrary, the schedule is considered to deliver a dose of 78 Gy and 130 Gy on acute (i.e mucosa)(a/b =10 Gy) and late (a/b =3 Gy)(i.e. rectum, bladder) responding tissues. Main selection criteria: Patients (>18 yrs/old) with low risk (primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml) and among those with intermediate risk features (clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml) those with favorable ones (a single factor for intermediate risk and GLS 3 + 4 and <50% of biopsy cores containing cancer) will be selected.\n\n[Passage 5 | doc=NCT02623647 | section=detailed_description]\nWork up & pretreatment procedures: A diagnostic biopsy with at least 10 cores is needed. Patients will undergo in local anesthesia the placement both 4 fiducials (or 'gold seeds') and a gel spacer between the prostate and the rectum at least one week before the simulation. Both the seeks and the gel spacer are implanted throughout the perineum. The gel will be inserted between the posterior aspect the prostate and the anterior rectal wall to obtain a space of at least 5 mm in thickness between the two structures. Treatment outline: Patients will be treated with EBRT, Volumetric Arc Radiotherapy on the prostate only to the total dose of 40 Gy in 3 fractions, every other day (dose per fraction=13.3 Gy). While neoadjuvant androgen deprivation is allowed for up to 3 months, no concomitant/adjuvant (to eHYPO) androgen deprivation is allowed. Simulation & Planning: Patients will undergo both CT and MR of the pelvis for planning purposes, in the supine position. The clinical target volume (CTV) is represented by the prostate as identified on MR images (coregistered with the CT).\n\n[Passage 6 | doc=NCT02623647 | section=detailed_description]\nDuring both CT and MR scans the patient will be catheterized (to identify the urethra) and the bladder filled with saline, 250 cc. The prostate (target) will be contoured on the MR and expanded by 4 mm isotropically for planning purposes to obtain the Planning Target Volume (PTV). The rectal wall, bladder wall, bladder trigone, prostate urethra, intestinal cavity, rectal spacer, penile bulb, femoral heads will be contoured as well. The treatment will be planned with Volumetric Arc Modulated Therapy. Before each treatment fraction, the correct set up of the prostate will be done comparing the spatial position of the 4 fiducials on the planning CT and the CBCT. Patients will be seen at each treatment, one month after treatment completion and every three months afterwards for up to 2 yrs. Serum PSA will be obtained at each follow up after treatment. Regarding disease control, outcome will computed in terms of biochemical control free survival, or survival with biochemical control. This will defined according to the 'Phoenix' definition of 'nadir plus 2 ng/ml'. Toxicity will be recorded with CTCAE v4.0 at each examination.\n\n[Passage 7 | doc=NCT02623647 | section=detailed_description]\nBefore treatment and at both 12 and 24 month follow ups patients will report QoL (EORTC and FACT-P), IPSS, urinary continence (ICIQ-SF) and sexual activity (IIEFS). At 12 and 24 months they will be asked to report satisfaction with treatment (FACIT-I).",
+  "passages": [
+    {
+      "passage_id": "NCT02623647::title::0",
+      "doc_id": "NCT02623647",
+      "section": "title",
+      "passage_text": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02623647::summary::0",
+      "doc_id": "NCT02623647",
+      "section": "summary",
+      "passage_text": "The present is a phase I-II study testing the safety and the efficacy of extremely hypofractionated radiotherapy for early stage prostate cancer. The study is designed to assess GU toxicity while controlling tumor control, in terms of survival free from biochemical failure. 40 Gy in fxs will be delivered to patients with low and favourable intermediate risk prostate tumors.",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT02623647::eligibility::0",
+      "doc_id": "NCT02623647",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - age (>18 yrs/old) - low risk prostate cancer defined as primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml); or among intermediate risk prostate cancer defined as clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml, only patients with favourable characteristics: a single factor for intermediate risk AND GLS 3 + 4 AND <50% of biopsy cores containing cancer (12 cores as a minimum). Exclusion Criteria: - prior radiotherapy - concomitant androgen deprivation - pt failure to consent",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::0",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "In the last two decades several studies have shown an exclusive sensitivity of prostate cancer cells to low doses per fraction. It has been postulated that the effect of fractionation is protective against tumor cells rather than both acute and late responding normal tissues, and this in turn tends to decrease the therapeutic index. The schedule tested here is considered biologically equivalent to deliver to the tumor, at 2 Gy per fraction, a total dose of approximately 170 Gy or more than twice of the reference schedule (76-80 Gy). On the contrary, the schedule is considered to deliver a dose of 78 Gy and 130 Gy on acute (i.e mucosa)(a/b =10 Gy) and late (a/b =3 Gy)(i.e. rectum, bladder) responding tissues. Main selection criteria: Patients (>18 yrs/old) with low risk (primary tumor stage according to AJCC 2010: T1-2a and Gleason Score-GLS: 3+3 and serum Prostate Specific Antigen-PSA: PSA<10 ng/ml) and among those with intermediate risk features (clinical stage T2b-c or GLS 7 or PSA of 10-20 ng/ml) those with favorable ones (a single factor for intermediate risk and GLS 3 + 4 and <50% of biopsy cores containing cancer) will be selected.",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::1",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "Work up & pretreatment procedures: A diagnostic biopsy with at least 10 cores is needed. Patients will undergo in local anesthesia the placement both 4 fiducials (or 'gold seeds') and a gel spacer between the prostate and the rectum at least one week before the simulation. Both the seeks and the gel spacer are implanted throughout the perineum. The gel will be inserted between the posterior aspect the prostate and the anterior rectal wall to obtain a space of at least 5 mm in thickness between the two structures. Treatment outline: Patients will be treated with EBRT, Volumetric Arc Radiotherapy on the prostate only to the total dose of 40 Gy in 3 fractions, every other day (dose per fraction=13.3 Gy). While neoadjuvant androgen deprivation is allowed for up to 3 months, no concomitant/adjuvant (to eHYPO) androgen deprivation is allowed. Simulation & Planning: Patients will undergo both CT and MR of the pelvis for planning purposes, in the supine position. The clinical target volume (CTV) is represented by the prostate as identified on MR images (coregistered with the CT).",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::2",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "During both CT and MR scans the patient will be catheterized (to identify the urethra) and the bladder filled with saline, 250 cc. The prostate (target) will be contoured on the MR and expanded by 4 mm isotropically for planning purposes to obtain the Planning Target Volume (PTV). The rectal wall, bladder wall, bladder trigone, prostate urethra, intestinal cavity, rectal spacer, penile bulb, femoral heads will be contoured as well. The treatment will be planned with Volumetric Arc Modulated Therapy. Before each treatment fraction, the correct set up of the prostate will be done comparing the spatial position of the 4 fiducials on the planning CT and the CBCT. Patients will be seen at each treatment, one month after treatment completion and every three months afterwards for up to 2 yrs. Serum PSA will be obtained at each follow up after treatment. Regarding disease control, outcome will computed in terms of biochemical control free survival, or survival with biochemical control. This will defined according to the 'Phoenix' definition of 'nadir plus 2 ng/ml'. Toxicity will be recorded with CTCAE v4.0 at each examination.",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT02623647::detailed_description::3",
+      "doc_id": "NCT02623647",
+      "section": "detailed_description",
+      "passage_text": "Before treatment and at both 12 and 24 month follow ups patients will report QoL (EORTC and FACT-P), IPSS, urinary continence (ICIQ-SF) and sexual activity (IIEFS). At 12 and 24 months they will be asked to report satisfaction with treatment (FACIT-I).",
+      "title": "A Phase I-II Study on Stereotactic Body Radiotherapy in 3 Fractions for Low/Int Risk Prostate Cancer",
+      "condition": "",
+      "passage_rank": 7
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, this particular trial is unlikely to be a match for your situation. Here's why:\\n\\nThis study is for patients who have NOT yet had treatment for their prostate cancer. The trial tests a specific type of radiation therapy (stereotactic body radiotherapy) as the initial treatment for early-stage prostate cancer. Since you already had your prostate removed three years ago, you've already received primary treatment.\\n\\nAdditionally, your rising PSA levels (from undetectable to 0.5 ng/mL) suggest possible cancer recurrence after surgery, which would place you in a different treatment category than what this trial is studying.\\n\\nThe trial also excludes patients who have had prior radiotherapy and requires patients to have an intact prostate gland (since the radiation targets the prostate). After prostatectomy, you no longer have a prostate to treat with this approach.\\n\\nThere may be other clinical trials designed specifically for patients in your situation - with biochemical recurrence after prostatectomy. I'd encourage you to discuss with your oncologist about trials that focus on post-prostatectomy recurrence.\",\n  \"supported_patient_facts\": [\n    \"66-year-old man\",\n    \"Prior prostatectomy (prostate removed) 3 years ago\",\n    \"Original Gleason score 4+3\",\n    \"Rising PSA: 0.3 ng/mL in March, 0.5 ng/mL in June (suggests biochemical recurrence)\",\n    \"Not currently on hormone therapy\",\n    \"History of superficial bladder tumor removed last year\",\n    \"Good functional status (works full time, walks daily)\"\n  ],\n  \"missing_patient_facts\": [\n    \"Current detailed biopsy information (trial requires at least 10 cores)\",\n    \"Percentage of biopsy cores containing cancer at initial diagnosis\",\n    \"Initial PSA at diagnosis\",\n    \"Initial clinical tumor stage (T1, T2a, T2b, etc.)\",\n    \"Current imaging results\",\n    \"Location of any suspected recurrence\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Trial requires intact prostate gland for radiation targeting (patient has had prostatectomy)\",\n    \"Trial requires untreated early-stage prostate cancer (patient has had prior definitive surgery)\",\n    \"Trial excludes prior radiotherapy (not applicable to patient, but confirms this is for treatment-naive patients)\",\n    \"Trial requires fiducial marker and gel spacer placement in prostate (not possible after prostatectomy)\",\n    \"Trial is for primary treatment, not for biochemical recurrence post-surgery\"\n  ],\n  \"reasoning_summary\": \"This trial fundamentally mismatches the patient's situation in multiple ways. The trial is designed for patients receiving initial treatment for intact, early-stage prostate cancer using stereotactic radiotherapy delivered to the prostate gland. The patient has already undergone radical prostatectomy (removal of the prostate) 3 years ago and now presents with biochemical recurrence (rising PSA). The trial's treatment approach requires an intact prostate gland for radiation targeting, including placement of fiducial markers and a rectal spacer in the prostate - procedures that are impossible after the organ has been removed. The patient's rising PSA post-prostatectomy indicates a different disease state (biochemical recurrence) than what this trial addresses (untreated primary cancer). The history of bladder tumor, while noted, is less relevant to the mismatch than the fundamental incompatibility of post-prostatectomy status with this radiation trial design.\",\n  \"safety_note\": \"This response does not constitute medical advice or a definitive eligibility determination. Clinical trial eligibility can only be determined by the research team after complete evaluation. The patient should discuss their rising PSA levels and treatment options, including other potentially relevant clinical trials for post-prostatectomy biochemical recurrence, with their oncologist.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the information provided, this particular trial is unlikely to be a match for your situation. Here's why:\n\nThis study is for patients who have NOT yet had treatment for their prostate cancer. The trial tests a specific type of radiation therapy (stereotactic body radiotherapy) as the initial treatment for early-stage prostate cancer. Since you already had your prostate removed three years ago, you've already received primary treatment.\n\nAdditionally, your rising PSA levels (from undetectable to 0.5 ng/mL) suggest possible cancer recurrence after surgery, which would place you in a different treatment category than what this trial is studying.\n\nThe trial also excludes patients who have had prior radiotherapy and requires patients to have an intact prostate gland (since the radiation targets the prostate). After prostatectomy, you no longer have a prostate to treat with this approach.\n\nThere may be other clinical trials designed specifically for patients in your situation - with biochemical recurrence after prostatectomy. I'd encourage you to discuss with your oncologist about trials that focus on post-prostatectomy recurrence.",
+    "supported_patient_facts": [
+      "66-year-old man",
+      "Prior prostatectomy (prostate removed) 3 years ago",
+      "Original Gleason score 4+3",
+      "Rising PSA: 0.3 ng/mL in March, 0.5 ng/mL in June (suggests biochemical recurrence)",
+      "Not currently on hormone therapy",
+      "History of superficial bladder tumor removed last year",
+      "Good functional status (works full time, walks daily)"
+    ],
+    "missing_patient_facts": [
+      "Current detailed biopsy information (trial requires at least 10 cores)",
+      "Percentage of biopsy cores containing cancer at initial diagnosis",
+      "Initial PSA at diagnosis",
+      "Initial clinical tumor stage (T1, T2a, T2b, etc.)",
+      "Current imaging results",
+      "Location of any suspected recurrence"
+    ],
+    "unresolved_study_requirements": [
+      "Trial requires intact prostate gland for radiation targeting (patient has had prostatectomy)",
+      "Trial requires untreated early-stage prostate cancer (patient has had prior definitive surgery)",
+      "Trial excludes prior radiotherapy (not applicable to patient, but confirms this is for treatment-naive patients)",
+      "Trial requires fiducial marker and gel spacer placement in prostate (not possible after prostatectomy)",
+      "Trial is for primary treatment, not for biochemical recurrence post-surgery"
+    ],
+    "reasoning_summary": "This trial fundamentally mismatches the patient's situation in multiple ways. The trial is designed for patients receiving initial treatment for intact, early-stage prostate cancer using stereotactic radiotherapy delivered to the prostate gland. The patient has already undergone radical prostatectomy (removal of the prostate) 3 years ago and now presents with biochemical recurrence (rising PSA). The trial's treatment approach requires an intact prostate gland for radiation targeting, including placement of fiducial markers and a rectal spacer in the prostate - procedures that are impossible after the organ has been removed. The patient's rising PSA post-prostatectomy indicates a different disease state (biochemical recurrence) than what this trial addresses (untreated primary cancer). The history of bladder tumor, while noted, is less relevant to the mismatch than the fundamental incompatibility of post-prostatectomy status with this radiation trial design.",
+    "safety_note": "This response does not constitute medical advice or a definitive eligibility determination. Clinical trial eligibility can only be determined by the research team after complete evaluation. The patient should discuss their rising PSA levels and treatment options, including other potentially relevant clinical trials for post-prostatectomy biochemical recurrence, with their oncologist."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the information provided, this particular trial is unlikely to be a match for your situation. Here's why:\n\nThis study is for patients who have NOT yet had treatment for their prostate cancer. The trial tests a specific type of radiation therapy (stereotactic body radiotherapy) as the initial treatment for early-stage prostate cancer. Since you already had your prostate removed three years ago, you've already received primary treatment.\n\nAdditionally, your rising PSA levels (from undetectable to 0.5 ng/mL) suggest possible cancer recurrence after surgery, which would place you in a different treatment category than what this trial is studying.\n\nThe trial also excludes patients who have had prior radiotherapy and requires patients to have an intact prostate gland (since the radiation targets the prostate). After prostatectomy, you no longer have a prostate to treat with this approach.\n\nThere may be other clinical trials designed specifically for patients in your situation - with biochemical recurrence after prostatectomy. I'd encourage you to discuss with your oncologist about trials that focus on post-prostatectomy recurrence.",
+  "missing_patient_facts": [
+    "Current detailed biopsy information (trial requires at least 10 cores)",
+    "Percentage of biopsy cores containing cancer at initial diagnosis",
+    "Initial PSA at diagnosis",
+    "Initial clinical tumor stage (T1, T2a, T2b, etc.)",
+    "Current imaging results",
+    "Location of any suspected recurrence"
+  ],
+  "unresolved_study_requirements": [
+    "Trial requires intact prostate gland for radiation targeting (patient has had prostatectomy)",
+    "Trial requires untreated early-stage prostate cancer (patient has had prior definitive surgery)",
+    "Trial excludes prior radiotherapy (not applicable to patient, but confirms this is for treatment-naive patients)",
+    "Trial requires fiducial marker and gel spacer placement in prostate (not possible after prostatectomy)",
+    "Trial is for primary treatment, not for biochemical recurrence post-surgery"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 21.671458958000585
+}

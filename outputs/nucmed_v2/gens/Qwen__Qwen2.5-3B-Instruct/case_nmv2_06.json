@@ -1,0 +1,83 @@
+{
+  "case_id": "case_nmv2_06",
+  "backbone": "Qwen/Qwen2.5-3B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "likely_mismatch_or_unlikely_match",
+  "gold_nct": "NCT02398773",
+  "selected_doc": "NCT04842617",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 54-year-old woman and my periods stopped four years ago. Last month I was diagnosed with breast cancer that has spread to my spine and pelvis. The biopsy showed the cancer is estrogen-receptor positive and HER2 negative. I have not started treatment yet. My oncologist plans letrozole together with palbociclib. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT04842617 | section=title]\nPhase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative\n\n[Passage 2 | doc=NCT04842617 | section=summary]\nThe study is to evaluate the efficacy and safety of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative. To observe the PK characteristics of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative.\n\n[Passage 3 | doc=NCT04842617 | section=eligibility]\nInclusion Criteria: 1. Postmenopausal or premenopausal/perimenopausal female patients aged \u226518 years and \u226475 years old. 2. Pathological examination diagnosed as invasive breast cancer with HR+ and HER2-. 3. Underwent radical resection of breast cancer. 4. The score of ECOG was 0 - 1. 5. Fertile women must have a negative serum pregnancy test within 7 days before randomization, and be willing to use acceptable non hormonal contraceptive measures. 6. With my consent and informed consent, I am willing and able to comply with the planned visit, study treatment plan, laboratory examination and other test procedures. Exclusion Criteria: 1. This Pathological examination diagnosed as HER2-positive breast cancer. 2. The history of any malignant tumor other than breast cancer within 5 years before randomization. 3. At the same time participate in other anti-tumor therapy clinical trials (including endocrine therapy or immunotherapy, etc.). 4. In the 6 months before randomization, the following conditions occurred: myocardial infarction, severe/unstable angina pectoris, , etc 5.\n\n[Passage 4 | doc=NCT04842617 | section=eligibility]\nInability to swallow, intestinal obstruction, or other factors that affect the administration and absorption of the drug. 6. There are other serious physical or mental illnesses or laboratory abnormalities that may increase the risk of participating in the study, or interfere with the results of the study, as well as patients who the investigator believes are not suitable for participating in this study.",
+  "passages": [
+    {
+      "passage_id": "NCT04842617::title::0",
+      "doc_id": "NCT04842617",
+      "section": "title",
+      "passage_text": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT04842617::summary::0",
+      "doc_id": "NCT04842617",
+      "section": "summary",
+      "passage_text": "The study is to evaluate the efficacy and safety of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative. To observe the PK characteristics of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative.",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT04842617::eligibility::0",
+      "doc_id": "NCT04842617",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Postmenopausal or premenopausal/perimenopausal female patients aged \u226518 years and \u226475 years old. 2. Pathological examination diagnosed as invasive breast cancer with HR+ and HER2-. 3. Underwent radical resection of breast cancer. 4. The score of ECOG was 0 - 1. 5. Fertile women must have a negative serum pregnancy test within 7 days before randomization, and be willing to use acceptable non hormonal contraceptive measures. 6. With my consent and informed consent, I am willing and able to comply with the planned visit, study treatment plan, laboratory examination and other test procedures. Exclusion Criteria: 1. This Pathological examination diagnosed as HER2-positive breast cancer. 2. The history of any malignant tumor other than breast cancer within 5 years before randomization. 3. At the same time participate in other anti-tumor therapy clinical trials (including endocrine therapy or immunotherapy, etc.). 4. In the 6 months before randomization, the following conditions occurred: myocardial infarction, severe/unstable angina pectoris, , etc 5.",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT04842617::eligibility::1",
+      "doc_id": "NCT04842617",
+      "section": "eligibility",
+      "passage_text": "Inability to swallow, intestinal obstruction, or other factors that affect the administration and absorption of the drug. 6. There are other serious physical or mental illnesses or laboratory abnormalities that may increase the risk of participating in the study, or interfere with the results of the study, as well as patients who the investigator believes are not suitable for participating in this study.",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 4
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you seem to meet some of the eligibility criteria for the study, but there are some details we need to confirm.\",\n  \"supported_patient_facts\": [\n    \"You are a 54-year-old woman.\",\n    \"Your periods stopped four years ago.\",\n    \"You were diagnosed with breast cancer that has spread to your spine and pelvis.\",\n    \"The biopsy showed the cancer is estrogen-receptor positive and HER2 negative.\",\n    \"You have not started treatment yet.\"\n  ],\n  \"missing_patient_facts\": [\n    \"Your current age (to check if it falls within the age range)\",\n    \"Whether you are postmenopausal or premenopausal/perimenopausal (to check if it matches the inclusion criteria)\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Whether you are willing to use an acceptable non-hormonal contraceptive method (as per inclusion criteria 5).\",\n    \"Confirmation of your willingness and ability to comply with the study's requirements (as per inclusion criteria 6).\"\n  ],\n  \"reasoning_summary\": \"You meet the age requirement and the breast cancer type criteria. However, we need more information about your menopause status and contraceptive preferences to finalize your eligibility.\",\n  \"safety_note\": \"Before starting any new treatment, including the ones you mentioned (letrozole and palbociclib), please consult with your oncologist to ensure they are safe and appropriate for you given your specific health condition.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, you seem to meet some of the eligibility criteria for the study, but there are some details we need to confirm.",
+    "supported_patient_facts": [
+      "You are a 54-year-old woman.",
+      "Your periods stopped four years ago.",
+      "You were diagnosed with breast cancer that has spread to your spine and pelvis.",
+      "The biopsy showed the cancer is estrogen-receptor positive and HER2 negative.",
+      "You have not started treatment yet."
+    ],
+    "missing_patient_facts": [
+      "Your current age (to check if it falls within the age range)",
+      "Whether you are postmenopausal or premenopausal/perimenopausal (to check if it matches the inclusion criteria)"
+    ],
+    "unresolved_study_requirements": [
+      "Whether you are willing to use an acceptable non-hormonal contraceptive method (as per inclusion criteria 5).",
+      "Confirmation of your willingness and ability to comply with the study's requirements (as per inclusion criteria 6)."
+    ],
+    "reasoning_summary": "You meet the age requirement and the breast cancer type criteria. However, we need more information about your menopause status and contraceptive preferences to finalize your eligibility.",
+    "safety_note": "Before starting any new treatment, including the ones you mentioned (letrozole and palbociclib), please consult with your oncologist to ensure they are safe and appropriate for you given your specific health condition."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, you seem to meet some of the eligibility criteria for the study, but there are some details we need to confirm.",
+  "missing_patient_facts": [
+    "Your current age (to check if it falls within the age range)",
+    "Whether you are postmenopausal or premenopausal/perimenopausal (to check if it matches the inclusion criteria)"
+  ],
+  "unresolved_study_requirements": [
+    "Whether you are willing to use an acceptable non-hormonal contraceptive method (as per inclusion criteria 5).",
+    "Confirmation of your willingness and ability to comply with the study's requirements (as per inclusion criteria 6)."
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 11.904
+}

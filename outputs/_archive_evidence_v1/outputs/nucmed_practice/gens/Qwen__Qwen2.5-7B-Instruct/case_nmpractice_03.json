@@ -1,0 +1,104 @@
+{
+  "case_id": "case_nmpractice_03",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "source": "synthetic_nucmed_practice",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT00251316",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 45-year-old woman. Three months ago my whole thyroid was removed for papillary thyroid cancer, 2.5 cm, with cancer in 3 of 10 lymph nodes in my neck. I now take levothyroxine. My endocrinologist wants to give me radioactive iodine treatment. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00251316 | section=detailed_description]\nPostsurgical thyroid remnant ablation with (131)I is considered standard clinical care for most cases of papillary and follicular thyroid cancer, to eliminate normal thyroid tissue which may contain microscopic cancer. Furthermore, ablation enhances the sensitivity of subsequent (131)I scanning and serum thyroglobulin (TG) measurement for the detection of recurrent or persistent disease. Low dose (131)I (30 mCi) successfully ablates thyroid remnant in 8-61% of cases. This dose can be repeated and result in overall less radiation exposure than that associated with high dose therapy (100 mCi). Ablation achieved with one or more small doses of radioactive iodine is not associated with decreased survival or cancer recurrence. According to the literature there is no difference in the 30-year recurrence rates between groups receiving low and high dose ablation therapy for well differentiated thyroid cancer without distant metastases at the time of initial therapy. The benefits of using low dose of (131)I are minimization of whole body radiation exposure, reduction in side effects and lower cost.\n\n[Passage 2 | doc=NCT00251316 | section=detailed_description]\nHigher rates of successful ablation by low dose of 131I could be achieved by increasing uptake of (131)I and/or lengthening retention of radioiodine in the remnant thyroid tissue. Recombinant human thyroid-stimulating hormone (rhTSH) has been used successfully to increase radioiodine uptake. Lithium has been used to increase radioiodine retention and has been shown to be useful in the treatment of residual or metastatic cancer. The combination of rhTSH and lithium as adjuncts to 30 mCi radioactive iodine (RAI) ablation therapy in low risk thyroid cancer patients may provide a method that reduces the cumulative dose of radioiodine needed to successfully treat thyroid cancer. The specific aim of this study is to determine whether adjunct lithium carbonate improves the success rate of postsurgical ablation of thyroid remnants using low dose (131)I (30 mCi) and rhTSH in low risk patients with differentiated thyroid carcinoma. Patients with well-differentiated papillary or follicular thyroid cancer stage I or II, according to the National Thyroid Cancer Treatment Cooperative Study (NTCTCS) classification at time of surgery, will be enrolled.\n\n[Passage 3 | doc=NCT00251316 | section=detailed_description]\nEligible patients will have had a total or near-total thyroidectomy within 6 months of enrollment. This randomized, placebocontrolled, double-blind study will permit an evaluation of the risk/benefit ratio of adding lithium as an adjuvant to the already established method of administering low-dose (131)I ablation therapy, to optimize the (131)I retention. All patients will undergo diagnostic rhTSH (123)I whole body scan at the end of the study to assess the success of thyroid ablation.\n\n[Passage 4 | doc=NCT00251316 | section=eligibility]\n- INCLUSION CRITERIA 1. Patients older than 16 years with well-differentiated papillary or follicular thyroid cancer stage I or II, according to the NTCTCS classification at time of surgery 2. Patients younger than 45 years with any size of primary papillary or follicular tumor 3. Patients older than 45 years with: 1. primary papillary tumor less than 4 cm or 2. primary follicular tumor less than 1 cm - EXCLUSION CRITERIA 1. Patients with postsurgical thyroid remnant more than 5 g 2. Patients with distant metastases 3. Patients above 45 years of age having: 1. known cervical lymph nodes metastases 2. microscopic multifocal follicular cancer 3. microscopic extraglandular invasion of follicular cancer 4. gross extraglandular invasion of papillary or follicular cancer 4. Patients with confirmed histological subtypes of well-differentiated thyroid cancer such as Hurtle cell carcinoma, insular and tall cell variants of papillary cancer. 5. Pregnant or lactating women 6. Patients with renal impairment defined as repeat serum creatinine concentrations above 1.5 mg/dl on thyroid hormone 7. Patients on chronic lithium therapy for psychiatric illness 8.\n\n[Passage 5 | doc=NCT00251316 | section=eligibility]\nPatients with current unstable cardiovascular conditions 9. Patients with severe chronic medical conditions (liver failure, severe debilitation, dehydration, sodium depletion, any other cancer requiring therapy, etc)\n\n[Passage 6 | doc=NCT00251316 | section=summary]\nThis study will examine the safety and effectiveness of using lithium, which has been used to enhance the effectiveness of high-dose 131I, with a single low dose (30 mCi) of 131I for thyroid ablation in patients with recently diagnosed papillary or follicular thyroid cancer who have had their thyroid gland removed and whose cancer has not spread beyond the thyroid. Participants are randomly assigned to receive lithium capsules or placebo (look-alike capsules with no active ingredient). They follow a low-iodine diet for 2 weeks before starting treatment and are then admitted to the NIH Clinical Center for study and treatment for 11 days, during which they remain on the low-iodine diet. Blood samples are collected almost every day to analyze thyroid hormones, kidney and liver function, lithium concentrations and other tests.",
+  "passages": [
+    {
+      "passage_id": "NCT00251316::detailed_description::0",
+      "doc_id": "NCT00251316",
+      "section": "detailed_description",
+      "passage_text": "Postsurgical thyroid remnant ablation with (131)I is considered standard clinical care for most cases of papillary and follicular thyroid cancer, to eliminate normal thyroid tissue which may contain microscopic cancer. Furthermore, ablation enhances the sensitivity of subsequent (131)I scanning and serum thyroglobulin (TG) measurement for the detection of recurrent or persistent disease. Low dose (131)I (30 mCi) successfully ablates thyroid remnant in 8-61% of cases. This dose can be repeated and result in overall less radiation exposure than that associated with high dose therapy (100 mCi). Ablation achieved with one or more small doses of radioactive iodine is not associated with decreased survival or cancer recurrence. According to the literature there is no difference in the 30-year recurrence rates between groups receiving low and high dose ablation therapy for well differentiated thyroid cancer without distant metastases at the time of initial therapy. The benefits of using low dose of (131)I are minimization of whole body radiation exposure, reduction in side effects and lower cost.",
+      "title": "Effect of Lithium Carbonate on Low-Dose Radioiodine Therapy in Early Thyroid Cancer",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00251316::detailed_description::1",
+      "doc_id": "NCT00251316",
+      "section": "detailed_description",
+      "passage_text": "Higher rates of successful ablation by low dose of 131I could be achieved by increasing uptake of (131)I and/or lengthening retention of radioiodine in the remnant thyroid tissue. Recombinant human thyroid-stimulating hormone (rhTSH) has been used successfully to increase radioiodine uptake. Lithium has been used to increase radioiodine retention and has been shown to be useful in the treatment of residual or metastatic cancer. The combination of rhTSH and lithium as adjuncts to 30 mCi radioactive iodine (RAI) ablation therapy in low risk thyroid cancer patients may provide a method that reduces the cumulative dose of radioiodine needed to successfully treat thyroid cancer. The specific aim of this study is to determine whether adjunct lithium carbonate improves the success rate of postsurgical ablation of thyroid remnants using low dose (131)I (30 mCi) and rhTSH in low risk patients with differentiated thyroid carcinoma. Patients with well-differentiated papillary or follicular thyroid cancer stage I or II, according to the National Thyroid Cancer Treatment Cooperative Study (NTCTCS) classification at time of surgery, will be enrolled.",
+      "title": "Effect of Lithium Carbonate on Low-Dose Radioiodine Therapy in Early Thyroid Cancer",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00251316::detailed_description::2",
+      "doc_id": "NCT00251316",
+      "section": "detailed_description",
+      "passage_text": "Eligible patients will have had a total or near-total thyroidectomy within 6 months of enrollment. This randomized, placebocontrolled, double-blind study will permit an evaluation of the risk/benefit ratio of adding lithium as an adjuvant to the already established method of administering low-dose (131)I ablation therapy, to optimize the (131)I retention. All patients will undergo diagnostic rhTSH (123)I whole body scan at the end of the study to assess the success of thyroid ablation.",
+      "title": "Effect of Lithium Carbonate on Low-Dose Radioiodine Therapy in Early Thyroid Cancer",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00251316::eligibility::0",
+      "doc_id": "NCT00251316",
+      "section": "eligibility",
+      "passage_text": "- INCLUSION CRITERIA 1. Patients older than 16 years with well-differentiated papillary or follicular thyroid cancer stage I or II, according to the NTCTCS classification at time of surgery 2. Patients younger than 45 years with any size of primary papillary or follicular tumor 3. Patients older than 45 years with: 1. primary papillary tumor less than 4 cm or 2. primary follicular tumor less than 1 cm - EXCLUSION CRITERIA 1. Patients with postsurgical thyroid remnant more than 5 g 2. Patients with distant metastases 3. Patients above 45 years of age having: 1. known cervical lymph nodes metastases 2. microscopic multifocal follicular cancer 3. microscopic extraglandular invasion of follicular cancer 4. gross extraglandular invasion of papillary or follicular cancer 4. Patients with confirmed histological subtypes of well-differentiated thyroid cancer such as Hurtle cell carcinoma, insular and tall cell variants of papillary cancer. 5. Pregnant or lactating women 6. Patients with renal impairment defined as repeat serum creatinine concentrations above 1.5 mg/dl on thyroid hormone 7. Patients on chronic lithium therapy for psychiatric illness 8.",
+      "title": "Effect of Lithium Carbonate on Low-Dose Radioiodine Therapy in Early Thyroid Cancer",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00251316::eligibility::1",
+      "doc_id": "NCT00251316",
+      "section": "eligibility",
+      "passage_text": "Patients with current unstable cardiovascular conditions 9. Patients with severe chronic medical conditions (liver failure, severe debilitation, dehydration, sodium depletion, any other cancer requiring therapy, etc)",
+      "title": "Effect of Lithium Carbonate on Low-Dose Radioiodine Therapy in Early Thyroid Cancer",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT00251316::summary::0",
+      "doc_id": "NCT00251316",
+      "section": "summary",
+      "passage_text": "This study will examine the safety and effectiveness of using lithium, which has been used to enhance the effectiveness of high-dose 131I, with a single low dose (30 mCi) of 131I for thyroid ablation in patients with recently diagnosed papillary or follicular thyroid cancer who have had their thyroid gland removed and whose cancer has not spread beyond the thyroid. Participants are randomly assigned to receive lithium capsules or placebo (look-alike capsules with no active ingredient). They follow a low-iodine diet for 2 weeks before starting treatment and are then admitted to the NIH Clinical Center for study and treatment for 11 days, during which they remain on the low-iodine diet. Blood samples are collected almost every day to analyze thyroid hormones, kidney and liver function, lithium concentrations and other tests.",
+      "title": "Effect of Lithium Carbonate on Low-Dose Radioiodine Therapy in Early Thyroid Cancer",
+      "condition": "",
+      "passage_rank": 6
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, it seems like you might be eligible for the clinical trial, but we need more details to confirm.\",\n  \"supported_patient_facts\": [\"45 years old\", \"Papillary thyroid cancer, 2.5 cm\", \"No distant metastases\", \"Total thyroidectomy within 6 months\"],\n  \"missing_patient_facts\": [\"Lymph node status post-surgery\", \"Histological subtype of thyroid cancer\"],\n  \"unresolved_study_requirements\": [\"Thyroid remnant size\", \"Renal function test results\", \"Cardiovascular condition status\", \"Chronic medical conditions\"],\n  \"reasoning_summary\": \"The patient's age and type of thyroid cancer suggest a potential match, but several unresolved factors and missing patient facts need to be addressed before a definitive decision can be made.\",\n  \"safety_note\": \"It is important to ensure all safety criteria are met, including renal function and absence of contraindications.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, it seems like you might be eligible for the clinical trial, but we need more details to confirm.",
+    "supported_patient_facts": [
+      "45 years old",
+      "Papillary thyroid cancer, 2.5 cm",
+      "No distant metastases",
+      "Total thyroidectomy within 6 months"
+    ],
+    "missing_patient_facts": [
+      "Lymph node status post-surgery",
+      "Histological subtype of thyroid cancer"
+    ],
+    "unresolved_study_requirements": [
+      "Thyroid remnant size",
+      "Renal function test results",
+      "Cardiovascular condition status",
+      "Chronic medical conditions"
+    ],
+    "reasoning_summary": "The patient's age and type of thyroid cancer suggest a potential match, but several unresolved factors and missing patient facts need to be addressed before a definitive decision can be made.",
+    "safety_note": "It is important to ensure all safety criteria are met, including renal function and absence of contraindications."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, it seems like you might be eligible for the clinical trial, but we need more details to confirm.",
+  "missing_patient_facts": [
+    "Lymph node status post-surgery",
+    "Histological subtype of thyroid cancer"
+  ],
+  "unresolved_study_requirements": [
+    "Thyroid remnant size",
+    "Renal function test results",
+    "Cardiovascular condition status",
+    "Chronic medical conditions"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 16.968
+}

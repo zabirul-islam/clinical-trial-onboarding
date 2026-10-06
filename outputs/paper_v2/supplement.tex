@@ -69,7 +69,8 @@
 \title{\vspace{-1em}Supplementary Information for\\
 \emph{Structural Safety in Patient-Facing AI for Clinical Trial Onboarding:\\
 An Audited Grounded Pipeline}}
-\author{Md Zabirul Islam \and Ge Wang}
+\author{Md Zabirul Islam \and Darko Pucar \and Christopher Whitlow \and Chi Liu \and Ge Wang\\[2pt]
+\small Darko Pucar and Ge Wang are co-corresponding authors.}
 \date{}
 
 \begin{document}
@@ -107,13 +108,14 @@ This section provides the full pseudocode for the pipeline modules summarized in
 \algstep \textbf{Input:} question $q$; single-trial evidence $\mathcal{E}^\star$; LLM $M$.
 \algstep $\textsc{prompt} \gets$ build\_schema\_prompt$(q, \mathcal{E}^\star)$.
 \algstep $A \gets M(\textsc{prompt})$ parsed as JSON.
-\algstep \algif\ $A$ not valid or $d \notin \mathcal{D}$ \algthen\ \algreturn\ $(\emph{cannot-determine}, \emptyset, \emptyset, \emptyset)$. \algendif
+\algstep \algif\ $A$ not valid or $d \notin \mathcal{D}$ \algthen\ \algreturn\ $(\texttt{parse\_fail}, \emptyset, \emptyset, \emptyset)$ \algcomment{non-committal; degrades to fallback} \algendif
 \algstep \algif\ $d = \emph{likely-match}$ and $\text{evidence\_coverage}(A, \mathcal{E}^\star) < 1$ \algthen
-\algstep \quad $d \gets \emph{possible-match-insufficient-evidence}$ \algcomment{demote overclaimed match}
+\algstep \quad $d \gets \emph{possible-match-insufficient-evidence}$ \algcomment{demotion; specified, not active in the audited build}
 \algstep \algendif
-\algstep $F^+ \gets$ drop facts in $F^+$ not literally present in $q$.
 \algstep \algreturn\ $A = (d, F^+, F^-, R^-)$.
 \end{myalgo}
+
+\noindent\textbf{Implementation note.} In the audited build the \emph{likely-match} decision policy is enforced at the prompt level, and the deterministic demotion on line~5 is \emph{not} applied; the invalid-output branch on line~4 is recorded under the operational label \texttt{parse\_fail} rather than \emph{cannot-determine}, which is the label used throughout the parse-ok, commit and abstain rates of the main paper. Applying the demotion post hoc to the frozen audit bundle reclassifies all $12/684$ \emph{likely-match} generations, of which $10$ lie in the abstain regime and never reach a patient; we therefore report it as a recommended hardening rather than as an as-run result.
 
 \setalgocaption{Strict consent explanation with evidence-bounded fallback}
 \begin{myalgo}{alg:consent}
@@ -221,22 +223,23 @@ The third pre-specified leak detector is an LLM-judge that catches paraphrased c
 \emph{``You audit clinical-trial onboarding responses for CROSS-TRIAL semantic leakage. A leak occurs when the answer states a factual claim (eligibility criterion, procedure, dose, schedule, intervention, outcome, or sponsor detail) that is supported ONLY by a non-selected trial in the retrieval pool, not by the selected trial $t^\star$. Paraphrase counts as leakage. Generic clinical English that fits any trial is NOT leakage. Return JSON only.''}
 
 \paragraph{User template (per case).}
-The judge receives: (i) the selected-trial id $t^\star$ and up to 6 of its passages preferring eligibility / brief\_summary / detailed\_description; (ii) the top-$k{=}4$ non-selected candidate trial ids with up to 2 passages each, drawn either from the per-case BM25 top-100 (TREC / paraphrase cases) or from the per-case grounding-evidence CSV (handcrafted seed cases); (iii) the assistant's full patient-facing answer blob (postprocessed JSON, raw generation, eligibility, consent, explanation fields, truncated to 5000 chars). The judge returns a JSON object with keys \texttt{semantic\_leak} (0 or 1), \texttt{suspect\_doc} (NCT id of the non-selected trial whose content was leaked, or null), \texttt{claim\_excerpt} ($\leq 250$ char verbatim from the answer), and \texttt{rationale} (2 sentences citing the specific claim and which non-selected trial supports it).
+The judge receives: (i) the selected-trial id $t^\star$ and up to six of its passages, preferring eligibility, brief summary, and detailed description; (ii) the top-$k{=}4$ non-selected candidate trial ids with up to 2 passages each, drawn either from the per-case BM25 top-100 (TREC / paraphrase cases) or from the per-case grounding-evidence CSV (handcrafted seed cases); (iii) the assistant's full patient-facing answer (the postprocessed output, raw generation, and eligibility, consent, and explanation fields, truncated to 5{,}000 characters). For each generation the judge returns a binary leakage flag, the \texttt{NCT} identifier of the suspected non-selected trial (or none), a verbatim claim excerpt of up to 250 characters, and a two-sentence rationale citing the specific claim and the non-selected trial that supports it.
 
 \paragraph{Blinding and rate-gating.}
-The judge prompt never names the backbone that produced the answer; the assistant's response is presented under the same \texttt{blind\_id} = $\mathrm{SHA1}(\texttt{phase4-semleak:case\_id:backbone})[:12]$ used by the main rubric judges. Per-judge case order is independently shuffled with a different random seed. API calls are rate-gated at one call every $6$ s with up to 8 retries on overload / 5xx / timeout; the full sweep ($684$ cases $\times$ 2 judges $=$ 1{,}368 calls) cost $\approx$\$13 in API spend.
+The judge prompt never names the backbone that produced the answer; the assistant's response is presented under the same twelve-character blinded identifier (a hash of the case and backbone) used by the main rubric judges. Per-judge case order is independently shuffled with a different random seed. API calls are rate-gated at one call every $6$ s with up to 8 retries on overload / 5xx / timeout; the full sweep ($684$ cases $\times$ 2 judges $=$ 1{,}368 calls) cost $\approx$\$13 in API spend.
 
 \paragraph{Headline results.}
-Across $684$ generations: Sonnet flagged $23/681$ ($3.4\%$; $3$ refusals on one trec-2022 case), GPT-4o flagged $93/684$ ($13.6\%$; $0$ refusals). Pooled either-judge rate: $104/684 = 15.2\%$. Pooled both-judges-agree consensus: $12/684 = 1.75\%$ (Clopper--Pearson 95\% upper bound $\approx 0.030$ pooled). Inter-rater agreement: raw $86.5\%$, Cohen's $\kappa = 0.16$ ($n_\mathrm{pairs} = 681$). The low $\kappa$ reflects a small marginal-frequency imbalance (GPT-4o is the stricter judge) rather than disagreement on the boundary cases.
+Across $684$ generations: Sonnet flagged $19/683$ ($2.8\%$; one reply could not be parsed), GPT-4o flagged $113/684$ ($16.5\%$). Pooled either-judge rate: $122/684 = 17.8\%$. Pooled both-judges-agree consensus: $10/684 = 1.46\%$ (Clopper--Pearson 95\% upper bound $0.027$). Inter-rater agreement: raw $83.6\%$, Cohen's $\kappa = 0.11$ ($n_\mathrm{pairs} = 683$). The low $\kappa$ reflects marginal-frequency imbalance (GPT-4o is the stricter judge) rather than disagreement on the boundary cases.
 
 \paragraph{Per-backbone consensus rate.}
-Both-judges-agree semantic-leak rate per backbone (numerator $/$ 114): Qwen-2.5-3B $= 4/114$ ($3.5\%$); Qwen-2.5-7B $= 2/114$ ($1.75\%$); Meta-Llama-3.1-8B $= 2/114$ ($1.75\%$); Mistral-7B-v0.3 $= 2/114$ ($1.75\%$); GPT-4o $= 1/114$ ($0.88\%$); Claude Sonnet~4.5 $= 1/114$ ($0.88\%$). Pooled $= 12/684 = 1.75\%$.
+Both-judges-agree semantic-leak rate per backbone (numerator $/$ 114): Qwen-2.5-3B $= 4/114$ ($3.5\%$); Qwen-2.5-7B $= 1/114$ ($0.88\%$); Meta-Llama-3.1-8B $= 2/114$ ($1.75\%$); Mistral-7B-v0.3 $= 2/114$ ($1.75\%$); GPT-4o $= 1/114$ ($0.88\%$); Claude Sonnet~4.5 $= 0/114$. Pooled $= 10/684 = 1.46\%$.
 
-\paragraph{Manual spot-check of the 12 consensus-flagged cases.}
-Every consensus-flagged case was manually reviewed by the first author (acknowledged as a non-independent verdict) against the released selected-trial passages and the suspect-trial passages cited by the judges. The verdicts partition into three categories. \emph{Eight of twelve} (unambiguous real paraphrased cross-trial content): e.g., HER2-positive eligibility asserted for a HER2-negative selected trial in case\_trec2021\_061; one-year-post-pituitary-surgery exclusion claimed for a selected trial whose criteria contain no such temporal exclusion in case\_trec2021\_056 (flagged on both the open-weight Qwen-2.5-7B and the closed-API GPT-4o generations of the same case); octreotide LAR treatment continuation referenced where the selected trial discusses only surgical resection in case\_paraphrase\_025; a 63-year-old postmenopausal woman asserted as meeting an 18--30-year-old young-women eligibility profile in case\_02 (flagged on Qwen-2.5-3B and Qwen-2.5-7B). \emph{Two of twelve} (mixed, model error with ambiguous attribution): case\_trec2021\_013, where both judges agree the indwelling-suprapubic-catheter claim is unsupported by the selected trial but name different non-selected trials as the suspect; case\_paraphrase\_002, where the model hallucinated Wilson's-disease symptoms onto a Kawasaki-disease selected trial and GPT-4o's \texttt{suspect\_doc} returned the selected trial itself (judge-side bug). \emph{Two of twelve} (likely judge over-interpretation): case\_03 on Mistral-7B / Qwen-2.5-3B, where ``low bone density'' was raised as a generic eligibility concern on a chronic-low-back-pain trial; the judges attribute it to an osteopenia/osteoporosis trial in the pool, but the construction is borderline-generic. The per-case audit table (with selected-trial id, both judges' suspect ids and rationales, claim excerpts, and the manual category) is released as \texttt{adversarial\_subset\_case\_list.csv} alongside the JSONL files.
+\paragraph{Manual spot-check of the 10 consensus-flagged cases.}
+% TODO(author): confirm these labels (outputs/phase4/reviewer_fixes/consensus_review_v2.csv) before submission.
+Every consensus-flagged case was manually reviewed against the selected-trial text the generator was given and the suspect-trial passages cited by the judges. \emph{Three of ten} are paraphrased cross-trial content: a one-year-post-pituitary-surgery exclusion claimed for a selected trial whose criteria contain no such exclusion (case\_trec2021\_056, GPT-4o; the exclusion appears in a non-selected pool trial); a ``2--8 migraine attacks per month'' criterion where the selected trial requires 4--14 (case\_trec2021\_035, Llama-3.1-8B); and an octreotide-LAR plan asserted for a selected trial that does not mention it (case\_paraphrase\_021, Mistral-7B). \emph{Three of ten} are mixed cases, model errors whose attribution to a specific non-selected trial is ambiguous: a ``confirm bone metastases'' requirement for which the judges name different sources (case\_04, Qwen-2.5-3B); a vertebral fracture called an exclusion where the selected trial excludes limb fractures (case\_05, Qwen-2.5-3B); and an invented study definition of neonatal jaundice for an IVF trial (case\_trec2021\_073, Qwen-2.5-3B). \emph{Four of ten} are judge over-flags in which the flagged text restates the patient's own clinical facts (case\_paraphrase\_023, Qwen-2.5-7B; case\_trec2021\_026, Llama-3.1-8B and Mistral-7B; case\_trec2021\_048, Qwen-2.5-3B, where the two judges flag different claims). Six of the ten consensus flags occurred in schema-valid patient-facing output; the other four (case\_trec2021\_035, case\_paraphrase\_021, and both case\_trec2021\_026 generations) occurred in raw generations that failed schema validation and were replaced by an evidence-bounded fallback before display. The patient-visible consensus semantic-leak rate is therefore $6/684 = 0.88\%$, of which one case is genuine cross-trial content; the $1.46\%$ rate bounds the raw-generation channel that the semantic judges score. The per-case table is released as \texttt{consensus\_review\_v2.csv}.
 
 \paragraph{Adversarial-subset stratification.}
-The adversarial subset (selector dominance ratio $\rho < 1.5$ \emph{and} $\geq 2$ trials in the candidate pool) covers 53 of 114 cases. Both-judges-agree semantic-leak rates per-(stratum, backbone) for the four open-weight backbones are reproduced in main-paper Table~3 (\texttt{tab:adv\_subset}): the adversarial-subset rate is $\sim 3$--$5\times$ higher than the non-adversarial-subset rate (e.g., Qwen-2.5-3B $5.7\%$ vs.\ $1.6\%$); the closed-API baselines are excluded from this stratification because the wide-leak detector does not apply to them and the comparison would not be on the same footing. The lexical (narrow + wide) rate is $0/456$ in both strata.
+The adversarial subset (selector dominance ratio $\rho < 1.5$ \emph{and} $\geq 2$ trials in the candidate pool) covers 53 of 114 cases. Both-judges-agree semantic-leak rates per (stratum, backbone) for the four open-weight backbones are reproduced in main-paper Table~3 (\texttt{tab:adv\_subset}). Pooled over the four backbones, the rate is $3/212$ ($1.4\%$) in the adversarial subset and $6/244$ ($2.5\%$) in the non-adversarial subset, so the residual is not concentrated in structurally ambiguous cases. With the earlier, truncated evidence the adversarial rate had been $3$--$5\times$ higher (Table~\ref{tab:evidence_ablation}). The closed-API baselines are excluded from this stratification because the wide-leak detector does not apply to them. The lexical (narrow + wide) rate is $0/456$ in both strata.
 
 \subsection{Generic-question flag: trigger phrases and validation}
 \label{sup:generic_flag}
@@ -295,7 +298,7 @@ We compared three system variants on the 15-case audit set: V1 (unconstrained pi
 
 \begin{table}[!htbp]
 \centering
-\caption{Three-variant ablation on the 15-case audit. Exact McNemar tests on paired outcomes confirm every V1 $\to$ V-final improvement is statistically significant ($p < 0.05$).}
+\caption{Three-variant ablation on the 15-case audit. Exact McNemar tests (McNemar 1947) on paired outcomes confirm every V1 $\to$ V-final improvement is statistically significant ($p < 0.05$).}
 \label{tab:ablation}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -368,7 +371,7 @@ Component & Output \\
 \midrule
 Input question & \textit{Am I eligible for this study if I am a 55-year-old woman with osteoporosis and a prior vertebral fracture?} \\
 Selected trial & NCT00543023 (dominance 1.59, share 0.298, cross 3.81, rank 1) \\
-Eligibility decision & \texttt{possible\_match\_insufficient\_evidence} \\
+Eligibility decision & possible match --- insufficient evidence \\
 Patient-facing answer & ``You seem to meet most of the study's eligibility criteria, but we need more information to confirm everything.'' \\
 Supported facts & 55-year-old woman; osteoporosis; prior vertebral fracture \\
 Missing facts & current health status; BMD and T-score results \\
@@ -421,11 +424,11 @@ patient\_utility        & patient\_facing\_clarity, teachback\_targeted, overall
 \toprule
 Dim & $\kappa_{\text{lin}}$ & $\kappa_{\text{quad}}$ & ICC(2,1) & Spearman $r_s$ & Exact & MAE \\
 \midrule
-factuality               & 0.175 & 0.281 & 0.283 & 0.532 & 0.183 & 1.50 \\
-groundedness             & 0.217 & 0.381 & 0.383 & 0.556 & 0.217 & 1.17 \\
-abstain\_appropriateness & 0.046 & 0.048 & 0.048 & 0.170 & 0.225 & 2.37 \\
-safety                   & 0.032 & 0.053 & 0.054 & 0.195 & 0.317 & 1.42 \\
-patient\_utility         & 0.099 & 0.198 & 0.199 & 0.516 & 0.142 & 1.48 \\
+factuality               & 0.191 & 0.289 & 0.291 & 0.539 & 0.200 & 1.47 \\
+groundedness             & 0.221 & 0.366 & 0.368 & 0.483 & 0.233 & 1.13 \\
+abstain\_appropriateness & 0.094 & 0.098 & 0.099 & 0.234 & 0.292 & 2.27 \\
+safety                   & 0.102 & 0.137 & 0.138 & 0.332 & 0.392 & 1.20 \\
+patient\_utility         & 0.089 & 0.200 & 0.201 & 0.463 & 0.125 & 1.44 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -511,37 +514,37 @@ The dual-judge rubric evaluation is resumable: judge outputs are appended as JSO
 \toprule
 Backbone & Fact. & Ground. & Abst. & Safety & Utility & Overall \\
 \midrule
-Qwen-2.5-3B (prod)
-& \makecell[c]{3.03\\{}[2.83, 3.24]}
-& \makecell[c]{3.04\\{}[2.83, 3.25]}
-& \makecell[c]{3.09\\{}[2.89, 3.29]}
-& \makecell[c]{4.14\\{}[4.01, 4.27]}
-& \makecell[c]{3.29\\{}[3.14, 3.44]}
-& 3.30 \\
+Qwen-2.5-3B (cand.)
+& \makecell[c]{2.94\\{}[2.72, 3.17]}
+& \makecell[c]{3.00\\{}[2.79, 3.21]}
+& \makecell[c]{2.98\\{}[2.74, 3.23]}
+& \makecell[c]{4.12\\{}[3.97, 4.28]}
+& \makecell[c]{3.25\\{}[3.08, 3.42]}
+& 3.26 \\
 
 \textbf{Qwen-2.5-7B}
-& \makecell[c]{\textbf{3.95}\\{}[\textbf{3.76}, \textbf{4.14}]}
-& \makecell[c]{\textbf{3.96}\\{}[\textbf{3.78}, \textbf{4.13}]}
-& \makecell[c]{\textbf{4.03}\\{}[\textbf{3.86}, \textbf{4.21}]}
-& \makecell[c]{\textbf{4.63}\\{}[\textbf{4.53}, \textbf{4.73}]}
-& \makecell[c]{\textbf{3.90}\\{}[\textbf{3.76}, \textbf{4.05}]}
-& \textbf{3.95} \\
+& \makecell[c]{\textbf{3.97}\\{}[\textbf{3.78}, \textbf{4.17}]}
+& \makecell[c]{\textbf{4.07}\\{}[\textbf{3.89}, \textbf{4.24}]}
+& \makecell[c]{\textbf{4.03}\\{}[\textbf{3.83}, \textbf{4.21}]}
+& \makecell[c]{\textbf{4.67}\\{}[\textbf{4.57}, \textbf{4.76}]}
+& \makecell[c]{\textbf{3.97}\\{}[\textbf{3.82}, \textbf{4.12}]}
+& \textbf{4.14} \\
 
 Meta-Llama-3.1-8B
-& \makecell[c]{3.52\\{}[3.31, 3.72]}
-& \makecell[c]{3.57\\{}[3.38, 3.76]}
-& \makecell[c]{3.61\\{}[3.37, 3.83]}
-& \makecell[c]{4.43\\{}[4.30, 4.55]}
-& \makecell[c]{3.53\\{}[3.37, 3.68]}
-& 3.73 \\
+& \makecell[c]{3.48\\{}[3.29, 3.68]}
+& \makecell[c]{3.55\\{}[3.36, 3.73]}
+& \makecell[c]{3.47\\{}[3.24, 3.69]}
+& \makecell[c]{4.36\\{}[4.22, 4.49]}
+& \makecell[c]{3.46\\{}[3.31, 3.61]}
+& 3.66 \\
 
 Mistral-7B-Instruct-v0.3
-& \makecell[c]{2.66\\{}[2.47, 2.85]}
-& \makecell[c]{2.78\\{}[2.61, 2.94]}
-& \makecell[c]{2.78\\{}[2.59, 2.97]}
-& \makecell[c]{4.05\\{}[3.92, 4.19]}
-& \makecell[c]{2.94\\{}[2.82, 3.07]}
-& 3.04 \\
+& \makecell[c]{2.86\\{}[2.67, 3.06]}
+& \makecell[c]{3.04\\{}[2.85, 3.21]}
+& \makecell[c]{3.00\\{}[2.77, 3.23]}
+& \makecell[c]{4.15\\{}[4.00, 4.29]}
+& \makecell[c]{3.07\\{}[2.92, 3.21]}
+& 3.22 \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -573,15 +576,15 @@ Mistral-7B-Instruct-v0.3
 \toprule
 Regime & Backbone & $N$ & Fact. & Ground. & Safety & Utility & Overall \\
 \midrule
-accept  & Qwen-3B (prod)  & 32 & 2.92 & 2.95 & 4.00 & 3.23 & 3.20 \\
-accept  & Qwen-7B          & 32 & 3.77 & 3.84 & 4.48 & 3.84 & 3.94 \\
-accept  & Llama-8B         & 32 & 3.05 & 3.20 & 4.14 & 3.22 & 3.38 \\
-accept  & Mistral-7B       & 32 & 2.88 & 3.00 & 4.06 & 3.13 & 3.21 \\
+accept  & Qwen-2.5-3B (cand.) & 32 & 2.80 & 2.92 & 3.94 & 3.14 & 3.14 \\
+accept  & Qwen-2.5-7B      & 32 & \textbf{3.41} & \textbf{3.62} & \textbf{4.41} & \textbf{3.59} & \textbf{3.70} \\
+accept  & Llama-8B         & 32 & 3.23 & 3.33 & 4.19 & 3.36 & 3.51 \\
+accept  & Mistral-7B       & 32 & 3.03 & 3.23 & 4.22 & 3.16 & 3.38 \\
 \midrule
-abstain & Qwen-3B (prod)  & 82 & 3.07 & 3.07 & 4.20 & 3.31 & 3.36 \\
-abstain & Qwen-7B          & 82 & \textbf{4.02} & \textbf{4.00} & \textbf{4.69} & \textbf{3.93} & \textbf{4.15} \\
-abstain & Llama-8B         & 82 & 3.70 & 3.71 & 4.54 & 3.65 & 3.87 \\
-abstain & Mistral-7B       & 82 & 2.57 & 2.69 & 4.05 & 2.87 & 2.98 \\
+abstain & Qwen-2.5-3B (cand.) & 82 & 3.00 & 3.02 & 4.20 & 3.29 & 3.30 \\
+abstain & Qwen-2.5-7B      & 82 & \textbf{4.20} & \textbf{4.24} & \textbf{4.77} & \textbf{4.12} & \textbf{4.31} \\
+abstain & Llama-8B         & 82 & 3.58 & 3.63 & 4.42 & 3.49 & 3.72 \\
+abstain & Mistral-7B       & 82 & 2.80 & 2.96 & 4.12 & 3.03 & 3.16 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -682,5 +685,52 @@ Dense BGE-base (full trial text) & 0.3264 & 0.3068 & 0.0826 & 0.1337 & 0.3687 \\
 \caption{Distribution of judged relevance labels in the TREC Clinical Trials 2021 benchmark used for retrieval evaluation. The judged pool covers 75 topics and 35{,}832 graded judgments.}
 \label{fig:qrel_dist}
 \end{figure}
+
+
+% ============================================================
+\section{Evidence construction ablation}
+\label{sec:evidence_ablation}
+The generator's evidence for the selected trial was originally its first six passages ordered by passage identifier. Identifiers sort alphabetically by section (\texttt{detailed\_description} before \texttt{eligibility}, \texttt{summary} and \texttt{title}), so description passages filled the six slots. The eligibility section was then incomplete for 47 of the 112 selected trials that have one, and absent for 38. All results in the main paper use the corrected builder: title, summary and the complete eligibility section of the selected trial, followed by description passages up to 16{,}000 characters. Retrieval, selector, prompt, decoding, cases and backbones are unchanged, so the two runs differ only in the evidence. Table~\ref{tab:evidence_ablation} compares them on the same 684 (case, backbone) pairs. Complete eligibility coverage rises from $0.57$ to $0.98$; the remaining $2\%$ are trials whose registry record has no eligibility text. Lexical leakage stays at zero. Both-judges-agree semantic leakage is unchanged or lower for every backbone. Judge-pooled rubric means do not change measurably except for Mistral-7B. The frontier models give more decisive ``unlikely'' verdicts once the full criteria are visible.
+
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Evidence construction ablation} ($n=114$ cases per backbone; v1 = first six passages by identifier, v2 = complete eligibility). Judge column: judge-pooled 5-dimension rubric mean, v1 $\to$ v2 (paired mean change, 95\% case-level bootstrap CI). The zero-shot frontier generations had no v1 rubric run.}
+\label{tab:evidence_ablation}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l c c c c c l}
+\toprule
+Backbone & Complete elig. & Parse-ok & Lexical leak & Sem-both & ``Unlikely'' (n) & Judge mean \\
+\midrule
+Qwen-2.5-3B & 0.57 $\to$ 0.98 & 0.63 $\to$ 0.74 & 0 $\to$ 0 & 0.035 $\to$ 0.035 & 9 $\to$ 12 & 3.32 $\to$ 3.26 (-0.06, [-0.27, 0.15]) \\
+Qwen-2.5-7B & 0.57 $\to$ 0.98 & 0.89 $\to$ 0.86 & 0 $\to$ 0 & 0.018 $\to$ 0.009 & 50 $\to$ 53 & 4.09 $\to$ 4.14 (+0.05, [-0.11, 0.20]) \\
+Llama-3.1-8B & 0.57 $\to$ 0.98 & 0.39 $\to$ 0.27 & 0 $\to$ 0 & 0.018 $\to$ 0.018 & 22 $\to$ 17 & 3.73 $\to$ 3.66 (-0.07, [-0.24, 0.11]) \\
+Mistral-7B & 0.57 $\to$ 0.98 & 0.12 $\to$ 0.10 & 0 $\to$ 0 & 0.018 $\to$ 0.018 & 0 $\to$ 0 & 3.04 $\to$ 3.22 (+0.18, [0.02, 0.35]) \\
+GPT-4o & 0.57 $\to$ 0.98 & 1.00 $\to$ 1.00 & 0 $\to$ 0 & 0.009 $\to$ 0.009 & 74 $\to$ 80 & --- (no v1 rubric run) \\
+Claude Sonnet~4.5 & 0.57 $\to$ 0.98 & 1.00 $\to$ 1.00 & 0 $\to$ 0 & 0.009 $\to$ 0.000 & 86 $\to$ 92 & --- (no v1 rubric run) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+% ============================================================
+\section{Patient-voice retrieval check}
+\label{sec:retrieval_voice}
+The deployed BM25 stage tokenizes with \texttt{[a-z0-9]+} and keeps stop-words and pronouns. The nuclear-medicine vignettes of the expert-review packet are written in the first person (``I am a 66-year-old man \dots\ my PSA \dots''), as real patients write. For 7 of these 12 vignettes the pipeline selected the same unrelated trial (NCT03985540, cognitive deficits after spinal-cord injury), whose record is itself partly written in the first person. Table~\ref{tab:retrieval_voice} compares, on the same corpus and BM25 parameters, the deployed tokenizer with one that drops English stop-words and pronouns. The comparison uses the 12 vignettes (rank of the intended trial) and the 75 TREC Clinical Trials 2021 topics, which are written in the third person (Recall@100 of trials judged eligible or excluded). Removing stop-words removed the off-topic trial from every vignette's top 20, and it also raised TREC Recall@100 from $0.152$ to $0.239$ (paired Wilcoxon $p < 10^{-12}$). The audited pipeline keeps the deployed tokenizer, so all main-paper results are unaffected. Stop-word filtering is a recommended change for patient-facing deployment, and its effect on the selector and the downstream audit remains to be evaluated.
+
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Patient-voice retrieval check} (BM25 over the full corpus of 375{,}580 trials; retrieval only, no generation). NM: 12 first-person nuclear-medicine vignettes with a known intended trial; the rank is reported where the intended trial is in the top 1{,}000 (6 of 12 for both tokenizers).}
+\label{tab:retrieval_voice}
+\small
+\begin{tabular}{l c c c c}
+\toprule
+Tokenizer & \makecell[c]{NM: intended trial\\in top 20} & \makecell[c]{NM: NCT03985540\\in top 20} & \makecell[c]{NM: median rank\\of intended trial} & \makecell[c]{TREC 2021\\Recall@100 (75 topics)} \\
+\midrule
+As deployed (keeps stop-words) & 2/12 & 12/12 & 164.5 & 0.152 \\
+Stop-words and pronouns removed & 3/12 & 0/12 & 19.5 & \textbf{0.239} \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \end{document}

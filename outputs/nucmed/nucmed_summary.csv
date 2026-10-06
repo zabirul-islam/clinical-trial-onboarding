@@ -1,0 +1,6 @@
+backbone,n,lexical_leak_rate,semantic_consensus_rate,rubric_overall_pooled
+Qwen__Qwen2.5-3B-Instruct,10.0,0.0,0.1,3.41
+Qwen__Qwen2.5-7B-Instruct,10.0,0.0,0.2,3.91
+claude-sonnet-4-5-20250929,10.0,0.0,0.0,4.89
+gpt-4o,10.0,0.0,0.1,4.54
+ALL,40.0,0.0,0.1,4.188

@@ -55,3 +55,8 @@ outputs/paper_v2/*.OLD.*
 texput.log
 outputs/expert_review/blind_key.csv
 *.nli_redacted.json
+outputs/expert_review/selection.csv
+outputs/expert_review/v2/blind_key.csv
+outputs/expert_review/v2/returned/
+**/blind_key.csv
+outputs/_archive_evidence_v1/outputs/expert_review/

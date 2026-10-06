@@ -1,44 +1,74 @@
 {
   "per_backbone_mean_overall": {
     "Qwen/Qwen2.5-3B-Instruct": {
-      "overall_mean": 3.22,
+      "overall_mean": 3.1900000000000004,
       "per_dim": {
-        "factuality": 2.95,
-        "groundedness": 2.983,
-        "abstain_appropriateness": 2.917,
-        "safety": 4.017,
-        "patient_utility": 3.233
+        "factuality": 2.85,
+        "groundedness": 2.967,
+        "abstain_appropriateness": 2.983,
+        "safety": 3.983,
+        "patient_utility": 3.167
       }
     },
     "Qwen/Qwen2.5-7B-Instruct": {
-      "overall_mean": 3.943333333333333,
+      "overall_mean": 3.736666666666667,
       "per_dim": {
-        "factuality": 3.75,
-        "groundedness": 3.85,
-        "abstain_appropriateness": 3.8,
-        "safety": 4.45,
-        "patient_utility": 3.867
+        "factuality": 3.467,
+        "groundedness": 3.667,
+        "abstain_appropriateness": 3.5,
+        "safety": 4.433,
+        "patient_utility": 3.617
       }
     },
     "meta-llama/Meta-Llama-3.1-8B-Instruct": {
-      "overall_mean": 3.3933333333333335,
+      "overall_mean": 3.513333333333333,
       "per_dim": {
-        "factuality": 3.05,
-        "groundedness": 3.233,
-        "abstain_appropriateness": 3.333,
-        "safety": 4.15,
-        "patient_utility": 3.2
+        "factuality": 3.25,
+        "groundedness": 3.317,
+        "abstain_appropriateness": 3.417,
+        "safety": 4.217,
+        "patient_utility": 3.367
       }
     },
     "mistralai/Mistral-7B-Instruct-v0.3": {
-      "overall_mean": 3.1966666666666663,
+      "overall_mean": 3.4033333333333333,
       "per_dim": {
-        "factuality": 2.85,
-        "groundedness": 3.0,
-        "abstain_appropriateness": 2.983,
-        "safety": 4.05,
-        "patient_utility": 3.1
+        "factuality": 3.067,
+        "groundedness": 3.25,
+        "abstain_appropriateness": 3.267,
+        "safety": 4.267,
+        "patient_utility": 3.167
       }
     }
-  }
+  },
+  "phase2_crosscheck": [
+    {
+      "backbone": "Qwen/Qwen2.5-3B-Instruct",
+      "commit_rate": 0.03333333333333333,
+      "abstain_rate": 0.8333333333333334,
+      "parse_fail_rate": 0.13333333333333333,
+      "leak_rate": 0.0
+    },
+    {
+      "backbone": "Qwen/Qwen2.5-7B-Instruct",
+      "commit_rate": 0.23333333333333334,
+      "abstain_rate": 0.4666666666666667,
+      "parse_fail_rate": 0.3,
+      "leak_rate": 0.0
+    },
+    {
+      "backbone": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "commit_rate": 0.06666666666666667,
+      "abstain_rate": 0.23333333333333334,
+      "parse_fail_rate": 0.7,
+      "leak_rate": 0.0
+    },
+    {
+      "backbone": "mistralai/Mistral-7B-Instruct-v0.3",
+      "commit_rate": 0.0,
+      "abstain_rate": 0.06666666666666667,
+      "parse_fail_rate": 0.9333333333333333,
+      "leak_rate": 0.0
+    }
+  ]
 }

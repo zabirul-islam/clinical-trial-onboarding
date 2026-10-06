@@ -38,6 +38,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from trial_evidence import select_trial_evidence  # noqa: E402
 from tqdm import tqdm
 
 try:
@@ -138,7 +140,9 @@ def run_one(tok, model, device, question: str, evidence: str, max_new: int) -> t
         prompt = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
     else:
         prompt = SYSTEM_PROMPT + "\n\n" + msgs[1]["content"]
-    inp = tok(prompt, return_tensors="pt", truncation=True, max_length=8192)
+    inp = tok(prompt, return_tensors="pt")
+    if inp["input_ids"].shape[1] > 8192:   # never cut the prompt silently
+        raise ValueError(f"prompt is {inp['input_ids'].shape[1]} tokens (> 8192)")
     if device == "cuda":
         inp = {k: v.to(model.device) for k, v in inp.items()}
     t0 = time.time()
@@ -162,7 +166,6 @@ def main() -> int:
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--device", default="cuda")
     p.add_argument("--max-new-tokens", type=int, default=340)
-    p.add_argument("--passages-per-trial", type=int, default=6)
     p.add_argument("--backbones", nargs="+", default=[
         "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B-Instruct",
@@ -204,8 +207,7 @@ def main() -> int:
             case = cases.get(cid, {})
             q = str(case.get("question", ""))
             sel = str(r["selected_doc"])
-            ps = passages_all[passages_all["doc_id"].astype(str) == sel] \
-                    .sort_values("passage_id").head(args.passages_per_trial)
+            ps = select_trial_evidence(passages_all[passages_all["doc_id"].astype(str) == sel])
             if len(ps) == 0:
                 continue
             # assign passage_rank 1..K

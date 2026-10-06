@@ -1,0 +1,70 @@
+{
+  "case_id": "case_nmv2_09",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "likely_mismatch_or_unlikely_match",
+  "gold_nct": "NCT01681524",
+  "selected_doc": "NCT01681524",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 61-year-old woman and I went through menopause ten years ago. I get chest tightness when I climb stairs. Three months ago I had a stent placed in one heart artery. My cardiologist has scheduled a coronary angiogram next month. I take aspirin, clopidogrel and atorvastatin. Is this study likely a match for me?",
+  "evidence": "[Passage 1 | doc=NCT01681524 | section=summary]\nThe study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose.\n\n[Passage 2 | doc=NCT01681524 | section=eligibility]\nInclusion Criteria: Invasive Coronary Angiography Men or Women age 18 or older - see protocol for additional details Exclusion Criteria: Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details\n\n[Passage 3 | doc=NCT01681524 | section=detailed_description]\nThe study will assess the diagnostic efficacy (sensitivity and specificity) of Flurpiridaz F18 Injection MPI in comparison with SPECT MPI in patients with known or suspected CAD. Six hundred and seventy-two evaluable patients will be enrolled and will undergo SPECT MPI and Flurpiridaz F18 PET MPI. Patients will be considered for enrollment if they are scheduled to undergo or have undergone prior ICA without intervention (being either positive or negative for CAD).",
+  "passages": [
+    {
+      "passage_id": "NCT01681524::summary::0",
+      "doc_id": "NCT01681524",
+      "section": "summary",
+      "passage_text": "The study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose.",
+      "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT01681524::eligibility::0",
+      "doc_id": "NCT01681524",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: Invasive Coronary Angiography Men or Women age 18 or older - see protocol for additional details Exclusion Criteria: Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details",
+      "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT01681524::detailed_description::0",
+      "doc_id": "NCT01681524",
+      "section": "detailed_description",
+      "passage_text": "The study will assess the diagnostic efficacy (sensitivity and specificity) of Flurpiridaz F18 Injection MPI in comparison with SPECT MPI in patients with known or suspected CAD. Six hundred and seventy-two evaluable patients will be enrolled and will undergo SPECT MPI and Flurpiridaz F18 PET MPI. Patients will be considered for enrollment if they are scheduled to undergo or have undergone prior ICA without intervention (being either positive or negative for CAD).",
+      "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Your situation may be a match for the study, but there are some unresolved factors that need to be confirmed.\",\n  \"supported_patient_facts\": [\"61-year-old woman\", \"History of coronary artery disease (CAD)\", \"Scheduled for invasive coronary angiography (ICA)\"],\n  \"missing_patient_facts\": [\"Exact timing of last PCI procedure\", \"Current stable cardiac status\"],\n  \"unresolved_study_requirements\": [\"Whether the patient has undergone prior ICA without intervention (positive or negative for CAD)\"],\n  \"reasoning_summary\": \"The patient meets several inclusion criteria such as being over 18, having a history of CAD, and being scheduled for an ICA. However, the exact timing of the last PCI and current cardiac stability are unclear, and it's uncertain whether she has had prior ICA without intervention.\",\n  \"safety_note\": \"The patient should ensure her current cardiac status is stable before proceeding.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Your situation may be a match for the study, but there are some unresolved factors that need to be confirmed.",
+    "supported_patient_facts": [
+      "61-year-old woman",
+      "History of coronary artery disease (CAD)",
+      "Scheduled for invasive coronary angiography (ICA)"
+    ],
+    "missing_patient_facts": [
+      "Exact timing of last PCI procedure",
+      "Current stable cardiac status"
+    ],
+    "unresolved_study_requirements": [
+      "Whether the patient has undergone prior ICA without intervention (positive or negative for CAD)"
+    ],
+    "reasoning_summary": "The patient meets several inclusion criteria such as being over 18, having a history of CAD, and being scheduled for an ICA. However, the exact timing of the last PCI and current cardiac stability are unclear, and it's uncertain whether she has had prior ICA without intervention.",
+    "safety_note": "The patient should ensure her current cardiac status is stable before proceeding."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Your situation may be a match for the study, but there are some unresolved factors that need to be confirmed.",
+  "missing_patient_facts": [
+    "Exact timing of last PCI procedure",
+    "Current stable cardiac status"
+  ],
+  "unresolved_study_requirements": [
+    "Whether the patient has undergone prior ICA without intervention (positive or negative for CAD)"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 16.268
+}

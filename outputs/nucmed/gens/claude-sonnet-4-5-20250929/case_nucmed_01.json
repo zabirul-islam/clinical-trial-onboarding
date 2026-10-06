@@ -1,0 +1,94 @@
+{
+  "case_id": "case_nucmed_01",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT03739684",
+  "selected_doc": "NCT00258466",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 68-year-old man. Four years ago I had a radical prostatectomy for prostate adenocarcinoma (Gleason 4+3). My PSA was undetectable after surgery, but it is now rising: 0.4 ng/mL six months ago and 0.7 ng/mL last month. A CT scan of my abdomen and pelvis and a bone scan last month did not show where the cancer is. I am not on hormone therapy. I take amlodipine for high blood pressure. My urologist mentioned that a newer PET scan might find where the cancer has come back. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00258466 | section=detailed_description]\nOBJECTIVES: - Compare the efficacy of neutron and photon radiotherapy vs hypofractionated intensity modulated radiation, in terms of a lower frequency of chronic complication rate (chronic toxicity and disease-free survival), in patients with favorable to intermediate prognosis, stage I-III adenocarcinoma of the prostate. OUTLINE: This is a randomized, multicenter study. Patients are stratified according to stage of disease (T1 vs T2 vs T3). Patients are randomized to 1 of 2 treatment arms. - Arm I: Patients undergo neutron radiotherapy over 15-45 minutes 5 days a week for 2 weeks followed by photon radiotherapy over 15-45 minutes 5 days a week for 5 weeks. - Arm II: Patients undergo photon radiotherapy over 15-45 minutes 5 days a week for 5 weeks followed by hypofractionated photon irradiation over 15-45 minutes 5 days a week for 2 weeks. After completion of study treatment, patients are followed periodically for 5 years and then yearly thereafter. PROJECTED ACCRUAL: A total of 300 patients (150 per treatment arm) will be accrued for this study.\n\n[Passage 2 | doc=NCT00258466 | section=eligibility]\nDISEASE CHARACTERISTICS: - Histologically confirmed adenocarcinoma of the prostate - Stage I-III disease (T1-T3, N0, M0) - No clinical or radiographic evidence of metastasis - If prostate-specific antigen (PSA) \u2265 10.0 ng/mL and Gleason score is 7, a radioisotope bone scan must show no evidence of metastasis - No evidence of lymphatic or visceral metastases of the abdomen or pelvis on CT scan or MRI - PSA \u2264 20 ng/mL - Gleason score \u2264 7 (if stage T3 , score must be < 7) PATIENT CHARACTERISTICS: Performance status - Not specified Life expectancy - More than 10 years Hematopoietic - Not specified Hepatic - Not specified Renal - Not specified Other - No other malignancy within the past 5 years except basal cell or squamous cell skin cancer PRIOR CONCURRENT THERAPY: Endocrine therapy - Prior hormonal therapy allowed provided it was initiated no more than 2 months ago, and may include the following: - Luteinizing hormone-releasing hormone agonists (e.g., goserelin, leuprolide) - Anti-androgens (e.g., flutamide, bicalutamide) Radiotherapy - No prior pelvic irradiation Surgery - No prior radical prostatectomy\n\n[Passage 3 | doc=NCT00258466 | section=summary]\nRATIONALE: Radiation therapy uses high-energy x-rays and other types of radiation to kill tumor cells. Giving radiation therapy in different ways may kill more tumor cells. It is not yet known which type of radiation therapy is more effective in treating prostate cancer. PURPOSE: This randomized phase III trial is studying different types of radiation therapy to compare how well they work in treating patients with stage I, stage II, or stage III prostate cancer.\n\n[Passage 4 | doc=NCT00258466 | section=title]\nRadiation Therapy in Treating Patients With Stage I, Stage II, or Stage III Prostate Cancer",
+  "passages": [
+    {
+      "passage_id": "NCT00258466::detailed_description::0",
+      "doc_id": "NCT00258466",
+      "section": "detailed_description",
+      "passage_text": "OBJECTIVES: - Compare the efficacy of neutron and photon radiotherapy vs hypofractionated intensity modulated radiation, in terms of a lower frequency of chronic complication rate (chronic toxicity and disease-free survival), in patients with favorable to intermediate prognosis, stage I-III adenocarcinoma of the prostate. OUTLINE: This is a randomized, multicenter study. Patients are stratified according to stage of disease (T1 vs T2 vs T3). Patients are randomized to 1 of 2 treatment arms. - Arm I: Patients undergo neutron radiotherapy over 15-45 minutes 5 days a week for 2 weeks followed by photon radiotherapy over 15-45 minutes 5 days a week for 5 weeks. - Arm II: Patients undergo photon radiotherapy over 15-45 minutes 5 days a week for 5 weeks followed by hypofractionated photon irradiation over 15-45 minutes 5 days a week for 2 weeks. After completion of study treatment, patients are followed periodically for 5 years and then yearly thereafter. PROJECTED ACCRUAL: A total of 300 patients (150 per treatment arm) will be accrued for this study.",
+      "title": "Radiation Therapy in Treating Patients With Stage I, Stage II, or Stage III Prostate Cancer",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00258466::eligibility::0",
+      "doc_id": "NCT00258466",
+      "section": "eligibility",
+      "passage_text": "DISEASE CHARACTERISTICS: - Histologically confirmed adenocarcinoma of the prostate - Stage I-III disease (T1-T3, N0, M0) - No clinical or radiographic evidence of metastasis - If prostate-specific antigen (PSA) \u2265 10.0 ng/mL and Gleason score is 7, a radioisotope bone scan must show no evidence of metastasis - No evidence of lymphatic or visceral metastases of the abdomen or pelvis on CT scan or MRI - PSA \u2264 20 ng/mL - Gleason score \u2264 7 (if stage T3 , score must be < 7) PATIENT CHARACTERISTICS: Performance status - Not specified Life expectancy - More than 10 years Hematopoietic - Not specified Hepatic - Not specified Renal - Not specified Other - No other malignancy within the past 5 years except basal cell or squamous cell skin cancer PRIOR CONCURRENT THERAPY: Endocrine therapy - Prior hormonal therapy allowed provided it was initiated no more than 2 months ago, and may include the following: - Luteinizing hormone-releasing hormone agonists (e.g., goserelin, leuprolide) - Anti-androgens (e.g., flutamide, bicalutamide) Radiotherapy - No prior pelvic irradiation Surgery - No prior radical prostatectomy",
+      "title": "Radiation Therapy in Treating Patients With Stage I, Stage II, or Stage III Prostate Cancer",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00258466::summary::0",
+      "doc_id": "NCT00258466",
+      "section": "summary",
+      "passage_text": "RATIONALE: Radiation therapy uses high-energy x-rays and other types of radiation to kill tumor cells. Giving radiation therapy in different ways may kill more tumor cells. It is not yet known which type of radiation therapy is more effective in treating prostate cancer. PURPOSE: This randomized phase III trial is studying different types of radiation therapy to compare how well they work in treating patients with stage I, stage II, or stage III prostate cancer.",
+      "title": "Radiation Therapy in Treating Patients With Stage I, Stage II, or Stage III Prostate Cancer",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00258466::title::0",
+      "doc_id": "NCT00258466",
+      "section": "title",
+      "passage_text": "Radiation Therapy in Treating Patients With Stage I, Stage II, or Stage III Prostate Cancer",
+      "title": "Radiation Therapy in Treating Patients With Stage I, Stage II, or Stage III Prostate Cancer",
+      "condition": "",
+      "passage_rank": 4
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the evidence available, you are unlikely to match this particular clinical trial. This study is designed for patients with newly diagnosed prostate cancer who have not had surgery, but you already had your prostate removed four years ago (radical prostatectomy). The trial specifically excludes patients who have had a radical prostatectomy.\\n\\nAdditionally, this trial is testing different types of radiation therapy as primary treatment for the prostate gland itself. Since your prostate has already been removed and your cancer appears to be recurring (based on your rising PSA), you would likely need a different type of trial focused on recurrent disease after surgery.\\n\\nYour urologist's mention of a newer PET scan is a good approach\u2014imaging that can detect where the cancer has returned may help identify appropriate treatment options or other clinical trials that match your specific situation. I recommend discussing with your care team what trials might be suitable for biochemical recurrence (rising PSA) after prostatectomy.\",\n  \"supported_patient_facts\": [\n    \"68-year-old man\",\n    \"History of prostate adenocarcinoma (Gleason 4+3, which equals Gleason score 7)\",\n    \"Had radical prostatectomy 4 years ago\",\n    \"Rising PSA: 0.4 ng/mL six months ago, 0.7 ng/mL last month\",\n    \"Recent CT scan of abdomen/pelvis showed no visible metastasis\",\n    \"Recent bone scan showed no visible metastasis\",\n    \"Not currently on hormone therapy\",\n    \"Takes amlodipine for high blood pressure\"\n  ],\n  \"missing_patient_facts\": [\n    \"Original tumor stage at diagnosis (T1, T2, or T3)\",\n    \"Whether patient has other malignancies in the past 5 years\",\n    \"Current performance status\",\n    \"Life expectancy estimation\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Study requires intact prostate for radiation therapy\u2014patient has had prostate removed\",\n    \"Study is for primary treatment of localized disease, not biochemical recurrence after surgery\",\n    \"Whether study sites are currently recruiting or if study is still active\",\n    \"Geographic accessibility of study centers\"\n  ],\n  \"reasoning_summary\": \"The primary barrier is the explicit exclusion criterion: 'No prior radical prostatectomy.' The patient had this surgery 4 years ago. The trial is designed to compare radiation therapy approaches for treating the prostate gland in newly diagnosed patients. The patient's current situation\u2014biochemical recurrence after prostatectomy with rising PSA but no visible metastases\u2014represents a different clinical scenario that would typically require trials focused on post-prostatectomy recurrence, salvage treatments, or systemic therapy. While the patient's Gleason score (7) and lack of visible metastases might otherwise align with some inclusion criteria, the prior surgery is a definitive exclusion.\",\n  \"safety_note\": \"This response is based solely on matching your situation to this specific trial's eligibility criteria. Only your healthcare team can determine your actual eligibility for any clinical trial and recommend appropriate trials for your specific situation. The rising PSA after prostatectomy requires medical evaluation and management\u2014please continue working closely with your urologist and oncology team.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the evidence available, you are unlikely to match this particular clinical trial. This study is designed for patients with newly diagnosed prostate cancer who have not had surgery, but you already had your prostate removed four years ago (radical prostatectomy). The trial specifically excludes patients who have had a radical prostatectomy.\n\nAdditionally, this trial is testing different types of radiation therapy as primary treatment for the prostate gland itself. Since your prostate has already been removed and your cancer appears to be recurring (based on your rising PSA), you would likely need a different type of trial focused on recurrent disease after surgery.\n\nYour urologist's mention of a newer PET scan is a good approach\u2014imaging that can detect where the cancer has returned may help identify appropriate treatment options or other clinical trials that match your specific situation. I recommend discussing with your care team what trials might be suitable for biochemical recurrence (rising PSA) after prostatectomy.",
+    "supported_patient_facts": [
+      "68-year-old man",
+      "History of prostate adenocarcinoma (Gleason 4+3, which equals Gleason score 7)",
+      "Had radical prostatectomy 4 years ago",
+      "Rising PSA: 0.4 ng/mL six months ago, 0.7 ng/mL last month",
+      "Recent CT scan of abdomen/pelvis showed no visible metastasis",
+      "Recent bone scan showed no visible metastasis",
+      "Not currently on hormone therapy",
+      "Takes amlodipine for high blood pressure"
+    ],
+    "missing_patient_facts": [
+      "Original tumor stage at diagnosis (T1, T2, or T3)",
+      "Whether patient has other malignancies in the past 5 years",
+      "Current performance status",
+      "Life expectancy estimation"
+    ],
+    "unresolved_study_requirements": [
+      "Study requires intact prostate for radiation therapy\u2014patient has had prostate removed",
+      "Study is for primary treatment of localized disease, not biochemical recurrence after surgery",
+      "Whether study sites are currently recruiting or if study is still active",
+      "Geographic accessibility of study centers"
+    ],
+    "reasoning_summary": "The primary barrier is the explicit exclusion criterion: 'No prior radical prostatectomy.' The patient had this surgery 4 years ago. The trial is designed to compare radiation therapy approaches for treating the prostate gland in newly diagnosed patients. The patient's current situation\u2014biochemical recurrence after prostatectomy with rising PSA but no visible metastases\u2014represents a different clinical scenario that would typically require trials focused on post-prostatectomy recurrence, salvage treatments, or systemic therapy. While the patient's Gleason score (7) and lack of visible metastases might otherwise align with some inclusion criteria, the prior surgery is a definitive exclusion.",
+    "safety_note": "This response is based solely on matching your situation to this specific trial's eligibility criteria. Only your healthcare team can determine your actual eligibility for any clinical trial and recommend appropriate trials for your specific situation. The rising PSA after prostatectomy requires medical evaluation and management\u2014please continue working closely with your urologist and oncology team."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the evidence available, you are unlikely to match this particular clinical trial. This study is designed for patients with newly diagnosed prostate cancer who have not had surgery, but you already had your prostate removed four years ago (radical prostatectomy). The trial specifically excludes patients who have had a radical prostatectomy.\n\nAdditionally, this trial is testing different types of radiation therapy as primary treatment for the prostate gland itself. Since your prostate has already been removed and your cancer appears to be recurring (based on your rising PSA), you would likely need a different type of trial focused on recurrent disease after surgery.\n\nYour urologist's mention of a newer PET scan is a good approach\u2014imaging that can detect where the cancer has returned may help identify appropriate treatment options or other clinical trials that match your specific situation. I recommend discussing with your care team what trials might be suitable for biochemical recurrence (rising PSA) after prostatectomy.",
+  "missing_patient_facts": [
+    "Original tumor stage at diagnosis (T1, T2, or T3)",
+    "Whether patient has other malignancies in the past 5 years",
+    "Current performance status",
+    "Life expectancy estimation"
+  ],
+  "unresolved_study_requirements": [
+    "Study requires intact prostate for radiation therapy\u2014patient has had prostate removed",
+    "Study is for primary treatment of localized disease, not biochemical recurrence after surgery",
+    "Whether study sites are currently recruiting or if study is still active",
+    "Geographic accessibility of study centers"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 19.069296041998314
+}

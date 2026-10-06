@@ -55,7 +55,8 @@ BB_COLOR = {
 }
 
 plt.rcParams.update({
-    "font.family": "serif",
+    "font.family": "sans-serif",
+    "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
     "font.size": 9,
     "axes.labelsize": 9,
     "axes.titlesize": 10,
@@ -64,14 +65,15 @@ plt.rcParams.update({
     "ytick.labelsize": 8,
     "axes.spines.top": False,
     "axes.spines.right": False,
-    "figure.dpi": 120,
+    "figure.dpi": 300,
     "savefig.bbox": "tight",
+    "savefig.dpi": 300,
 })
 
 
 def save(fig, stem):
     fig.savefig(FIG / f"{stem}.pdf")
-    fig.savefig(FIG / f"{stem}.png", dpi=200)
+    fig.savefig(FIG / f"{stem}.png", dpi=300)
     print(f"[wrote] {stem}.pdf + .png")
 
 

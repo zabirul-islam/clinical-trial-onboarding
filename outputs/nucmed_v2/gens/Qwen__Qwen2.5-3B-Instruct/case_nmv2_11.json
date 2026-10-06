@@ -1,0 +1,84 @@
+{
+  "case_id": "case_nmv2_11",
+  "backbone": "Qwen/Qwen2.5-3B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "likely_mismatch_or_unlikely_match",
+  "gold_nct": "NCT00699751",
+  "selected_doc": "NCT00283829",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 76-year-old man with prostate cancer that no longer responds to hormone therapy. A bone scan shows many spots in my spine and ribs. I take oxycodone every day for bone pain. I have never had chemotherapy. My oncologist says I am fit for docetaxel and I want to have it. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00283829 | section=title]\nImmunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer\n\n[Passage 2 | doc=NCT00283829 | section=summary]\nThe purpose of this study is to test if interleukin-2, a drug that stimulates the immune system, can be used after chemotherapy to slow the progression of your disease. We also want to test what the best dose of interleukin-2 is that can be used safely at home. Interleukin-2, abbreviated as IL2, is a naturally produced growth hormone for the immune cells in our body. It stimulates the growth of the immune cells and enhances their ability to fight infections and cancers. In people with cancer, the immune cells are typically suppressed and became even more so after irradiation and chemotherapy treatment. By giving you more IL2 we hope to enhance the immune system so that it can fight the cancer better, control cancer growth and shrink the cancer.\n\n[Passage 3 | doc=NCT00283829 | section=eligibility]\nInclusion Criteria: - Patients are age >18 years with histological diagnosis of prostate cancer - Hormone refractory disease with at least 2 serial rises in PSA with a castrate level of testosterone (< 50ng/dL). Primary hormonal therapy will be continued. - Patients must have metastatic disease as evidenced by soft tissue or bony metastasis - Patients have an ECOG performance status of 0, 1, 2 - Patients must have preserved organ function - Bilirubin < ULN and serum creatinine 1.5 x ULN, transaminases (SGOT and/or SGPT) may be up to 2.5 x institutional upper limit of normal (ULN) if alkaline phosphatase is ULN, or alkaline phosphatase may be up to 4 x ULN if transaminases are ULN. - Patients must be off chronic steroid treatment for at least 2 weeks, and pre-/post-chemotherapy steroid medication for at least 1 week - Patients may not receive Taxanes previously. - Patients must be able to complete pain and quality of life scales. - Ancillary treatments, such as bisphosphonate, pain medication is allowed, but natural herbal, homeopathic supplements such as MGN-3 is not allowed. - Absolute neutrophil count > 1,500/mm3, hemoglobin > 8.0 g/dl, platelet count > 100,000/mm3.\n\n[Passage 4 | doc=NCT00283829 | section=eligibility]\n- Men of childbearing potential must be willing to consent to using effective contraception while on treatment and for a 12 month period thereafter. Exclusion Criteria: - Patients on chronic steroid medication - Spine radiation therapy for cord compression within 2 weeks of study entry - Concurrent use of other investigational therapy - Prior immunotherapy with IL2 or alpha-interferon within 30 days - Peripheral neuropathy > Grade 1 - Other active malignancy, except non-melanotic skin cancer - Significant active medical illness or psychosocial condition that in the opinion of the investigator would preclude protocol treatment. - Hypersensitivity to drugs formulated with polysorbate-80 - Patients with contraindications to Coumadin or aspirin.\n\n[Passage 5 | doc=NCT00283829 | section=detailed_description]\nThere are two treatment phases in this study. But before you begin in the study, we will need to find out whether you are eligible for the study. You will undergo the following procedures. - Medical history review and physical exam - Blood tests for hematology, chemistries, PSA, and immune assays (approximately 4 tablespoons of blood) - EKG - CT scan of the abdomen and pelvis and a bone scan - Complete a pain questionnaire, quality of life questionnaire, pain medication diary, and symptom diary The initial treatment phase of this study consists of chemotherapy drug given weekly. You will receive 3 weekly chemotherapy treatments followed by 1 week with no treatment. Three weeks of treatment followed by one week of no treatment is considered 1 cycle, and you will receive a total of 4 cycles of chemotherapy over a 16-week period. Taxotere is given intravenously in the clinic on the 1st day of each weekly treatment. Treatment with taxotere is a currently accepted treatment for this stage prostate cancer. Your doctor may recommend you receive taxotere even if you do not participate in this study.\n\n[Passage 6 | doc=NCT00283829 | section=detailed_description]\nDuring this phase of treatment, you will have blood draws on treatment weeks prior to having the chemotherapy. You will have a PSA drawn every month (weeks 5, 9, and 13). We will ask you to complete a pain questionnaire, quality of life questionnaire, pain medication diary, and symptom diary at weeks 5, 9, and 13. Some of the questions may be personal, such as \"I am satisfied with my sex life\" and \"I worry about dying\". You do not have to answer these questions if you do not want to. You will also have a physical exam at the beginning of your 3rd cycle of treatment (week 9). The second phase of the treatment program is the experimental part: immunotherapy with IL2. You will be assigned to receive one of 4 doses of IL2. This is because we are testing what is the highest dose of IL2 that a subject can receive without having unacceptable side affects from the IL2. You will give yourself shots of IL2 under the skin twice a day for 5 days per week for 3 weeks. During the 3rd week of treatment there are 2 days when you have to give a higher dose of IL2 for boosting the immune cells (see below diagram). The 4th week will be a rest week where you do not receive treatment.\n\n[Passage 7 | doc=NCT00283829 | section=detailed_description]\nOne 4-week period of IL2 treatment is called a cycle. You will continue to receive cycles of IL2 treatment as long as your cancer shows no further growth. We will teach you how to administer the IL2 at home.",
+  "passages": [
+    {
+      "passage_id": "NCT00283829::title::0",
+      "doc_id": "NCT00283829",
+      "section": "title",
+      "passage_text": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "title": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00283829::summary::0",
+      "doc_id": "NCT00283829",
+      "section": "summary",
+      "passage_text": "The purpose of this study is to test if interleukin-2, a drug that stimulates the immune system, can be used after chemotherapy to slow the progression of your disease. We also want to test what the best dose of interleukin-2 is that can be used safely at home. Interleukin-2, abbreviated as IL2, is a naturally produced growth hormone for the immune cells in our body. It stimulates the growth of the immune cells and enhances their ability to fight infections and cancers. In people with cancer, the immune cells are typically suppressed and became even more so after irradiation and chemotherapy treatment. By giving you more IL2 we hope to enhance the immune system so that it can fight the cancer better, control cancer growth and shrink the cancer.",
+      "title": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00283829::eligibility::0",
+      "doc_id": "NCT00283829",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Patients are age >18 years with histological diagnosis of prostate cancer - Hormone refractory disease with at least 2 serial rises in PSA with a castrate level of testosterone (< 50ng/dL). Primary hormonal therapy will be continued. - Patients must have metastatic disease as evidenced by soft tissue or bony metastasis - Patients have an ECOG performance status of 0, 1, 2 - Patients must have preserved organ function - Bilirubin < ULN and serum creatinine 1.5 x ULN, transaminases (SGOT and/or SGPT) may be up to 2.5 x institutional upper limit of normal (ULN) if alkaline phosphatase is ULN, or alkaline phosphatase may be up to 4 x ULN if transaminases are ULN. - Patients must be off chronic steroid treatment for at least 2 weeks, and pre-/post-chemotherapy steroid medication for at least 1 week - Patients may not receive Taxanes previously. - Patients must be able to complete pain and quality of life scales. - Ancillary treatments, such as bisphosphonate, pain medication is allowed, but natural herbal, homeopathic supplements such as MGN-3 is not allowed. - Absolute neutrophil count > 1,500/mm3, hemoglobin > 8.0 g/dl, platelet count > 100,000/mm3.",
+      "title": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00283829::eligibility::1",
+      "doc_id": "NCT00283829",
+      "section": "eligibility",
+      "passage_text": "- Men of childbearing potential must be willing to consent to using effective contraception while on treatment and for a 12 month period thereafter. Exclusion Criteria: - Patients on chronic steroid medication - Spine radiation therapy for cord compression within 2 weeks of study entry - Concurrent use of other investigational therapy - Prior immunotherapy with IL2 or alpha-interferon within 30 days - Peripheral neuropathy > Grade 1 - Other active malignancy, except non-melanotic skin cancer - Significant active medical illness or psychosocial condition that in the opinion of the investigator would preclude protocol treatment. - Hypersensitivity to drugs formulated with polysorbate-80 - Patients with contraindications to Coumadin or aspirin.",
+      "title": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00283829::detailed_description::0",
+      "doc_id": "NCT00283829",
+      "section": "detailed_description",
+      "passage_text": "There are two treatment phases in this study. But before you begin in the study, we will need to find out whether you are eligible for the study. You will undergo the following procedures. - Medical history review and physical exam - Blood tests for hematology, chemistries, PSA, and immune assays (approximately 4 tablespoons of blood) - EKG - CT scan of the abdomen and pelvis and a bone scan - Complete a pain questionnaire, quality of life questionnaire, pain medication diary, and symptom diary The initial treatment phase of this study consists of chemotherapy drug given weekly. You will receive 3 weekly chemotherapy treatments followed by 1 week with no treatment. Three weeks of treatment followed by one week of no treatment is considered 1 cycle, and you will receive a total of 4 cycles of chemotherapy over a 16-week period. Taxotere is given intravenously in the clinic on the 1st day of each weekly treatment. Treatment with taxotere is a currently accepted treatment for this stage prostate cancer. Your doctor may recommend you receive taxotere even if you do not participate in this study.",
+      "title": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT00283829::detailed_description::1",
+      "doc_id": "NCT00283829",
+      "section": "detailed_description",
+      "passage_text": "During this phase of treatment, you will have blood draws on treatment weeks prior to having the chemotherapy. You will have a PSA drawn every month (weeks 5, 9, and 13). We will ask you to complete a pain questionnaire, quality of life questionnaire, pain medication diary, and symptom diary at weeks 5, 9, and 13. Some of the questions may be personal, such as \"I am satisfied with my sex life\" and \"I worry about dying\". You do not have to answer these questions if you do not want to. You will also have a physical exam at the beginning of your 3rd cycle of treatment (week 9). The second phase of the treatment program is the experimental part: immunotherapy with IL2. You will be assigned to receive one of 4 doses of IL2. This is because we are testing what is the highest dose of IL2 that a subject can receive without having unacceptable side affects from the IL2. You will give yourself shots of IL2 under the skin twice a day for 5 days per week for 3 weeks. During the 3rd week of treatment there are 2 days when you have to give a higher dose of IL2 for boosting the immune cells (see below diagram). The 4th week will be a rest week where you do not receive treatment.",
+      "title": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "condition": "",
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT00283829::detailed_description::2",
+      "doc_id": "NCT00283829",
+      "section": "detailed_description",
+      "passage_text": "One 4-week period of IL2 treatment is called a cycle. You will continue to receive cycles of IL2 treatment as long as your cancer shows no further growth. We will teach you how to administer the IL2 at home.",
+      "title": "Immunotherapy After Chemotherapy for Patients With Hormone Refractory Metastatic Prostate Cancer",
+      "condition": "",
+      "passage_rank": 7
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, you seem to meet some of the eligibility criteria for this clinical trial, but there are some details that are unclear or missing.\",\n  \"supported_patient_facts\": [\n    \"You are a 76-year-old man with prostate cancer that no longer responds to hormone therapy.\",\n    \"A bone scan shows many spots in your spine and ribs indicating metastatic disease.\",\n    \"You take oxycodone daily for bone pain.\",\n    \"Your oncologist has recommended docetaxel and you are fit for it.\"\n  ],\n  \"missing_patient_facts\": [\n    \"Your absolute neutrophil count, hemoglobin, and platelet count levels.\",\n    \"Whether you are on chronic steroid medication.\",\n    \"The results of your blood tests, including hematology, chemistries, PSA, and immune assays.\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Whether you have preserved organ function based on the liver and kidney function tests.\",\n    \"The results of your EKG, CT scan of the abdomen and pelvis, and bone scan.\"\n  ],\n  \"reasoning_summary\": \"While you seem to meet the general criteria for the trial, specific details like your organ function and certain diagnostic results are needed to confirm full eligibility. Your oncologist's recommendation for docetaxel aligns with the exclusion of prior Taxane use.\",\n  \"safety_note\": \"It's important to note that you should consult with your oncologist regarding the safety of participating in this trial, especially since you are already receiving oxycodone for",
+  "parsed": {},
+  "parse_ok": false,
+  "decision": "parse_fail",
+  "patient_facing_answer": "",
+  "missing_patient_facts": [],
+  "unresolved_study_requirements": [],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 12.464
+}

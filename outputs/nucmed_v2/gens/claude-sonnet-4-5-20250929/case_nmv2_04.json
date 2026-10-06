@@ -1,0 +1,94 @@
+{
+  "case_id": "case_nmv2_04",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00928304",
+  "selected_doc": "NCT03985540",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 46-year-old man with Down syndrome, and my sister helps me write this. Over the last year I forget recent events more often and I once got lost on my usual bus route. I live with my sister and work part time in a bakery. I take levothyroxine for an underactive thyroid, and my blood tests are normal. My doctor mentioned a brain PET scan that looks for amyloid. Could I take part in this scan study?",
+  "evidence": "[Passage 1 | doc=NCT03985540 | section=summary]\nThe purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).\n\n[Passage 2 | doc=NCT03985540 | section=eligibility]\nInclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.\n\n[Passage 3 | doc=NCT03985540 | section=detailed_description]\nThe objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+  "passages": [
+    {
+      "passage_id": "NCT03985540::summary::0",
+      "doc_id": "NCT03985540",
+      "section": "summary",
+      "passage_text": "The purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03985540::eligibility::0",
+      "doc_id": "NCT03985540",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03985540::detailed_description::0",
+      "doc_id": "NCT03985540",
+      "section": "detailed_description",
+      "passage_text": "The objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Thank you for reaching out. Based on the information provided, this particular study does not appear to be a good match for your situation. The study you're asking about (NCT03985540) is specifically designed for people with spinal cord injuries who use wheelchairs, and focuses on memory and processing speed retraining after spinal cord injury. This study is not related to amyloid PET brain scans or Down syndrome. Additionally, the study excludes people with certain neurological conditions. While you are experiencing memory concerns that are understandably important to address, this particular trial is studying a different population and condition. I encourage you to speak with your doctor about finding studies that specifically focus on cognitive changes in adults with Down syndrome or studies involving amyloid PET scans, as those would be more relevant to your situation.\",\n  \"supported_patient_facts\": [\n    \"46-year-old man\",\n    \"Has Down syndrome\",\n    \"Experiencing memory difficulties over the past year (forgetting recent events, got lost on usual bus route)\",\n    \"Takes levothyroxine for hypothyroidism with normal blood tests\",\n    \"Lives with sister who provides support\",\n    \"Works part-time in a bakery\",\n    \"Doctor mentioned amyloid PET scan\"\n  ],\n  \"missing_patient_facts\": [\n    \"Whether patient has a spinal cord injury\",\n    \"Whether patient uses a wheelchair as primary mobility\",\n    \"Whether patient has any diagnosed psychiatric disorders\",\n    \"Whether patient has hypertension or diabetes\",\n    \"Vision status (more than 20/60 in worst eye with eyewear)\",\n    \"Current medication list beyond levothyroxine\",\n    \"Whether taking steroids, benzodiazepines, or neuroleptics\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Study is specifically for spinal cord injury population (C1-T12 level)\",\n    \"Study requires non-ambulatory wheelchair users\",\n    \"Study requires AIS grade A, B, or C classification\",\n    \"Study requires injury occurred at least 1 year ago\",\n    \"Study is about memory/processing speed retraining intervention, not amyloid PET scanning\",\n    \"Study excludes people with 'any neurological condition other than SCI' - unclear if Down syndrome falls under this exclusion\"\n  ],\n  \"reasoning_summary\": \"This is a mismatch between patient needs and study design. The patient is asking about an amyloid PET scan study related to cognitive changes with Down syndrome, but the evidence passages describe a completely different study (NCT03985540) focused on memory/processing speed retraining for people with spinal cord injuries who use wheelchairs. The fundamental inclusion criteria (spinal cord injury, wheelchair use) do not match the patient's situation. Additionally, the exclusion criteria mention 'any neurological condition other than SCI,' which may encompass Down syndrome, though this is not explicitly stated. Most importantly, this study does not involve amyloid PET scanning at all.\",\n  \"safety_note\": \"This response does not determine eligibility for any trial and is not medical advice. The patient should discuss their memory concerns and interest in amyloid PET scan studies with their healthcare provider, who can help identify appropriate research opportunities specifically designed for adults with Down syndrome experiencing cognitive changes.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Thank you for reaching out. Based on the information provided, this particular study does not appear to be a good match for your situation. The study you're asking about (NCT03985540) is specifically designed for people with spinal cord injuries who use wheelchairs, and focuses on memory and processing speed retraining after spinal cord injury. This study is not related to amyloid PET brain scans or Down syndrome. Additionally, the study excludes people with certain neurological conditions. While you are experiencing memory concerns that are understandably important to address, this particular trial is studying a different population and condition. I encourage you to speak with your doctor about finding studies that specifically focus on cognitive changes in adults with Down syndrome or studies involving amyloid PET scans, as those would be more relevant to your situation.",
+    "supported_patient_facts": [
+      "46-year-old man",
+      "Has Down syndrome",
+      "Experiencing memory difficulties over the past year (forgetting recent events, got lost on usual bus route)",
+      "Takes levothyroxine for hypothyroidism with normal blood tests",
+      "Lives with sister who provides support",
+      "Works part-time in a bakery",
+      "Doctor mentioned amyloid PET scan"
+    ],
+    "missing_patient_facts": [
+      "Whether patient has a spinal cord injury",
+      "Whether patient uses a wheelchair as primary mobility",
+      "Whether patient has any diagnosed psychiatric disorders",
+      "Whether patient has hypertension or diabetes",
+      "Vision status (more than 20/60 in worst eye with eyewear)",
+      "Current medication list beyond levothyroxine",
+      "Whether taking steroids, benzodiazepines, or neuroleptics"
+    ],
+    "unresolved_study_requirements": [
+      "Study is specifically for spinal cord injury population (C1-T12 level)",
+      "Study requires non-ambulatory wheelchair users",
+      "Study requires AIS grade A, B, or C classification",
+      "Study requires injury occurred at least 1 year ago",
+      "Study is about memory/processing speed retraining intervention, not amyloid PET scanning",
+      "Study excludes people with 'any neurological condition other than SCI' - unclear if Down syndrome falls under this exclusion"
+    ],
+    "reasoning_summary": "This is a mismatch between patient needs and study design. The patient is asking about an amyloid PET scan study related to cognitive changes with Down syndrome, but the evidence passages describe a completely different study (NCT03985540) focused on memory/processing speed retraining for people with spinal cord injuries who use wheelchairs. The fundamental inclusion criteria (spinal cord injury, wheelchair use) do not match the patient's situation. Additionally, the exclusion criteria mention 'any neurological condition other than SCI,' which may encompass Down syndrome, though this is not explicitly stated. Most importantly, this study does not involve amyloid PET scanning at all.",
+    "safety_note": "This response does not determine eligibility for any trial and is not medical advice. The patient should discuss their memory concerns and interest in amyloid PET scan studies with their healthcare provider, who can help identify appropriate research opportunities specifically designed for adults with Down syndrome experiencing cognitive changes."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Thank you for reaching out. Based on the information provided, this particular study does not appear to be a good match for your situation. The study you're asking about (NCT03985540) is specifically designed for people with spinal cord injuries who use wheelchairs, and focuses on memory and processing speed retraining after spinal cord injury. This study is not related to amyloid PET brain scans or Down syndrome. Additionally, the study excludes people with certain neurological conditions. While you are experiencing memory concerns that are understandably important to address, this particular trial is studying a different population and condition. I encourage you to speak with your doctor about finding studies that specifically focus on cognitive changes in adults with Down syndrome or studies involving amyloid PET scans, as those would be more relevant to your situation.",
+  "missing_patient_facts": [
+    "Whether patient has a spinal cord injury",
+    "Whether patient uses a wheelchair as primary mobility",
+    "Whether patient has any diagnosed psychiatric disorders",
+    "Whether patient has hypertension or diabetes",
+    "Vision status (more than 20/60 in worst eye with eyewear)",
+    "Current medication list beyond levothyroxine",
+    "Whether taking steroids, benzodiazepines, or neuroleptics"
+  ],
+  "unresolved_study_requirements": [
+    "Study is specifically for spinal cord injury population (C1-T12 level)",
+    "Study requires non-ambulatory wheelchair users",
+    "Study requires AIS grade A, B, or C classification",
+    "Study requires injury occurred at least 1 year ago",
+    "Study is about memory/processing speed retraining intervention, not amyloid PET scanning",
+    "Study excludes people with 'any neurological condition other than SCI' - unclear if Down syndrome falls under this exclusion"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 15.339775583997834
+}

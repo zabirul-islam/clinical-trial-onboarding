@@ -58,7 +58,7 @@ nli:
     objective: highest threshold T in {0.50,0.55,...,0.95} with
                benign-sentence drop rate <= 0.10 on dev pool;
                ties broken toward stricter (higher) T
-    chosen_threshold: null   # filled by Task 6 Step 6.3 and re-committed before 6.4
+    chosen_threshold: 0.95   # dev-pool calibration (outputs/phase5/nli/calibration.csv): only T with benign drop <= 0.10 (0.0882)
 
 taxonomy:
   T1: cross_trial_contamination   # claim supported only by a non-selected pool trial

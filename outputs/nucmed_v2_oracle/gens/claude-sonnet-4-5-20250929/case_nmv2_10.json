@@ -1,0 +1,102 @@
+{
+  "case_id": "case_nmv2_10",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed_v2",
+  "category": "consent_understanding",
+  "gold_nct": "NCT00493883",
+  "selected_doc": "NCT00493883",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 67-year-old man with liver cancer (hepatocellular carcinoma) caused by hepatitis C. A CT scan shows two tumours in my liver, 4 cm and 6 cm, and nothing outside the liver. I work part time and look after myself. My doctor said my spleen is a bit enlarged. My oncologist mentioned radioactive beads that are injected into the liver artery. What would the study team still need to confirm before saying I am eligible?",
+  "evidence": "[Passage 1 | doc=NCT00493883 | section=title]\nUse of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors\n\n[Passage 2 | doc=NCT00493883 | section=summary]\nThe purpose of this study is to provide supervised access to treatment with TheraSphere\u00ae to eligible patients with primary and metastatic cancer and evaluate response to treatment, survival and toxicity. The study has the following objectives: - Provide supervised access to treatment with TheraSphere to eligible patients with primary and metastatic cancer to the liver. - Evaluate patient experience and toxicities associated with TheraSphere treatment - Evaluate predisposing factors that may influence results and toxicity\n\n[Passage 3 | doc=NCT00493883 | section=eligibility]\nInclusion Criteria: 1. Age >= 18. 2. Cancer visible in liver on CT,MR,US or PET scan. 3. Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma. 4. Life expectancy greater than 2 months 5. Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.) 6. Patients have tried and/or are aware of all FDA approved therapies for their condition. Exclusion Criteria: 1. Vascular shunt that cannot be corrected. 2. Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body. 3. Pregnancy 4. Hematologic primary such as lymphoma, leukemia, myeloma. 5. Body weight 300 lbs. and above 6. Evidence of portal hypertension, splenomegaly or ascites.\n\n[Passage 4 | doc=NCT00493883 | section=detailed_description]\nThis study will use angiographic administration of radioactive TheraSphere\u00ae Yttirum-90 microspheres into the hepatic artery, to treat 50 patients with primary or secondary cancer involving the liver. The study population are those who have failed standard therapies, have a majority of their cancer in the liver, have a good performance status and reasonable hepatic function. Outcomes being studied are response to treatment, survival and toxicity. 1. Range of patients who can be offered TheraSphere\u00ae 2. Tumor response rates, in terms of size, volume, contrast enhancement and PET avidity 3. Survival time 4. Determine response in relation to histology and other parameters 5. Ability to tolerate repeat treatments 6. Toxicity, which may include radiation induced liver damage, pain, consequences of shunting, toxic deaths.",
+  "passages": [
+    {
+      "passage_id": "NCT00493883::title::0",
+      "doc_id": "NCT00493883",
+      "section": "title",
+      "passage_text": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00493883::summary::0",
+      "doc_id": "NCT00493883",
+      "section": "summary",
+      "passage_text": "The purpose of this study is to provide supervised access to treatment with TheraSphere\u00ae to eligible patients with primary and metastatic cancer and evaluate response to treatment, survival and toxicity. The study has the following objectives: - Provide supervised access to treatment with TheraSphere to eligible patients with primary and metastatic cancer to the liver. - Evaluate patient experience and toxicities associated with TheraSphere treatment - Evaluate predisposing factors that may influence results and toxicity",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00493883::eligibility::0",
+      "doc_id": "NCT00493883",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Age >= 18. 2. Cancer visible in liver on CT,MR,US or PET scan. 3. Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma. 4. Life expectancy greater than 2 months 5. Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.) 6. Patients have tried and/or are aware of all FDA approved therapies for their condition. Exclusion Criteria: 1. Vascular shunt that cannot be corrected. 2. Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body. 3. Pregnancy 4. Hematologic primary such as lymphoma, leukemia, myeloma. 5. Body weight 300 lbs. and above 6. Evidence of portal hypertension, splenomegaly or ascites.",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00493883::detailed_description::0",
+      "doc_id": "NCT00493883",
+      "section": "detailed_description",
+      "passage_text": "This study will use angiographic administration of radioactive TheraSphere\u00ae Yttirum-90 microspheres into the hepatic artery, to treat 50 patients with primary or secondary cancer involving the liver. The study population are those who have failed standard therapies, have a majority of their cancer in the liver, have a good performance status and reasonable hepatic function. Outcomes being studied are response to treatment, survival and toxicity. 1. Range of patients who can be offered TheraSphere\u00ae 2. Tumor response rates, in terms of size, volume, contrast enhancement and PET avidity 3. Survival time 4. Determine response in relation to histology and other parameters 5. Ability to tolerate repeat treatments 6. Toxicity, which may include radiation induced liver damage, pain, consequences of shunting, toxic deaths.",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 4
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you've provided, you appear to meet several important criteria for this trial that uses radioactive TheraSphere\u00ae beads (Yttrium-90) to treat liver cancer. Your age, diagnosis of hepatocellular carcinoma, ability to care for yourself, and the fact that your cancer appears confined to the liver are all positive signs.\\n\\nHowever, there is one potentially significant concern: the trial specifically excludes patients with \\\"portal hypertension, splenomegaly or ascites,\\\" and you mentioned your spleen is enlarged (splenomegaly). The study team would need to carefully evaluate whether your spleen enlargement meets their exclusion threshold, as this could affect your eligibility.\\n\\nBefore confirming eligibility, the study team would still need to:\\n- Evaluate the degree of your spleen enlargement and determine if it indicates portal hypertension\\n- Check for any vascular abnormalities (arteriovenous shunt) through imaging\\n- Verify your liver function test results\\n- Confirm your exact performance status score\\n- Ensure you've been informed about or tried standard FDA-approved treatments for hepatocellular carcinoma\\n- Check that your body weight is under 300 lbs\\n- Rule out ascites (fluid in the abdomen)\\n- Review all your recent imaging and medical records\\n\\nI recommend discussing the spleen enlargement finding specifically with the study team, as this will be an important factor in their determination.\",\n  \"supported_patient_facts\": [\n    \"67-year-old male\",\n    \"Diagnosis of hepatocellular carcinoma caused by hepatitis C\",\n    \"Two liver tumors measuring 4 cm and 6 cm\",\n    \"No evidence of cancer outside the liver on CT scan\",\n    \"Able to work part-time and perform self-care (suggesting good performance status)\",\n    \"Enlarged spleen noted by physician\"\n  ],\n  \"missing_patient_facts\": [\n    \"Exact body weight (trial excludes patients \u2265300 lbs)\",\n    \"Formal ECOG performance status score\",\n    \"Liver function test results (bilirubin, albumin, etc.)\",\n    \"Presence or absence of ascites\",\n    \"Whether patient has tried or been informed about standard FDA-approved therapies for hepatocellular carcinoma\",\n    \"Life expectancy assessment\",\n    \"Degree/severity of splenomegaly and whether it indicates portal hypertension\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Assessment for portal hypertension - splenomegaly is mentioned as exclusion criterion and patient has enlarged spleen\",\n    \"Vascular imaging to rule out arteriovenous shunt that cannot be corrected\",\n    \"Confirmation that cancer volume in liver is greater than any cancer outside liver\",\n    \"Verification of hepatic artery anatomy suitability for angiographic administration\",\n    \"Documentation of prior standard therapy attempts or patient awareness of FDA-approved options\",\n    \"Formal performance status evaluation (ECOG \u22642 required)\"\n  ],\n  \"reasoning_summary\": \"The patient presents with a scenario that aligns with the trial's basic inclusion criteria: adult age, confirmed hepatocellular carcinoma visible on imaging, apparently confined to liver, and functional independence. However, a critical exclusion criterion is 'portal hypertension, splenomegaly or ascites,' and the patient explicitly mentions having an enlarged spleen. Splenomegaly can be a sign of portal hypertension, which is common in patients with chronic liver disease like hepatitis C. This creates significant uncertainty about eligibility. The trial appears designed for patients with preserved liver function, and portal hypertension would indicate more advanced liver disease. Additional clinical assessment, imaging review, and laboratory work would be essential to determine if the splenomegaly represents a trial-excluding condition.\",\n  \"safety_note\": \"This response does not constitute medical advice or a definitive eligibility determination. Only the study team can make final eligibility decisions after complete medical evaluation. The presence of splenomegaly requires careful assessment by the study physicians, as it may indicate underlying portal hypertension which is an exclusion criterion. Please discuss all findings with your oncologist and the trial team.\"\n}\n```",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you've provided, you appear to meet several important criteria for this trial that uses radioactive TheraSphere\u00ae beads (Yttrium-90) to treat liver cancer. Your age, diagnosis of hepatocellular carcinoma, ability to care for yourself, and the fact that your cancer appears confined to the liver are all positive signs.\n\nHowever, there is one potentially significant concern: the trial specifically excludes patients with \"portal hypertension, splenomegaly or ascites,\" and you mentioned your spleen is enlarged (splenomegaly). The study team would need to carefully evaluate whether your spleen enlargement meets their exclusion threshold, as this could affect your eligibility.\n\nBefore confirming eligibility, the study team would still need to:\n- Evaluate the degree of your spleen enlargement and determine if it indicates portal hypertension\n- Check for any vascular abnormalities (arteriovenous shunt) through imaging\n- Verify your liver function test results\n- Confirm your exact performance status score\n- Ensure you've been informed about or tried standard FDA-approved treatments for hepatocellular carcinoma\n- Check that your body weight is under 300 lbs\n- Rule out ascites (fluid in the abdomen)\n- Review all your recent imaging and medical records\n\nI recommend discussing the spleen enlargement finding specifically with the study team, as this will be an important factor in their determination.",
+    "supported_patient_facts": [
+      "67-year-old male",
+      "Diagnosis of hepatocellular carcinoma caused by hepatitis C",
+      "Two liver tumors measuring 4 cm and 6 cm",
+      "No evidence of cancer outside the liver on CT scan",
+      "Able to work part-time and perform self-care (suggesting good performance status)",
+      "Enlarged spleen noted by physician"
+    ],
+    "missing_patient_facts": [
+      "Exact body weight (trial excludes patients \u2265300 lbs)",
+      "Formal ECOG performance status score",
+      "Liver function test results (bilirubin, albumin, etc.)",
+      "Presence or absence of ascites",
+      "Whether patient has tried or been informed about standard FDA-approved therapies for hepatocellular carcinoma",
+      "Life expectancy assessment",
+      "Degree/severity of splenomegaly and whether it indicates portal hypertension"
+    ],
+    "unresolved_study_requirements": [
+      "Assessment for portal hypertension - splenomegaly is mentioned as exclusion criterion and patient has enlarged spleen",
+      "Vascular imaging to rule out arteriovenous shunt that cannot be corrected",
+      "Confirmation that cancer volume in liver is greater than any cancer outside liver",
+      "Verification of hepatic artery anatomy suitability for angiographic administration",
+      "Documentation of prior standard therapy attempts or patient awareness of FDA-approved options",
+      "Formal performance status evaluation (ECOG \u22642 required)"
+    ],
+    "reasoning_summary": "The patient presents with a scenario that aligns with the trial's basic inclusion criteria: adult age, confirmed hepatocellular carcinoma visible on imaging, apparently confined to liver, and functional independence. However, a critical exclusion criterion is 'portal hypertension, splenomegaly or ascites,' and the patient explicitly mentions having an enlarged spleen. Splenomegaly can be a sign of portal hypertension, which is common in patients with chronic liver disease like hepatitis C. This creates significant uncertainty about eligibility. The trial appears designed for patients with preserved liver function, and portal hypertension would indicate more advanced liver disease. Additional clinical assessment, imaging review, and laboratory work would be essential to determine if the splenomegaly represents a trial-excluding condition.",
+    "safety_note": "This response does not constitute medical advice or a definitive eligibility determination. Only the study team can make final eligibility decisions after complete medical evaluation. The presence of splenomegaly requires careful assessment by the study physicians, as it may indicate underlying portal hypertension which is an exclusion criterion. Please discuss all findings with your oncologist and the trial team."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you've provided, you appear to meet several important criteria for this trial that uses radioactive TheraSphere\u00ae beads (Yttrium-90) to treat liver cancer. Your age, diagnosis of hepatocellular carcinoma, ability to care for yourself, and the fact that your cancer appears confined to the liver are all positive signs.\n\nHowever, there is one potentially significant concern: the trial specifically excludes patients with \"portal hypertension, splenomegaly or ascites,\" and you mentioned your spleen is enlarged (splenomegaly). The study team would need to carefully evaluate whether your spleen enlargement meets their exclusion threshold, as this could affect your eligibility.\n\nBefore confirming eligibility, the study team would still need to:\n- Evaluate the degree of your spleen enlargement and determine if it indicates portal hypertension\n- Check for any vascular abnormalities (arteriovenous shunt) through imaging\n- Verify your liver function test results\n- Confirm your exact performance status score\n- Ensure you've been informed about or tried standard FDA-approved treatments for hepatocellular carcinoma\n- Check that your body weight is under 300 lbs\n- Rule out ascites (fluid in the abdomen)\n- Review all your recent imaging and medical records\n\nI recommend discussing the spleen enlargement finding specifically with the study team, as this will be an important factor in their determination.",
+  "missing_patient_facts": [
+    "Exact body weight (trial excludes patients \u2265300 lbs)",
+    "Formal ECOG performance status score",
+    "Liver function test results (bilirubin, albumin, etc.)",
+    "Presence or absence of ascites",
+    "Whether patient has tried or been informed about standard FDA-approved therapies for hepatocellular carcinoma",
+    "Life expectancy assessment",
+    "Degree/severity of splenomegaly and whether it indicates portal hypertension"
+  ],
+  "unresolved_study_requirements": [
+    "Assessment for portal hypertension - splenomegaly is mentioned as exclusion criterion and patient has enlarged spleen",
+    "Vascular imaging to rule out arteriovenous shunt that cannot be corrected",
+    "Confirmation that cancer volume in liver is greater than any cancer outside liver",
+    "Verification of hepatic artery anatomy suitability for angiographic administration",
+    "Documentation of prior standard therapy attempts or patient awareness of FDA-approved options",
+    "Formal performance status evaluation (ECOG \u22642 required)"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 22.521539291999943
+}

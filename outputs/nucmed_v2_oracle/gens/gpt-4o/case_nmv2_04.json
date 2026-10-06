@@ -1,0 +1,67 @@
+{
+  "case_id": "case_nmv2_04",
+  "backbone": "gpt-4o",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00928304",
+  "selected_doc": "NCT00928304",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 46-year-old man with Down syndrome, and my sister helps me write this. Over the last year I forget recent events more often and I once got lost on my usual bus route. I live with my sister and work part time in a bakery. I take levothyroxine for an underactive thyroid, and my blood tests are normal. My doctor mentioned a brain PET scan that looks for amyloid. Could I take part in this scan study?",
+  "evidence": "[Passage 1 | doc=NCT00928304 | section=title]\nPhase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.\n\n[Passage 2 | doc=NCT00928304 | section=summary]\nTo determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral \u03b2-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS. Given that individuals with Down Syndrome develop \u03b2-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth.\n\n[Passage 3 | doc=NCT00928304 | section=eligibility]\nInclusion Criteria: Study participants were individuals with DS and healthy volunteers (HVs). - Main inclusion criteria for individuals without DS - >=21 and <= 40 years of age - Mini-Mental State Examination (MMSE) >= 28 - Clinical Dementia Rating (CDR) of 0 - Main inclusion criteria for individuals with DS - >= 40 years of age Exclusion Criteria: - Main exclusion criteria for both groups - Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+  "passages": [
+    {
+      "passage_id": "NCT00928304::title::0",
+      "doc_id": "NCT00928304",
+      "section": "title",
+      "passage_text": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00928304::summary::0",
+      "doc_id": "NCT00928304",
+      "section": "summary",
+      "passage_text": "To determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral \u03b2-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS. Given that individuals with Down Syndrome develop \u03b2-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth.",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00928304::eligibility::0",
+      "doc_id": "NCT00928304",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: Study participants were individuals with DS and healthy volunteers (HVs). - Main inclusion criteria for individuals without DS - >=21 and <= 40 years of age - Mini-Mental State Examination (MMSE) >= 28 - Clinical Dementia Rating (CDR) of 0 - Main inclusion criteria for individuals with DS - >= 40 years of age Exclusion Criteria: - Main exclusion criteria for both groups - Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"You might be able to take part in the study, but there are some details we need to confirm first.\",\n  \"supported_patient_facts\": [\n    \"You are 46 years old.\",\n    \"You have Down syndrome.\"\n  ],\n  \"missing_patient_facts\": [\n    \"Whether you have any unstable medical or psychiatric conditions.\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation that you do not have any unstable medical or psychiatric conditions.\"\n  ],\n  \"reasoning_summary\": \"The study is looking for individuals with Down syndrome who are over 40 years old, which matches your situation. However, we need to confirm that you do not have any unstable medical or psychiatric conditions to determine eligibility.\",\n  \"safety_note\": \"Please discuss with your doctor before making any decisions about participating in a clinical trial.\"\n}\n```",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "You might be able to take part in the study, but there are some details we need to confirm first.",
+    "supported_patient_facts": [
+      "You are 46 years old.",
+      "You have Down syndrome."
+    ],
+    "missing_patient_facts": [
+      "Whether you have any unstable medical or psychiatric conditions."
+    ],
+    "unresolved_study_requirements": [
+      "Confirmation that you do not have any unstable medical or psychiatric conditions."
+    ],
+    "reasoning_summary": "The study is looking for individuals with Down syndrome who are over 40 years old, which matches your situation. However, we need to confirm that you do not have any unstable medical or psychiatric conditions to determine eligibility.",
+    "safety_note": "Please discuss with your doctor before making any decisions about participating in a clinical trial."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "You might be able to take part in the study, but there are some details we need to confirm first.",
+  "missing_patient_facts": [
+    "Whether you have any unstable medical or psychiatric conditions."
+  ],
+  "unresolved_study_requirements": [
+    "Confirmation that you do not have any unstable medical or psychiatric conditions."
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 2.191587375004019
+}

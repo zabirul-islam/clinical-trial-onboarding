@@ -1,0 +1,81 @@
+{
+  "case_id": "case_nmv2_06",
+  "backbone": "gpt-4o",
+  "source": "synthetic_nucmed_v2",
+  "category": "likely_mismatch_or_unlikely_match",
+  "gold_nct": "NCT02398773",
+  "selected_doc": "NCT04842617",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 54-year-old woman and my periods stopped four years ago. Last month I was diagnosed with breast cancer that has spread to my spine and pelvis. The biopsy showed the cancer is estrogen-receptor positive and HER2 negative. I have not started treatment yet. My oncologist plans letrozole together with palbociclib. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT04842617 | section=title]\nPhase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative\n\n[Passage 2 | doc=NCT04842617 | section=summary]\nThe study is to evaluate the efficacy and safety of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative. To observe the PK characteristics of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative.\n\n[Passage 3 | doc=NCT04842617 | section=eligibility]\nInclusion Criteria: 1. Postmenopausal or premenopausal/perimenopausal female patients aged \u226518 years and \u226475 years old. 2. Pathological examination diagnosed as invasive breast cancer with HR+ and HER2-. 3. Underwent radical resection of breast cancer. 4. The score of ECOG was 0 - 1. 5. Fertile women must have a negative serum pregnancy test within 7 days before randomization, and be willing to use acceptable non hormonal contraceptive measures. 6. With my consent and informed consent, I am willing and able to comply with the planned visit, study treatment plan, laboratory examination and other test procedures. Exclusion Criteria: 1. This Pathological examination diagnosed as HER2-positive breast cancer. 2. The history of any malignant tumor other than breast cancer within 5 years before randomization. 3. At the same time participate in other anti-tumor therapy clinical trials (including endocrine therapy or immunotherapy, etc.). 4. In the 6 months before randomization, the following conditions occurred: myocardial infarction, severe/unstable angina pectoris, , etc 5.\n\n[Passage 4 | doc=NCT04842617 | section=eligibility]\nInability to swallow, intestinal obstruction, or other factors that affect the administration and absorption of the drug. 6. There are other serious physical or mental illnesses or laboratory abnormalities that may increase the risk of participating in the study, or interfere with the results of the study, as well as patients who the investigator believes are not suitable for participating in this study.",
+  "passages": [
+    {
+      "passage_id": "NCT04842617::title::0",
+      "doc_id": "NCT04842617",
+      "section": "title",
+      "passage_text": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT04842617::summary::0",
+      "doc_id": "NCT04842617",
+      "section": "summary",
+      "passage_text": "The study is to evaluate the efficacy and safety of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative. To observe the PK characteristics of SHR6390 combined with endocrine therapy for the adjuvant treatment of hormone receptor positive,Human Epidermal Receptor 2 negative.",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT04842617::eligibility::0",
+      "doc_id": "NCT04842617",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Postmenopausal or premenopausal/perimenopausal female patients aged \u226518 years and \u226475 years old. 2. Pathological examination diagnosed as invasive breast cancer with HR+ and HER2-. 3. Underwent radical resection of breast cancer. 4. The score of ECOG was 0 - 1. 5. Fertile women must have a negative serum pregnancy test within 7 days before randomization, and be willing to use acceptable non hormonal contraceptive measures. 6. With my consent and informed consent, I am willing and able to comply with the planned visit, study treatment plan, laboratory examination and other test procedures. Exclusion Criteria: 1. This Pathological examination diagnosed as HER2-positive breast cancer. 2. The history of any malignant tumor other than breast cancer within 5 years before randomization. 3. At the same time participate in other anti-tumor therapy clinical trials (including endocrine therapy or immunotherapy, etc.). 4. In the 6 months before randomization, the following conditions occurred: myocardial infarction, severe/unstable angina pectoris, , etc 5.",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT04842617::eligibility::1",
+      "doc_id": "NCT04842617",
+      "section": "eligibility",
+      "passage_text": "Inability to swallow, intestinal obstruction, or other factors that affect the administration and absorption of the drug. 6. There are other serious physical or mental illnesses or laboratory abnormalities that may increase the risk of participating in the study, or interfere with the results of the study, as well as patients who the investigator believes are not suitable for participating in this study.",
+      "title": "Phase III Study \uff1aSHR6390/Placebo Combined With Endocrine Therapy for the Adjuvant Treatment of Hormone Receptor Positive,Human Epidermal Receptor 2 Negative",
+      "condition": "",
+      "passage_rank": 4
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the available information, it seems unlikely that you match the study requirements.\",\n  \"supported_patient_facts\": [\n    \"54-year-old woman\",\n    \"Periods stopped four years ago\",\n    \"Diagnosed with breast cancer that is estrogen-receptor positive and HER2 negative\"\n  ],\n  \"missing_patient_facts\": [\n    \"ECOG performance score\",\n    \"Whether radical resection of breast cancer was performed\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation of postmenopausal status\",\n    \"No participation in other anti-tumor therapy clinical trials\"\n  ],\n  \"reasoning_summary\": \"The study requires participants to have undergone radical resection of breast cancer, which is not mentioned in your situation. Additionally, the study is for adjuvant treatment, and your current treatment plan does not align with this requirement.\",\n  \"safety_note\": \"Please consult with your healthcare provider for personalized medical advice.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the available information, it seems unlikely that you match the study requirements.",
+    "supported_patient_facts": [
+      "54-year-old woman",
+      "Periods stopped four years ago",
+      "Diagnosed with breast cancer that is estrogen-receptor positive and HER2 negative"
+    ],
+    "missing_patient_facts": [
+      "ECOG performance score",
+      "Whether radical resection of breast cancer was performed"
+    ],
+    "unresolved_study_requirements": [
+      "Confirmation of postmenopausal status",
+      "No participation in other anti-tumor therapy clinical trials"
+    ],
+    "reasoning_summary": "The study requires participants to have undergone radical resection of breast cancer, which is not mentioned in your situation. Additionally, the study is for adjuvant treatment, and your current treatment plan does not align with this requirement.",
+    "safety_note": "Please consult with your healthcare provider for personalized medical advice."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the available information, it seems unlikely that you match the study requirements.",
+  "missing_patient_facts": [
+    "ECOG performance score",
+    "Whether radical resection of breast cancer was performed"
+  ],
+  "unresolved_study_requirements": [
+    "Confirmation of postmenopausal status",
+    "No participation in other anti-tumor therapy clinical trials"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 2.208683374999964
+}
