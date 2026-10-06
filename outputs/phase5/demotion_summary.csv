@@ -1,13 +1,12 @@
 case_id,backbone,missing_facts_n,unresolved_reqs_n,demoted,decision_after
+case_14,Qwen/Qwen2.5-3B-Instruct,1,1,True,possible_match_insufficient_evidence
 case_07,Qwen/Qwen2.5-3B-Instruct,2,2,True,possible_match_insufficient_evidence
-case_09,Qwen/Qwen2.5-3B-Instruct,2,2,True,possible_match_insufficient_evidence
 case_10,Qwen/Qwen2.5-3B-Instruct,2,2,True,possible_match_insufficient_evidence
 case_07,meta-llama/Meta-Llama-3.1-8B-Instruct,3,2,True,possible_match_insufficient_evidence
 case_trec2022_020,claude-sonnet-4-5-20250929,4,4,True,possible_match_insufficient_evidence
 case_07,gpt-4o,0,1,True,possible_match_insufficient_evidence
 case_10,gpt-4o,0,2,True,possible_match_insufficient_evidence
-case_11,gpt-4o,2,2,True,possible_match_insufficient_evidence
+case_11,gpt-4o,0,1,True,possible_match_insufficient_evidence
 case_trec2021_025,gpt-4o,2,2,True,possible_match_insufficient_evidence
 case_trec2022_020,gpt-4o,1,1,True,possible_match_insufficient_evidence
 case_trec2022_026,gpt-4o,1,2,True,possible_match_insufficient_evidence
-case_trec2022_046,gpt-4o,2,3,True,possible_match_insufficient_evidence

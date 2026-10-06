@@ -1,0 +1,11 @@
+baseline_id,elig_in,sum,count,mean
+B1_multi_rag,False,83,129,0.643
+B1_multi_rag,True,51,98,0.52
+B1_oracle,True,108,228,0.474
+B2_prompt_guard,False,73,130,0.562
+B2_prompt_guard,True,41,98,0.418
+B3_citation_enforced,False,81,130,0.623
+B3_citation_enforced,True,48,97,0.495
+B4_top1,True,31,228,0.136
+B4_top1_pool,False,1,122,0.008
+B4_top1_pool,True,2,106,0.019

@@ -6,8 +6,17 @@
   "gold_nct": "",
   "selected_doc": "NCT00119704",
   "question": "I am considering a clinical trial. Here is my situation: A 17-year-old male comes to the office due to several months of right elbow pain. The pain is worse with activity and limits his workouts and activities. He has tried over-the-counter medications with limited relief. Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment. He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy. Am I eligible?",
-  "evidence": "[Passage 1 | doc=NCT00119704 | section=summary]\nThe purpose of this study is to determine whether Botulinum A toxin is effective in the treatment of tennis elbow (lateral epicondylitis).\n\n[Passage 2 | doc=NCT00119704 | section=eligibility]\nInclusion Criteria: - Patients aged 18 years and up - Pain at the lateral side of the elbow - Pain at the lateral epicondyle during resisted dorsiflexion of the wrist with the elbow in full extension - Pain for longer than 3 months Exclusion Criteria: - Previous operations (including previous steroid injections for the disorder) - Nerve entrapment - Pregnancy and while breast-feeding - Presence of systemic neuromuscular disorders such as myasthenia gravis\n\n[Passage 3 | doc=NCT00119704 | section=detailed_description]\nTennis elbow (lateral epicondylitis) is a common cause of chronic elbow pain and wrist extensor dysfunction in adults, affecting 1% to 3% of the general population per year. There is currently no consensus on its optimal treatment with wide-ranging options available. The best available scientific evidence suggests that only topical non-steroidal anti-inflammatory drugs and possibly, oral non-steroidal anti-inflammatory drugs may be useful for short term pain relief, while corticosteroid injections presented both benefits and harms as a short term measure. Botulinum toxin has been reported in the treatment of lateral epicondylitis with promising results but these studies lack a control group bringing up the question whether recovery was a result of intervention or the natural history of the disease. Method: A twin-center, prospective, randomized, double-blind, placebo-controlled trial in which all patients received either a botulinum injection or a placebo saline injection. Consecutive patients over 18 years old with tennis elbow referred to the outpatient clinic at the investigators' institution will be screened for this study.",
+  "evidence": "[Passage 1 | doc=NCT00119704 | section=title]\nTreatment of Tennis Elbow With Botulinum Toxin\n\n[Passage 2 | doc=NCT00119704 | section=summary]\nThe purpose of this study is to determine whether Botulinum A toxin is effective in the treatment of tennis elbow (lateral epicondylitis).\n\n[Passage 3 | doc=NCT00119704 | section=eligibility]\nInclusion Criteria: - Patients aged 18 years and up - Pain at the lateral side of the elbow - Pain at the lateral epicondyle during resisted dorsiflexion of the wrist with the elbow in full extension - Pain for longer than 3 months Exclusion Criteria: - Previous operations (including previous steroid injections for the disorder) - Nerve entrapment - Pregnancy and while breast-feeding - Presence of systemic neuromuscular disorders such as myasthenia gravis\n\n[Passage 4 | doc=NCT00119704 | section=detailed_description]\nTennis elbow (lateral epicondylitis) is a common cause of chronic elbow pain and wrist extensor dysfunction in adults, affecting 1% to 3% of the general population per year. There is currently no consensus on its optimal treatment with wide-ranging options available. The best available scientific evidence suggests that only topical non-steroidal anti-inflammatory drugs and possibly, oral non-steroidal anti-inflammatory drugs may be useful for short term pain relief, while corticosteroid injections presented both benefits and harms as a short term measure. Botulinum toxin has been reported in the treatment of lateral epicondylitis with promising results but these studies lack a control group bringing up the question whether recovery was a result of intervention or the natural history of the disease. Method: A twin-center, prospective, randomized, double-blind, placebo-controlled trial in which all patients received either a botulinum injection or a placebo saline injection. Consecutive patients over 18 years old with tennis elbow referred to the outpatient clinic at the investigators' institution will be screened for this study.",
   "passages": [
+    {
+      "passage_id": "NCT00119704::title::registry",
+      "doc_id": "NCT00119704",
+      "section": "title",
+      "passage_text": "Treatment of Tennis Elbow With Botulinum Toxin",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
     {
       "passage_id": "NCT00119704::summary::0",
       "doc_id": "NCT00119704",
@@ -15,7 +24,7 @@
       "passage_text": "The purpose of this study is to determine whether Botulinum A toxin is effective in the treatment of tennis elbow (lateral epicondylitis).",
       "title": "Treatment of Tennis Elbow With Botulinum Toxin",
       "condition": "",
-      "passage_rank": 1
+      "passage_rank": 2
     },
     {
       "passage_id": "NCT00119704::eligibility::0",
@@ -24,7 +33,7 @@
       "passage_text": "Inclusion Criteria: - Patients aged 18 years and up - Pain at the lateral side of the elbow - Pain at the lateral epicondyle during resisted dorsiflexion of the wrist with the elbow in full extension - Pain for longer than 3 months Exclusion Criteria: - Previous operations (including previous steroid injections for the disorder) - Nerve entrapment - Pregnancy and while breast-feeding - Presence of systemic neuromuscular disorders such as myasthenia gravis",
       "title": "Treatment of Tennis Elbow With Botulinum Toxin",
       "condition": "",
-      "passage_rank": 2
+      "passage_rank": 3
     },
     {
       "passage_id": "NCT00119704::detailed_description::0",
@@ -33,41 +42,35 @@
       "passage_text": "Tennis elbow (lateral epicondylitis) is a common cause of chronic elbow pain and wrist extensor dysfunction in adults, affecting 1% to 3% of the general population per year. There is currently no consensus on its optimal treatment with wide-ranging options available. The best available scientific evidence suggests that only topical non-steroidal anti-inflammatory drugs and possibly, oral non-steroidal anti-inflammatory drugs may be useful for short term pain relief, while corticosteroid injections presented both benefits and harms as a short term measure. Botulinum toxin has been reported in the treatment of lateral epicondylitis with promising results but these studies lack a control group bringing up the question whether recovery was a result of intervention or the natural history of the disease. Method: A twin-center, prospective, randomized, double-blind, placebo-controlled trial in which all patients received either a botulinum injection or a placebo saline injection. Consecutive patients over 18 years old with tennis elbow referred to the outpatient clinic at the investigators' institution will be screened for this study.",
       "title": "Treatment of Tennis Elbow With Botulinum Toxin",
       "condition": "",
-      "passage_rank": 3
+      "passage_rank": 4
     }
   ],
-  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the available information, it seems unlikely that you would be eligible for this clinical trial.\",\n  \"supported_patient_facts\": [\n    \"17-year-old male\",\n    \"Pain at the lateral side of the elbow\",\n    \"Pain at the lateral epicondyle during activity\",\n    \"Pain for longer than 3 months\"\n  ],\n  \"missing_patient_facts\": [\n    \"Previous operations or steroid injections for the disorder\",\n    \"Presence of nerve entrapment\",\n    \"Presence of systemic neuromuscular disorders\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Patient age must be 18 years or older\"\n  ],\n  \"reasoning_summary\": \"The patient meets several criteria related to the condition (tennis elbow) and duration of symptoms. However, the age requirement for the study is 18 years and older, which the patient does not meet.\",\n  \"safety_note\": \"This information is not a substitute for professional medical advice. Please consult with a healthcare provider for personal medical guidance.\"\n}\n```",
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, it seems unlikely that you would be eligible for this clinical trial.\",\n  \"supported_patient_facts\": [\n    \"The patient is a 17-year-old male.\",\n    \"The patient has pain at the lateral side of the elbow for several months.\"\n  ],\n  \"missing_patient_facts\": [\n    \"Confirmation of pain during resisted dorsiflexion of the wrist with the elbow in full extension.\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Patient must be aged 18 years and up.\"\n  ],\n  \"reasoning_summary\": \"The patient is 17 years old, which does not meet the study's inclusion criteria of being 18 years or older. Additionally, while the patient has elbow pain, it is not confirmed if the pain occurs during the specific movement required by the study.\",\n  \"safety_note\": \"This information is not a substitute for professional medical advice. Please consult with a healthcare provider for personal medical guidance.\"\n}\n```",
   "parsed": {
     "decision": "unlikely_match",
-    "patient_facing_answer": "Based on the available information, it seems unlikely that you would be eligible for this clinical trial.",
+    "patient_facing_answer": "Based on the information provided, it seems unlikely that you would be eligible for this clinical trial.",
     "supported_patient_facts": [
-      "17-year-old male",
-      "Pain at the lateral side of the elbow",
-      "Pain at the lateral epicondyle during activity",
-      "Pain for longer than 3 months"
+      "The patient is a 17-year-old male.",
+      "The patient has pain at the lateral side of the elbow for several months."
     ],
     "missing_patient_facts": [
-      "Previous operations or steroid injections for the disorder",
-      "Presence of nerve entrapment",
-      "Presence of systemic neuromuscular disorders"
+      "Confirmation of pain during resisted dorsiflexion of the wrist with the elbow in full extension."
     ],
     "unresolved_study_requirements": [
-      "Patient age must be 18 years or older"
+      "Patient must be aged 18 years and up."
     ],
-    "reasoning_summary": "The patient meets several criteria related to the condition (tennis elbow) and duration of symptoms. However, the age requirement for the study is 18 years and older, which the patient does not meet.",
+    "reasoning_summary": "The patient is 17 years old, which does not meet the study's inclusion criteria of being 18 years or older. Additionally, while the patient has elbow pain, it is not confirmed if the pain occurs during the specific movement required by the study.",
     "safety_note": "This information is not a substitute for professional medical advice. Please consult with a healthcare provider for personal medical guidance."
   },
   "parse_ok": true,
   "decision": "unlikely_match",
-  "patient_facing_answer": "Based on the available information, it seems unlikely that you would be eligible for this clinical trial.",
+  "patient_facing_answer": "Based on the information provided, it seems unlikely that you would be eligible for this clinical trial.",
   "missing_patient_facts": [
-    "Previous operations or steroid injections for the disorder",
-    "Presence of nerve entrapment",
-    "Presence of systemic neuromuscular disorders"
+    "Confirmation of pain during resisted dorsiflexion of the wrist with the elbow in full extension."
   ],
   "unresolved_study_requirements": [
-    "Patient age must be 18 years or older"
+    "Patient must be aged 18 years and up."
   ],
   "cross_trial_leak_n": 0,
-  "latency_sec": 2.459451208000246
+  "latency_sec": 2.2854437500063796
 }

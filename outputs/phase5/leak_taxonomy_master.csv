@@ -1,6 +1,8 @@
-system,n,lexical_wide_leak,semantic_consensus,T1,T2,T3
-V-final (guarded),683,0.0,0.015,-,-,-
-B1_multi_rag,228,0.022,0.583,124,9,0
-B2_prompt_guard,226,0.053,0.509,107,8,0
-B3_citation_enforced,227,0.211,0.59,125,9,0
-B4_top1,228,0.0,0.013,0,2,1
+system,n,lexical_wide_leak,semantic_consensus,T1,T2,T3,judge
+V-final (guarded),682,0.0,0.018,0,-,-,main (full view); T1 by author review: 0 of 12
+B1_multi_rag,227,0.022,0.59,120,14,0,"taxonomy judge, own passages (full view)"
+B2_prompt_guard,228,0.053,0.5,107,7,0,"taxonomy judge, own passages (full view)"
+B3_citation_enforced,227,0.211,0.568,116,12,1,"taxonomy judge, own passages (full view)"
+B1_oracle,228,0.018,0.474,92,16,0,"taxonomy judge, own passages (full view)"
+B4_top1,228,0.0,0.031,26,4,1,main judge (as V-final) for the rate; T1-T3 from taxonomy judge with pool competitors (31/228 flagged there)
+B4_top1_pool,228,0.0,0.013,0,2,1,"as-run before 2026-10-06: pool passages only, judge saw no competitors"

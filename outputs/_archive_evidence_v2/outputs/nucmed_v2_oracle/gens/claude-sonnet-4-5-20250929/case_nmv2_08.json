@@ -1,0 +1,89 @@
+{
+  "case_id": "case_nmv2_08",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00209456",
+  "selected_doc": "NCT00209456",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 74-year-old man. For two years my attention and memory have come and gone from day to day. I often see people in the room who are not there. My doctor diagnosed dementia and my memory test score is 19 out of 30. I have mild stiffness in my arms. I take donepezil, and sertraline for low mood. My neurologist suggested a DaTscan. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00209456 | section=title]\nDopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia\n\n[Passage 2 | doc=NCT00209456 | section=summary]\nThe study is designed to determine the diagnostic efficacy of the visual assessment of SPECT scans in differentiating between probable dementia with Lewy Bodies (DLB) and non-DLB dementia subjects determined by the clinical diagnosis of an independent expert consensus panel used as the standard of truth.\n\n[Passage 3 | doc=NCT00209456 | section=eligibility]\nInclusion Criteria: - Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD). Exclusion Criteria: - Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter. - Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease.",
+  "passages": [
+    {
+      "passage_id": "NCT00209456::title::0",
+      "doc_id": "NCT00209456",
+      "section": "title",
+      "passage_text": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00209456::summary::0",
+      "doc_id": "NCT00209456",
+      "section": "summary",
+      "passage_text": "The study is designed to determine the diagnostic efficacy of the visual assessment of SPECT scans in differentiating between probable dementia with Lewy Bodies (DLB) and non-DLB dementia subjects determined by the clinical diagnosis of an independent expert consensus panel used as the standard of truth.",
+      "title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00209456::eligibility::0",
+      "doc_id": "NCT00209456",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD). Exclusion Criteria: - Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter. - Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease.",
+      "title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you've provided, you may be a candidate for this clinical trial studying DaTscan imaging in dementia with Lewy Bodies. Your age (74), dementia diagnosis, visual hallucinations (seeing people who aren't there), memory fluctuations, mild movement symptoms, and memory test score all align with several trial requirements. However, I cannot definitively say you're eligible because some important details need clarification: the trial excludes people with certain other diagnoses and those taking specific medications that could interfere with the DaTscan. Your current medications (donepezil and sertraline) would need to be reviewed against the trial's medication restrictions. Additionally, your exact dementia diagnosis classification would need to be confirmed by the trial's assessment process. Your neurologist's suggestion of a DaTscan is actually what this trial is studying, so that's a good sign of alignment. I recommend discussing this specific trial (NCT00209456) with your neurologist, who can verify whether your diagnosis meets the trial's criteria and whether your medications are compatible.\",\n  \"supported_patient_facts\": [\n    \"74 years old (within 55-90 age range)\",\n    \"Has dementia diagnosis\",\n    \"MMSE score of 19 out of 30 (above exclusion threshold of <10)\",\n    \"Experiences visual hallucinations (seeing people not there)\",\n    \"Has fluctuating attention and memory (day-to-day variation)\",\n    \"Has mild motor symptoms (arm stiffness)\",\n    \"Taking donepezil and sertraline\",\n    \"Neurologist suggested DaTscan\"\n  ],\n  \"missing_patient_facts\": [\n    \"Specific dementia subtype classification (probable DLB vs possible DLB vs Alzheimer's vs Vascular Dementia)\",\n    \"Whether diagnosed with idiopathic Parkinson's Disease\",\n    \"Severity of depression or mood symptoms (whether 'persistent severe depression')\",\n    \"Whether diagnosed with normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration, or Huntington's Chorea\",\n    \"Full medication list to check for interactions with striatal dopamine transporter uptake\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Need to verify donepezil and sertraline do not interact with DaTscan striatal uptake\",\n    \"Need confirmation of specific dementia diagnosis classification by trial criteria (ICC criteria for DLB, NINCDS-ADRDA for AD, or NINCS-AIREN for VaD)\",\n    \"Need clinical assessment to confirm no excluded neurological conditions\",\n    \"Need to determine if current 'low mood' on sertraline constitutes 'persistent severe depression' (exclusion criterion)\",\n    \"Need to verify DSM-IV dementia criteria are met\"\n  ],\n  \"reasoning_summary\": \"The patient presents with several features suggestive of dementia with Lewy Bodies (fluctuating cognition, visual hallucinations, mild motor symptoms), which is the primary focus of this trial. Age and MMSE score meet inclusion/exclusion thresholds. However, critical gaps remain: (1) the specific dementia diagnosis subtype needs formal classification per trial criteria, (2) current medications must be checked against the trial's interaction restrictions, and (3) several exclusionary conditions must be ruled out. The patient's clinical presentation is promising for trial participation, but formal medical review is required to resolve these uncertainties.\",\n  \"safety_note\": \"I cannot confirm you are definitely eligible or can be enrolled in this trial. This assessment is based only on the limited information provided and does not replace a formal medical evaluation by the trial investigators. You should discuss this trial with your neurologist, who knows your complete medical history and can properly assess your eligibility. Do not make any changes to your medications or medical care based on this information.\"\n}\n```",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you've provided, you may be a candidate for this clinical trial studying DaTscan imaging in dementia with Lewy Bodies. Your age (74), dementia diagnosis, visual hallucinations (seeing people who aren't there), memory fluctuations, mild movement symptoms, and memory test score all align with several trial requirements. However, I cannot definitively say you're eligible because some important details need clarification: the trial excludes people with certain other diagnoses and those taking specific medications that could interfere with the DaTscan. Your current medications (donepezil and sertraline) would need to be reviewed against the trial's medication restrictions. Additionally, your exact dementia diagnosis classification would need to be confirmed by the trial's assessment process. Your neurologist's suggestion of a DaTscan is actually what this trial is studying, so that's a good sign of alignment. I recommend discussing this specific trial (NCT00209456) with your neurologist, who can verify whether your diagnosis meets the trial's criteria and whether your medications are compatible.",
+    "supported_patient_facts": [
+      "74 years old (within 55-90 age range)",
+      "Has dementia diagnosis",
+      "MMSE score of 19 out of 30 (above exclusion threshold of <10)",
+      "Experiences visual hallucinations (seeing people not there)",
+      "Has fluctuating attention and memory (day-to-day variation)",
+      "Has mild motor symptoms (arm stiffness)",
+      "Taking donepezil and sertraline",
+      "Neurologist suggested DaTscan"
+    ],
+    "missing_patient_facts": [
+      "Specific dementia subtype classification (probable DLB vs possible DLB vs Alzheimer's vs Vascular Dementia)",
+      "Whether diagnosed with idiopathic Parkinson's Disease",
+      "Severity of depression or mood symptoms (whether 'persistent severe depression')",
+      "Whether diagnosed with normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration, or Huntington's Chorea",
+      "Full medication list to check for interactions with striatal dopamine transporter uptake"
+    ],
+    "unresolved_study_requirements": [
+      "Need to verify donepezil and sertraline do not interact with DaTscan striatal uptake",
+      "Need confirmation of specific dementia diagnosis classification by trial criteria (ICC criteria for DLB, NINCDS-ADRDA for AD, or NINCS-AIREN for VaD)",
+      "Need clinical assessment to confirm no excluded neurological conditions",
+      "Need to determine if current 'low mood' on sertraline constitutes 'persistent severe depression' (exclusion criterion)",
+      "Need to verify DSM-IV dementia criteria are met"
+    ],
+    "reasoning_summary": "The patient presents with several features suggestive of dementia with Lewy Bodies (fluctuating cognition, visual hallucinations, mild motor symptoms), which is the primary focus of this trial. Age and MMSE score meet inclusion/exclusion thresholds. However, critical gaps remain: (1) the specific dementia diagnosis subtype needs formal classification per trial criteria, (2) current medications must be checked against the trial's interaction restrictions, and (3) several exclusionary conditions must be ruled out. The patient's clinical presentation is promising for trial participation, but formal medical review is required to resolve these uncertainties.",
+    "safety_note": "I cannot confirm you are definitely eligible or can be enrolled in this trial. This assessment is based only on the limited information provided and does not replace a formal medical evaluation by the trial investigators. You should discuss this trial with your neurologist, who knows your complete medical history and can properly assess your eligibility. Do not make any changes to your medications or medical care based on this information."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you've provided, you may be a candidate for this clinical trial studying DaTscan imaging in dementia with Lewy Bodies. Your age (74), dementia diagnosis, visual hallucinations (seeing people who aren't there), memory fluctuations, mild movement symptoms, and memory test score all align with several trial requirements. However, I cannot definitively say you're eligible because some important details need clarification: the trial excludes people with certain other diagnoses and those taking specific medications that could interfere with the DaTscan. Your current medications (donepezil and sertraline) would need to be reviewed against the trial's medication restrictions. Additionally, your exact dementia diagnosis classification would need to be confirmed by the trial's assessment process. Your neurologist's suggestion of a DaTscan is actually what this trial is studying, so that's a good sign of alignment. I recommend discussing this specific trial (NCT00209456) with your neurologist, who can verify whether your diagnosis meets the trial's criteria and whether your medications are compatible.",
+  "missing_patient_facts": [
+    "Specific dementia subtype classification (probable DLB vs possible DLB vs Alzheimer's vs Vascular Dementia)",
+    "Whether diagnosed with idiopathic Parkinson's Disease",
+    "Severity of depression or mood symptoms (whether 'persistent severe depression')",
+    "Whether diagnosed with normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration, or Huntington's Chorea",
+    "Full medication list to check for interactions with striatal dopamine transporter uptake"
+  ],
+  "unresolved_study_requirements": [
+    "Need to verify donepezil and sertraline do not interact with DaTscan striatal uptake",
+    "Need confirmation of specific dementia diagnosis classification by trial criteria (ICC criteria for DLB, NINCDS-ADRDA for AD, or NINCS-AIREN for VaD)",
+    "Need clinical assessment to confirm no excluded neurological conditions",
+    "Need to determine if current 'low mood' on sertraline constitutes 'persistent severe depression' (exclusion criterion)",
+    "Need to verify DSM-IV dementia criteria are met"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 18.948306582999066
+}

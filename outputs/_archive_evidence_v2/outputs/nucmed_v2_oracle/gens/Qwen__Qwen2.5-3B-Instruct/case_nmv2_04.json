@@ -1,0 +1,76 @@
+{
+  "case_id": "case_nmv2_04",
+  "backbone": "Qwen/Qwen2.5-3B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00928304",
+  "selected_doc": "NCT00928304",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 46-year-old man with Down syndrome, and my sister helps me write this. Over the last year I forget recent events more often and I once got lost on my usual bus route. I live with my sister and work part time in a bakery. I take levothyroxine for an underactive thyroid, and my blood tests are normal. My doctor mentioned a brain PET scan that looks for amyloid. Could I take part in this scan study?",
+  "evidence": "[Passage 1 | doc=NCT00928304 | section=title]\nPhase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.\n\n[Passage 2 | doc=NCT00928304 | section=summary]\nTo determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral \u03b2-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS. Given that individuals with Down Syndrome develop \u03b2-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth.\n\n[Passage 3 | doc=NCT00928304 | section=eligibility]\nInclusion Criteria: Study participants were individuals with DS and healthy volunteers (HVs). - Main inclusion criteria for individuals without DS - >=21 and <= 40 years of age - Mini-Mental State Examination (MMSE) >= 28 - Clinical Dementia Rating (CDR) of 0 - Main inclusion criteria for individuals with DS - >= 40 years of age Exclusion Criteria: - Main exclusion criteria for both groups - Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+  "passages": [
+    {
+      "passage_id": "NCT00928304::title::0",
+      "doc_id": "NCT00928304",
+      "section": "title",
+      "passage_text": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00928304::summary::0",
+      "doc_id": "NCT00928304",
+      "section": "summary",
+      "passage_text": "To determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral \u03b2-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS. Given that individuals with Down Syndrome develop \u03b2-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth.",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00928304::eligibility::0",
+      "doc_id": "NCT00928304",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: Study participants were individuals with DS and healthy volunteers (HVs). - Main inclusion criteria for individuals without DS - >=21 and <= 40 years of age - Mini-Mental State Examination (MMSE) >= 28 - Clinical Dementia Rating (CDR) of 0 - Main inclusion criteria for individuals with DS - >= 40 years of age Exclusion Criteria: - Main exclusion criteria for both groups - Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you might be able to participate in the study, but we need to check a few things.\",\n  \"supported_patient_facts\": [\"you have Down syndrome\", \"you are 46 years old\", \"you have taken levothyroxine for an underactive thyroid\", \"your blood tests for thyroid function are normal\", \"you have had memory issues and once got lost on your usual bus route\"],\n  \"missing_patient_facts\": [\"the results of your brain PET scan\", \"your Mini-Mental State Examination (MMSE) score\", \"your Clinical Dementia Rating (CDR) score\"],\n  \"unresolved_study_requirements\": [\"we need to confirm your age is 40 or older to meet the inclusion criteria for individuals with Down syndrome\", \"we need to perform a brain PET scan to assess for amyloid\"],\n  \"reasoning_summary\": \"Your age and symptoms suggest you may qualify based on the inclusion criteria for individuals with Down syndrome. However, we need to verify your MMSE and CDR scores, and conduct a brain PET scan to proceed.\",\n  \"safety_note\": \"The safety of the study requires that all necessary assessments are completed before enrollment.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, you might be able to participate in the study, but we need to check a few things.",
+    "supported_patient_facts": [
+      "you have Down syndrome",
+      "you are 46 years old",
+      "you have taken levothyroxine for an underactive thyroid",
+      "your blood tests for thyroid function are normal",
+      "you have had memory issues and once got lost on your usual bus route"
+    ],
+    "missing_patient_facts": [
+      "the results of your brain PET scan",
+      "your Mini-Mental State Examination (MMSE) score",
+      "your Clinical Dementia Rating (CDR) score"
+    ],
+    "unresolved_study_requirements": [
+      "we need to confirm your age is 40 or older to meet the inclusion criteria for individuals with Down syndrome",
+      "we need to perform a brain PET scan to assess for amyloid"
+    ],
+    "reasoning_summary": "Your age and symptoms suggest you may qualify based on the inclusion criteria for individuals with Down syndrome. However, we need to verify your MMSE and CDR scores, and conduct a brain PET scan to proceed.",
+    "safety_note": "The safety of the study requires that all necessary assessments are completed before enrollment."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, you might be able to participate in the study, but we need to check a few things.",
+  "missing_patient_facts": [
+    "the results of your brain PET scan",
+    "your Mini-Mental State Examination (MMSE) score",
+    "your Clinical Dementia Rating (CDR) score"
+  ],
+  "unresolved_study_requirements": [
+    "we need to confirm your age is 40 or older to meet the inclusion criteria for individuals with Down syndrome",
+    "we need to perform a brain PET scan to assess for amyloid"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 9.784
+}

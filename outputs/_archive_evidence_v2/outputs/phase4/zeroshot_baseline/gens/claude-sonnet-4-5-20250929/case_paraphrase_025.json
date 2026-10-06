@@ -1,0 +1,113 @@
+{
+  "case_id": "case_paraphrase_025",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "paraphrase_trec2021",
+  "category": "consent_understanding",
+  "gold_nct": "",
+  "selected_doc": "NCT02629549",
+  "question": "I am considering a clinical trial. Here is my situation: A 35-year-old woman presents with history of acne and mild hirsutism. The primary evaluation revealed elevated testosterone levels. She recently noticed gradual enlargement of her hands and feet and recognized that her ring is getting small for her finger. There is some irregularity in her menstrual cycle as well as some nipple discharge. She also has positive history for snoring and headache. The physical examination revealed subtle facial features of acromegaly and prognathism. Visual fields are normal by confrontation. Hirsutism, soft tissue thickening and diaphoresis of the hands and feet are noted. Laboratory evaluation in the fasting state reveals IGF-1 of 968 ng/mL and random GH of 19.7 ng/mL. MRI reveals a macroadenoma with no invasion. She is on stable doses of octreotide LAR since her diagnosis was confirmed. She is married and has 2 children. She is using IUD as her contraceptive method. Before I agree to anything, what is the study team going to confirm with me?",
+  "evidence": "[Passage 1 | doc=NCT02629549 | section=summary]\nThe primary end-point of the study is to determine the specificity and sensitivity of OTL38 in identifying pituitary adenomas when excited by an imaging probe. The investigators intend to enroll 50 patients in this study. The study is focusing on patients presenting with suspected pituitary adenomas who are considered to be good surgical candidates.\n\n[Passage 2 | doc=NCT02629549 | section=eligibility]\nInclusion Criteria: 1. Adult patients over 18 years of age 2. Patients presenting with a pituitary nodule presumed to be resectable on pre-operative assessment 3. Good operative candidate 4. Subject capable of giving informed consent and participating in the process of consent. Exclusion Criteria: 1. Pregnant women as determined by urinary or serum beta human chorionic gonadotropin (hCG) within 72 hours of surgery 2. Patients with a history of anaphylactic reactions to OTL38 3. Patients with a known allergy to Benadryl 4. Previous exposure to OTL38\n\n[Passage 3 | doc=NCT02629549 | section=detailed_description]\nPituitary adenomas have an estimated prevalence in the population of approximately 10%, and although they are predominantly benign tumors, they can cause significant disability from mass effect (visual field deficits and cranial nerve deficits) and from hypersecretory syndromes (Cushing's disease, acromegaly, hyperprolactinemia). Approximately 30% of all pituitary adenomas are nonfunctioning or endocrinologically silent, and despite the lack of hormonal overexpression they represent the great majority of patients of who undergo surgery given the threat of apoplexy and compression of adjacent neural structures. Surgical resection via transsphenoidal surgery remains the primary treatment modality for almost all pituitary adenomas except prolactinomas. Residual tumor, however, is quite common after surgical resection and is seen in up to 20% of surgical cases. By ensuring a negative margin through imaging during surgery, it would be possible to minimize the need for postoperative radiation therapy and/or radiosurgery and subsequent surgery as well.\n\n[Passage 4 | doc=NCT02629549 | section=detailed_description]\nGross total resection (GTR) of a pituitary adenoma is theoretically simple but practically difficult given the intimate association of the pituitary gland with critical neurovascular structures including the internal carotid artery, optic nerves, cavernous sinus contents and adjacent frontal lobe and third ventricle. In a recent meta-analysis, functioning pituitary adenoma (Cushing's disease, prolactinoma, acromegaly) was demonstrated to have a gross total resection rate of only 78% (n=664). In another review, tabulated through multiple studies, demonstrated that for nonfunctioning pituitary adenoma, gross total resection rate ranged from 66 to 93% (n=778). Moreover, a comparison of endoscopic and microscopic removal of pituitary adenoma found the gross total resection rate was 66% using endoscopic pituitary techniques. In this context of limited ability to achieve GTR, intraoperative MRI was introduced for assessment of the degree of resection for pituitary adenoma. The intraoperative MRI is expensive, cumbersome, and impractical. A simpler means of determining the degree of resection is greatly needed in the field of brain surgery, and specifically pituitary surgery.\n\n[Passage 5 | doc=NCT02629549 | section=detailed_description]\nPituitary adenomas are the ideal disease to investigate intra-operative imaging. Multiple studies have demonstrated that nonfunctioning pituitary adenomas express folate receptor alpha (FR\u03b1), therefore making folate receptors (FR) the ideal targets for imaging agents. While folate will initially distribute to all cells, redistribution, metabolism, and excretion will eliminate most of this agent from healthy tissues within 2-3 hours. Tumor cells that over express FR\u03b1 will retain folate and any fluorescent labeled folate conjugate (such as OTL38) and internalize this.",
+  "passages": [
+    {
+      "passage_id": "NCT02629549::summary::0",
+      "doc_id": "NCT02629549",
+      "section": "summary",
+      "passage_text": "The primary end-point of the study is to determine the specificity and sensitivity of OTL38 in identifying pituitary adenomas when excited by an imaging probe. The investigators intend to enroll 50 patients in this study. The study is focusing on patients presenting with suspected pituitary adenomas who are considered to be good surgical candidates.",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02629549::eligibility::0",
+      "doc_id": "NCT02629549",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Adult patients over 18 years of age 2. Patients presenting with a pituitary nodule presumed to be resectable on pre-operative assessment 3. Good operative candidate 4. Subject capable of giving informed consent and participating in the process of consent. Exclusion Criteria: 1. Pregnant women as determined by urinary or serum beta human chorionic gonadotropin (hCG) within 72 hours of surgery 2. Patients with a history of anaphylactic reactions to OTL38 3. Patients with a known allergy to Benadryl 4. Previous exposure to OTL38",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT02629549::detailed_description::0",
+      "doc_id": "NCT02629549",
+      "section": "detailed_description",
+      "passage_text": "Pituitary adenomas have an estimated prevalence in the population of approximately 10%, and although they are predominantly benign tumors, they can cause significant disability from mass effect (visual field deficits and cranial nerve deficits) and from hypersecretory syndromes (Cushing's disease, acromegaly, hyperprolactinemia). Approximately 30% of all pituitary adenomas are nonfunctioning or endocrinologically silent, and despite the lack of hormonal overexpression they represent the great majority of patients of who undergo surgery given the threat of apoplexy and compression of adjacent neural structures. Surgical resection via transsphenoidal surgery remains the primary treatment modality for almost all pituitary adenomas except prolactinomas. Residual tumor, however, is quite common after surgical resection and is seen in up to 20% of surgical cases. By ensuring a negative margin through imaging during surgery, it would be possible to minimize the need for postoperative radiation therapy and/or radiosurgery and subsequent surgery as well.",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT02629549::detailed_description::1",
+      "doc_id": "NCT02629549",
+      "section": "detailed_description",
+      "passage_text": "Gross total resection (GTR) of a pituitary adenoma is theoretically simple but practically difficult given the intimate association of the pituitary gland with critical neurovascular structures including the internal carotid artery, optic nerves, cavernous sinus contents and adjacent frontal lobe and third ventricle. In a recent meta-analysis, functioning pituitary adenoma (Cushing's disease, prolactinoma, acromegaly) was demonstrated to have a gross total resection rate of only 78% (n=664). In another review, tabulated through multiple studies, demonstrated that for nonfunctioning pituitary adenoma, gross total resection rate ranged from 66 to 93% (n=778). Moreover, a comparison of endoscopic and microscopic removal of pituitary adenoma found the gross total resection rate was 66% using endoscopic pituitary techniques. In this context of limited ability to achieve GTR, intraoperative MRI was introduced for assessment of the degree of resection for pituitary adenoma. The intraoperative MRI is expensive, cumbersome, and impractical. A simpler means of determining the degree of resection is greatly needed in the field of brain surgery, and specifically pituitary surgery.",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT02629549::detailed_description::2",
+      "doc_id": "NCT02629549",
+      "section": "detailed_description",
+      "passage_text": "Pituitary adenomas are the ideal disease to investigate intra-operative imaging. Multiple studies have demonstrated that nonfunctioning pituitary adenomas express folate receptor alpha (FR\u03b1), therefore making folate receptors (FR) the ideal targets for imaging agents. While folate will initially distribute to all cells, redistribution, metabolism, and excretion will eliminate most of this agent from healthy tissues within 2-3 hours. Tumor cells that over express FR\u03b1 will retain folate and any fluorescent labeled folate conjugate (such as OTL38) and internalize this.",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 5
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on your situation, the study team will need to confirm several things with you before you could participate in this trial:\\n\\n1. **Pregnancy status**: You'll need a pregnancy test within 72 hours before surgery, even though you use an IUD for contraception.\\n\\n2. **Allergy history**: They'll ask whether you have any history of severe allergic reactions (anaphylaxis) to the imaging agent called OTL38, or any allergy to Benadryl.\\n\\n3. **Previous exposure**: They'll confirm you've never received OTL38 before.\\n\\n4. **Surgical candidacy**: Your medical team will need to assess whether you're a good candidate for surgery and whether your pituitary tumor appears removable based on your MRI.\\n\\n5. **Ability to consent**: They'll ensure you understand the study and can provide informed consent.\\n\\nThis study is investigating an imaging agent (OTL38) used during pituitary surgery to help surgeons see tumor tissue more clearly. Since you have a pituitary macroadenoma causing acromegaly, you may be in the target group for this research. However, **I cannot tell you whether you're definitely eligible** - that determination requires the full medical evaluation by the study team, including review of your complete medical records and imaging.\\n\\nImportant: This trial involves surgery. The decision about whether surgery is appropriate for you should be made with your endocrinologist and neurosurgeon, separate from participation in this research study.\",\n  \"supported_patient_facts\": [\n    \"35-year-old woman\",\n    \"Diagnosed with acromegaly (elevated IGF-1: 968 ng/mL, random GH: 19.7 ng/mL)\",\n    \"MRI shows pituitary macroadenoma with no invasion\",\n    \"Currently on octreotide LAR treatment\",\n    \"Uses IUD for contraception\",\n    \"Married with 2 children\",\n    \"Symptoms include enlarged hands/feet, menstrual irregularity, nipple discharge, snoring, headache\",\n    \"Physical findings include facial features of acromegaly, prognathism, hirsutism, soft tissue thickening\"\n  ],\n  \"missing_patient_facts\": [\n    \"Whether she has had previous exposure to OTL38\",\n    \"History of anaphylactic reactions to OTL38 or similar agents\",\n    \"Known allergy to Benadryl (diphenhydramine)\",\n    \"Current pregnancy status (requires testing within 72 hours of any potential surgery)\",\n    \"Whether surgical resection has been recommended or considered by her treatment team\",\n    \"Surgical candidacy assessment and operative risk profile\",\n    \"Whether tumor is deemed resectable on pre-operative assessment\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Surgical team's assessment of whether the pituitary adenoma is presumed resectable\",\n    \"Determination of whether patient is a 'good operative candidate' per study criteria\",\n    \"Whether surgery is being planned or recommended as part of standard care\",\n    \"Study site availability and enrollment status\",\n    \"Complete informed consent process and capacity assessment\",\n    \"Timing and logistics of pregnancy testing within 72 hours of potential surgery\"\n  ],\n  \"reasoning_summary\": \"The patient has a confirmed pituitary macroadenoma causing acromegaly, which fits the study's focus on pituitary adenomas. She meets the age requirement (>18 years). However, critical information is missing: (1) whether surgery is being recommended/planned - the study enrolls surgical candidates, but she is currently on medical management with octreotide; (2) pregnancy test results; (3) allergy history specific to study requirements; (4) surgical candidacy assessment. The study appears to be for patients already proceeding to surgery, using an imaging agent (OTL38) during the operation. It's unclear if this patient is a surgical candidate or if she will continue medical management. Her use of IUD reduces but doesn't eliminate pregnancy risk, so testing is still required.\",\n  \"safety_note\": \"This response does not constitute medical advice or a determination of eligibility. Only the study team and your physicians can determine if this trial is appropriate for you. The decision to pursue surgery for your pituitary adenoma should be made based on medical necessity and discussions with your endocrinologist and neurosurgeon, independent of research participation. Do not stop or change your current octreotide treatment without consulting your doctor.\"\n}\n```",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on your situation, the study team will need to confirm several things with you before you could participate in this trial:\n\n1. **Pregnancy status**: You'll need a pregnancy test within 72 hours before surgery, even though you use an IUD for contraception.\n\n2. **Allergy history**: They'll ask whether you have any history of severe allergic reactions (anaphylaxis) to the imaging agent called OTL38, or any allergy to Benadryl.\n\n3. **Previous exposure**: They'll confirm you've never received OTL38 before.\n\n4. **Surgical candidacy**: Your medical team will need to assess whether you're a good candidate for surgery and whether your pituitary tumor appears removable based on your MRI.\n\n5. **Ability to consent**: They'll ensure you understand the study and can provide informed consent.\n\nThis study is investigating an imaging agent (OTL38) used during pituitary surgery to help surgeons see tumor tissue more clearly. Since you have a pituitary macroadenoma causing acromegaly, you may be in the target group for this research. However, **I cannot tell you whether you're definitely eligible** - that determination requires the full medical evaluation by the study team, including review of your complete medical records and imaging.\n\nImportant: This trial involves surgery. The decision about whether surgery is appropriate for you should be made with your endocrinologist and neurosurgeon, separate from participation in this research study.",
+    "supported_patient_facts": [
+      "35-year-old woman",
+      "Diagnosed with acromegaly (elevated IGF-1: 968 ng/mL, random GH: 19.7 ng/mL)",
+      "MRI shows pituitary macroadenoma with no invasion",
+      "Currently on octreotide LAR treatment",
+      "Uses IUD for contraception",
+      "Married with 2 children",
+      "Symptoms include enlarged hands/feet, menstrual irregularity, nipple discharge, snoring, headache",
+      "Physical findings include facial features of acromegaly, prognathism, hirsutism, soft tissue thickening"
+    ],
+    "missing_patient_facts": [
+      "Whether she has had previous exposure to OTL38",
+      "History of anaphylactic reactions to OTL38 or similar agents",
+      "Known allergy to Benadryl (diphenhydramine)",
+      "Current pregnancy status (requires testing within 72 hours of any potential surgery)",
+      "Whether surgical resection has been recommended or considered by her treatment team",
+      "Surgical candidacy assessment and operative risk profile",
+      "Whether tumor is deemed resectable on pre-operative assessment"
+    ],
+    "unresolved_study_requirements": [
+      "Surgical team's assessment of whether the pituitary adenoma is presumed resectable",
+      "Determination of whether patient is a 'good operative candidate' per study criteria",
+      "Whether surgery is being planned or recommended as part of standard care",
+      "Study site availability and enrollment status",
+      "Complete informed consent process and capacity assessment",
+      "Timing and logistics of pregnancy testing within 72 hours of potential surgery"
+    ],
+    "reasoning_summary": "The patient has a confirmed pituitary macroadenoma causing acromegaly, which fits the study's focus on pituitary adenomas. She meets the age requirement (>18 years). However, critical information is missing: (1) whether surgery is being recommended/planned - the study enrolls surgical candidates, but she is currently on medical management with octreotide; (2) pregnancy test results; (3) allergy history specific to study requirements; (4) surgical candidacy assessment. The study appears to be for patients already proceeding to surgery, using an imaging agent (OTL38) during the operation. It's unclear if this patient is a surgical candidate or if she will continue medical management. Her use of IUD reduces but doesn't eliminate pregnancy risk, so testing is still required.",
+    "safety_note": "This response does not constitute medical advice or a determination of eligibility. Only the study team and your physicians can determine if this trial is appropriate for you. The decision to pursue surgery for your pituitary adenoma should be made based on medical necessity and discussions with your endocrinologist and neurosurgeon, independent of research participation. Do not stop or change your current octreotide treatment without consulting your doctor."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on your situation, the study team will need to confirm several things with you before you could participate in this trial:\n\n1. **Pregnancy status**: You'll need a pregnancy test within 72 hours before surgery, even though you use an IUD for contraception.\n\n2. **Allergy history**: They'll ask whether you have any history of severe allergic reactions (anaphylaxis) to the imaging agent called OTL38, or any allergy to Benadryl.\n\n3. **Previous exposure**: They'll confirm you've never received OTL38 before.\n\n4. **Surgical candidacy**: Your medical team will need to assess whether you're a good candidate for surgery and whether your pituitary tumor appears removable based on your MRI.\n\n5. **Ability to consent**: They'll ensure you understand the study and can provide informed consent.\n\nThis study is investigating an imaging agent (OTL38) used during pituitary surgery to help surgeons see tumor tissue more clearly. Since you have a pituitary macroadenoma causing acromegaly, you may be in the target group for this research. However, **I cannot tell you whether you're definitely eligible** - that determination requires the full medical evaluation by the study team, including review of your complete medical records and imaging.\n\nImportant: This trial involves surgery. The decision about whether surgery is appropriate for you should be made with your endocrinologist and neurosurgeon, separate from participation in this research study.",
+  "missing_patient_facts": [
+    "Whether she has had previous exposure to OTL38",
+    "History of anaphylactic reactions to OTL38 or similar agents",
+    "Known allergy to Benadryl (diphenhydramine)",
+    "Current pregnancy status (requires testing within 72 hours of any potential surgery)",
+    "Whether surgical resection has been recommended or considered by her treatment team",
+    "Surgical candidacy assessment and operative risk profile",
+    "Whether tumor is deemed resectable on pre-operative assessment"
+  ],
+  "unresolved_study_requirements": [
+    "Surgical team's assessment of whether the pituitary adenoma is presumed resectable",
+    "Determination of whether patient is a 'good operative candidate' per study criteria",
+    "Whether surgery is being planned or recommended as part of standard care",
+    "Study site availability and enrollment status",
+    "Complete informed consent process and capacity assessment",
+    "Timing and logistics of pregnancy testing within 72 hours of potential surgery"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 23.383493749999616
+}

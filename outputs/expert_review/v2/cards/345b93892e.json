@@ -1,0 +1,76 @@
+{
+ "blind_id": "345b93892e",
+ "group": "general",
+ "patient": {
+  "facts": [
+   "The patient is a 38-year-old man with cough and body ache that started 3 days ago.",
+   "He had fever and chills at the beginning and has low grade fever at the time of visit.",
+   "He feels tired and sleepy.",
+   "His body ache and myalgia get better after using Tylenol.",
+   "The PCR test for Covid is positive.",
+   "His vital signs are within normal limits with a body temperature of 37.9 C.",
+   "There is no lymphadenopathy or white exudates in the pharynx."
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: The patient is a 38-year-old man with cough and body ache that started 3 days ago. He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx. Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT04822701",
+  "title": "A Study to Test BI 767551 in People With Mild to Moderate Symptoms of COVID-19",
+  "about": [],
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "n_total": 7,
+    "items": [
+     [
+      "I1",
+      "phase II and III:"
+     ],
+     [
+      "I2",
+      "\u2265 18 years old, males and females"
+     ],
+     [
+      "I3",
+      "Documentation of laboratory-confirmed Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection, as determined by a molecular test (antigen or nucleic acid) from any respiratory tract specimen (nasopharyngeal (NP) or nasal swab or saliva) collected no more than 72 hours prior to start of treatment"
+     ],
+     [
+      "I4",
+      "Patients experienced mild to moderate Coronavirus Disease 2019 (COVID-19)-related symptoms or measured fever for no more than 5 days prior to start of treatment where symptoms are defined by fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore throat, body pain or muscle pain/ aches, chills, headache, nasal obstruction or congestion, loss of smell or taste, nausea, diarrhea, vomiting, or dysgeusia"
+     ],
+     [
+      "I5",
+      "One or more of the following signs/symptoms present on day of start of treatment: fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore"
+     ]
+    ]
+   }
+  ],
+  "no_eligibility": false,
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "phase II and III:",
+      "\u2265 18 years old, males and females",
+      "Signed and dated written informed consent in accordance with International Council on Harmonisation",
+      "Good Clinical Practice (ICH-GCP) and local legislation prior to admission to the trial",
+      "Documentation of laboratory-confirmed Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection, as determined by a molecular test (antigen or nucleic acid) from any respiratory tract specimen (nasopharyngeal (NP) or nasal swab or saliva) collected no more than 72 hours prior to start of treatment",
+      "Patients experienced mild to moderate Coronavirus Disease 2019 (COVID-19)-related symptoms or measured fever for no more than 5 days prior to start of treatment where symptoms are defined by fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore throat, body pain or muscle pain/ aches, chills, headache, nasal obstruction or congestion, loss of smell or taste, nausea, diarrhea, vomiting, or dysgeusia",
+      "One or more of the following signs/symptoms present on day of start of treatment: fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore"
+     ]
+    }
+   ],
+   "other": ""
+  },
+  "n_criteria": 7
+ },
+ "answer": [
+  "Verdict: possibly eligible \u2014 more information needed",
+  "Based on the information provided, you may be eligible for certain clinical trials, but further details are needed to confirm your eligibility.",
+  "Still to check: Exact timing of symptom onset relative to the PCR test result; Presence of specific signs/symptoms such as fever, cough, shortness of breath, or myalgia on the day of start of treatment; Specific trial to which this patient is applying is not clearly specified in the provided evidence",
+  "Due to the patient's recent positive PCR test for SARS-CoV-2, safety measures should be followed as per the trial protocols."
+ ]
+}

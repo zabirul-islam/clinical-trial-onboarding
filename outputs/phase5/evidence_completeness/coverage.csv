@@ -1,0 +1,8 @@
+system,n,title_in,elig_in
+B1_multi_rag,228,0.009,0.43
+B1_oracle,228,0.009,1.0
+B2_prompt_guard,228,0.009,0.43
+B3_citation_enforced,228,0.009,0.43
+B4_top1,228,1.0,1.0
+B4_top1_pool,228,0.009,0.465
+V-final,684,1.0,1.0

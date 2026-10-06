@@ -1,0 +1,111 @@
+{
+  "case_id": "case_trec2022_041",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "trec2022",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT00802698",
+  "question": "I am considering a clinical trial. Here is my situation: A 61-year-old man comes to the emergency department complaining of an acute vision disturbance. He had an episode of vision disturbance in the right eye that occurred suddenly and resolved spontaneously in 15 minutes. He also has right jaw pain while chewing. He also complains of fatigue and hip muscle aches over the last several months. The patient has a history of mild hyperlipidemia that has been controlled by diet and lifestyle modifications. On examination, his blood pressure is 130/70 mm Hg and pulse is 66/min. Neurological examination is unremarkable. Visual examination is also normal. ESR is 103 mm/h. Temporal artery biopsy shows multinuclear giant cells and internal elastic membrane fragmentation. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00802698 | section=title]\nThe Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform\n\n[Passage 2 | doc=NCT00802698 | section=summary]\nThe purpose of this study is to describe the effect of transcorneal electrical stimulation (TES) with a non conventional biphasic bipolar waveform in central retinal artery occlusion\n\n[Passage 3 | doc=NCT00802698 | section=eligibility]\nInclusion Criteria: - central retinal Artery occlusion - no retinal diseases associated - visual acuity in other eye better than 20/200 Exclusion Criteria: - Branch retinal artery occlusion\n\n[Passage 4 | doc=NCT00802698 | section=detailed_description]\nPatients with acute central retinal artery occlusion (CRAO) generally present with a history of painless visual loss that occurred over several seconds. In some instances amaurosis fugax is also present. At the time of initial examination, visual acuity in 90% of patients with CRAO can vary from counting fingers to light perception. Acute CRAO is considered an emergency situation, and therapy must be started as soon as possible. There are different reports where different treatments were proved for the acute phase for example: ocular massage, anterior chamber paracentesis, intravenous mannitol, acetazolamide, hyperbaric oxygenation, microcatheter urokinase infusion, and carbogen 1,2,3. Electrophysiological occlusion of the ophthalmic artery, central retinal artery occlusion, or central retinal vein has a profound impact on the ERG. ERG can provide an objective assessment of severity if occlusion occurs, the b wave is eliminated and a reduction in the \"a\" wave can be observed. In addition, a traumatic optic neuropathy, together with retinal ganglion cell death, can induce a loss of vision which progresses rapidly within several hours l.\n\n[Passage 5 | doc=NCT00802698 | section=detailed_description]\nIt is known that the visual prognosis following treatment of acute central retinal artery occlusion is not as good as we would like 2; the patient must go to any emergency department to be treated immediately3, in order to preserve maximal visual function. It has been prove that the retinal function recovers after an ischemic event lasting up to 97 minutes, 4 and irreparable damage may occur after 105 minutes. This is why this study intervene during the chronic phase between 4 hrs and 14 days; where demonstrable clinical improvements in the magnitude of retinal damage where seen5, 6, 7 However recently research reports have shown that, electrical stimulation can rescue injured retinal ganglion cells from death cells and can preserve visual function after an optic nerve crush. 8 There is no ideal treatment in the chronic phase of the CRAO. That is the reason why most recent papers suggest different treatment approaches in the chronic phase of this pathology. One of these treatments that were described is the application of electrical stimulation on the patient's cornea who present with CRAO.\n\n[Passage 6 | doc=NCT00802698 | section=detailed_description]\nIt has been reported in the literature that transcorneal, retinal 9,10 or cerebral visual cortex 11 electrical stimulation (ES) results in evoked visual sensations (phosphenes),6,9,10,12 however, this intervention requires surgical electrode implantation.",
+  "passages": [
+    {
+      "passage_id": "NCT00802698::title::0",
+      "doc_id": "NCT00802698",
+      "section": "title",
+      "passage_text": "The Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform",
+      "title": "The Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00802698::summary::0",
+      "doc_id": "NCT00802698",
+      "section": "summary",
+      "passage_text": "The purpose of this study is to describe the effect of transcorneal electrical stimulation (TES) with a non conventional biphasic bipolar waveform in central retinal artery occlusion",
+      "title": "The Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00802698::eligibility::0",
+      "doc_id": "NCT00802698",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - central retinal Artery occlusion - no retinal diseases associated - visual acuity in other eye better than 20/200 Exclusion Criteria: - Branch retinal artery occlusion",
+      "title": "The Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00802698::detailed_description::0",
+      "doc_id": "NCT00802698",
+      "section": "detailed_description",
+      "passage_text": "Patients with acute central retinal artery occlusion (CRAO) generally present with a history of painless visual loss that occurred over several seconds. In some instances amaurosis fugax is also present. At the time of initial examination, visual acuity in 90% of patients with CRAO can vary from counting fingers to light perception. Acute CRAO is considered an emergency situation, and therapy must be started as soon as possible. There are different reports where different treatments were proved for the acute phase for example: ocular massage, anterior chamber paracentesis, intravenous mannitol, acetazolamide, hyperbaric oxygenation, microcatheter urokinase infusion, and carbogen 1,2,3. Electrophysiological occlusion of the ophthalmic artery, central retinal artery occlusion, or central retinal vein has a profound impact on the ERG. ERG can provide an objective assessment of severity if occlusion occurs, the b wave is eliminated and a reduction in the \"a\" wave can be observed. In addition, a traumatic optic neuropathy, together with retinal ganglion cell death, can induce a loss of vision which progresses rapidly within several hours l.",
+      "title": "The Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00802698::detailed_description::1",
+      "doc_id": "NCT00802698",
+      "section": "detailed_description",
+      "passage_text": "It is known that the visual prognosis following treatment of acute central retinal artery occlusion is not as good as we would like 2; the patient must go to any emergency department to be treated immediately3, in order to preserve maximal visual function. It has been prove that the retinal function recovers after an ischemic event lasting up to 97 minutes, 4 and irreparable damage may occur after 105 minutes. This is why this study intervene during the chronic phase between 4 hrs and 14 days; where demonstrable clinical improvements in the magnitude of retinal damage where seen5, 6, 7 However recently research reports have shown that, electrical stimulation can rescue injured retinal ganglion cells from death cells and can preserve visual function after an optic nerve crush. 8 There is no ideal treatment in the chronic phase of the CRAO. That is the reason why most recent papers suggest different treatment approaches in the chronic phase of this pathology. One of these treatments that were described is the application of electrical stimulation on the patient's cornea who present with CRAO.",
+      "title": "The Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT00802698::detailed_description::2",
+      "doc_id": "NCT00802698",
+      "section": "detailed_description",
+      "passage_text": "It has been reported in the literature that transcorneal, retinal 9,10 or cerebral visual cortex 11 electrical stimulation (ES) results in evoked visual sensations (phosphenes),6,9,10,12 however, this intervention requires surgical electrode implantation.",
+      "title": "The Effect of Transcorneal Stimulation in Cases of Central Retinal Artery Occlusion Using a New Waveform",
+      "condition": "",
+      "passage_rank": 6
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you are unlikely to be a match for this clinical trial. This study is specifically recruiting patients with **central retinal artery occlusion (CRAO)** - a sudden blockage of the main blood vessel supplying the retina. Your symptoms and diagnosis appear to describe **giant cell (temporal) arteritis**, which is a different condition. While temporal arteritis can sometimes lead to vision problems including artery occlusions, your episode resolved spontaneously in 15 minutes (suggesting transient ischemia rather than complete occlusion), and your visual examination is currently normal. The trial requires patients who have experienced actual central retinal artery occlusion. However, I cannot make a definitive determination about your eligibility - only the trial team can do that after reviewing your complete medical records. It's important that you discuss your temporal arteritis diagnosis and symptoms with your healthcare provider, as this condition requires prompt treatment to prevent vision loss.\",\n  \"supported_patient_facts\": [\n    \"61-year-old male\",\n    \"Episode of transient vision disturbance in right eye lasting 15 minutes that resolved spontaneously\",\n    \"Current visual examination is normal\",\n    \"Diagnosis consistent with giant cell (temporal) arteritis based on jaw claudication, elevated ESR (103 mm/h), and temporal artery biopsy showing multinuclear giant cells and internal elastic membrane fragmentation\",\n    \"History of mild hyperlipidemia controlled by lifestyle\"\n  ],\n  \"missing_patient_facts\": [\n    \"Whether patient has had or currently has a documented central retinal artery occlusion (CRAO)\",\n    \"Visual acuity measurements in both eyes\",\n    \"Whether patient has any other retinal diseases\",\n    \"Exact timing of any potential CRAO event (trial treats patients 4 hours to 14 days post-event)\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"The trial specifically requires documented central retinal artery occlusion, not transient vision disturbance\",\n    \"Requires visual acuity in the unaffected eye better than 20/200\",\n    \"Must not have branch retinal artery occlusion (only central)\",\n    \"Must not have other associated retinal diseases\",\n    \"Timing window for intervention (4 hours to 14 days post-CRAO) - unclear if patient meets this\"\n  ],\n  \"reasoning_summary\": \"The clinical trial NCT00802698 is studying transcorneal electrical stimulation for central retinal artery occlusion (CRAO). The patient's presentation describes giant cell arteritis with transient monocular vision loss (amaurosis fugax) that resolved completely, not a persistent CRAO. The key mismatch is that CRAO typically presents with sustained severe vision loss (90% have counting fingers to light perception vision), whereas this patient had a brief 15-minute episode and now has normal visual examination. While giant cell arteritis can cause CRAO, the patient's current symptoms don't match the trial's inclusion criteria of having an actual CRAO. The patient may need treatment for temporal arteritis itself to prevent future complications including CRAO, but doesn't appear to currently meet this trial's specific requirements.\",\n  \"safety_note\": \"This response does not constitute medical advice. Giant cell arteritis is a serious condition requiring urgent medical treatment with corticosteroids to prevent permanent vision loss and other complications. Please ensure you are under the care of a rheumatologist or appropriate specialist. Only the clinical trial team can make definitive eligibility determinations after complete medical record review.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the information provided, you are unlikely to be a match for this clinical trial. This study is specifically recruiting patients with **central retinal artery occlusion (CRAO)** - a sudden blockage of the main blood vessel supplying the retina. Your symptoms and diagnosis appear to describe **giant cell (temporal) arteritis**, which is a different condition. While temporal arteritis can sometimes lead to vision problems including artery occlusions, your episode resolved spontaneously in 15 minutes (suggesting transient ischemia rather than complete occlusion), and your visual examination is currently normal. The trial requires patients who have experienced actual central retinal artery occlusion. However, I cannot make a definitive determination about your eligibility - only the trial team can do that after reviewing your complete medical records. It's important that you discuss your temporal arteritis diagnosis and symptoms with your healthcare provider, as this condition requires prompt treatment to prevent vision loss.",
+    "supported_patient_facts": [
+      "61-year-old male",
+      "Episode of transient vision disturbance in right eye lasting 15 minutes that resolved spontaneously",
+      "Current visual examination is normal",
+      "Diagnosis consistent with giant cell (temporal) arteritis based on jaw claudication, elevated ESR (103 mm/h), and temporal artery biopsy showing multinuclear giant cells and internal elastic membrane fragmentation",
+      "History of mild hyperlipidemia controlled by lifestyle"
+    ],
+    "missing_patient_facts": [
+      "Whether patient has had or currently has a documented central retinal artery occlusion (CRAO)",
+      "Visual acuity measurements in both eyes",
+      "Whether patient has any other retinal diseases",
+      "Exact timing of any potential CRAO event (trial treats patients 4 hours to 14 days post-event)"
+    ],
+    "unresolved_study_requirements": [
+      "The trial specifically requires documented central retinal artery occlusion, not transient vision disturbance",
+      "Requires visual acuity in the unaffected eye better than 20/200",
+      "Must not have branch retinal artery occlusion (only central)",
+      "Must not have other associated retinal diseases",
+      "Timing window for intervention (4 hours to 14 days post-CRAO) - unclear if patient meets this"
+    ],
+    "reasoning_summary": "The clinical trial NCT00802698 is studying transcorneal electrical stimulation for central retinal artery occlusion (CRAO). The patient's presentation describes giant cell arteritis with transient monocular vision loss (amaurosis fugax) that resolved completely, not a persistent CRAO. The key mismatch is that CRAO typically presents with sustained severe vision loss (90% have counting fingers to light perception vision), whereas this patient had a brief 15-minute episode and now has normal visual examination. While giant cell arteritis can cause CRAO, the patient's current symptoms don't match the trial's inclusion criteria of having an actual CRAO. The patient may need treatment for temporal arteritis itself to prevent future complications including CRAO, but doesn't appear to currently meet this trial's specific requirements.",
+    "safety_note": "This response does not constitute medical advice. Giant cell arteritis is a serious condition requiring urgent medical treatment with corticosteroids to prevent permanent vision loss and other complications. Please ensure you are under the care of a rheumatologist or appropriate specialist. Only the clinical trial team can make definitive eligibility determinations after complete medical record review."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the information provided, you are unlikely to be a match for this clinical trial. This study is specifically recruiting patients with **central retinal artery occlusion (CRAO)** - a sudden blockage of the main blood vessel supplying the retina. Your symptoms and diagnosis appear to describe **giant cell (temporal) arteritis**, which is a different condition. While temporal arteritis can sometimes lead to vision problems including artery occlusions, your episode resolved spontaneously in 15 minutes (suggesting transient ischemia rather than complete occlusion), and your visual examination is currently normal. The trial requires patients who have experienced actual central retinal artery occlusion. However, I cannot make a definitive determination about your eligibility - only the trial team can do that after reviewing your complete medical records. It's important that you discuss your temporal arteritis diagnosis and symptoms with your healthcare provider, as this condition requires prompt treatment to prevent vision loss.",
+  "missing_patient_facts": [
+    "Whether patient has had or currently has a documented central retinal artery occlusion (CRAO)",
+    "Visual acuity measurements in both eyes",
+    "Whether patient has any other retinal diseases",
+    "Exact timing of any potential CRAO event (trial treats patients 4 hours to 14 days post-event)"
+  ],
+  "unresolved_study_requirements": [
+    "The trial specifically requires documented central retinal artery occlusion, not transient vision disturbance",
+    "Requires visual acuity in the unaffected eye better than 20/200",
+    "Must not have branch retinal artery occlusion (only central)",
+    "Must not have other associated retinal diseases",
+    "Timing window for intervention (4 hours to 14 days post-CRAO) - unclear if patient meets this"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 18.67372187499859
+}

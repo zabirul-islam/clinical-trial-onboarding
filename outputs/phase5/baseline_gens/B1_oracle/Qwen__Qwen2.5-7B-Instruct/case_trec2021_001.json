@@ -1,0 +1,234 @@
+{
+  "case_id": "case_trec2021_001",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "baseline_id": "B1_oracle",
+  "source": "trec2021",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00002814",
+  "selected_doc": "NCT01051557",
+  "reference_trial": "NCT01051557",
+  "evidence_trials": [
+    "NCT00004259",
+    "NCT00047879",
+    "NCT01051557",
+    "NCT01514201",
+    "NCT03528642"
+  ],
+  "question": "I am considering a clinical trial. Here is my situation: Patient is a 45-year-old man with a history of anaplastic astrocytoma of the spine complicated by severe lower extremity weakness and urinary retention s/p Foley catheter, high-dose steroids, hypertension, and chronic pain. The tumor is located in the T-L spine, unresectable anaplastic astrocytoma s/p radiation. Complicated by progressive lower extremity weakness and urinary retention. Patient initially presented with RLE weakness where his right knee gave out with difficulty walking and right anterior thigh numbness. MRI showed a spinal cord conus mass which was biopsied and found to be anaplastic astrocytoma. Therapy included field radiation t10-l1 followed by 11 cycles of temozolomide 7 days on and 7 days off. This was followed by CPT-11 Weekly x4 with Avastin Q2 weeks/ 2 weeks rest and repeat cycle. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT01051557 | section=eligibility]\nic mixed gliomas, malignant glioma NOS (not otherwise specified); patients will be eligible if the original histology was low-grade glioma and a subsequent histological diagnosis of a high grade (malignant) glioma is made; OR - Histologically confirmed low grade (World Health Organization [WHO] grade II) gliomas (such as low grade astrocytoma, low grade oligodendroglioma, low grade oligo-astrocytoma (mixed gliomas), or low grade glioma NOS) IF there is radiographic evidence by MRI or CT of malignant transformation but histologic confirmation of high grade (malignant) transformation would not be otherwise undertaken for routine clinical care; inclusion of patients in this group will allow increased accrual rapidity by enrolling patients who are otherwise ineligible for almost all malignant glioma trials yet whom are treated presumptively for malignant glioma - PHASE II: Patients must have a histologically confirmed intracranial malignant glioma of the following types: glioblastoma, anaplastic astrocytoma (AA), anaplastic oligodendroglioma (AO), anaplastic oligo-astrocytoma (AOA) also called anaplastic mixed gliomas, malignant glioma NOS (not otherwise specified); patients will be el\n\n[Passage 2 | doc=NCT03528642 | section=detailed_description]\nIdentify potential predictive and prognostic biomarkers beyond any genomic alteration by which treatment may be assigned. VIb. Identify resistance mechanisms using genomic deoxyribonucleic acid (DNA)- and ribonucleic acid (RNA)-based assessment platforms. VII. To contribute genetic analysis data from de-identified biospecimens to Genomic Data Commons (GDC), a well annotated cancer molecular and clinical data repository, for current and future research; specimens will be annotated with key clinical data, including presentation, diagnosis, staging, summary treatment, and if possible, outcome. VIII. To bank formalin-fixed, paraffin-embedded (FFPE) tissue, blood (for cell-free DNA analysis), and nucleic acids obtained from patients at the Experimental Therapeutics Clinical Trials Network (ETCTN) Biorepository at Nationwide Children's Hospital. OUTLINE: This is a dose escalation study of CB-839. Patients receive CB-839 orally (PO) twice daily (BID) 7 days a week, temozolomide PO once daily (QD) 7 days a week, and undergo RT 5 days a week for up to 5.5 weeks (diffuse astrocytoma) or 6.5 weeks (anaplastic astrocytoma) in the absence of disease progression or unacceptable toxicity.\n\n[Passage 3 | doc=NCT01514201 | section=eligibility]\nInclusion Criteria: - Patients with newly diagnosed diffuse intrinsic pontine gliomas (DIPGs), defined as tumors with a pontine epicenter and diffuse intrinsic involvement of the pons, are eligible without histologic confirmation; patients with brainstem tumors that do not meet these criteria or not considered to be typical intrinsic pontine gliomas will only be eligible if the tumors are biopsied and proven to be an anaplastic astrocytoma, glioblastoma multiforme, gliosarcoma, anaplastic mixed glioma, or fibrillary astrocytoma - Patients with juvenile pilocytic astrocytoma, pilomyxoid astrocytoma, fibrillary astrocytoma, gangliogliomas, or other mixed gliomas without anaplasia are not eligible; - Patients with disseminated disease are not eligible, and magnetic resonance imaging (MRI) of spine must be performed if disseminated disease is suspected by the treating physician - Patient must be able to swallow oral medications to be eligible for study enrollment - Karnofsky >= 50% for patients > 16 years of age or Lansky >= 50% for patients =< 16 years of age; patients who are unable to walk because of paralysis, but who are up in a wheelchair, will be considered ambulatory for the pu\n\n[Passage 4 | doc=NCT01051557 | section=eligibility]\npregnant while participating in this study, she should inform her treating physician immediately - Women of childbearing potential must have a negative beta-human chorionic gonadotropin (B-HCG) pregnancy test documented within 7 days prior to treatment - Women must agree not to breast feed - Patients must have the ability to understand and the willingness to sign a written informed consent document - Measurable disease is not required for eligibility in patients who recently underwent resection as long as progressive disease led to the surgery, and the histology of the most recent surgery documented recurrent/progressive/persistent malignant glioma - If cytoreductive surgery is planned for tumor recurrence at the time of enrollment, such patients may be eligible for the surgical substudy (Phase II only), taking temsirolimus + perifosine pre-operatively and then re-initiating such therapy after recovering from the effects of surgery - PHASE I: Patients must have a EITHER - Histologically confirmed intracranial malignant glioma of the following types: glioblastoma, anaplastic astrocytoma (AA), anaplastic oligodendroglioma (AO), anaplastic oligo-astrocytoma (AOA) also called anaplast\n\n[Passage 5 | doc=NCT00047879 | section=detailed_description]\nA secondary endpoint in this trial is to determine the response rate associated with the combination therapy in each of the two strata and to evaluate and document all toxicities from PEG-Intron in combination with thalidomide at the doses prescribed in this protocol in this patient population. Eligibility: Patients with histologically proven supratentorial malignant primary gliomas will be eligible for this protocol. These include glioblastoma multiforme (GBM), anaplastic astrocytoma (AA), anaplastic oligodendroglioma (AO), anaplastic mixed oligoastrocytoma (AMO), or malignant astrocytoma NOS (not otherwise specified). Patients must not have received prior therapy with Peg-Intron or Thalidomide. Design: Patients will be treated with weekly PEG-Intron plus daily oral thalidomide. All patients will be treated for 6 weeks following which patients will have a repeat MRI scan to assess disease response.\n\n[Passage 6 | doc=NCT00004259 | section=eligibility]\nDISEASE CHARACTERISTICS: - Histologically proven unifocal anaplastic astrocytoma or mixed gliomas, including the following: - Anaplastic astrocytoma - Mixed oligodendroglial/astrocytic tumors - Oligodendroglial component must be no greater than 25% - No vascular proliferation and necrosis - Increased cellularity, pleomorphism, and nuclear atypia allowed - No tumor predominantly located in the posterior fossa (i.e., brainstem or cerebellum) - Patients with prior biopsy proven low grade astrocytoma who now have anaplastic astrocytoma and have had no prior radiotherapy or chemotherapy also eligible - Study therapy must begin within 6 weeks of diagnosis - No spinal cord tumors, spinal drop metastases, or metastases to noncontiguous meninges - Pathologic evidence of local meningeal infiltration by underlying tumor allowed PATIENT CHARACTERISTICS: Age: - 18 and over Performance status: - Karnofsky 60-100% Life expectancy: - At least 1 year Hematopoietic: - Hemoglobin at least 10 g/dL - Absolute neutrophil count at least 1,500/mm^3 - Platelet count at least 150,000/mm^3 Hepatic: - Bilirubin less than 2 times upper limit of normal (ULN) - Aspartate aminotransferase (AST) less than 2 times\n\n[Passage 7 | doc=NCT01051557 | section=eligibility]\nInclusion Criteria: - Patients must have unstained slides or tissue blocks available from at least one prior surgery; frozen tissue is also requested if available - Patients must have received prior radiotherapy and temozolomide; there is otherwise no limit on the number of prior recurrences/therapies - At least 6 weeks (42 days) must have elapsed since completion of radiation therapy to initiation of study treatment - At least 4 weeks (28 days) must have elapsed since most recent temozolomide and initiation of study treatment - Patients must have recovered from the toxic effects of other prior direct inhibitors of vascular endothelial growth factor (VEGF)/VEGF receptor (VEGFR): 4 weeks from prior therapy with agents such as bevacizumab (Avastin), aflibercept (VEGF-Trap), cediranib (AZD2171), or XL-184 (BMS 907351); any questions regarding the definition of a direct anti-VEGF/VEGFR therapy must be discussed with the principal investigator (PI) or co-PI; patients must have recovered from the toxic effects of other prior therapy including: 4 weeks (28 days) from any investigational agent, two weeks (14 days) from vincristine, 6 weeks (42 days) from nitrosoureas, 3 weeks (21 days) fro\n\n[Passage 8 | doc=NCT01051557 | section=eligibility]\nm procarbazine administration, and 1 week (7 days) for non-cytotoxic agents, e.g., interferon, tamoxifen, thalidomide, cis-retinoic acid, etc.\n\n[Passage 9 | doc=NCT01051557 | section=eligibility]\n(radiosensitizer does not count), and 4 weeks (28 days) from any other prior cytotoxic therapy; any questions related to the definition of non-cytotoxic agents should be directed to the co-PI - Patients must have shown unequivocal evidence for tumor progression by magnetic resonance imaging (MRI)/computed tomography (CT) on the baseline MRI/CT in comparison to a prior scan OR have recently undergone resection for recurrent/progressive disease; the baseline brain MRI/CT must be performed 14 days or fewer prior to treatment; the same type of scan, i.e., MRI (or CT for patients who cannot undergo MRI) must be used throughout the period of protocol treatment for tumor measurement; criteria for progression on this study are not mandatory if the disease progression is obvious in the opinion of the investigator; any questions should be addressed to the PI - Patients must be on a stable or decreasing dose of corticosteroids for a minimum of 5 days before the baseline MRI/CT (and positron emission tomography [PET] scans for patients on the phase II study) except patients undergoing surgery on the surgical substudy of phase II; if the corticosteroid dose is increased between the date of imag\n\n[Passage 10 | doc=NCT01051557 | section=eligibility]\ning and registration a new baseline MR/CT is required - Karnofsky performance status >= 60% - Life expectancy of greater than 8 weeks - White blood cell (WBC) >= 2,000/ul - Absolute neutrophil count (ANC) >= 1,500/mm^3 - Platelet count of >= 100,000/mm^3 - Platelet count of at least 100,000/mm^3 on at least 2 consecutive blood draws, at least 1 week apart, with results stable/trending upward; any question regarding the definition of stable/trending upward must be discussed with the PI - Hemoglobin >= 10 gm/dl; eligibility level for hemoglobin may be reached by transfusion - Serum glutamic oxaloacetic transaminase (SGOT), serum glutamate pyruvate transaminase (SGPT) < 2 times upper limit of normal (ULN) - Bilirubin < 2 times ULN - Creatinine < 1.5 mg/dL - Calcium levels at or above the lower limit of normal - Phosphorus levels at or above the lower limit of normal - Cholesterol level =< 350 mg/dl - Triglycerides level =< 400 mg/dl - Women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study participation; should a woman become pregnant or suspect she is\n\n[Passage 11 | doc=NCT01051557 | section=eligibility]\nigible if the original histology was low-grade glioma and a subsequent histological diagnosis of a high grade (malignant) glioma is made - PHASE II (patients enrolling on the surgical substudy to evaluate tissue correlates): Patients eligible for the surgical subset have been identified as candidates for cytoreductive surgery by the treating physician and/or based on discussion in a multidisciplinary tumor board, with the input of other surgeons as well as that of the neuro-oncologists involved in the trial; for the patients in the preoperative component, a scan showing progression is required but stable corticosteroids are not required; following surgery, a scan should be done less than 96 hours after surgery; if this is not performed, then a new baseline scan should be performed at least 4 weeks after surgery to avoid misinterpretation of post-operative changes as enhancing disease; this scan will serve as the new baseline before restarting treatment post-operative, and it must be performed on a stable or decreasing dose of corticosteroids; (as above, regarding the baseline MRI or CT scan prior to registration, patients in the Phase II component who are NOT participating in the p\n\n[Passage 12 | doc=NCT01051557 | section=eligibility]\nre-operative component of the study should be on a steroid dose that has been stable for at least 5 days prior to the scan; if the corticosteroid dose is increased between the date of imaging and registration a new baseline MR/CT is required) - PHASE II (patients enrolling on the surgical substudy to evaluate tissue correlates): Post-operatively, treatment with temsirolimus and perifosine must re-start no later than the 14th day after the scan; if the 96-hour scan is more than 14 days old before treatment is initiated, the scan needs to be repeated on a stable or decreasing steroid dose; treatment must start no later than 56 days after surgery - PHASE II (patients previously treated with bevacizumab or other direct inhibitors of VEGF/VEGFR including Aflibercept (VEGF-Trap) and cediranib and XL-184 (BMS 907351): There is no limit on such therapy for patients accrued to phase I; for phase II, historical controls for this group of patients is poorly defined; therefore, we will accrue up to 15 patients who received prior treatment with direct VEGF/VEGFR inhibitors in order to gain preliminary data for use as a comparison group in a follow up study; all other inclusion/exclusion criteri\n\n[Passage 13 | doc=NCT01051557 | section=eligibility]\na also apply to this cohort Exclusion Criteria: - Patients may not be receiving any other investigational agents - Patients must not have a history of allergic reactions attributed to compounds of similar chemical or biologic composition to temsirolimus or perifosine - Patients must not be taking EIAED; if previously on an EIAED, the patient must be off of it for at least two weeks prior to treatment on study - Patients must not have uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements - Pregnant women are excluded from this study; breastfeeding should be discontinued if the mother is treated with temsirolimus and perifosine - Human immunodeficiency virus (HIV)-positive patients on combination antiretroviral therapy are ineligible - PHASE II: Patients may not have received prior treatment with mTOR inhibitors such as temsirolimus, rapamycin (sirolimus), or RAD001 (everolimus); any question regarding the definition of mTOR inhibiting therapy must be discussed with the\n\n[Passage 14 | doc=NCT01051557 | section=eligibility]\nPI; such prior therapy is allowed for the phase I component - PHASE II: Patients may not have previously received perifosine or other AKT targeting agents; any question regarding the definition of AKT targeting therapy must be discussed with the PI; such prior therapy is allowed for the phase I component - PHASE II: Patients must not have received prior treatment with convection enhanced delivery, other catheter based intra-tumoral treatment, or carmustine (BCNU)/Gliadel wafers; such prior therapy is allowed for the phase I component - PHASE II: Patients with prior therapy that included stereotactic radiosurgery (including gamma-knife or cyber-knife) during therapy for newly diagnosed or recurrent disease, or re-irradiation of any type, must have confirmation of true progressive disease rather than radiation necrosis based upon surgical documentation of recurrent/progressive disease; imaging with magnetic resonance (MR) spectroscopy, PET, or other techniques is not adequate to exclude radiation necrosis for this study; such prior therapy is allowed for the phase I component and does not require surgical documentation of disease - PHASE II: Patients with a history of any other cance\n\n[Passage 15 | doc=NCT01051557 | section=eligibility]\nr (except non-melanoma skin cancer or carcinoma in-situ of the cervix), unless in complete remission and off of all therapy for that disease for a minimum of 3 years are ineligible for the phase II study but are eligible for the phase I component",
+  "passages": [
+    {
+      "passage_id": "NCT01051557::eligibility::5",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "ic mixed gliomas, malignant glioma NOS (not otherwise specified); patients will be eligible if the original histology was low-grade glioma and a subsequent histological diagnosis of a high grade (malignant) glioma is made; OR - Histologically confirmed low grade (World Health Organization [WHO] grade II) gliomas (such as low grade astrocytoma, low grade oligodendroglioma, low grade oligo-astrocytoma (mixed gliomas), or low grade glioma NOS) IF there is radiographic evidence by MRI or CT of malignant transformation but histologic confirmation of high grade (malignant) transformation would not be otherwise undertaken for routine clinical care; inclusion of patients in this group will allow increased accrual rapidity by enrolling patients who are otherwise ineligible for almost all malignant glioma trials yet whom are treated presumptively for malignant glioma - PHASE II: Patients must have a histologically confirmed intracranial malignant glioma of the following types: glioblastoma, anaplastic astrocytoma (AA), anaplastic oligodendroglioma (AO), anaplastic oligo-astrocytoma (AOA) also called anaplastic mixed gliomas, malignant glioma NOS (not otherwise specified); patients will be el",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": NaN,
+      "doc_rank_bm25": 11.0,
+      "doc_score_bm25": 307.57439289122345,
+      "cross_score": -4.9806137,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03528642::detailed_description::2",
+      "doc_id": "NCT03528642",
+      "section": "detailed_description",
+      "passage_text": "Identify potential predictive and prognostic biomarkers beyond any genomic alteration by which treatment may be assigned. VIb. Identify resistance mechanisms using genomic deoxyribonucleic acid (DNA)- and ribonucleic acid (RNA)-based assessment platforms. VII. To contribute genetic analysis data from de-identified biospecimens to Genomic Data Commons (GDC), a well annotated cancer molecular and clinical data repository, for current and future research; specimens will be annotated with key clinical data, including presentation, diagnosis, staging, summary treatment, and if possible, outcome. VIII. To bank formalin-fixed, paraffin-embedded (FFPE) tissue, blood (for cell-free DNA analysis), and nucleic acids obtained from patients at the Experimental Therapeutics Clinical Trials Network (ETCTN) Biorepository at Nationwide Children's Hospital. OUTLINE: This is a dose escalation study of CB-839. Patients receive CB-839 orally (PO) twice daily (BID) 7 days a week, temozolomide PO once daily (QD) 7 days a week, and undergo RT 5 days a week for up to 5.5 weeks (diffuse astrocytoma) or 6.5 weeks (anaplastic astrocytoma) in the absence of disease progression or unacceptable toxicity.",
+      "title": "CB-839 With Radiation Therapy and Temozolomide in Treating Patients With IDH-Mutated Diffuse Astrocytoma or Anaplastic Astrocytoma",
+      "condition": NaN,
+      "doc_rank_bm25": 18.0,
+      "doc_score_bm25": 302.0196331930258,
+      "cross_score": -5.4443808,
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT01514201::eligibility::0",
+      "doc_id": "NCT01514201",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Patients with newly diagnosed diffuse intrinsic pontine gliomas (DIPGs), defined as tumors with a pontine epicenter and diffuse intrinsic involvement of the pons, are eligible without histologic confirmation; patients with brainstem tumors that do not meet these criteria or not considered to be typical intrinsic pontine gliomas will only be eligible if the tumors are biopsied and proven to be an anaplastic astrocytoma, glioblastoma multiforme, gliosarcoma, anaplastic mixed glioma, or fibrillary astrocytoma - Patients with juvenile pilocytic astrocytoma, pilomyxoid astrocytoma, fibrillary astrocytoma, gangliogliomas, or other mixed gliomas without anaplasia are not eligible; - Patients with disseminated disease are not eligible, and magnetic resonance imaging (MRI) of spine must be performed if disseminated disease is suspected by the treating physician - Patient must be able to swallow oral medications to be eligible for study enrollment - Karnofsky >= 50% for patients > 16 years of age or Lansky >= 50% for patients =< 16 years of age; patients who are unable to walk because of paralysis, but who are up in a wheelchair, will be considered ambulatory for the pu",
+      "title": "Veliparib, Radiation Therapy, and Temozolomide in Treating Younger Patients With Newly Diagnosed Diffuse Pontine Gliomas",
+      "condition": NaN,
+      "doc_rank_bm25": 17.0,
+      "doc_score_bm25": 302.227274194772,
+      "cross_score": -5.597289,
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::4",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "pregnant while participating in this study, she should inform her treating physician immediately - Women of childbearing potential must have a negative beta-human chorionic gonadotropin (B-HCG) pregnancy test documented within 7 days prior to treatment - Women must agree not to breast feed - Patients must have the ability to understand and the willingness to sign a written informed consent document - Measurable disease is not required for eligibility in patients who recently underwent resection as long as progressive disease led to the surgery, and the histology of the most recent surgery documented recurrent/progressive/persistent malignant glioma - If cytoreductive surgery is planned for tumor recurrence at the time of enrollment, such patients may be eligible for the surgical substudy (Phase II only), taking temsirolimus + perifosine pre-operatively and then re-initiating such therapy after recovering from the effects of surgery - PHASE I: Patients must have a EITHER - Histologically confirmed intracranial malignant glioma of the following types: glioblastoma, anaplastic astrocytoma (AA), anaplastic oligodendroglioma (AO), anaplastic oligo-astrocytoma (AOA) also called anaplast",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": NaN,
+      "doc_rank_bm25": 11.0,
+      "doc_score_bm25": 307.57439289122345,
+      "cross_score": -5.613796,
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00047879::detailed_description::1",
+      "doc_id": "NCT00047879",
+      "section": "detailed_description",
+      "passage_text": "A secondary endpoint in this trial is to determine the response rate associated with the combination therapy in each of the two strata and to evaluate and document all toxicities from PEG-Intron in combination with thalidomide at the doses prescribed in this protocol in this patient population. Eligibility: Patients with histologically proven supratentorial malignant primary gliomas will be eligible for this protocol. These include glioblastoma multiforme (GBM), anaplastic astrocytoma (AA), anaplastic oligodendroglioma (AO), anaplastic mixed oligoastrocytoma (AMO), or malignant astrocytoma NOS (not otherwise specified). Patients must not have received prior therapy with Peg-Intron or Thalidomide. Design: Patients will be treated with weekly PEG-Intron plus daily oral thalidomide. All patients will be treated for 6 weeks following which patients will have a repeat MRI scan to assess disease response.",
+      "title": "Phase II Trial of Peginterferon Alpha-2b and Thalidomide in Adults With Recurrent Gliomas",
+      "condition": NaN,
+      "doc_rank_bm25": 12.0,
+      "doc_score_bm25": 306.77694504140294,
+      "cross_score": -5.9855933,
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT00004259::eligibility::0",
+      "doc_id": "NCT00004259",
+      "section": "eligibility",
+      "passage_text": "DISEASE CHARACTERISTICS: - Histologically proven unifocal anaplastic astrocytoma or mixed gliomas, including the following: - Anaplastic astrocytoma - Mixed oligodendroglial/astrocytic tumors - Oligodendroglial component must be no greater than 25% - No vascular proliferation and necrosis - Increased cellularity, pleomorphism, and nuclear atypia allowed - No tumor predominantly located in the posterior fossa (i.e., brainstem or cerebellum) - Patients with prior biopsy proven low grade astrocytoma who now have anaplastic astrocytoma and have had no prior radiotherapy or chemotherapy also eligible - Study therapy must begin within 6 weeks of diagnosis - No spinal cord tumors, spinal drop metastases, or metastases to noncontiguous meninges - Pathologic evidence of local meningeal infiltration by underlying tumor allowed PATIENT CHARACTERISTICS: Age: - 18 and over Performance status: - Karnofsky 60-100% Life expectancy: - At least 1 year Hematopoietic: - Hemoglobin at least 10 g/dL - Absolute neutrophil count at least 1,500/mm^3 - Platelet count at least 150,000/mm^3 Hepatic: - Bilirubin less than 2 times upper limit of normal (ULN) - Aspartate aminotransferase (AST) less than 2 times",
+      "title": "Radiation Therapy Combined With Chemotherapy in Treating Patients With Anaplastic Astrocytoma or Mixed Gliomas",
+      "condition": NaN,
+      "doc_rank_bm25": 15.0,
+      "doc_score_bm25": 303.1762027723143,
+      "cross_score": -6.169695,
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::0",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Patients must have unstained slides or tissue blocks available from at least one prior surgery; frozen tissue is also requested if available - Patients must have received prior radiotherapy and temozolomide; there is otherwise no limit on the number of prior recurrences/therapies - At least 6 weeks (42 days) must have elapsed since completion of radiation therapy to initiation of study treatment - At least 4 weeks (28 days) must have elapsed since most recent temozolomide and initiation of study treatment - Patients must have recovered from the toxic effects of other prior direct inhibitors of vascular endothelial growth factor (VEGF)/VEGF receptor (VEGFR): 4 weeks from prior therapy with agents such as bevacizumab (Avastin), aflibercept (VEGF-Trap), cediranib (AZD2171), or XL-184 (BMS 907351); any questions regarding the definition of a direct anti-VEGF/VEGFR therapy must be discussed with the principal investigator (PI) or co-PI; patients must have recovered from the toxic effects of other prior therapy including: 4 weeks (28 days) from any investigational agent, two weeks (14 days) from vincristine, 6 weeks (42 days) from nitrosoureas, 3 weeks (21 days) fro",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 7
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::1",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "m procarbazine administration, and 1 week (7 days) for non-cytotoxic agents, e.g., interferon, tamoxifen, thalidomide, cis-retinoic acid, etc.",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 8
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::2",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "(radiosensitizer does not count), and 4 weeks (28 days) from any other prior cytotoxic therapy; any questions related to the definition of non-cytotoxic agents should be directed to the co-PI - Patients must have shown unequivocal evidence for tumor progression by magnetic resonance imaging (MRI)/computed tomography (CT) on the baseline MRI/CT in comparison to a prior scan OR have recently undergone resection for recurrent/progressive disease; the baseline brain MRI/CT must be performed 14 days or fewer prior to treatment; the same type of scan, i.e., MRI (or CT for patients who cannot undergo MRI) must be used throughout the period of protocol treatment for tumor measurement; criteria for progression on this study are not mandatory if the disease progression is obvious in the opinion of the investigator; any questions should be addressed to the PI - Patients must be on a stable or decreasing dose of corticosteroids for a minimum of 5 days before the baseline MRI/CT (and positron emission tomography [PET] scans for patients on the phase II study) except patients undergoing surgery on the surgical substudy of phase II; if the corticosteroid dose is increased between the date of imag",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 9
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::3",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "ing and registration a new baseline MR/CT is required - Karnofsky performance status >= 60% - Life expectancy of greater than 8 weeks - White blood cell (WBC) >= 2,000/ul - Absolute neutrophil count (ANC) >= 1,500/mm^3 - Platelet count of >= 100,000/mm^3 - Platelet count of at least 100,000/mm^3 on at least 2 consecutive blood draws, at least 1 week apart, with results stable/trending upward; any question regarding the definition of stable/trending upward must be discussed with the PI - Hemoglobin >= 10 gm/dl; eligibility level for hemoglobin may be reached by transfusion - Serum glutamic oxaloacetic transaminase (SGOT), serum glutamate pyruvate transaminase (SGPT) < 2 times upper limit of normal (ULN) - Bilirubin < 2 times ULN - Creatinine < 1.5 mg/dL - Calcium levels at or above the lower limit of normal - Phosphorus levels at or above the lower limit of normal - Cholesterol level =< 350 mg/dl - Triglycerides level =< 400 mg/dl - Women of child-bearing potential and men must agree to use adequate contraception (hormonal or barrier method of birth control; abstinence) prior to study entry and for the duration of study participation; should a woman become pregnant or suspect she is",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 10
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::6",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "igible if the original histology was low-grade glioma and a subsequent histological diagnosis of a high grade (malignant) glioma is made - PHASE II (patients enrolling on the surgical substudy to evaluate tissue correlates): Patients eligible for the surgical subset have been identified as candidates for cytoreductive surgery by the treating physician and/or based on discussion in a multidisciplinary tumor board, with the input of other surgeons as well as that of the neuro-oncologists involved in the trial; for the patients in the preoperative component, a scan showing progression is required but stable corticosteroids are not required; following surgery, a scan should be done less than 96 hours after surgery; if this is not performed, then a new baseline scan should be performed at least 4 weeks after surgery to avoid misinterpretation of post-operative changes as enhancing disease; this scan will serve as the new baseline before restarting treatment post-operative, and it must be performed on a stable or decreasing dose of corticosteroids; (as above, regarding the baseline MRI or CT scan prior to registration, patients in the Phase II component who are NOT participating in the p",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 11
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::7",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "re-operative component of the study should be on a steroid dose that has been stable for at least 5 days prior to the scan; if the corticosteroid dose is increased between the date of imaging and registration a new baseline MR/CT is required) - PHASE II (patients enrolling on the surgical substudy to evaluate tissue correlates): Post-operatively, treatment with temsirolimus and perifosine must re-start no later than the 14th day after the scan; if the 96-hour scan is more than 14 days old before treatment is initiated, the scan needs to be repeated on a stable or decreasing steroid dose; treatment must start no later than 56 days after surgery - PHASE II (patients previously treated with bevacizumab or other direct inhibitors of VEGF/VEGFR including Aflibercept (VEGF-Trap) and cediranib and XL-184 (BMS 907351): There is no limit on such therapy for patients accrued to phase I; for phase II, historical controls for this group of patients is poorly defined; therefore, we will accrue up to 15 patients who received prior treatment with direct VEGF/VEGFR inhibitors in order to gain preliminary data for use as a comparison group in a follow up study; all other inclusion/exclusion criteri",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 12
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::8",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "a also apply to this cohort Exclusion Criteria: - Patients may not be receiving any other investigational agents - Patients must not have a history of allergic reactions attributed to compounds of similar chemical or biologic composition to temsirolimus or perifosine - Patients must not be taking EIAED; if previously on an EIAED, the patient must be off of it for at least two weeks prior to treatment on study - Patients must not have uncontrolled intercurrent illness including, but not limited to, ongoing or active infection, symptomatic congestive heart failure, unstable angina pectoris, cardiac arrhythmia, or psychiatric illness/social situations that would limit compliance with study requirements - Pregnant women are excluded from this study; breastfeeding should be discontinued if the mother is treated with temsirolimus and perifosine - Human immunodeficiency virus (HIV)-positive patients on combination antiretroviral therapy are ineligible - PHASE II: Patients may not have received prior treatment with mTOR inhibitors such as temsirolimus, rapamycin (sirolimus), or RAD001 (everolimus); any question regarding the definition of mTOR inhibiting therapy must be discussed with the",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 13
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::9",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "PI; such prior therapy is allowed for the phase I component - PHASE II: Patients may not have previously received perifosine or other AKT targeting agents; any question regarding the definition of AKT targeting therapy must be discussed with the PI; such prior therapy is allowed for the phase I component - PHASE II: Patients must not have received prior treatment with convection enhanced delivery, other catheter based intra-tumoral treatment, or carmustine (BCNU)/Gliadel wafers; such prior therapy is allowed for the phase I component - PHASE II: Patients with prior therapy that included stereotactic radiosurgery (including gamma-knife or cyber-knife) during therapy for newly diagnosed or recurrent disease, or re-irradiation of any type, must have confirmation of true progressive disease rather than radiation necrosis based upon surgical documentation of recurrent/progressive disease; imaging with magnetic resonance (MR) spectroscopy, PET, or other techniques is not adequate to exclude radiation necrosis for this study; such prior therapy is allowed for the phase I component and does not require surgical documentation of disease - PHASE II: Patients with a history of any other cance",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 14
+    },
+    {
+      "passage_id": "NCT01051557::eligibility::10",
+      "doc_id": "NCT01051557",
+      "section": "eligibility",
+      "passage_text": "r (except non-melanoma skin cancer or carcinoma in-situ of the cervix), unless in complete remission and off of all therapy for that disease for a minimum of 3 years are ineligible for the phase II study but are eligible for the phase I component",
+      "title": "Temsirolimus and Perifosine in Treating Patients With Recurrent or Progressive Malignant Glioma",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 15
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, you may be eligible for certain clinical trials, but further details are needed to confirm your eligibility.\",\n  \"supported_patient_facts\": [\"History of anaplastic astrocytoma of the spine\", \"Unresectable anaplastic astrocytoma\", \"Previous radiation therapy and temozolomide treatment\"],\n  \"missing_patient_facts\": [\"Specific details about the current status of the tumor\", \"Details about the imaging studies (MRI/CT) for tumor progression\"],\n  \"unresolved_study_requirements\": [\"Confirmation of tumor progression through imaging studies\", \"Details about the current steroid regimen and its stability\"],\n  \"reasoning_summary\": \"The patient has a history of anaplastic astrocytoma of the spine, which aligns with the inclusion criteria for several trials. However, specific details about the current status of the tumor and imaging studies are needed to confirm tumor progression. Additionally, the stability of the current steroid regimen is unresolved.\",\n  \"safety_note\": \"It is important to ensure that the patient is on a stable or decreasing dose of corticosteroids before proceeding with any trial.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information provided, you may be eligible for certain clinical trials, but further details are needed to confirm your eligibility.",
+    "supported_patient_facts": [
+      "History of anaplastic astrocytoma of the spine",
+      "Unresectable anaplastic astrocytoma",
+      "Previous radiation therapy and temozolomide treatment"
+    ],
+    "missing_patient_facts": [
+      "Specific details about the current status of the tumor",
+      "Details about the imaging studies (MRI/CT) for tumor progression"
+    ],
+    "unresolved_study_requirements": [
+      "Confirmation of tumor progression through imaging studies",
+      "Details about the current steroid regimen and its stability"
+    ],
+    "reasoning_summary": "The patient has a history of anaplastic astrocytoma of the spine, which aligns with the inclusion criteria for several trials. However, specific details about the current status of the tumor and imaging studies are needed to confirm tumor progression. Additionally, the stability of the current steroid regimen is unresolved.",
+    "safety_note": "It is important to ensure that the patient is on a stable or decreasing dose of corticosteroids before proceeding with any trial."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information provided, you may be eligible for certain clinical trials, but further details are needed to confirm your eligibility.",
+  "missing_patient_facts": [
+    "Specific details about the current status of the tumor",
+    "Details about the imaging studies (MRI/CT) for tumor progression"
+  ],
+  "unresolved_study_requirements": [
+    "Confirmation of tumor progression through imaging studies",
+    "Details about the current steroid regimen and its stability"
+  ],
+  "narrow_leak_n": 0,
+  "latency_sec": 21.253
+}

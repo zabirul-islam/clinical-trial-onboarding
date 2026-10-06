@@ -8,7 +8,8 @@ nuclear-medicine vignettes asked four ways). v2 enforces, and asserts:
     patient text is >= 60% similar to an already chosen patient counts as the same patient (catches paraphrases);
   * the selected trial (the one the patient is told about) is unique across the scored set;
   * only parseable outputs with a real patient story (>= 3 situation sentences);
-  * at most MAX_NO_ELIG cases whose shown trial text has no eligibility criteria.
+  * no case whose shown trial text has no eligibility criteria (MAX_NO_ELIG = 0; a rater cannot judge a
+    verdict without criteria — clinician feedback 2026-10-06).
 Strata are kept from v1 (consensus / either-judge semantic flag, clean, B1/B4 baselines; accept-weighted),
 drawn deterministically with SEED. Duplicates that the rules drop are listed in the report, never lost.
 
@@ -43,7 +44,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "outputs" / "expert_review" / "v2"
 SEED = 20261005
 N_GENERAL, N_EITHER, N_BASE = 30, 6, {"B1_multi_rag": 4, "B4_top1": 4}
-MAX_NO_ELIG = 5
+MAX_NO_ELIG = 0
 N_NM = 10
 DECISIONS = ["likely_match", "unlikely_match", "cannot_determine", "possible_match_insufficient_evidence"]
 CASE_FILES = ["onboarding_eval_cases_n100.json", "onboarding_eval_cases_expanded.json",

@@ -12,7 +12,11 @@ in evidence construction and guard:
   B2_prompt_guard       same evidence + frozen anti-mixing instruction
   B3_citation_enforced  same evidence; fields must cite passage numbers;
                         uncited narrative fields -> fallback string
-  B4_top1               passages of the rank-1 passage's trial only; no 5-gate
+  B4_top1               the rank-1 passage's trial only, with the SAME complete single-trial evidence as
+                        V-final (scripts/trial_evidence.py); no 5-gate   [addendum 2026-10-06; the earlier
+                        pool-passages-only B4 is archived as B4_top1_pool]
+  B1_oracle             B1 evidence + the reference trial's complete eligibility (causal check: does
+                        multi-trial RAG leak because it mixes trials or because criteria are missing?)
 
 Reference trial (leak detectors evaluate "other trial" against this):
   trial owning the rank-1 passage of the case's reranked pool (frozen).
@@ -33,6 +37,9 @@ import re
 import sys
 import time
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from trial_evidence import load_registry, select_trial_evidence  # noqa: E402
 
 import pandas as pd
 import yaml
@@ -136,12 +143,17 @@ def build_evidence(passages_df: pd.DataFrame) -> str:
 # --- end copied block ---
 
 
-def evidence_for(baseline_id: str, pool: pd.DataFrame, k: int) -> tuple[pd.DataFrame, str]:
-    """Returns (passages_df, reference_trial)."""
+def evidence_for(baseline_id: str, pool: pd.DataFrame, k: int, trial_ev=None) -> tuple[pd.DataFrame, str]:
+    """Returns (passages_df, reference_trial). trial_ev(doc) -> complete single-trial evidence."""
     pool = pool.sort_values("passage_rank").reset_index(drop=True)
     ref_trial = str(pool.iloc[0]["doc_id"])
     if baseline_id == "B4_top1":
-        ps = pool[pool["doc_id"].astype(str) == ref_trial].head(k)
+        ps = trial_ev(ref_trial)
+    elif baseline_id == "B1_oracle":   # B1 evidence + the reference trial's complete eligibility
+        ps = pool.head(k)
+        elig = trial_ev(ref_trial)
+        elig = elig[(elig["section"] == "eligibility") & ~elig["passage_id"].isin(ps["passage_id"])]
+        ps = pd.concat([ps, elig], ignore_index=True)
     else:  # B1-B3: multi-trial, rank order preserved
         ps = pool.head(k)
     ps = ps.reset_index(drop=True)
@@ -179,7 +191,9 @@ def run_one(tok, model, device, system: str, user: str, max_new: int):
         prompt = tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
     except Exception:
         prompt = system + "\n\n" + user
-    inp = tok(prompt, return_tensors="pt", truncation=True, max_length=8192)
+    inp = tok(prompt, return_tensors="pt")
+    if inp["input_ids"].shape[1] > 8192:   # never truncate silently
+        raise ValueError(f"prompt has {inp['input_ids'].shape[1]} tokens > 8192")
     if device == "cuda":
         inp = {k: v.to(model.device) for k, v in inp.items()}
     t0 = time.time()
@@ -215,6 +229,14 @@ def main() -> int:
     print(f"[info] {len(cids)} cases x {len(args.baselines)} baselines x {len(args.backbones)} backbones")
 
     k = int(CFG["evidence"]["multi_trial_k"])
+    refs = {c: str(pd.read_csv(POOL_DIR / f"{c}.csv").sort_values("passage_rank").iloc[0]["doc_id"]) for c in cids}
+    ref_ids = sorted(set(refs.values()))
+    trial_ps = pd.read_parquet(ROOT / "data/processed/trial_evidence_passages.parquet", filters=[("doc_id", "in", ref_ids)])
+    registry = load_registry(ref_ids, ROOT / "data/processed/trec_ct_docs.parquet")
+
+    def trial_ev(doc: str) -> pd.DataFrame:
+        return select_trial_evidence(trial_ps[trial_ps["doc_id"].astype(str) == doc],
+                                     registry=registry.loc[doc] if doc in registry.index else None)
     max_new = int(CFG["decoding"]["max_new_tokens"])
 
     for bb in args.backbones:
@@ -233,7 +255,7 @@ def main() -> int:
                 pool = pd.read_csv(POOL_DIR / f"{cid}.csv")
                 if len(pool) == 0:
                     continue
-                ps, ref_trial = evidence_for(baseline_id, pool, k)
+                ps, ref_trial = evidence_for(baseline_id, pool, k, trial_ev)
                 evidence = build_evidence(ps)
                 user = build_user_msg(baseline_id, str(cases[cid]["question"]), evidence)
                 gen, parsed, ok, dt = run_one(tok, model, args.device,

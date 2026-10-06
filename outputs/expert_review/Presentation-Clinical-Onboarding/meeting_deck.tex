@@ -127,7 +127,7 @@ answers with another trial's ID or unique words --- across all 6 models and 6 di
 \vspace{18pt}
 \begin{minipage}{0.8\textwidth}
 \begin{itemize}
-  \item A smaller, hidden channel remains: \textbf{10 / 684 (1.5\%)} answers repeated another trial's
+  \item A smaller, hidden channel remains: \textbf{12 / 684 (1.8\%)} answers were flagged as repeating another trial's
         \emph{content} in different words.
 \end{itemize}
 \end{minipage}
@@ -137,7 +137,7 @@ answers with another trial's ID or unique words --- across all 6 models and 6 di
 \centering
 \begin{tikzpicture}[x=1.9cm,y=0.06cm]
   \draw[cfgrey] (0.4,0) -- (5.6,0);
-  \foreach \x/\v/\c/\lab in {1/58.3/cfred/{Normal\\AI search},2/50.9/cfred/{+ ``use one\\trial'' prompt},3/59.0/cfred/{+ citation\\rule},4/1.3/cfgrey/{Always take\\top trial},5/1.5/cfblue/{\textbf{Our}\\\textbf{pipeline}}}{
+  \foreach \x/\v/\c/\lab in {1/59.0/cfred/{Normal\\AI search},2/50.0/cfred/{+ ``use one\\trial'' prompt},3/56.8/cfred/{+ citation\\rule},4/3.1/cfgrey/{Always take\\top trial},5/3.1/cfblue/{\textbf{Our}\\\textbf{pipeline}}}{
     \fill[\c] (\x-0.3,0) rectangle (\x+0.3,\v);
     \node[above,font=\small\bfseries] at (\x,\v) {\v\%};
     \node[below,align=center,font=\scriptsize] at (\x,0) {\lab};
@@ -145,17 +145,17 @@ answers with another trial's ID or unique words --- across all 6 models and 6 di
 \end{tikzpicture}
 
 \vspace{4pt}
-\small Answers mixing another trial's content (both AI judges agree).
+\small Answers mixing another trial's content (both AI judges agree; Qwen-3B and Qwen-7B for all five).
 \textbf{Telling the AI to be careful does not work --- only giving it one trial does.}
 \end{frame}
 
 \begin{frame}{Result 3: the remaining flags are rare --- and none was confirmed as mixing}
 \begin{itemize}\setlength{\itemsep}{12pt}
-  \item \textbf{Rare:} 10 / 684 flagged by both AI judges; only 6 would reach a patient.
-  \item \textbf{On review, none is borrowed from another trial:} 7 were judge mistakes (the text is in the
-        chosen trial or is the patient's own fact); 3 are model errors with no other-trial source.
-  \item \textbf{Smaller with stronger models:} 3.5\% for the smallest model, 0.9\% for GPT-4o, 0\% for Claude.
-  \item \textbf{Fact-checker:} removed \ours{4 of the 6} visible ones, but 3 of those were harmless ---
+  \item \textbf{Rare:} 12 / 684 flagged by both AI judges; only 7 would reach a patient.
+  \item \textbf{On review, none is borrowed from another trial:} 10 were judge mistakes (the text is the
+        patient's own fact or in the chosen trial); 2 are model errors, both blocked by the format check.
+  \item \textbf{Smaller with stronger models:} 4.4\% for the smallest model, 0\% for GPT-4o, 0.9\% for Claude.
+  \item \textbf{Fact-checker:} removed \ours{2 of the 7} visible ones, both harmless ---
         and it costs 12\% of sentences. Kept as an optional extra.
 \end{itemize}
 \end{frame}
@@ -173,7 +173,7 @@ answers with another trial's ID or unique words --- across all 6 models and 6 di
 \vspace{14pt}
 \begin{itemize}\setlength{\itemsep}{6pt}
   \item In \textbf{78\%} of them, asking was the correct thing to do.
-  \item Answers stayed useful: best model scored \textbf{3.97 / 5} on factual accuracy (Qwen-2.5-7B).
+  \item Answers stayed useful: best model scored \textbf{4.02 / 5} on factual accuracy (Qwen-2.5-7B).
 \end{itemize}
 \end{frame}
 
@@ -368,7 +368,7 @@ Practice.html --- case 2 (thyroid cancer, neck-node surgery trial)
 \begin{enumerate}\setlength{\itemsep}{12pt}
   \item AI answers about trials can \textbf{mix trials}; it sounds convincing.
   \item Giving the AI \textbf{one trial or asking} removes the obvious mixing (0 / 684) and almost all of
-        the rest (1.5\% vs 51--59\%).
+        the rest (3.1\% vs 50--59\% on the same models; none of our flags was a real leak).
   \item Next step: \textbf{your clinical review}, then submission.
 \end{enumerate}
 \vspace{16pt}

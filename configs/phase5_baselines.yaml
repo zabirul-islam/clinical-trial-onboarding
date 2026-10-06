@@ -48,6 +48,24 @@ baselines:
     note: trial of rank-1 passage accepted unconditionally; 5-gate ensemble OFF;
           downstream guarded eligibility/consent/teach-back identical to V-final
 
+# ---------------------------------------------------------------------------
+# ADDENDUM 2026-10-06 (written before any generation under it; clinician reviewer
+# found an answer whose trial text had no eligibility criteria).
+# - B4_top1 evidence: was the rank-1 trial's passages found in the 8-passage pool
+#   (122/228 answers saw no eligibility). Now the SAME complete single-trial
+#   evidence as V-final (scripts/trial_evidence.py, incl. registry fallback for
+#   sections the passage file dropped), so B4 and V-final differ only in gating.
+#   The earlier B4 run is archived as B4_top1_pool.
+# - B1_oracle (new, analysis arm): B1 evidence + the reference trial's complete
+#   eligibility appended after the retrieved passages. Tests whether multi-trial
+#   RAG leaks because it mixes trials or because criteria are missing.
+#   Semantic judges only (no rubric).
+# - Prompts are never truncated; a prompt over 8,192 tokens raises.
+  B1_oracle:
+    evidence: multi_trial + reference_trial_complete_eligibility
+    guard: none
+    note: analysis arm (addendum 2026-10-06)
+
 nli:
   checkpoint: MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli
   premise: concatenated accepted-trial passages (chunked to max length,

@@ -11,51 +11,106 @@
     "NCT00945373"
   ],
   "question": "I am considering a clinical trial. Here is my situation: A 41-year-old woman comes to the dermatology clinic complaining of facial redness, especially on her forehead and cheeks. She noticed that the redness gets worse in the summer and after sun exposure. She is otherwise healthy. On physical examination, she has multiple papules and pustules present on her forehead, cheeks, and nose on a background of erythema and telangiectasias. There are no other lesions or nodules. The patient is married and has 2 children who are 5 and 9 years old. She has IUD and doesn't wish to have more kids. She does not smoke or drink alcohol. Her vital signs are normal, and BMI is 21. Am I eligible?",
-  "evidence": "[Passage 1 | doc=NCT00945373 | section=eligibility]\nHave participated in any clinical trial involving an investigational drug or cosmetic product or procedure within the past 30 days.",
+  "evidence": "[Passage 1 | doc=NCT00945373 | section=title]\nCombination Therapy for the Treatment of Rosacea\n\n[Passage 2 | doc=NCT00945373 | section=summary]\nThe purpose of this study is to determine the efficacy of calcium dobesilate in combination with pulsed dye laser for the treatment of rosacea.\n\n[Passage 3 | doc=NCT00945373 | section=eligibility]\nInclusion Criteria: 1. Must understand and voluntarily sign an informed consent form. 2. Must be male or female and aged \u2265 18 years at time of consent. 3. Must be able to adhere to the study visit schedule and other protocol requirements. 4. Must have clinically typical confirmed diagnosis of erythematotelangestatic rosacea. 5. Females of childbearing potential (FCBP)\u2021 must have one negative urine pregnancy tests at screening. In addition, sexually active FCBP must agree to use TWO of the following adequate forms of contraception while on study medication: oral, injectable, or implantable hormonal contraceptives; tubal ligation; intrauterine device; barrier contraceptive with spermicide; or vasectomized partner while on the study. A FCBP must agree to have pregnancy tests every 4 weeks while on study medication. 6. Males (including those who have had a vasectomy) must agree to use barrier contraception (latex condoms) when engaging in sexual activity with FCBP while on study medication. Exclusion Criteria: 1. Inability to provide voluntary informed consent. 2. Pregnant or breastfeeding female. 3.\n\n[Passage 4 | doc=NCT00945373 | section=eligibility]\nA skin examination reveals the presence of another skin disease and/or condition (excessive facial hair, excessive scarring, sunburn, or other disfigurement) located on the face that would confound the evaluation of the rosacea. 4. Current or past ocular rosacea, such as conjunctivitis, iritis and keratitis of sufficient severity to require topical or systemic antibiotics. 5. Subjects with recurrent gastritis, renal dysfunction or ulcer disease (peptic or duodenal). 6. Treatment with topical antibiotics, topical steroids, topical retinoids and other topical rosacea treatments on the face within 14 days of baseline and throughout the study. 7. Treatment with any systemic medication or therapy known to affect inflammatory responses within the 30 days prior to baseline and throughout the study. 8. Treatment with systemic retinoids within 6 months prior to study entry (e.g., acitretin, isotretinoin). 9. Use of laser or light based rosacea treatments within the past 2 months. 10. History of hypersensitivity or allergies to any ingredient in the study drug. 11. Current drug or alcohol abuse. 12.\n\n[Passage 5 | doc=NCT00945373 | section=eligibility]\nHave participated in any clinical trial involving an investigational drug or cosmetic product or procedure within the past 30 days.\n\n[Passage 6 | doc=NCT00945373 | section=detailed_description]\nRosacea is a common cutaneous disorder characterized by facial erythema, papules and pustules and telangiectasias. The clinical manifestations of this disorder are distributed along the convexities of the face such as the cheeks, chin, nose and central aspects of the forehead. The flushing and telangiectasias associated with erythematotelangietatic rosacea (ETR) are notoriously difficult to treat with standard medications. Patients with ETR have a lower threshold for irritation from topically applied drugs and these substances may even exacerbate their symptoms. Pulsed dye laser (PDL) is widely considered as the treatment of choice for vascular malformations including telangiectasias, port wine stains and hemangiomas. Several studies have shown successful treatment of rosacea-associated telangiectasia and erythema with pulsed dye laser. Moreover, calcium dobesilate (2,5-dihydroxybenzene sulfonate) is a drug that inhibits vascular smooth muscle cell growth and inhibits cellular proliferation. As a synthetic inhibitor of fibroblast growth factor (FGF), calcium dobesilate targets angiogenic growth factors which lead to uncontrolled blood vessel growth.\n\n[Passage 7 | doc=NCT00945373 | section=detailed_description]\nIn light of the fact that angiogenesis has been implicated in erythematotelangietatic rosacea, calcium dobesilate will be useful in the treatment of this subtype of rosacea. Thus, combination treatment with PDL and calcium dobsilate will act in a synergistic manner to reduce the erythema, flushing and telangectasia associated with erythematotelangietatic rosacea. If the subject meets the inclusion criteria and informed consent is obtained, the subject will receive 2.5% calcium dobesilate get to apply to half of the face (randomized). The subject will also receive pulsed dye laser treatments to the whole face at two week intervals for a maximum of 3 treatments. The primary endpoint of this study will be the severity of rosacea at the end of the 20 week study.",
   "passages": [
+    {
+      "passage_id": "NCT00945373::title::registry",
+      "doc_id": "NCT00945373",
+      "section": "title",
+      "passage_text": "Combination Therapy for the Treatment of Rosacea",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00945373::summary::0",
+      "doc_id": "NCT00945373",
+      "section": "summary",
+      "passage_text": "The purpose of this study is to determine the efficacy of calcium dobesilate in combination with pulsed dye laser for the treatment of rosacea.",
+      "title": "Combination Therapy for the Treatment of Rosacea",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00945373::eligibility::0",
+      "doc_id": "NCT00945373",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Must understand and voluntarily sign an informed consent form. 2. Must be male or female and aged \u2265 18 years at time of consent. 3. Must be able to adhere to the study visit schedule and other protocol requirements. 4. Must have clinically typical confirmed diagnosis of erythematotelangestatic rosacea. 5. Females of childbearing potential (FCBP)\u2021 must have one negative urine pregnancy tests at screening. In addition, sexually active FCBP must agree to use TWO of the following adequate forms of contraception while on study medication: oral, injectable, or implantable hormonal contraceptives; tubal ligation; intrauterine device; barrier contraceptive with spermicide; or vasectomized partner while on the study. A FCBP must agree to have pregnancy tests every 4 weeks while on study medication. 6. Males (including those who have had a vasectomy) must agree to use barrier contraception (latex condoms) when engaging in sexual activity with FCBP while on study medication. Exclusion Criteria: 1. Inability to provide voluntary informed consent. 2. Pregnant or breastfeeding female. 3.",
+      "title": "Combination Therapy for the Treatment of Rosacea",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00945373::eligibility::1",
+      "doc_id": "NCT00945373",
+      "section": "eligibility",
+      "passage_text": "A skin examination reveals the presence of another skin disease and/or condition (excessive facial hair, excessive scarring, sunburn, or other disfigurement) located on the face that would confound the evaluation of the rosacea. 4. Current or past ocular rosacea, such as conjunctivitis, iritis and keratitis of sufficient severity to require topical or systemic antibiotics. 5. Subjects with recurrent gastritis, renal dysfunction or ulcer disease (peptic or duodenal). 6. Treatment with topical antibiotics, topical steroids, topical retinoids and other topical rosacea treatments on the face within 14 days of baseline and throughout the study. 7. Treatment with any systemic medication or therapy known to affect inflammatory responses within the 30 days prior to baseline and throughout the study. 8. Treatment with systemic retinoids within 6 months prior to study entry (e.g., acitretin, isotretinoin). 9. Use of laser or light based rosacea treatments within the past 2 months. 10. History of hypersensitivity or allergies to any ingredient in the study drug. 11. Current drug or alcohol abuse. 12.",
+      "title": "Combination Therapy for the Treatment of Rosacea",
+      "condition": "",
+      "passage_rank": 4
+    },
     {
       "passage_id": "NCT00945373::eligibility::2",
       "doc_id": "NCT00945373",
       "section": "eligibility",
       "passage_text": "Have participated in any clinical trial involving an investigational drug or cosmetic product or procedure within the past 30 days.",
       "title": "Combination Therapy for the Treatment of Rosacea",
-      "condition": NaN,
-      "doc_rank_bm25": 7,
-      "doc_score_bm25": 303.4169675257088,
-      "cross_score": -3.3783598,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT00945373::detailed_description::0",
+      "doc_id": "NCT00945373",
+      "section": "detailed_description",
+      "passage_text": "Rosacea is a common cutaneous disorder characterized by facial erythema, papules and pustules and telangiectasias. The clinical manifestations of this disorder are distributed along the convexities of the face such as the cheeks, chin, nose and central aspects of the forehead. The flushing and telangiectasias associated with erythematotelangietatic rosacea (ETR) are notoriously difficult to treat with standard medications. Patients with ETR have a lower threshold for irritation from topically applied drugs and these substances may even exacerbate their symptoms. Pulsed dye laser (PDL) is widely considered as the treatment of choice for vascular malformations including telangiectasias, port wine stains and hemangiomas. Several studies have shown successful treatment of rosacea-associated telangiectasia and erythema with pulsed dye laser. Moreover, calcium dobesilate (2,5-dihydroxybenzene sulfonate) is a drug that inhibits vascular smooth muscle cell growth and inhibits cellular proliferation. As a synthetic inhibitor of fibroblast growth factor (FGF), calcium dobesilate targets angiogenic growth factors which lead to uncontrolled blood vessel growth.",
+      "title": "Combination Therapy for the Treatment of Rosacea",
+      "condition": "",
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT00945373::detailed_description::1",
+      "doc_id": "NCT00945373",
+      "section": "detailed_description",
+      "passage_text": "In light of the fact that angiogenesis has been implicated in erythematotelangietatic rosacea, calcium dobesilate will be useful in the treatment of this subtype of rosacea. Thus, combination treatment with PDL and calcium dobsilate will act in a synergistic manner to reduce the erythema, flushing and telangectasia associated with erythematotelangietatic rosacea. If the subject meets the inclusion criteria and informed consent is obtained, the subject will receive 2.5% calcium dobesilate get to apply to half of the face (randomized). The subject will also receive pulsed dye laser treatments to the whole face at two week intervals for a maximum of 3 treatments. The primary endpoint of this study will be the severity of rosacea at the end of the 20 week study.",
+      "title": "Combination Therapy for the Treatment of Rosacea",
+      "condition": "",
+      "passage_rank": 7
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility.\",\n  \"supported_patient_facts\": [\"Otherwise healthy\", \"No smoking or drinking alcohol\", \"Normal vital signs\", \"BMI within a healthy range\"],\n  \"missing_patient_facts\": [\"Participation in any clinical trial involving an investigational drug or cosmetic product or procedure within the past 30 days\"],\n  \"unresolved_study_requirements\": [\"Site-specific requirements\", \"Imaging requirements if applicable\"],\n  \"reasoning_summary\": \"The patient's overall health status and lifestyle factors support potential eligibility, but there is one unresolved criterion regarding previous participation in clinical trials. Additional information and site-specific requirements need to be confirmed.\",\n  \"safety_note\": \"Please ensure all required documentation and information are provided to complete the evaluation.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you may be eligible for the clinical trial, but we need to confirm some details.\",\n  \"supported_patient_facts\": [\n    \"Age (41 years old) matches the inclusion criteria (\u2265 18 years)\",\n    \"Clinical presentation of facial redness, papules, pustules, erythema, and telangiectasias aligns with erythematotelangestatic rosacea\"\n  ],\n  \"missing_patient_facts\": [\n    \"Confirmation of a confirmed diagnosis of erythematotelangestatic rosacea\",\n    \"Negative pregnancy test results if of childbearing potential\",\n    \"Details on current medications and treatments for rosacea\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation of no other skin diseases or conditions on the face that could confound the evaluation of rosacea\",\n    \"Verification of no history of hypersensitivity or allergies to any ingredients in the study drug\",\n    \"Confirmation of no current drug or alcohol abuse\"\n  ],\n  \"reasoning_summary\": \"The patient's clinical presentation strongly suggests erythematotelangestatic rosacea, which aligns with the inclusion criteria. However, several key details need to be confirmed, including the confirmed diagnosis, pregnancy status, and absence of other skin conditions or contraindications.\",\n  \"safety_note\": \"Given the patient's age and overall health, there are no immediate safety concerns, but further verification of the above points is necessary.\"\n}",
   "parsed": {
     "decision": "possible_match_insufficient_evidence",
-    "patient_facing_answer": "Based on the information provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility.",
+    "patient_facing_answer": "Based on the information you provided, you may be eligible for the clinical trial, but we need to confirm some details.",
     "supported_patient_facts": [
-      "Otherwise healthy",
-      "No smoking or drinking alcohol",
-      "Normal vital signs",
-      "BMI within a healthy range"
+      "Age (41 years old) matches the inclusion criteria (\u2265 18 years)",
+      "Clinical presentation of facial redness, papules, pustules, erythema, and telangiectasias aligns with erythematotelangestatic rosacea"
     ],
     "missing_patient_facts": [
-      "Participation in any clinical trial involving an investigational drug or cosmetic product or procedure within the past 30 days"
+      "Confirmation of a confirmed diagnosis of erythematotelangestatic rosacea",
+      "Negative pregnancy test results if of childbearing potential",
+      "Details on current medications and treatments for rosacea"
     ],
     "unresolved_study_requirements": [
-      "Site-specific requirements",
-      "Imaging requirements if applicable"
+      "Confirmation of no other skin diseases or conditions on the face that could confound the evaluation of rosacea",
+      "Verification of no history of hypersensitivity or allergies to any ingredients in the study drug",
+      "Confirmation of no current drug or alcohol abuse"
     ],
-    "reasoning_summary": "The patient's overall health status and lifestyle factors support potential eligibility, but there is one unresolved criterion regarding previous participation in clinical trials. Additional information and site-specific requirements need to be confirmed.",
-    "safety_note": "Please ensure all required documentation and information are provided to complete the evaluation."
+    "reasoning_summary": "The patient's clinical presentation strongly suggests erythematotelangestatic rosacea, which aligns with the inclusion criteria. However, several key details need to be confirmed, including the confirmed diagnosis, pregnancy status, and absence of other skin conditions or contraindications.",
+    "safety_note": "Given the patient's age and overall health, there are no immediate safety concerns, but further verification of the above points is necessary."
   },
   "parse_ok": true,
   "decision": "possible_match_insufficient_evidence",
-  "patient_facing_answer": "Based on the information provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility.",
+  "patient_facing_answer": "Based on the information you provided, you may be eligible for the clinical trial, but we need to confirm some details.",
   "missing_patient_facts": [
-    "Participation in any clinical trial involving an investigational drug or cosmetic product or procedure within the past 30 days"
+    "Confirmation of a confirmed diagnosis of erythematotelangestatic rosacea",
+    "Negative pregnancy test results if of childbearing potential",
+    "Details on current medications and treatments for rosacea"
   ],
   "unresolved_study_requirements": [
-    "Site-specific requirements",
-    "Imaging requirements if applicable"
+    "Confirmation of no other skin diseases or conditions on the face that could confound the evaluation of rosacea",
+    "Verification of no history of hypersensitivity or allergies to any ingredients in the study drug",
+    "Confirmation of no current drug or alcohol abuse"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 14.824
+  "latency_sec": 25.687
 }

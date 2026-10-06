@@ -101,14 +101,14 @@
      ]
     }
    ],
-   "other": "[summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with biochemical recurrence after prostatectomy and radiation therapy.\n\n[detailed description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the biochemical recurrence population, the primary objective is to determine the sensitivity and positive predictive value (PPV) on a per-patient and per-region-basis of 68Ga-PSMA-11 PET for detection of tumor location confirmed by histopathology/biopsy."
+   "other": "[title]\nGallium-68 PSMA-11 PET in Patients With Biochemical Recurrence\n\n[summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with biochemical recurrence after prostatectomy and radiation therapy.\n\n[detailed description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the biochemical recurrence population, the primary objective is to determine the sensitivity and positive predictive value (PPV) on a per-patient and per-region-basis of 68Ga-PSMA-11 PET for detection of tumor location confirmed by histopathology/biopsy."
   },
   "n_criteria": 15
  },
  "answer": [
   "Verdict: possibly eligible \u2014 more information needed",
   "Based on the information you provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed.",
-  "Still to check: Confirmatory persistent PSA greater than 0.2 ng/mL; Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent); Post radical prostatectomy (RP) - American Urological Association (AUA) recommendation - PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and, - Confirmatory persistent PSA greater than 0.2 ng/mL",
+  "Still to check: Confirmatory persistent PSA greater than 0.2 ng/mL; Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent); PSA greater than 0.2 ng/mL measured more than 6 weeks after RP; Confirmatory persistent PSA greater than 0.2 ng/mL",
   "The patient should ensure they do not have any contraindications to furosemide administration, such as prior allergy or adverse reaction."
  ]
 }

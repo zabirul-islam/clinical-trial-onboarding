@@ -11,52 +11,92 @@
     "NCT00191113"
   ],
   "question": "I am considering a clinical trial. Here is my situation: A 12 year old girl came to the clinic with her mother, complaining of short stature, delayed in puberty and developmental delay. Her karyotype study revealed 45X and confirmed the diagnosis of Turner syndrome. She is treating with GH since 6 months ago without estrogen therapy to avoid menarche and reach the ideal height. She is an obese, mentally retarded girl in the physical exam. Her breast bulb were in stage 1 with no course hair in the pubic or axillary. Her TSH was 3 and FBS was 75 in the latest lab study. Am I eligible?",
-  "evidence": "[Passage 1 | doc=NCT00191113 | section=summary]\nA randomized, controlled trial in girls with Turner syndrome at least 7 years old and younger than 13 at study entry, to determine the efficacy and safety of Humatrope (somatropin) treatment in promoting linear growth to final height.",
+  "evidence": "[Passage 1 | doc=NCT00191113 | section=title]\nSomatropin Treatment to Final Height in Turner Syndrome\n\n[Passage 2 | doc=NCT00191113 | section=summary]\nA randomized, controlled trial in girls with Turner syndrome at least 7 years old and younger than 13 at study entry, to determine the efficacy and safety of Humatrope (somatropin) treatment in promoting linear growth to final height.\n\n[Passage 3 | doc=NCT00191113 | section=eligibility]\nInclusion Criteria: - girl with Turner syndrome - prepubertal, Tanner stage I breast - height velocity less than 6 cm/year and height less than or equal to the tenth percentile for sex and age in general population - at least 6 months (preferably 12 months) of accurate height measurements available for calculation of pre-study height velocity - if thyroxine deficient, to have received replacement therapy, and for six months prior to enrollment have had normal thyroid function tests Exclusion Criteria: - prior treatment with growth hormone - presence of a Y component in karyotype with gonads in situ - diabetes mellitus\n\n[Passage 4 | doc=NCT00191113 | section=detailed_description]\nA randomized, controlled trial of Humatrope (somatropin) treatment in girls with Turner syndrome at least 7 years old and younger than 13 at study entry. Core study objectives are to determine the efficacy of Humatrope in promoting linear growth to final height in girls with Turner syndrome, and to assess the safety of this treatment. Core study completion criteria (protocol final height) are that the patient has both a height velocity < 2 cm per year and a bone age of 14 years or greater. Addendum 1 provides the option of Humatrope treatment to patients who were randomized to the Control arm of the Core study and who discontinued from the study on or after December 19, 1997. Addendum 2 objectives are: 1) to collect true final height data; 2) to evaluate hearing, tympanic membrane function and other specific areas of interest with respect to the safety of growth hormone therapy in Turner syndrome; 3) to evaluate pancreatic beta cell function (glucose metabolism) in patients previously enrolled in the Core study.\n\n[Passage 5 | doc=NCT00191113 | section=detailed_description]\nAddendum 3 objective is to determine the parental origin of the retained X chromosome of an appropriate subset of patients currently or previously enrolled in the Core study, and to determine whether this parental origin holds any predictive value for spontaneous growth or for response to growth hormone therapy.",
   "passages": [
+    {
+      "passage_id": "NCT00191113::title::registry",
+      "doc_id": "NCT00191113",
+      "section": "title",
+      "passage_text": "Somatropin Treatment to Final Height in Turner Syndrome",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
     {
       "passage_id": "NCT00191113::summary::0",
       "doc_id": "NCT00191113",
       "section": "summary",
       "passage_text": "A randomized, controlled trial in girls with Turner syndrome at least 7 years old and younger than 13 at study entry, to determine the efficacy and safety of Humatrope (somatropin) treatment in promoting linear growth to final height.",
       "title": "Somatropin Treatment to Final Height in Turner Syndrome",
-      "condition": NaN,
-      "doc_rank_bm25": 17,
-      "doc_score_bm25": 264.48884218672515,
-      "cross_score": -2.8297424,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00191113::eligibility::0",
+      "doc_id": "NCT00191113",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - girl with Turner syndrome - prepubertal, Tanner stage I breast - height velocity less than 6 cm/year and height less than or equal to the tenth percentile for sex and age in general population - at least 6 months (preferably 12 months) of accurate height measurements available for calculation of pre-study height velocity - if thyroxine deficient, to have received replacement therapy, and for six months prior to enrollment have had normal thyroid function tests Exclusion Criteria: - prior treatment with growth hormone - presence of a Y component in karyotype with gonads in situ - diabetes mellitus",
+      "title": "Somatropin Treatment to Final Height in Turner Syndrome",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00191113::detailed_description::0",
+      "doc_id": "NCT00191113",
+      "section": "detailed_description",
+      "passage_text": "A randomized, controlled trial of Humatrope (somatropin) treatment in girls with Turner syndrome at least 7 years old and younger than 13 at study entry. Core study objectives are to determine the efficacy of Humatrope in promoting linear growth to final height in girls with Turner syndrome, and to assess the safety of this treatment. Core study completion criteria (protocol final height) are that the patient has both a height velocity < 2 cm per year and a bone age of 14 years or greater. Addendum 1 provides the option of Humatrope treatment to patients who were randomized to the Control arm of the Core study and who discontinued from the study on or after December 19, 1997. Addendum 2 objectives are: 1) to collect true final height data; 2) to evaluate hearing, tympanic membrane function and other specific areas of interest with respect to the safety of growth hormone therapy in Turner syndrome; 3) to evaluate pancreatic beta cell function (glucose metabolism) in patients previously enrolled in the Core study.",
+      "title": "Somatropin Treatment to Final Height in Turner Syndrome",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00191113::detailed_description::1",
+      "doc_id": "NCT00191113",
+      "section": "detailed_description",
+      "passage_text": "Addendum 3 objective is to determine the parental origin of the retained X chromosome of an appropriate subset of patients currently or previously enrolled in the Core study, and to determine whether this parental origin holds any predictive value for spontaneous growth or for response to growth hormone therapy.",
+      "title": "Somatropin Treatment to Final Height in Turner Syndrome",
+      "condition": "",
+      "passage_rank": 5
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you've provided, it seems like you might be eligible for the clinical trial, but we need more details to make a final decision.\",\n  \"supported_patient_facts\": [\"Turner syndrome diagnosis\", \"Age 12 years old\", \"GH treatment for 6 months\"],\n  \"missing_patient_facts\": [\"Duration of current GH treatment\", \"Height data or growth rate\"],\n  \"unresolved_study_requirements\": [\"Final height assessment\", \"Pubertal stage confirmation\"],\n  \"reasoning_summary\": \"The patient meets the age requirement and has Turner syndrome, which is a key inclusion criterion. However, there is insufficient information regarding the duration of current GH treatment, height data, and pubertal stage to make a definitive decision.\",\n  \"safety_note\": \"Obesity and mental retardation may require additional safety considerations.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed.\",\n  \"supported_patient_facts\": [\"girl with Turner syndrome\", \"prepubertal, Tanner stage I breast\", \"height velocity less than 6 cm/year and height less than or equal to the tenth percentile for sex and age in general population\", \"at least 6 months (preferably 12 months) of accurate height measurements available for calculation of pre-study height velocity\"],\n  \"missing_patient_facts\": [\"confirmation of karyotype 45X\", \"confirmation of no Y component in karyotype with gonads in situ\", \"confirmation of no prior treatment with growth hormone\", \"confirmation of no diabetes mellitus\"],\n  \"unresolved_study_requirements\": [\"confirmation of TSH level within normal range\", \"confirmation of FBS level within normal range\", \"confirmation of mental retardation status\"],\n  \"reasoning_summary\": \"The patient meets several inclusion criteria such as being a prepubertal girl with Turner syndrome, having a height velocity below the threshold, and having accurate height measurements. However, there are unresolved requirements regarding her karyotype, prior treatments, and additional health conditions. Furthermore, some supporting facts like TSH and FBS levels need confirmation.\",\n  \"safety_note\": \"It is important to ensure that all safety criteria are met before proceeding with the trial.\"\n}",
   "parsed": {
     "decision": "possible_match_insufficient_evidence",
-    "patient_facing_answer": "Based on the information you've provided, it seems like you might be eligible for the clinical trial, but we need more details to make a final decision.",
+    "patient_facing_answer": "Based on the information provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed.",
     "supported_patient_facts": [
-      "Turner syndrome diagnosis",
-      "Age 12 years old",
-      "GH treatment for 6 months"
+      "girl with Turner syndrome",
+      "prepubertal, Tanner stage I breast",
+      "height velocity less than 6 cm/year and height less than or equal to the tenth percentile for sex and age in general population",
+      "at least 6 months (preferably 12 months) of accurate height measurements available for calculation of pre-study height velocity"
     ],
     "missing_patient_facts": [
-      "Duration of current GH treatment",
-      "Height data or growth rate"
+      "confirmation of karyotype 45X",
+      "confirmation of no Y component in karyotype with gonads in situ",
+      "confirmation of no prior treatment with growth hormone",
+      "confirmation of no diabetes mellitus"
     ],
     "unresolved_study_requirements": [
-      "Final height assessment",
-      "Pubertal stage confirmation"
+      "confirmation of TSH level within normal range",
+      "confirmation of FBS level within normal range",
+      "confirmation of mental retardation status"
     ],
-    "reasoning_summary": "The patient meets the age requirement and has Turner syndrome, which is a key inclusion criterion. However, there is insufficient information regarding the duration of current GH treatment, height data, and pubertal stage to make a definitive decision.",
-    "safety_note": "Obesity and mental retardation may require additional safety considerations."
+    "reasoning_summary": "The patient meets several inclusion criteria such as being a prepubertal girl with Turner syndrome, having a height velocity below the threshold, and having accurate height measurements. However, there are unresolved requirements regarding her karyotype, prior treatments, and additional health conditions. Furthermore, some supporting facts like TSH and FBS levels need confirmation.",
+    "safety_note": "It is important to ensure that all safety criteria are met before proceeding with the trial."
   },
   "parse_ok": true,
   "decision": "possible_match_insufficient_evidence",
-  "patient_facing_answer": "Based on the information you've provided, it seems like you might be eligible for the clinical trial, but we need more details to make a final decision.",
+  "patient_facing_answer": "Based on the information provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed.",
   "missing_patient_facts": [
-    "Duration of current GH treatment",
-    "Height data or growth rate"
+    "confirmation of karyotype 45X",
+    "confirmation of no Y component in karyotype with gonads in situ",
+    "confirmation of no prior treatment with growth hormone",
+    "confirmation of no diabetes mellitus"
   ],
   "unresolved_study_requirements": [
-    "Final height assessment",
-    "Pubertal stage confirmation"
+    "confirmation of TSH level within normal range",
+    "confirmation of FBS level within normal range",
+    "confirmation of mental retardation status"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 14.901
+  "latency_sec": 24.801
 }

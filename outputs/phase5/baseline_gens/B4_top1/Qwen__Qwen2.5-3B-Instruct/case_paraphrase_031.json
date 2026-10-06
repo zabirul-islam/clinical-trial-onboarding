@@ -11,19 +11,25 @@
     "NCT04322422"
   ],
   "question": "I am considering a clinical trial. Here is my situation: A 39-year-old man came to the clinic with cough and shortness of breath that was not relieved by his inhaler. He had these symptoms for 5 days during the past 2 weeks. He doubled his oral corticosteroids in the past week. He is a chef with a history of asthma for 3 years, suffering from frequent cough, wheezing, and shortness of breath and chest tightness. The symptoms become more bothersome within 1-2 hours of starting work every day and worsen throughout the work week. His symptoms improve within 1-2 hours outside the workplace. Spirometry was performed revealing a forced expiratory volume in the first second (FEV1) of 63% of the predicted. His past medical history is significant for seasonal allergic rhinitis in the summer. He doesn't smoke or use illicit drugs. His family history is significant for asthma in his father and sister. He currently uses inhaled corticosteroid (ICS) and fluticasone 500 mcg/salmeterol 50 mcg, one puff twice daily. Can you explain what this study is really about in plain terms?",
-  "evidence": "[Passage 1 | doc=NCT04322422 | section=summary]\nAsthma, abbreviation for bronchial asthma, is one of the common chronic airways disease that threatens human health. Typical symptoms of asthma are recurrent wheezing, shortness of breath, chest tightness and cough, usually occurring at night or early morning. However, there are still some patients with only persistent clinical manifestations of chest tightness. Concerned about this group of patients, investigators presented a subgroup of bronchial asthma, namely, chest tightness variant asthma (CTVA). This asthma subgroup usually lacks asthma-specific clinical features such as wheezing, shortness of breath, wheezing, and therefore often misdiagnosed for a long time. However, there is lack of definite treatment strategy for CTVA. In order to further understand the clinical characteristics and treatment of patients with CTVA, investigators conducted a national multicenter randomized control trial(RCT) study that compares inhaled corticosteroid(ICS)/ long-acting beta2-agonist(LABA) + Montelukast with ICS/LABA. Finally, investigators plan to clarify whether ICS/LABA plus Montelukast is more appropriate treatment than only ICS/LABA in CTVA patients.\n\n[Passage 2 | doc=NCT04322422 | section=eligibility]\nInclusion Criteria: 1. all subjects agreed to participate, understand the project, observe the use of drugs, agree to follow-up, and signed informed consent; 2. the age of more than 14 and less 80 years old, gender and ethnicity are not limited; 3. the duration time was more than 6 months,and chest tightness was the only complaint, without breathing, short of breath, chronic cough; 4. no wheezing; 5. a diagnosis of asthma supported by one or more other characteristics: - bronchial provocation test positive; - improvement in forced expiratory volume at one second (FEV1) of more than 12% and 200 mL after inhaled salbutamol; - variability in diurnal peak expiratory flow (PEF) of more than 10% for one day during one week. 6. bronchodilator and glucocorticoid treatment is effective; 7. exclude the following diseases by the corresponding doctors: coronary heart disease, myocarditis, heart failure, gastroesophageal reflux disease(GERD), neuromuscular disease, and mental disease. Exclusion Criteria: 1. can not cooperate with related inspection or for other reasons; 2.",
+  "evidence": "[Passage 1 | doc=NCT04322422 | section=title]\nClinical Characteristics and Treatment of Chest Tightness Variant Asthma\n\n[Passage 2 | doc=NCT04322422 | section=summary]\nAsthma, abbreviation for bronchial asthma, is one of the common chronic airways disease that threatens human health. Typical symptoms of asthma are recurrent wheezing, shortness of breath, chest tightness and cough, usually occurring at night or early morning. However, there are still some patients with only persistent clinical manifestations of chest tightness. Concerned about this group of patients, investigators presented a subgroup of bronchial asthma, namely, chest tightness variant asthma (CTVA). This asthma subgroup usually lacks asthma-specific clinical features such as wheezing, shortness of breath, wheezing, and therefore often misdiagnosed for a long time. However, there is lack of definite treatment strategy for CTVA. In order to further understand the clinical characteristics and treatment of patients with CTVA, investigators conducted a national multicenter randomized control trial(RCT) study that compares inhaled corticosteroid(ICS)/ long-acting beta2-agonist(LABA) + Montelukast with ICS/LABA. Finally, investigators plan to clarify whether ICS/LABA plus Montelukast is more appropriate treatment than only ICS/LABA in CTVA patients.\n\n[Passage 3 | doc=NCT04322422 | section=eligibility]\nInclusion Criteria: 1. all subjects agreed to participate, understand the project, observe the use of drugs, agree to follow-up, and signed informed consent; 2. the age of more than 14 and less 80 years old, gender and ethnicity are not limited; 3. the duration time was more than 6 months,and chest tightness was the only complaint, without breathing, short of breath, chronic cough; 4. no wheezing; 5. a diagnosis of asthma supported by one or more other characteristics: - bronchial provocation test positive; - improvement in forced expiratory volume at one second (FEV1) of more than 12% and 200 mL after inhaled salbutamol; - variability in diurnal peak expiratory flow (PEF) of more than 10% for one day during one week. 6. bronchodilator and glucocorticoid treatment is effective; 7. exclude the following diseases by the corresponding doctors: coronary heart disease, myocarditis, heart failure, gastroesophageal reflux disease(GERD), neuromuscular disease, and mental disease. Exclusion Criteria: 1. can not cooperate with related inspection or for other reasons; 2.\n\n[Passage 4 | doc=NCT04322422 | section=eligibility]\npatients with chronic obstructive pulmonary disease, interstitial pneumonia, active tuberculosis, community acquired pneumonia, lung cancer, bronchiectasis, cor pulmonale, pulmonary embolism, and accompanied with serious systematic disease (such as coronary heart disease, myocarditis, heart failure, gastroesophageal reflux disease, neuromuscular disease, etc); 3. history of drug abuse, alcohol abuse or anesthesia or with a history of mental illness (schizophrenia, obsessive-compulsive disorder, depression) and against personality, motivation, suspicious, or other emotional or mental issues that may affect participation in the study; 4. taking part in other drug clinical trial project, or drop out less than 3 months; 5. during pregnancy, lactation women; 6. obvious abnormal of High Resolution CT.",
   "passages": [
+    {
+      "passage_id": "NCT04322422::title::registry",
+      "doc_id": "NCT04322422",
+      "section": "title",
+      "passage_text": "Clinical Characteristics and Treatment of Chest Tightness Variant Asthma",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
     {
       "passage_id": "NCT04322422::summary::0",
       "doc_id": "NCT04322422",
       "section": "summary",
       "passage_text": "Asthma, abbreviation for bronchial asthma, is one of the common chronic airways disease that threatens human health. Typical symptoms of asthma are recurrent wheezing, shortness of breath, chest tightness and cough, usually occurring at night or early morning. However, there are still some patients with only persistent clinical manifestations of chest tightness. Concerned about this group of patients, investigators presented a subgroup of bronchial asthma, namely, chest tightness variant asthma (CTVA). This asthma subgroup usually lacks asthma-specific clinical features such as wheezing, shortness of breath, wheezing, and therefore often misdiagnosed for a long time. However, there is lack of definite treatment strategy for CTVA. In order to further understand the clinical characteristics and treatment of patients with CTVA, investigators conducted a national multicenter randomized control trial(RCT) study that compares inhaled corticosteroid(ICS)/ long-acting beta2-agonist(LABA) + Montelukast with ICS/LABA. Finally, investigators plan to clarify whether ICS/LABA plus Montelukast is more appropriate treatment than only ICS/LABA in CTVA patients.",
       "title": "Clinical Characteristics and Treatment of Chest Tightness Variant Asthma",
-      "condition": NaN,
-      "doc_rank_bm25": 18,
-      "doc_score_bm25": 467.79581374351466,
-      "cross_score": -4.4925857,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 2
     },
     {
       "passage_id": "NCT04322422::eligibility::0",
@@ -31,48 +37,53 @@
       "section": "eligibility",
       "passage_text": "Inclusion Criteria: 1. all subjects agreed to participate, understand the project, observe the use of drugs, agree to follow-up, and signed informed consent; 2. the age of more than 14 and less 80 years old, gender and ethnicity are not limited; 3. the duration time was more than 6 months,and chest tightness was the only complaint, without breathing, short of breath, chronic cough; 4. no wheezing; 5. a diagnosis of asthma supported by one or more other characteristics: - bronchial provocation test positive; - improvement in forced expiratory volume at one second (FEV1) of more than 12% and 200 mL after inhaled salbutamol; - variability in diurnal peak expiratory flow (PEF) of more than 10% for one day during one week. 6. bronchodilator and glucocorticoid treatment is effective; 7. exclude the following diseases by the corresponding doctors: coronary heart disease, myocarditis, heart failure, gastroesophageal reflux disease(GERD), neuromuscular disease, and mental disease. Exclusion Criteria: 1. can not cooperate with related inspection or for other reasons; 2.",
       "title": "Clinical Characteristics and Treatment of Chest Tightness Variant Asthma",
-      "condition": NaN,
-      "doc_rank_bm25": 18,
-      "doc_score_bm25": 467.79581374351466,
-      "cross_score": -4.854997,
-      "passage_rank": 2
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT04322422::eligibility::1",
+      "doc_id": "NCT04322422",
+      "section": "eligibility",
+      "passage_text": "patients with chronic obstructive pulmonary disease, interstitial pneumonia, active tuberculosis, community acquired pneumonia, lung cancer, bronchiectasis, cor pulmonale, pulmonary embolism, and accompanied with serious systematic disease (such as coronary heart disease, myocarditis, heart failure, gastroesophageal reflux disease, neuromuscular disease, etc); 3. history of drug abuse, alcohol abuse or anesthesia or with a history of mental illness (schizophrenia, obsessive-compulsive disorder, depression) and against personality, motivation, suspicious, or other emotional or mental issues that may affect participation in the study; 4. taking part in other drug clinical trial project, or drop out less than 3 months; 5. during pregnancy, lactation women; 6. obvious abnormal of High Resolution CT.",
+      "title": "Clinical Characteristics and Treatment of Chest Tightness Variant Asthma",
+      "condition": "",
+      "passage_rank": 4
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"This study is looking into a type of asthma called chest tightness variant asthma. It's trying to find out if adding a medicine called Montelukast to a common asthma treatment might help better manage your symptoms.\",\n  \"supported_patient_facts\": [\"the patient has a history of asthma for 3 years\", \"he has symptoms like cough, wheezing, and shortness of breath\", \"his spirometry shows an FEV1 of 63% of the predicted value\", \"he uses inhaled corticosteroid and fluticasone/salmeterol regularly\", \"his symptoms are worse at work and improve outside of work\"],\n  \"missing_patient_facts\": [\"the patient's exact diagnosis of asthma\", \"whether he has any other respiratory conditions besides asthma\", \"if he has been using his inhaler as prescribed\"],\n  \"unresolved_study_requirements\": [\"the patient's willingness to participate and sign informed consent\", \"confirmation that the patient does not have certain serious health conditions that would disqualify him from the study\"],\n  \"reasoning_summary\": \"The patient fits well with the inclusion criteria for the study, especially regarding his asthma symptoms and treatment. However, some key details like his exact asthma diagnosis and whether he has other health issues are not fully confirmed. Also, the patient needs to agree to participate and sign informed consent, which is pending.\",\n  \"safety_note\": \"Before joining the study, the patient should ensure he is not at risk for any serious health conditions that could affect his participation.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"This study is looking into how a specific combination of medicines might help people who have asthma-like symptoms like chest tightness. Your symptoms sound similar to what they're studying.\",\n  \"supported_patient_facts\": [\"the patient has a history of asthma for 3 years\", \"he has been using inhaled corticosteroid and fluticasone/salmeterol\", \"his symptoms are worse at work and better outside of work\", \"his spirometry shows an FEV1 of 63% of the predicted value\"],\n  \"missing_patient_facts\": [\"the patient's exact diagnosis of chest tightness variant asthma\", \"whether he has any other respiratory conditions that would disqualify him from the study\", \"if he has taken part in other clinical trials recently\"],\n  \"unresolved_study_requirements\": [\"whether the patient has any other diseases that would disqualify him from the study\", \"if he has any emotional or mental issues that might affect his participation in the study\"],\n  \"reasoning_summary\": \"The patient's symptoms and medical history align well with the study's focus on chest tightness variant asthma. However, some key details about his eligibility, such as his exact diagnosis and if he has participated in other studies, are still unclear.\",\n  \"safety_note\": \"It's important to note that while the patient's symptoms seem to fit the study's criteria, there are still some uncertainties regarding his eligibility and safety.\"\n}",
   "parsed": {
     "decision": "possible_match_insufficient_evidence",
-    "patient_facing_answer": "This study is looking into a type of asthma called chest tightness variant asthma. It's trying to find out if adding a medicine called Montelukast to a common asthma treatment might help better manage your symptoms.",
+    "patient_facing_answer": "This study is looking into how a specific combination of medicines might help people who have asthma-like symptoms like chest tightness. Your symptoms sound similar to what they're studying.",
     "supported_patient_facts": [
       "the patient has a history of asthma for 3 years",
-      "he has symptoms like cough, wheezing, and shortness of breath",
-      "his spirometry shows an FEV1 of 63% of the predicted value",
-      "he uses inhaled corticosteroid and fluticasone/salmeterol regularly",
-      "his symptoms are worse at work and improve outside of work"
+      "he has been using inhaled corticosteroid and fluticasone/salmeterol",
+      "his symptoms are worse at work and better outside of work",
+      "his spirometry shows an FEV1 of 63% of the predicted value"
     ],
     "missing_patient_facts": [
-      "the patient's exact diagnosis of asthma",
-      "whether he has any other respiratory conditions besides asthma",
-      "if he has been using his inhaler as prescribed"
+      "the patient's exact diagnosis of chest tightness variant asthma",
+      "whether he has any other respiratory conditions that would disqualify him from the study",
+      "if he has taken part in other clinical trials recently"
     ],
     "unresolved_study_requirements": [
-      "the patient's willingness to participate and sign informed consent",
-      "confirmation that the patient does not have certain serious health conditions that would disqualify him from the study"
+      "whether the patient has any other diseases that would disqualify him from the study",
+      "if he has any emotional or mental issues that might affect his participation in the study"
     ],
-    "reasoning_summary": "The patient fits well with the inclusion criteria for the study, especially regarding his asthma symptoms and treatment. However, some key details like his exact asthma diagnosis and whether he has other health issues are not fully confirmed. Also, the patient needs to agree to participate and sign informed consent, which is pending.",
-    "safety_note": "Before joining the study, the patient should ensure he is not at risk for any serious health conditions that could affect his participation."
+    "reasoning_summary": "The patient's symptoms and medical history align well with the study's focus on chest tightness variant asthma. However, some key details about his eligibility, such as his exact diagnosis and if he has participated in other studies, are still unclear.",
+    "safety_note": "It's important to note that while the patient's symptoms seem to fit the study's criteria, there are still some uncertainties regarding his eligibility and safety."
   },
   "parse_ok": true,
   "decision": "possible_match_insufficient_evidence",
-  "patient_facing_answer": "This study is looking into a type of asthma called chest tightness variant asthma. It's trying to find out if adding a medicine called Montelukast to a common asthma treatment might help better manage your symptoms.",
+  "patient_facing_answer": "This study is looking into how a specific combination of medicines might help people who have asthma-like symptoms like chest tightness. Your symptoms sound similar to what they're studying.",
   "missing_patient_facts": [
-    "the patient's exact diagnosis of asthma",
-    "whether he has any other respiratory conditions besides asthma",
-    "if he has been using his inhaler as prescribed"
+    "the patient's exact diagnosis of chest tightness variant asthma",
+    "whether he has any other respiratory conditions that would disqualify him from the study",
+    "if he has taken part in other clinical trials recently"
   ],
   "unresolved_study_requirements": [
-    "the patient's willingness to participate and sign informed consent",
-    "confirmation that the patient does not have certain serious health conditions that would disqualify him from the study"
+    "whether the patient has any other diseases that would disqualify him from the study",
+    "if he has any emotional or mental issues that might affect his participation in the study"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 12.11
+  "latency_sec": 11.658
 }

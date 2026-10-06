@@ -38,7 +38,7 @@ fixed fallback message;\quad \textbf{C3} any output that breaks the form is reje
 \end{block}
 \begin{itemize}\setlength{\itemsep}{6pt}
   \item \dots then another trial's ID or distinctive words \textbf{cannot} appear (zero \emph{lexical} leak).
-  \item It does \textbf{not} cover paraphrases from the model's memory --- that is the 10 / 684 we measure separately.
+  \item It does \textbf{not} cover paraphrases from the model's memory --- that is the 12 / 684 we measure separately.
   \item It can fail if multi-trial text is passed to the model, or the trial database changes without updating the checks.
 \end{itemize}
 \end{frame}
@@ -49,28 +49,28 @@ fixed fallback message;\quad \textbf{C3} any output that breaks the form is reje
 \toprule
 \textbf{Model} & \textbf{Type} & \textbf{Valid form} & \textbf{Lexical leak} & \textbf{Semantic leak} \\
 \midrule
-Qwen-2.5-3B & small, open & 0.74 & 0 & 0.035 \\
-Qwen-2.5-7B & small, open & 0.86 & 0 & 0.009 \\
-Llama-3.1-8B & small, open & 0.27 & 0 & 0.018 \\
-Mistral-7B & small, open & 0.10 & 0 & 0.018 \\
-GPT-4o & large, commercial & 1.00 & 0 & 0.009 \\
-Claude Sonnet 4.5 & large, commercial & 1.00 & 0 & 0.000 \\
+Qwen-2.5-3B & small, open & 0.73 & 0 & 0.044 \\
+Qwen-2.5-7B & small, open & 0.84 & 0 & 0.018 \\
+Llama-3.1-8B & small, open & 0.27 & 0 & 0.009 \\
+Mistral-7B & small, open & 0.09 & 0 & 0.026 \\
+GPT-4o & large, commercial & 1.00 & 0 & 0.000 \\
+Claude Sonnet 4.5 & large, commercial & 1.00 & 0 & 0.009 \\
 \bottomrule
 \end{tabular}
 
 \vspace{8pt}
-\raggedright Quality: Qwen-2.5-7B best, factual accuracy 3.97 / 5 (95\% CI 3.78--4.17). Qwen-2.5-3B 33\% faster
-(13.8 s vs 20.7 s). For real use: a large model, hosted locally or under a BAA with no data retention.
+\raggedright Quality: Qwen-2.5-7B best, factual accuracy 4.02 / 5 (95\% CI 3.83--4.20). Qwen-2.5-3B 39\% faster
+(12.5 s vs 20.4 s). For real use: a large model, hosted locally or under a BAA with no data retention.
 \end{frame}
 
 \begin{frame}{Backup: how much the two AI judges agree}
 \begin{itemize}\setlength{\itemsep}{8pt}
-  \item Leak flag: agreed on \textbf{83.6\%} of answers, but Cohen's $\kappa$ = \textbf{0.11} --- leaks are
-        rare, which pulls $\kappa$ down. Either judge alone: 122 / 684; both: 10 / 684.
-  \item Author's review of the 10: none borrowed from another trial; 7 judge over-flags (text is in the chosen
-        trial or is the patient's own fact), 3 model errors with no other-trial source.
-  \item Only 6 of the 10 would reach a patient (0.9\%); 4 failed the form check and were replaced.
-  \item Quality scores: moderate agreement (Spearman 0.46--0.54).
+  \item Leak flag: agreed on \textbf{88.3\%} of answers, but Cohen's $\kappa$ = \textbf{0.20} --- leaks are
+        rare, which pulls $\kappa$ down. Either judge alone: 92 / 684; both: 12 / 684. Judges see the full trial text.
+  \item Author's review of the 12: none borrowed from another trial; 10 judge over-flags (the patient's own
+        facts or text in the chosen trial), 2 model errors, both blocked by the format check.
+  \item Only 7 of the 12 would reach a patient (1.0\%), all judge mistakes; 5 failed the form check.
+  \item Quality scores: moderate agreement (Spearman 0.44--0.53).
   \item Lexical 0 / 684: true rate at most 0.54\% (Clopper--Pearson; 3.2\% clustered).
   \item The selector score is not a probability (negative Brier skill); only its yes/no is used.
 \end{itemize}
@@ -82,17 +82,18 @@ Claude Sonnet 4.5 & large, commercial & 1.00 & 0 & 0.000 \\
 \toprule
 \textbf{System} & \textbf{What changes} & \textbf{Lexical} & \textbf{Semantic} \\
 \midrule
-B1 normal RAG & model sees several trials & 2.2\% & 58.3\% \\
-B2 prompt-only & + ``use only one trial'' & 5.3\% & 50.9\% \\
-B3 citation rule & + cite every sentence & 21.1\% & 59.0\% \\
-B4 top-1 & always the top trial, no gates & 0\% & 1.3\% \\
-\ours{Ours} & one trial or ask & 0\% & 1.5\% \\
+B1 normal RAG & model sees several trials & 2.2\% & 59.0\% \\
+B1 + criteria & + the trial's full criteria & 1.8\% & 47.4\% \\
+B2 prompt-only & + ``use only one trial'' & 5.3\% & 50.0\% \\
+B3 citation rule & + cite every sentence & 21.1\% & 56.8\% \\
+B4 top-1 & always the top trial, no gates & 0\% & 3.1\% \\
+\ours{Ours} (same 2 models) & one trial or ask & 0\% & 3.1\% \\
 \bottomrule
 \end{tabular}
 
 \vspace{8pt}
-\raggedright B1--B3 errors are mostly \textbf{borrowed from another trial} (T1: 107--125 each); B4 has
-none. B4 also had the best quality of the baselines (3.47 vs 2.88--3.12). B4 is as safe here, but when two
+\raggedright B1--B3 errors are mostly \textbf{borrowed from another trial} (T1: 107--120 each); even
+with the full criteria, normal RAG leaks 47\%. B4 had the best quality of the baselines (3.60 vs 2.88--3.12). B4 is as safe here, but when two
 trials tie it may pick the wrong one --- our gates ask instead.
 \end{frame}
 
@@ -137,7 +138,7 @@ the fix; the main results use the search as deployed.
   \item Safety so far judged by AI judges --- clinician review in progress.
   \item Not yet tested with patients or coordinators (understanding, workload, enrolment).
   \item A finite test: 114 questions, one trial database, English only.
-  \item The paraphrase check relies on AI judges: 7 of their 10 joint flags were mistakes, and leaks they
+  \item The paraphrase check relies on AI judges: 10 of their 12 joint flags were mistakes, and leaks they
         miss are not measured --- the clinician review is the check.
   \item The search is thrown off by first-person wording (``I'', ``my''); a simple fix is shown.
   \item The selector score is not a calibrated probability.

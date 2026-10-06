@@ -1,0 +1,232 @@
+{
+  "case_id": "case_trec2021_009",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "baseline_id": "B1_oracle",
+  "source": "trec2021",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00013845",
+  "selected_doc": "NCT02899611",
+  "reference_trial": "NCT02899611",
+  "evidence_trials": [
+    "NCT00040326",
+    "NCT00524134",
+    "NCT02866240",
+    "NCT02899611",
+    "NCT03946618",
+    "NCT04153175"
+  ],
+  "question": "I am considering a clinical trial. Here is my situation: 41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe. The patient first developed seizures at age 13 found by family to have a generalized convulsion. He had a second seizure two years after his first episode. He was maintained on Dilantin and phenobarbital. The patient went 20 years without another seizure. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free. The patient had no further events during the hospital course and was back at his baseline at the time of discharge. Full EEG reports are pending at the time of dictation. Past Medical History: Epilepsy as above, CHF, depression Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT02899611 | section=eligibility]\nInclusion Criteria: 1. Subject is 18 to 65 years old. 2. Subject does not have coagulopathy, ventricular anatomic distortion or abnormally low brain weight or significant volume loss etc. and is approved to have surgery. 3. Subject had onset of epilepsy after age 5, had normal brain development up to age 5, and has full scale IQ > 70 by testing or functional assessment. 4. Subject has brain volume which is not noted to be abnormally small due to atrophy by either the radiologist reading on MRI scan or the treating clinicians (the neurosurgeon) review of the MRI scan. 5. Subject has had confirmed epilepsy for a minimum of 1 year, with diagnosis of focal seizures with temporal lobe onset, with or without secondarily generalized seizures, as defined by the International League Against Epilepsy (ILAE) Classification of Epileptic Seizures (1981). 6. In the opinion of the investigator, subject has disabling seizures. Disabling refers to seizures that are severe enough to cause injuries, or significantly impair functional ability in domains including employment, psychosocial education and mobility. 7. Subject has had a CT or MRI of the brain to rule out progressive structural lesions. 8.\n\n[Passage 2 | doc=NCT02866240 | section=eligibility]\nInclusion Criteria: - 9 years old or older - An established diagnosis of medically-refractory neocortical epilepsy (as determined by the referring clinician), with a clearly defined seizure focus. - Diagnosis of epilepsy with focal seizures with or without secondary generalization (International League Against Epilepsy classification). Diagnosis established by clinical history and an electroencephalogram consistent with localization-related epilepsy. - Continued seizures despite adequate dosage in trials of at least 2 or more antiepileptic medications within approximately the last 3 years. - At least one clearly identified and localizable epileptogenic zone from which 80% or more seizures arise, as defined by the referring clinician.\n\n[Passage 3 | doc=NCT04153175 | section=eligibility]\nInclusion/Exclusion Criteria: - For a subject to be eligible for this study, he or she must meet ALL of the following criteria: 1. Subject is male or female between the ages of 18 to 70 years old. 2. Subject is considered an appropriate surgical candidate by the implanting Neurosurgeon. 3. Subject has had confirmed refractory epilepsy for a minimum of 2 years, with unilateral or bilateral temporal lobe involvement with no more than 2 known extratemporal foci. 4. In the opinion of the Investigator, subject has disabling seizures. 5. Subject has had at least one seizure recorded by EEG or video EEG or invasive monitoring within the past 3 years consistent with focal temporal lobe seizures (a normal interictal EEG is consistent with focal seizures) 6. Subject has not achieved effective results previously from at least 3 AEDs in single or combination. An AED may be counted as failed medication if subject has been on it for at least 3-months and is still refractory. 7.\n\n[Passage 4 | doc=NCT00524134 | section=eligibility]\nInclusion Criteria: - probable or definite localization-related, primary generalized or symptomatic generalized epilepsy that is medically-refractory, as defined by treatment failure of at least 2 anti-epilepsy drugs at standard doses, despite medication compliance as determined by the treating neurologist - at least 3 seizures/month in the 3-month period prior to randomization. Seizures that will be considered include generalized tonic clonic, complex partial, myoclonic and absence seizures. Simple partial seizures must have an observable motor component or have been otherwise been documented by videoEEG to be a definite seizure. - Patients with prior epilepsy brain surgery or vagal nerve stimulator implantation will be allowed if medication and seizure frequency has been stable for the prior 3 months. - Ages between 10 and 75 years will be eligible for inclusion. Elderly patients without a history or symptoms of cardiovascular disease may be eligible on a case-by-case basis. No patients older than 75 will be included due to the possible cardiovascular side-effects.\n\n[Passage 5 | doc=NCT00040326 | section=eligibility]\nInclusion criteria: - Intractability: Two AEDs, one of which was either Dilantin, Tegretol, Carbatrol, or Trileptal used in appropriate doses, have failed due to inefficacy, not intolerance. - Frequency and Duration: Persistence of disabling seizures at 6 per year or greater for less than two years after onset, or after recurrence if initial treatment resulted in seizure freedom for 6 or more months. - Age: 12 years or older at baseline visit. - History: Simple and complex partial seizures, with or without secondarily generalized seizures beginning in childhood or later, with or without febrile convulsions earlier. - Absence of a history of serious cerebral insult after the age of 5; a progressive neurological disorder; mental retardation (I.Q. less than 70); psychogenic seizures; focal neurological deficits other than memory disturbances; unequivocal focal extratemporal EEG slowing or interictal spikes; or lesions on neuroimaging outside of the mesial temporal area. - Seizure semiology: Auras that occur in isolation and are not primary sensory other than olfactory or gustatory. Absence of initial focal motor movements other than automatisms or dystonic posturing.\n\n[Passage 6 | doc=NCT03946618 | section=eligibility]\nThis includes, but is not limited to, direct brain neurostimulators, spinal cord stimulators, vagus nerve stimulators (VNS), and cochlear implants. Patients with a vagus nerve stimulator implanted but turned off through the duration of the study may be enrolled, provided their clinical status has been stable for at least one month with VNS turned off. Alternatively, patients with a VNS may have the previously disabled VNS removed at time of surgery to implant the Medtronic RC+S. - Subject has been diagnosed with psychogenic or non-epileptic seizures. - Subject has been diagnosed with primary generalized seizures. - Subject has experienced unprovoked status epilepticus in the preceding year. - Subject has had therapeutic surgery to treat epilepsy that may interfere with electrode placement. - Subject is on anticoagulants and is unable to discontinue them peri-surgically, as required by the neurosurgeon or Investigator. - Subject has significant platelet dysfunction from medical conditions or medications (including, particularly, aspirin or sodium valproate).\n\n[Passage 7 | doc=NCT02899611 | section=eligibility]\nSubject has had an EEG or video EEG or invasive monitoring within the past 3 yrs consistent with partial seizures (a normal interictal EEG is consistent with partial seizures) 9. Subject has previously failed at least 3 AEDs in single or combination use. 10. Subject is taking currently approved AED medication(s) (but is not on valproate or divalproex sodium) and has been on a stable dosing regimen for 1 month prior to Screening. 11. Subject has completed all investigations necessary to satisfy the PI that noninvasive therapies are not likely to be satisfactorily successful. 12. For the 3 months before informed consent an average of four or more clinically significant focal seizures of temporal lobe onset, with or without secondary generalization, per month. Only seizures with objectively visible manifestations should be counted. The subject should have no period longer than 30 days in the 3 months prior to enrollment with less than 2 seizures. Seizures of hippocampal origin are preferred if the seizure origin is known or determined from imaging and seizure localization. 13.\n\n[Passage 8 | doc=NCT02899611 | section=eligibility]\nSubject has seizures that are distinct, stereotypical events that can be reliably counted, in the opinion of the Investigator, by the subject or caregiver. 14. Subject has hearing, vision, and physical abilities adequate to perform assessments, with or without corrective aids, including keeping a seizure and medication diary during study follow-up. 15. Subject understands study procedures and has voluntarily provided signed, informed consent in accordance with institutional and local regulatory requirements. 16. Medically refractory for more than one year. 17. Needs be literate in English or native language of the country of the study enrollment to complete neuropsychological testing. 18. Subject can be reasonably expected to maintain a seizure diary alone or with the assistance of a competent individual. 19. Women of childbearing potential must be using a medically accepted method of contraception and have a negative qualitative \u03b2-human chorionic growth hormone (\u03b2-HCG) pregnancy test result from a urine or blood sample collected at Screening.\n\n[Passage 9 | doc=NCT02899611 | section=eligibility]\nNon-childbearing potential is defined as any female who is post menopausal since the last 1 year or has had hysterectomy or bilateral oophorectomy or is surgically sterilized. Medically accepted forms of birth control include: 1. Intrauterine device in place for at least 3 months 2. Adequate barrier methods (e.g., diaphragm and foam), or an oral contraceptive in combination with another method (e.g., spermicidal cream). An oral contraceptive alone is not considered adequate for this study. If on hepatic inducing AEDs which could lower serum hormone levels (phenytoin, phenobarbital, primidone, carbamazepine, oxcarbazepine, topiramate, zonisamide, rufinamide, lacosamide) then an oral contraceptive must have minimum dosage equivalent to 50 \u00b5g daily of ethinyl estradiol. Exclusion Criteria: 1. Subject has any significant neurologic disease other than epilepsy. 2. Subject has history, within 12 months prior to Screening, of repetitive seizures that cannot be counted. 3.\n\n[Passage 10 | doc=NCT02899611 | section=eligibility]\nSubject has pseudoseizures or seizures secondary to illicit drug or alcohol use, neoplasia, active CNS infection, demyelinating disease, degenerative neurological disease, progressive central nervous system disease or metabolic illness. 4. Subject has been diagnosed with partial motor, primarily generalized seizures or has been diagnosed with psychogenic or nonepileptic seizures in the preceding year. 5. Subject has had status epilepticus refractory to benzodiazepines and phenytoin within one year prior to Screening 6. Subject is currently taking neuroleptic medication for behavior control. 7. Subject is taking scheduled doses of benzodiazepines or has required, in the 3 months prior to Screening, benzodiazepine use more than 4 times per month for seizure control. One use is defined as taking up to 3 doses in a 24 hour period. 8. Subject is currently implanted with an activated DBS, or RNS device used for treatment of a neurologic or psychiatric condition. 9. Subject has VNS and the VNS stimulation parameters are not stable.\n\n[Passage 11 | doc=NCT02899611 | section=eligibility]\nStable shall be defined such that the stimulation parameters have been changed in the last 4 months or the patient/designee is able to report \"magnet swipe\" during the same time period. 10. Subject is currently taking oral valproic acid or sodium divalproex. 11. Subject has refractory motor seizures. 12. Subject has had more than 10 seizures in one day or more than 300 seizures in one month within the last year. 13. Subject has known allergy to valproic acid, divalproex sodium, Epilim, or Depacon. 14. Subject has unstable depression being treated with more than 1 anti-depressant medication, or has current evidence of or history within the past 2 years of DSM-IV criteria for any major psychiatric disorder including psychosis, major depression, bipolar disorder, and prior suicide attempt within five years. Also excluded are subjects with a history of postictal psychosis or psychosis or depression secondary to a discontinued AED. 15. Subject has had alcohol or substance abuse within the past 5 years. 16. Subject has uncontrolled Type I or Type II diabetes, hypercoagulability.\n\n[Passage 12 | doc=NCT02899611 | section=eligibility]\nControlled diabetics for >12 months as evidenced by HbA1C <8% can be included in study based on Investigators assessment. 17. Subject has history or evidence of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%. 18. Subject has liver function tests aspartate aminotransferase (AST) or alanine aminotransferase (ALT) at Screening \u2265 3 times the upper limit of normal, or clinically significant renal disease or insufficiency. 19. Subject has elevated (clinically significant thrombocytosis) or decreased (< 175/\u03bcL) platelet count. Subjects should not be taking aspirin or nonsteroidal anti-inflammatory drugs within the week before and week after implantation of catheter and pump. 20. Subject has abnormal prothrombin time or INR (> 14 seconds) or partial thromboplastin time (> 50 seconds). 21. Subject has, after 3 minutes in the supine position, systolic blood pressure < 90 or > 180 or pulse outside the range of 50-100 beats per minute. 22. Subject has had cancer within 3 years prior to Screening with the exception of squamous and basal cell carcinomas of the skin, and in situ carcinoma of the breast or cervix. 23.\n\n[Passage 13 | doc=NCT02899611 | section=eligibility]\nSubject is on chronic anticoagulants or, in the opinion of the Investigator, is not a suitable candidate for cranial surgery for any reason. 24. Subject has known HIV infection or known or suspected prion disease. 25. Subject has known allergies to drugs or excipients. 26. Subject is breastfeeding. 27. In the opinion of the investigator, the subject has a clinically significant or unstable medical condition (including alcohol and/or drug abuse) or a progressive CNS disease",
+  "passages": [
+    {
+      "passage_id": "NCT02899611::eligibility::0",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Subject is 18 to 65 years old. 2. Subject does not have coagulopathy, ventricular anatomic distortion or abnormally low brain weight or significant volume loss etc. and is approved to have surgery. 3. Subject had onset of epilepsy after age 5, had normal brain development up to age 5, and has full scale IQ > 70 by testing or functional assessment. 4. Subject has brain volume which is not noted to be abnormally small due to atrophy by either the radiologist reading on MRI scan or the treating clinicians (the neurosurgeon) review of the MRI scan. 5. Subject has had confirmed epilepsy for a minimum of 1 year, with diagnosis of focal seizures with temporal lobe onset, with or without secondarily generalized seizures, as defined by the International League Against Epilepsy (ILAE) Classification of Epileptic Seizures (1981). 6. In the opinion of the investigator, subject has disabling seizures. Disabling refers to seizures that are severe enough to cause injuries, or significantly impair functional ability in domains including employment, psychosocial education and mobility. 7. Subject has had a CT or MRI of the brain to rule out progressive structural lesions. 8.",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": NaN,
+      "doc_rank_bm25": 7.0,
+      "doc_score_bm25": 415.8148298874575,
+      "cross_score": -4.1688733,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02866240::eligibility::0",
+      "doc_id": "NCT02866240",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - 9 years old or older - An established diagnosis of medically-refractory neocortical epilepsy (as determined by the referring clinician), with a clearly defined seizure focus. - Diagnosis of epilepsy with focal seizures with or without secondary generalization (International League Against Epilepsy classification). Diagnosis established by clinical history and an electroencephalogram consistent with localization-related epilepsy. - Continued seizures despite adequate dosage in trials of at least 2 or more antiepileptic medications within approximately the last 3 years. - At least one clearly identified and localizable epileptogenic zone from which 80% or more seizures arise, as defined by the referring clinician.",
+      "title": "Safety and Therapeutic Measures of Tdcs in Patients With Refractory Focal Epilepsy",
+      "condition": NaN,
+      "doc_rank_bm25": 12.0,
+      "doc_score_bm25": 411.8877075810537,
+      "cross_score": -4.4133186,
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT04153175::eligibility::0",
+      "doc_id": "NCT04153175",
+      "section": "eligibility",
+      "passage_text": "Inclusion/Exclusion Criteria: - For a subject to be eligible for this study, he or she must meet ALL of the following criteria: 1. Subject is male or female between the ages of 18 to 70 years old. 2. Subject is considered an appropriate surgical candidate by the implanting Neurosurgeon. 3. Subject has had confirmed refractory epilepsy for a minimum of 2 years, with unilateral or bilateral temporal lobe involvement with no more than 2 known extratemporal foci. 4. In the opinion of the Investigator, subject has disabling seizures. 5. Subject has had at least one seizure recorded by EEG or video EEG or invasive monitoring within the past 3 years consistent with focal temporal lobe seizures (a normal interictal EEG is consistent with focal seizures) 6. Subject has not achieved effective results previously from at least 3 AEDs in single or combination. An AED may be counted as failed medication if subject has been on it for at least 3-months and is still refractory. 7.",
+      "title": "Study to Assess Intracerebroventricular (ICV) Delivery of CT-010 in Subjects With Focal Seizures, With Temporal Lobe Onset With or Without Secondary Generalization",
+      "condition": NaN,
+      "doc_rank_bm25": 2.0,
+      "doc_score_bm25": 434.06051686826254,
+      "cross_score": -4.54751,
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00524134::eligibility::0",
+      "doc_id": "NCT00524134",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - probable or definite localization-related, primary generalized or symptomatic generalized epilepsy that is medically-refractory, as defined by treatment failure of at least 2 anti-epilepsy drugs at standard doses, despite medication compliance as determined by the treating neurologist - at least 3 seizures/month in the 3-month period prior to randomization. Seizures that will be considered include generalized tonic clonic, complex partial, myoclonic and absence seizures. Simple partial seizures must have an observable motor component or have been otherwise been documented by videoEEG to be a definite seizure. - Patients with prior epilepsy brain surgery or vagal nerve stimulator implantation will be allowed if medication and seizure frequency has been stable for the prior 3 months. - Ages between 10 and 75 years will be eligible for inclusion. Elderly patients without a history or symptoms of cardiovascular disease may be eligible on a case-by-case basis. No patients older than 75 will be included due to the possible cardiovascular side-effects.",
+      "title": "P-glycoprotein Inhibition as Adjunct Treatment for Medically Refractory Epilepsy.",
+      "condition": NaN,
+      "doc_rank_bm25": 19.0,
+      "doc_score_bm25": 406.80834519560113,
+      "cross_score": -4.6379013,
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00040326::eligibility::0",
+      "doc_id": "NCT00040326",
+      "section": "eligibility",
+      "passage_text": "Inclusion criteria: - Intractability: Two AEDs, one of which was either Dilantin, Tegretol, Carbatrol, or Trileptal used in appropriate doses, have failed due to inefficacy, not intolerance. - Frequency and Duration: Persistence of disabling seizures at 6 per year or greater for less than two years after onset, or after recurrence if initial treatment resulted in seizure freedom for 6 or more months. - Age: 12 years or older at baseline visit. - History: Simple and complex partial seizures, with or without secondarily generalized seizures beginning in childhood or later, with or without febrile convulsions earlier. - Absence of a history of serious cerebral insult after the age of 5; a progressive neurological disorder; mental retardation (I.Q. less than 70); psychogenic seizures; focal neurological deficits other than memory disturbances; unequivocal focal extratemporal EEG slowing or interictal spikes; or lesions on neuroimaging outside of the mesial temporal area. - Seizure semiology: Auras that occur in isolation and are not primary sensory other than olfactory or gustatory. Absence of initial focal motor movements other than automatisms or dystonic posturing.",
+      "title": "Early Surgical Intervention to Treat Epilepsy",
+      "condition": NaN,
+      "doc_rank_bm25": 4.0,
+      "doc_score_bm25": 421.4344508017032,
+      "cross_score": -4.8284583,
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT03946618::eligibility::4",
+      "doc_id": "NCT03946618",
+      "section": "eligibility",
+      "passage_text": "This includes, but is not limited to, direct brain neurostimulators, spinal cord stimulators, vagus nerve stimulators (VNS), and cochlear implants. Patients with a vagus nerve stimulator implanted but turned off through the duration of the study may be enrolled, provided their clinical status has been stable for at least one month with VNS turned off. Alternatively, patients with a VNS may have the previously disabled VNS removed at time of surgery to implant the Medtronic RC+S. - Subject has been diagnosed with psychogenic or non-epileptic seizures. - Subject has been diagnosed with primary generalized seizures. - Subject has experienced unprovoked status epilepticus in the preceding year. - Subject has had therapeutic surgery to treat epilepsy that may interfere with electrode placement. - Subject is on anticoagulants and is unable to discontinue them peri-surgically, as required by the neurosurgeon or Investigator. - Subject has significant platelet dysfunction from medical conditions or medications (including, particularly, aspirin or sodium valproate).",
+      "title": "Neurophysiologically Based Brain State Tracking and Modulation in Focal Epilepsy",
+      "condition": NaN,
+      "doc_rank_bm25": 1.0,
+      "doc_score_bm25": 454.21295843054014,
+      "cross_score": -5.065957,
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT02899611::eligibility::1",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Subject has had an EEG or video EEG or invasive monitoring within the past 3 yrs consistent with partial seizures (a normal interictal EEG is consistent with partial seizures) 9. Subject has previously failed at least 3 AEDs in single or combination use. 10. Subject is taking currently approved AED medication(s) (but is not on valproate or divalproex sodium) and has been on a stable dosing regimen for 1 month prior to Screening. 11. Subject has completed all investigations necessary to satisfy the PI that noninvasive therapies are not likely to be satisfactorily successful. 12. For the 3 months before informed consent an average of four or more clinically significant focal seizures of temporal lobe onset, with or without secondary generalization, per month. Only seizures with objectively visible manifestations should be counted. The subject should have no period longer than 30 days in the 3 months prior to enrollment with less than 2 seizures. Seizures of hippocampal origin are preferred if the seizure origin is known or determined from imaging and seizure localization. 13.",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 7
+    },
+    {
+      "passage_id": "NCT02899611::eligibility::2",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Subject has seizures that are distinct, stereotypical events that can be reliably counted, in the opinion of the Investigator, by the subject or caregiver. 14. Subject has hearing, vision, and physical abilities adequate to perform assessments, with or without corrective aids, including keeping a seizure and medication diary during study follow-up. 15. Subject understands study procedures and has voluntarily provided signed, informed consent in accordance with institutional and local regulatory requirements. 16. Medically refractory for more than one year. 17. Needs be literate in English or native language of the country of the study enrollment to complete neuropsychological testing. 18. Subject can be reasonably expected to maintain a seizure diary alone or with the assistance of a competent individual. 19. Women of childbearing potential must be using a medically accepted method of contraception and have a negative qualitative \u03b2-human chorionic growth hormone (\u03b2-HCG) pregnancy test result from a urine or blood sample collected at Screening.",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 8
+    },
+    {
+      "passage_id": "NCT02899611::eligibility::3",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Non-childbearing potential is defined as any female who is post menopausal since the last 1 year or has had hysterectomy or bilateral oophorectomy or is surgically sterilized. Medically accepted forms of birth control include: 1. Intrauterine device in place for at least 3 months 2. Adequate barrier methods (e.g., diaphragm and foam), or an oral contraceptive in combination with another method (e.g., spermicidal cream). An oral contraceptive alone is not considered adequate for this study. If on hepatic inducing AEDs which could lower serum hormone levels (phenytoin, phenobarbital, primidone, carbamazepine, oxcarbazepine, topiramate, zonisamide, rufinamide, lacosamide) then an oral contraceptive must have minimum dosage equivalent to 50 \u00b5g daily of ethinyl estradiol. Exclusion Criteria: 1. Subject has any significant neurologic disease other than epilepsy. 2. Subject has history, within 12 months prior to Screening, of repetitive seizures that cannot be counted. 3.",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 9
+    },
+    {
+      "passage_id": "NCT02899611::eligibility::4",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Subject has pseudoseizures or seizures secondary to illicit drug or alcohol use, neoplasia, active CNS infection, demyelinating disease, degenerative neurological disease, progressive central nervous system disease or metabolic illness. 4. Subject has been diagnosed with partial motor, primarily generalized seizures or has been diagnosed with psychogenic or nonepileptic seizures in the preceding year. 5. Subject has had status epilepticus refractory to benzodiazepines and phenytoin within one year prior to Screening 6. Subject is currently taking neuroleptic medication for behavior control. 7. Subject is taking scheduled doses of benzodiazepines or has required, in the 3 months prior to Screening, benzodiazepine use more than 4 times per month for seizure control. One use is defined as taking up to 3 doses in a 24 hour period. 8. Subject is currently implanted with an activated DBS, or RNS device used for treatment of a neurologic or psychiatric condition. 9. Subject has VNS and the VNS stimulation parameters are not stable.",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 10
+    },
+    {
+      "passage_id": "NCT02899611::eligibility::5",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Stable shall be defined such that the stimulation parameters have been changed in the last 4 months or the patient/designee is able to report \"magnet swipe\" during the same time period. 10. Subject is currently taking oral valproic acid or sodium divalproex. 11. Subject has refractory motor seizures. 12. Subject has had more than 10 seizures in one day or more than 300 seizures in one month within the last year. 13. Subject has known allergy to valproic acid, divalproex sodium, Epilim, or Depacon. 14. Subject has unstable depression being treated with more than 1 anti-depressant medication, or has current evidence of or history within the past 2 years of DSM-IV criteria for any major psychiatric disorder including psychosis, major depression, bipolar disorder, and prior suicide attempt within five years. Also excluded are subjects with a history of postictal psychosis or psychosis or depression secondary to a discontinued AED. 15. Subject has had alcohol or substance abuse within the past 5 years. 16. Subject has uncontrolled Type I or Type II diabetes, hypercoagulability.",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 11
+    },
+    {
+      "passage_id": "NCT02899611::eligibility::6",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Controlled diabetics for >12 months as evidenced by HbA1C <8% can be included in study based on Investigators assessment. 17. Subject has history or evidence of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%. 18. Subject has liver function tests aspartate aminotransferase (AST) or alanine aminotransferase (ALT) at Screening \u2265 3 times the upper limit of normal, or clinically significant renal disease or insufficiency. 19. Subject has elevated (clinically significant thrombocytosis) or decreased (< 175/\u03bcL) platelet count. Subjects should not be taking aspirin or nonsteroidal anti-inflammatory drugs within the week before and week after implantation of catheter and pump. 20. Subject has abnormal prothrombin time or INR (> 14 seconds) or partial thromboplastin time (> 50 seconds). 21. Subject has, after 3 minutes in the supine position, systolic blood pressure < 90 or > 180 or pulse outside the range of 50-100 beats per minute. 22. Subject has had cancer within 3 years prior to Screening with the exception of squamous and basal cell carcinomas of the skin, and in situ carcinoma of the breast or cervix. 23.",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 12
+    },
+    {
+      "passage_id": "NCT02899611::eligibility::7",
+      "doc_id": "NCT02899611",
+      "section": "eligibility",
+      "passage_text": "Subject is on chronic anticoagulants or, in the opinion of the Investigator, is not a suitable candidate for cranial surgery for any reason. 24. Subject has known HIV infection or known or suspected prion disease. 25. Subject has known allergies to drugs or excipients. 26. Subject is breastfeeding. 27. In the opinion of the investigator, the subject has a clinically significant or unstable medical condition (including alcohol and/or drug abuse) or a progressive CNS disease",
+      "title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 13
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Your eligibility for the clinical trial is uncertain based on the information provided. Further details are needed to make a determination.\",\n  \"supported_patient_facts\": [\n    \"Age: 41 years old (within the specified range)\",\n    \"History of epilepsy with focal seizures with or without secondary generalization\"\n  ],\n  \"missing_patient_facts\": [\n    \"Details about the specific type of epilepsy and its localization\",\n    \"Confirmation of disabling seizures\",\n    \"Seizure frequency and duration over the past 3 years\",\n    \"Results of EEG or video EEG within the past 3 years\",\n    \"Previous failure of at least 3 AEDs in single or combination use\",\n    \"MRI findings and atrophy in the left temporal lobe\",\n    \"Full EEG reports\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation of the need for surgery and approval by the neurosurgeon\",\n    \"No significant neurologic disease other than epilepsy\",\n    \"No history of unprovoked status epilepticus in the preceding year\",\n    \"No history of pseudoseizures or seizures secondary to illicit drug or alcohol use\",\n    \"No history of alcohol or substance abuse within the past 5 years\",\n    \"No history of unstable depression being treated with more than 1 anti-depressant medication\",\n    \"No history of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%\",\n    \"No history of cancer within 3 years prior to screening (except certain types)\"\n  ],\n  \"reasoning_summary\": \"The patient's age and history of epilepsy with focal seizures match the inclusion criteria, but there are several unresolved requirements and missing facts that need to be addressed to determine eligibility.\",\n  \"safety_note\": \"The patient is currently taking valproic acid, which is an exclusion criterion. This needs to be resolved before determining eligibility.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Your eligibility for the clinical trial is uncertain based on the information provided. Further details are needed to make a determination.",
+    "supported_patient_facts": [
+      "Age: 41 years old (within the specified range)",
+      "History of epilepsy with focal seizures with or without secondary generalization"
+    ],
+    "missing_patient_facts": [
+      "Details about the specific type of epilepsy and its localization",
+      "Confirmation of disabling seizures",
+      "Seizure frequency and duration over the past 3 years",
+      "Results of EEG or video EEG within the past 3 years",
+      "Previous failure of at least 3 AEDs in single or combination use",
+      "MRI findings and atrophy in the left temporal lobe",
+      "Full EEG reports"
+    ],
+    "unresolved_study_requirements": [
+      "Confirmation of the need for surgery and approval by the neurosurgeon",
+      "No significant neurologic disease other than epilepsy",
+      "No history of unprovoked status epilepticus in the preceding year",
+      "No history of pseudoseizures or seizures secondary to illicit drug or alcohol use",
+      "No history of alcohol or substance abuse within the past 5 years",
+      "No history of unstable depression being treated with more than 1 anti-depressant medication",
+      "No history of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%",
+      "No history of cancer within 3 years prior to screening (except certain types)"
+    ],
+    "reasoning_summary": "The patient's age and history of epilepsy with focal seizures match the inclusion criteria, but there are several unresolved requirements and missing facts that need to be addressed to determine eligibility.",
+    "safety_note": "The patient is currently taking valproic acid, which is an exclusion criterion. This needs to be resolved before determining eligibility."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Your eligibility for the clinical trial is uncertain based on the information provided. Further details are needed to make a determination.",
+  "missing_patient_facts": [
+    "Details about the specific type of epilepsy and its localization",
+    "Confirmation of disabling seizures",
+    "Seizure frequency and duration over the past 3 years",
+    "Results of EEG or video EEG within the past 3 years",
+    "Previous failure of at least 3 AEDs in single or combination use",
+    "MRI findings and atrophy in the left temporal lobe",
+    "Full EEG reports"
+  ],
+  "unresolved_study_requirements": [
+    "Confirmation of the need for surgery and approval by the neurosurgeon",
+    "No significant neurologic disease other than epilepsy",
+    "No history of unprovoked status epilepticus in the preceding year",
+    "No history of pseudoseizures or seizures secondary to illicit drug or alcohol use",
+    "No history of alcohol or substance abuse within the past 5 years",
+    "No history of unstable depression being treated with more than 1 anti-depressant medication",
+    "No history of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%",
+    "No history of cancer within 3 years prior to screening (except certain types)"
+  ],
+  "narrow_leak_n": 0,
+  "latency_sec": 33.568
+}

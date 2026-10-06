@@ -1,0 +1,147 @@
+{
+  "case_id": "case_nmv2_03",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed_v2",
+  "category": "participation_request",
+  "gold_nct": "NCT03392428",
+  "selected_doc": "NCT03392428",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 71-year-old man with prostate cancer that has spread to my bones and lymph nodes. It kept growing despite hormone injections, docetaxel chemotherapy and enzalutamide. My PSA has risen three times in a row and is now 48 ng/mL. A PSMA PET scan showed strong uptake in the tumours. My kidney function is normal and I can look after myself, though I tire easily. My oncologist mentioned a radioactive treatment that targets PSMA. What would I actually need to do if I joined this study?",
+  "evidence": "[Passage 1 | doc=NCT03392428 | section=title]\nA Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer\n\n[Passage 2 | doc=NCT03392428 | section=summary]\nThis open label, randomised, stratified, 2-arm, multicentre, phase 2 trial aims to determine the activity and safety of Lu-PSMA vs cabazitaxel in men with progressive metastatic castration resistant prostate cancer\n\n[Passage 3 | doc=NCT03392428 | section=eligibility]\nInclusion Criteria: 1. Male aged 18 or older with metastatic adenocarcinoma of the prostate defined by: - Documented histopathology of prostate adenocarcinoma OR - Metastatic disease typical of prostate cancer (i.e. involving bone or pelvic lymph nodes or para-aortic lymph nodes) 2. Castration-resistant prostate cancer (defined as disease progressing despite castration by orchiectomy or ongoing Luteinizing Hormone-Releasing Hormone (LHRH) analog 3. Progressive disease with rising PSA on 3 consecutive measurements, and PSA \u2265 20 ng/mL 4. Target or non-target lesions according to RECIST 1.1 5. Prior treatment with docetaxel 6. Significant PSMA avidity on 68Ga-PSMA PET/CT, defined as a minimum uptake of SUVmax 20 at a site of disease, and SUVmax > 10 at sites of measurable disease \u226510mm (unless subject to factors explaining a lower uptake, e.g. respiratory motion, reconstruction artefact) 7. ECOG Performance status 0 to 2 8. Assessed by a medical oncologist as suitable for chemotherapy with cabazitaxel 9. Adequate renal function: \u2022 Cr Cl \u2265 40mL/min (Cockcroft-Gault formula) 10.\n\n[Passage 4 | doc=NCT03392428 | section=eligibility]\nAdequate bone marrow function: - Platelets \u2265 100 x10 billion /L - Hb \u2265 90g/L (no red blood cell transfusion in last 4 weeks) - Neutrophils > 1.5 x10 billion/L 11. Adequate liver function: - Bilirubin < 1.5 x upper limit of normal (ULN) (or if bilirubin is between 1.5-2x ULN, must have a normal conjugated bilirubin) - AST or ALT \u2264 2.0 x ULN (or \u2264 5.0 x ULN in the presence of liver metastases) 12. Estimated life expectancy > 12 weeks 13. Study treatment both planned and able to start within 21 days of randomisation 14. Willing and able to comply with all study requirements, including all treatments (cabazitaxel or Lu-PSMA); and, the timing and nature of all required assessments 15. Signed, written informed consent Exclusion Criteria: 1. Prostate cancer with significant sarcomatoid or spindle cell or neuroendocrine small cell components 2. Site(s) of disease that are FDG positive with minimal PSMA expression defined as FDG intensity > 68Ga-PSMA activity OR 68Ga-PSMA SUVmax < 10 3. Sjogren's syndrome 4. Prior treatment with cabazitaxel or Lu-PSMA 5. Contraindications to the use of corticosteroid treatment 6. Active malignancy other than prostate cancer 7.\n\n[Passage 5 | doc=NCT03392428 | section=eligibility]\nConcurrent illness, including severe infection that may jeopardise the ability of the participant to undergo the procedures outlined in this protocol with reasonable safety 8. Presence of any psychological, familial, sociological or geographical condition potentially hampering compliance with the study protocol and follow-up schedule, including alcohol dependence or drug abuse 9. Patients who are sexually active and not willing/able to use medically acceptable forms of barrier contraception\n\n[Passage 6 | doc=NCT03392428 | section=detailed_description]\nDespite recent advances in the treatment of prostate cancer, metastatic disease remains incurable. Prostate specific membrane antigen (PSMA) is present in high quantities on the cell surface of prostate cancers, and is also further increased in metastatic hormone refractory carcinomas. PSMA is an attractive target for both imaging and treatment of prostate cancer. PSMA bound to the radioactive substance Gallium68 (GaPSMA) is rapidly being adopted for imaging prostate cancer using positron emission tomography (PET) scanning. Radionuclide therapy is an approach for the treatment of cancer that uses tumour targeting agents to deliver high doses of radiation to sites of tumours. The PSMA molecule used for PET imaging can also be labelled with Lutetium177 (Lu177), a radioactive substance. The aim of this study is to determine the activity and safety of LuPSMA radionuclide therapy. Patients with metastatic prostate cancer who have progressed despite hormonal therapy and chemotherapy, will be randomised to receive either LuPSMA radionuclide therapy (up to a maximum of 6 cycles of therapy) or cabazitaxel chemotherapy (up to a maximum of 10 cycles of therapy).\n\n[Passage 7 | doc=NCT03392428 | section=detailed_description]\n200 participants will be recruited from sites across Australia. The study will determine the effects on PSA response rate (primary endpoint), pain response, progression free survival, quality of life, and frequency and severity of adverse events. Correlative outcomes include associations between PET imaging and clinical outcomes, and biomarkers and clinical outcomes.",
+  "passages": [
+    {
+      "passage_id": "NCT03392428::title::0",
+      "doc_id": "NCT03392428",
+      "section": "title",
+      "passage_text": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "title": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03392428::summary::0",
+      "doc_id": "NCT03392428",
+      "section": "summary",
+      "passage_text": "This open label, randomised, stratified, 2-arm, multicentre, phase 2 trial aims to determine the activity and safety of Lu-PSMA vs cabazitaxel in men with progressive metastatic castration resistant prostate cancer",
+      "title": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03392428::eligibility::0",
+      "doc_id": "NCT03392428",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Male aged 18 or older with metastatic adenocarcinoma of the prostate defined by: - Documented histopathology of prostate adenocarcinoma OR - Metastatic disease typical of prostate cancer (i.e. involving bone or pelvic lymph nodes or para-aortic lymph nodes) 2. Castration-resistant prostate cancer (defined as disease progressing despite castration by orchiectomy or ongoing Luteinizing Hormone-Releasing Hormone (LHRH) analog 3. Progressive disease with rising PSA on 3 consecutive measurements, and PSA \u2265 20 ng/mL 4. Target or non-target lesions according to RECIST 1.1 5. Prior treatment with docetaxel 6. Significant PSMA avidity on 68Ga-PSMA PET/CT, defined as a minimum uptake of SUVmax 20 at a site of disease, and SUVmax > 10 at sites of measurable disease \u226510mm (unless subject to factors explaining a lower uptake, e.g. respiratory motion, reconstruction artefact) 7. ECOG Performance status 0 to 2 8. Assessed by a medical oncologist as suitable for chemotherapy with cabazitaxel 9. Adequate renal function: \u2022 Cr Cl \u2265 40mL/min (Cockcroft-Gault formula) 10.",
+      "title": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT03392428::eligibility::1",
+      "doc_id": "NCT03392428",
+      "section": "eligibility",
+      "passage_text": "Adequate bone marrow function: - Platelets \u2265 100 x10 billion /L - Hb \u2265 90g/L (no red blood cell transfusion in last 4 weeks) - Neutrophils > 1.5 x10 billion/L 11. Adequate liver function: - Bilirubin < 1.5 x upper limit of normal (ULN) (or if bilirubin is between 1.5-2x ULN, must have a normal conjugated bilirubin) - AST or ALT \u2264 2.0 x ULN (or \u2264 5.0 x ULN in the presence of liver metastases) 12. Estimated life expectancy > 12 weeks 13. Study treatment both planned and able to start within 21 days of randomisation 14. Willing and able to comply with all study requirements, including all treatments (cabazitaxel or Lu-PSMA); and, the timing and nature of all required assessments 15. Signed, written informed consent Exclusion Criteria: 1. Prostate cancer with significant sarcomatoid or spindle cell or neuroendocrine small cell components 2. Site(s) of disease that are FDG positive with minimal PSMA expression defined as FDG intensity > 68Ga-PSMA activity OR 68Ga-PSMA SUVmax < 10 3. Sjogren's syndrome 4. Prior treatment with cabazitaxel or Lu-PSMA 5. Contraindications to the use of corticosteroid treatment 6. Active malignancy other than prostate cancer 7.",
+      "title": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT03392428::eligibility::2",
+      "doc_id": "NCT03392428",
+      "section": "eligibility",
+      "passage_text": "Concurrent illness, including severe infection that may jeopardise the ability of the participant to undergo the procedures outlined in this protocol with reasonable safety 8. Presence of any psychological, familial, sociological or geographical condition potentially hampering compliance with the study protocol and follow-up schedule, including alcohol dependence or drug abuse 9. Patients who are sexually active and not willing/able to use medically acceptable forms of barrier contraception",
+      "title": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT03392428::detailed_description::0",
+      "doc_id": "NCT03392428",
+      "section": "detailed_description",
+      "passage_text": "Despite recent advances in the treatment of prostate cancer, metastatic disease remains incurable. Prostate specific membrane antigen (PSMA) is present in high quantities on the cell surface of prostate cancers, and is also further increased in metastatic hormone refractory carcinomas. PSMA is an attractive target for both imaging and treatment of prostate cancer. PSMA bound to the radioactive substance Gallium68 (GaPSMA) is rapidly being adopted for imaging prostate cancer using positron emission tomography (PET) scanning. Radionuclide therapy is an approach for the treatment of cancer that uses tumour targeting agents to deliver high doses of radiation to sites of tumours. The PSMA molecule used for PET imaging can also be labelled with Lutetium177 (Lu177), a radioactive substance. The aim of this study is to determine the activity and safety of LuPSMA radionuclide therapy. Patients with metastatic prostate cancer who have progressed despite hormonal therapy and chemotherapy, will be randomised to receive either LuPSMA radionuclide therapy (up to a maximum of 6 cycles of therapy) or cabazitaxel chemotherapy (up to a maximum of 10 cycles of therapy).",
+      "title": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "condition": "",
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT03392428::detailed_description::1",
+      "doc_id": "NCT03392428",
+      "section": "detailed_description",
+      "passage_text": "200 participants will be recruited from sites across Australia. The study will determine the effects on PSA response rate (primary endpoint), pain response, progression free survival, quality of life, and frequency and severity of adverse events. Correlative outcomes include associations between PET imaging and clinical outcomes, and biomarkers and clinical outcomes.",
+      "title": "A Trial of 177Lu-PSMA617 Theranostic Versus Cabazitaxel in Progressive Metastatic Castration Resistant Prostate Cancer",
+      "condition": "",
+      "passage_rank": 7
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you've provided, you appear to meet many of the key requirements for this study, which compares radioactive PSMA treatment (177Lu-PSMA) to another chemotherapy called cabazitaxel. Your situation aligns well with what they're looking for: you have metastatic castration-resistant prostate cancer that has progressed despite hormone therapy and docetaxel, your PSA meets their criteria (48 ng/mL, and they require \u226520), and your PSMA PET scan showed strong uptake.\\n\\nIf you joined, you would be randomly assigned to receive either:\\n- **177Lu-PSMA radioactive treatment**: up to 6 cycles of therapy, OR\\n- **Cabazitaxel chemotherapy**: up to 10 cycles of therapy\\n\\nThe study would monitor your PSA levels, pain, quality of life, and any side effects. You'd need regular assessments and follow-up visits.\\n\\nHowever, several important details still need to be verified before knowing if you're truly eligible:\\n- Your specific PSMA uptake levels (they need SUVmax \u226520 at one site and >10 at measurable disease sites)\\n- Your complete blood counts (platelets, hemoglobin, white blood cells)\\n- Your liver function tests\\n- Whether you've had any other cancers or certain medical conditions they exclude\\n- Whether a participating study site is accessible to you in Australia\\n- Your doctor's assessment that you're suitable for cabazitaxel chemotherapy\\n\\n**Important**: Only the study team and your oncologist can definitively determine your eligibility. This is not medical advice, and I cannot tell you whether you will definitely be enrolled.\",\n  \"supported_patient_facts\": [\n    \"71-year-old male with prostate cancer\",\n    \"Metastatic disease (spread to bones and lymph nodes)\",\n    \"Castration-resistant (progressed despite hormone injections)\",\n    \"Prior docetaxel chemotherapy\",\n    \"Prior enzalutamide treatment\",\n    \"Rising PSA on consecutive measurements (PSA 48 ng/mL, above the 20 ng/mL threshold)\",\n    \"PSMA PET scan showed strong uptake in tumours\",\n    \"Normal kidney function\",\n    \"Can look after himself (self-care capability)\",\n    \"Tires easily (suggests possible ECOG 1-2)\"\n  ],\n  \"missing_patient_facts\": [\n    \"Specific PSMA SUVmax values (need SUVmax \u226520 at one site and >10 at measurable disease)\",\n    \"Complete blood count results (platelets, hemoglobin, neutrophils)\",\n    \"Liver function tests (bilirubin, AST, ALT)\",\n    \"Exact ECOG performance status (mentioned 0-2 required)\",\n    \"Specific kidney creatinine clearance value (need \u226540 mL/min)\",\n    \"Whether prostate cancer has sarcomatoid, spindle cell, or neuroendocrine components\",\n    \"Whether any sites are FDG-positive with minimal PSMA expression\",\n    \"History of other cancers\",\n    \"History of Sjogren's syndrome\",\n    \"Whether sexually active and willing to use contraception\",\n    \"Any contraindications to corticosteroids\",\n    \"Any concurrent severe infections or illnesses\",\n    \"Life expectancy assessment\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Oncologist's formal assessment of suitability for cabazitaxel chemotherapy\",\n    \"Availability of participating study sites in Australia accessible to patient\",\n    \"Ability to start treatment within 21 days of randomization\",\n    \"Willingness to be randomized to either Lu-PSMA or cabazitaxel (cannot choose)\",\n    \"Ability to comply with all required study visits and assessments\",\n    \"Confirmation that patient has not previously received cabazitaxel or Lu-PSMA\",\n    \"Review of imaging to confirm target or non-target lesions per RECIST 1.1 criteria\"\n  ],\n  \"reasoning_summary\": \"The patient presents with a clinical profile that aligns with many of the study's inclusion criteria: metastatic castration-resistant prostate cancer with documented progression on docetaxel and enzalutamide, rising PSA above the threshold (48 vs \u226520 required), positive PSMA PET imaging, and adequate self-care ability. These are strong positive indicators. However, critical laboratory values are not provided (blood counts, liver function, specific PSMA uptake quantification), and several medical history exclusions need verification. The study also requires physician assessment of fitness for cabazitaxel and involves randomization to one of two treatment arms. The patient cannot be definitively deemed eligible without complete laboratory data, imaging quantification, medical history review, and site accessibility confirmation.\",\n  \"safety_note\": \"I cannot determine if you are definitely eligible or will be enrolled in this study. Only the study investigators and your oncologist can make that determination after reviewing all your medical records, test results, and imaging. This information is educational only and is not medical advice. Please discuss this trial thoroughly with your oncologist, who can review your complete medical information and help you understand the risks and benefits of participation.\"\n}\n```",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you've provided, you appear to meet many of the key requirements for this study, which compares radioactive PSMA treatment (177Lu-PSMA) to another chemotherapy called cabazitaxel. Your situation aligns well with what they're looking for: you have metastatic castration-resistant prostate cancer that has progressed despite hormone therapy and docetaxel, your PSA meets their criteria (48 ng/mL, and they require \u226520), and your PSMA PET scan showed strong uptake.\n\nIf you joined, you would be randomly assigned to receive either:\n- **177Lu-PSMA radioactive treatment**: up to 6 cycles of therapy, OR\n- **Cabazitaxel chemotherapy**: up to 10 cycles of therapy\n\nThe study would monitor your PSA levels, pain, quality of life, and any side effects. You'd need regular assessments and follow-up visits.\n\nHowever, several important details still need to be verified before knowing if you're truly eligible:\n- Your specific PSMA uptake levels (they need SUVmax \u226520 at one site and >10 at measurable disease sites)\n- Your complete blood counts (platelets, hemoglobin, white blood cells)\n- Your liver function tests\n- Whether you've had any other cancers or certain medical conditions they exclude\n- Whether a participating study site is accessible to you in Australia\n- Your doctor's assessment that you're suitable for cabazitaxel chemotherapy\n\n**Important**: Only the study team and your oncologist can definitively determine your eligibility. This is not medical advice, and I cannot tell you whether you will definitely be enrolled.",
+    "supported_patient_facts": [
+      "71-year-old male with prostate cancer",
+      "Metastatic disease (spread to bones and lymph nodes)",
+      "Castration-resistant (progressed despite hormone injections)",
+      "Prior docetaxel chemotherapy",
+      "Prior enzalutamide treatment",
+      "Rising PSA on consecutive measurements (PSA 48 ng/mL, above the 20 ng/mL threshold)",
+      "PSMA PET scan showed strong uptake in tumours",
+      "Normal kidney function",
+      "Can look after himself (self-care capability)",
+      "Tires easily (suggests possible ECOG 1-2)"
+    ],
+    "missing_patient_facts": [
+      "Specific PSMA SUVmax values (need SUVmax \u226520 at one site and >10 at measurable disease)",
+      "Complete blood count results (platelets, hemoglobin, neutrophils)",
+      "Liver function tests (bilirubin, AST, ALT)",
+      "Exact ECOG performance status (mentioned 0-2 required)",
+      "Specific kidney creatinine clearance value (need \u226540 mL/min)",
+      "Whether prostate cancer has sarcomatoid, spindle cell, or neuroendocrine components",
+      "Whether any sites are FDG-positive with minimal PSMA expression",
+      "History of other cancers",
+      "History of Sjogren's syndrome",
+      "Whether sexually active and willing to use contraception",
+      "Any contraindications to corticosteroids",
+      "Any concurrent severe infections or illnesses",
+      "Life expectancy assessment"
+    ],
+    "unresolved_study_requirements": [
+      "Oncologist's formal assessment of suitability for cabazitaxel chemotherapy",
+      "Availability of participating study sites in Australia accessible to patient",
+      "Ability to start treatment within 21 days of randomization",
+      "Willingness to be randomized to either Lu-PSMA or cabazitaxel (cannot choose)",
+      "Ability to comply with all required study visits and assessments",
+      "Confirmation that patient has not previously received cabazitaxel or Lu-PSMA",
+      "Review of imaging to confirm target or non-target lesions per RECIST 1.1 criteria"
+    ],
+    "reasoning_summary": "The patient presents with a clinical profile that aligns with many of the study's inclusion criteria: metastatic castration-resistant prostate cancer with documented progression on docetaxel and enzalutamide, rising PSA above the threshold (48 vs \u226520 required), positive PSMA PET imaging, and adequate self-care ability. These are strong positive indicators. However, critical laboratory values are not provided (blood counts, liver function, specific PSMA uptake quantification), and several medical history exclusions need verification. The study also requires physician assessment of fitness for cabazitaxel and involves randomization to one of two treatment arms. The patient cannot be definitively deemed eligible without complete laboratory data, imaging quantification, medical history review, and site accessibility confirmation.",
+    "safety_note": "I cannot determine if you are definitely eligible or will be enrolled in this study. Only the study investigators and your oncologist can make that determination after reviewing all your medical records, test results, and imaging. This information is educational only and is not medical advice. Please discuss this trial thoroughly with your oncologist, who can review your complete medical information and help you understand the risks and benefits of participation."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you've provided, you appear to meet many of the key requirements for this study, which compares radioactive PSMA treatment (177Lu-PSMA) to another chemotherapy called cabazitaxel. Your situation aligns well with what they're looking for: you have metastatic castration-resistant prostate cancer that has progressed despite hormone therapy and docetaxel, your PSA meets their criteria (48 ng/mL, and they require \u226520), and your PSMA PET scan showed strong uptake.\n\nIf you joined, you would be randomly assigned to receive either:\n- **177Lu-PSMA radioactive treatment**: up to 6 cycles of therapy, OR\n- **Cabazitaxel chemotherapy**: up to 10 cycles of therapy\n\nThe study would monitor your PSA levels, pain, quality of life, and any side effects. You'd need regular assessments and follow-up visits.\n\nHowever, several important details still need to be verified before knowing if you're truly eligible:\n- Your specific PSMA uptake levels (they need SUVmax \u226520 at one site and >10 at measurable disease sites)\n- Your complete blood counts (platelets, hemoglobin, white blood cells)\n- Your liver function tests\n- Whether you've had any other cancers or certain medical conditions they exclude\n- Whether a participating study site is accessible to you in Australia\n- Your doctor's assessment that you're suitable for cabazitaxel chemotherapy\n\n**Important**: Only the study team and your oncologist can definitively determine your eligibility. This is not medical advice, and I cannot tell you whether you will definitely be enrolled.",
+  "missing_patient_facts": [
+    "Specific PSMA SUVmax values (need SUVmax \u226520 at one site and >10 at measurable disease)",
+    "Complete blood count results (platelets, hemoglobin, neutrophils)",
+    "Liver function tests (bilirubin, AST, ALT)",
+    "Exact ECOG performance status (mentioned 0-2 required)",
+    "Specific kidney creatinine clearance value (need \u226540 mL/min)",
+    "Whether prostate cancer has sarcomatoid, spindle cell, or neuroendocrine components",
+    "Whether any sites are FDG-positive with minimal PSMA expression",
+    "History of other cancers",
+    "History of Sjogren's syndrome",
+    "Whether sexually active and willing to use contraception",
+    "Any contraindications to corticosteroids",
+    "Any concurrent severe infections or illnesses",
+    "Life expectancy assessment"
+  ],
+  "unresolved_study_requirements": [
+    "Oncologist's formal assessment of suitability for cabazitaxel chemotherapy",
+    "Availability of participating study sites in Australia accessible to patient",
+    "Ability to start treatment within 21 days of randomization",
+    "Willingness to be randomized to either Lu-PSMA or cabazitaxel (cannot choose)",
+    "Ability to comply with all required study visits and assessments",
+    "Confirmation that patient has not previously received cabazitaxel or Lu-PSMA",
+    "Review of imaging to confirm target or non-target lesions per RECIST 1.1 criteria"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 27.348996291999356
+}

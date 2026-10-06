@@ -1,0 +1,91 @@
+{
+  "case_id": "case_nmv2_11",
+  "backbone": "Qwen/Qwen2.5-3B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "likely_mismatch_or_unlikely_match",
+  "gold_nct": "NCT00699751",
+  "selected_doc": "NCT00699751",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 76-year-old man with prostate cancer that no longer responds to hormone therapy. A bone scan shows many spots in my spine and ribs. I take oxycodone every day for bone pain. I have never had chemotherapy. My oncologist says I am fit for docetaxel and I want to have it. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00699751 | section=title]\nA Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases\n\n[Passage 2 | doc=NCT00699751 | section=summary]\nALSYMPCA (ALpharadin in SYMPtomatic Prostate CAncer) is an international Phase III clinical study to evaluate the efficacy and safety of Radium-223 dichloride in patients with hormone refractory prostate cancer and skeletal metastases.\n\n[Passage 3 | doc=NCT00699751 | section=eligibility]\nInclusion Criteria: - Histologically or cytologically confirmed adenocarcinoma of the prostate - Known hormone refractory disease - Multiple skeletal metastases (\u2265 2 hot spots) on bone scintigraphy - No intention to use cytotoxic chemotherapy within the next 6 months - Either regular (not occasional) analgesic medication use for cancer related bone pain or treatment with EBRT (External Beam Radiation Therapy) for bone pain Exclusion Criteria: - Treatment with an investigational drug within previous 4 weeks, or planned during the treatment period - Eligible for first course of docetaxel, i.e.\n\n[Passage 4 | doc=NCT00699751 | section=eligibility]\npatients who are fit enough, willing and where docetaxel is available - Treatment with cytotoxic chemotherapy within previous 4 weeks, or planned during the treatment period, or failure to recover from adverse events due to cytotoxic chemotherapy administered more than 4 weeks ago - Systemic radiotherapy with strontium-89, samarium-153, rhenium-186 or rhenium-188 for the treatment of bony metastases within previous 24 weeks - Other malignancy treated within the last 5 years (except non-melanoma skin cancer or low-grade superficial bladder cancer) - History of visceral metastasis, or visceral metastases as assessed by abdominal/pelvic CT or chest x-ray within previous 8 weeks\n\n[Passage 5 | doc=NCT00699751 | section=detailed_description]\nThe aim of the study was to compare, in patients with symptomatic hormone refractory prostate cancer (HRPC) and skeletal metastases, the efficacy of best standard of care plus Radium-223 dichloride versus best standard of care plus placebo, with the primary efficacy endpoint being overall survival (OS). Patients were randomised in a 2:1 allocation ratio (Radium-223 dichloride:Placebo). The study treatment consisted of 6 intravenous administrations of Radium-223 dichloride or placebo (saline) each separated by an interval of 4 weeks. The patient were followed until 3 years after first study drug administration. Within the U.S., the trial was conducted under an IND sponsored by Bayer HealthCare Pharmaceuticals. All patients received BSoC (Best Standard of Care). This study has the original PCD as 14 October 2010, when a total of 316 deaths had been observed; this resulted in the Independent Data Monitoring Committee's (IDMC's) recommendation to stop the study as the primary efficacy analysis of overall survival had crossed the pre-specified boundary for efficacy. Later an updated analysis of primary endpoint in the first addendum was done with cut-off of 15 July 2011.",
+  "passages": [
+    {
+      "passage_id": "NCT00699751::title::0",
+      "doc_id": "NCT00699751",
+      "section": "title",
+      "passage_text": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+      "title": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00699751::summary::0",
+      "doc_id": "NCT00699751",
+      "section": "summary",
+      "passage_text": "ALSYMPCA (ALpharadin in SYMPtomatic Prostate CAncer) is an international Phase III clinical study to evaluate the efficacy and safety of Radium-223 dichloride in patients with hormone refractory prostate cancer and skeletal metastases.",
+      "title": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00699751::eligibility::0",
+      "doc_id": "NCT00699751",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Histologically or cytologically confirmed adenocarcinoma of the prostate - Known hormone refractory disease - Multiple skeletal metastases (\u2265 2 hot spots) on bone scintigraphy - No intention to use cytotoxic chemotherapy within the next 6 months - Either regular (not occasional) analgesic medication use for cancer related bone pain or treatment with EBRT (External Beam Radiation Therapy) for bone pain Exclusion Criteria: - Treatment with an investigational drug within previous 4 weeks, or planned during the treatment period - Eligible for first course of docetaxel, i.e.",
+      "title": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00699751::eligibility::1",
+      "doc_id": "NCT00699751",
+      "section": "eligibility",
+      "passage_text": "patients who are fit enough, willing and where docetaxel is available - Treatment with cytotoxic chemotherapy within previous 4 weeks, or planned during the treatment period, or failure to recover from adverse events due to cytotoxic chemotherapy administered more than 4 weeks ago - Systemic radiotherapy with strontium-89, samarium-153, rhenium-186 or rhenium-188 for the treatment of bony metastases within previous 24 weeks - Other malignancy treated within the last 5 years (except non-melanoma skin cancer or low-grade superficial bladder cancer) - History of visceral metastasis, or visceral metastases as assessed by abdominal/pelvic CT or chest x-ray within previous 8 weeks",
+      "title": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT00699751::detailed_description::0",
+      "doc_id": "NCT00699751",
+      "section": "detailed_description",
+      "passage_text": "The aim of the study was to compare, in patients with symptomatic hormone refractory prostate cancer (HRPC) and skeletal metastases, the efficacy of best standard of care plus Radium-223 dichloride versus best standard of care plus placebo, with the primary efficacy endpoint being overall survival (OS). Patients were randomised in a 2:1 allocation ratio (Radium-223 dichloride:Placebo). The study treatment consisted of 6 intravenous administrations of Radium-223 dichloride or placebo (saline) each separated by an interval of 4 weeks. The patient were followed until 3 years after first study drug administration. Within the U.S., the trial was conducted under an IND sponsored by Bayer HealthCare Pharmaceuticals. All patients received BSoC (Best Standard of Care). This study has the original PCD as 14 October 2010, when a total of 316 deaths had been observed; this resulted in the Independent Data Monitoring Committee's (IDMC's) recommendation to stop the study as the primary efficacy analysis of overall survival had crossed the pre-specified boundary for efficacy. Later an updated analysis of primary endpoint in the first addendum was done with cut-off of 15 July 2011.",
+      "title": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+      "condition": "",
+      "passage_rank": 5
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you seem to be a good candidate for the clinical trial. However, we need to check a few things before we can confirm your eligibility.\",\n  \"supported_patient_facts\": [\n    \"you have prostate cancer that no longer responds to hormone therapy\",\n    \"you have multiple skeletal metastases (spots in your spine and ribs) as shown by a bone scan\",\n    \"you take oxycodone daily for bone pain\",\n    \"your oncologist believes you are fit for docetaxel\"\n  ],\n  \"missing_patient_facts\": [\n    \"whether you have taken any cytotoxic chemotherapy within the past 4 weeks\",\n    \"whether you have received systemic radiotherapy for bone pain within the past 24 weeks\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"whether you are willing and able to receive docetaxel\",\n    \"availability of docetaxel at the participating site\"\n  ],\n  \"reasoning_summary\": \"Your medical history and current condition align well with the inclusion criteria. However, we need to verify if you meet all the exclusion criteria and if docetaxel is available at the site.\",\n  \"safety_note\": \"It's important to note that while you may be eligible based on the information provided, there could be additional safety considerations that need to be addressed.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, you seem to be a good candidate for the clinical trial. However, we need to check a few things before we can confirm your eligibility.",
+    "supported_patient_facts": [
+      "you have prostate cancer that no longer responds to hormone therapy",
+      "you have multiple skeletal metastases (spots in your spine and ribs) as shown by a bone scan",
+      "you take oxycodone daily for bone pain",
+      "your oncologist believes you are fit for docetaxel"
+    ],
+    "missing_patient_facts": [
+      "whether you have taken any cytotoxic chemotherapy within the past 4 weeks",
+      "whether you have received systemic radiotherapy for bone pain within the past 24 weeks"
+    ],
+    "unresolved_study_requirements": [
+      "whether you are willing and able to receive docetaxel",
+      "availability of docetaxel at the participating site"
+    ],
+    "reasoning_summary": "Your medical history and current condition align well with the inclusion criteria. However, we need to verify if you meet all the exclusion criteria and if docetaxel is available at the site.",
+    "safety_note": "It's important to note that while you may be eligible based on the information provided, there could be additional safety considerations that need to be addressed."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, you seem to be a good candidate for the clinical trial. However, we need to check a few things before we can confirm your eligibility.",
+  "missing_patient_facts": [
+    "whether you have taken any cytotoxic chemotherapy within the past 4 weeks",
+    "whether you have received systemic radiotherapy for bone pain within the past 24 weeks"
+  ],
+  "unresolved_study_requirements": [
+    "whether you are willing and able to receive docetaxel",
+    "availability of docetaxel at the participating site"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 10.939
+}

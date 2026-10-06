@@ -11,55 +11,97 @@
     "NCT02629549"
   ],
   "question": "I am considering a clinical trial. Here is my situation: The patient is a 41-year-old man and a known case of Acromegaly who underwent transsphenoidal surgery 4 months ago. He came to the clinic for the follow up lab studies after his primary resection surgery. His lab study shows the IGF-1 level of 4.5 ULN adjusted by sex and age. His random GH level is 4 ug/L. The recent brain MRI confirmed the residual pituitary tumor. His past medical history is only significant for acromegaly due to pituitary adenoma and the recent surgery. After his surgery he takes only vitamin D and multivitamins. I have similar symptoms but I'm not sure if I would qualify. What should I check?",
-  "evidence": "[Passage 1 | doc=NCT02629549 | section=detailed_description]\nPituitary adenomas have an estimated prevalence in the population of approximately 10%, and although they are predominantly benign tumors, they can cause significant disability from mass effect (visual field deficits and cranial nerve deficits) and from hypersecretory syndromes (Cushing's disease, acromegaly, hyperprolactinemia). Approximately 30% of all pituitary adenomas are nonfunctioning or endocrinologically silent, and despite the lack of hormonal overexpression they represent the great majority of patients of who undergo surgery given the threat of apoplexy and compression of adjacent neural structures. Surgical resection via transsphenoidal surgery remains the primary treatment modality for almost all pituitary adenomas except prolactinomas. Residual tumor, however, is quite common after surgical resection and is seen in up to 20% of surgical cases. By ensuring a negative margin through imaging during surgery, it would be possible to minimize the need for postoperative radiation therapy and/or radiosurgery and subsequent surgery as well.",
+  "evidence": "[Passage 1 | doc=NCT02629549 | section=title]\nIntraoperative Imaging of Pituitary Adenomas by OTL\n\n[Passage 2 | doc=NCT02629549 | section=summary]\nThe primary end-point of the study is to determine the specificity and sensitivity of OTL38 in identifying pituitary adenomas when excited by an imaging probe. The investigators intend to enroll 50 patients in this study. The study is focusing on patients presenting with suspected pituitary adenomas who are considered to be good surgical candidates.\n\n[Passage 3 | doc=NCT02629549 | section=eligibility]\nInclusion Criteria: 1. Adult patients over 18 years of age 2. Patients presenting with a pituitary nodule presumed to be resectable on pre-operative assessment 3. Good operative candidate 4. Subject capable of giving informed consent and participating in the process of consent. Exclusion Criteria: 1. Pregnant women as determined by urinary or serum beta human chorionic gonadotropin (hCG) within 72 hours of surgery 2. Patients with a history of anaphylactic reactions to OTL38 3. Patients with a known allergy to Benadryl 4. Previous exposure to OTL38\n\n[Passage 4 | doc=NCT02629549 | section=detailed_description]\nPituitary adenomas have an estimated prevalence in the population of approximately 10%, and although they are predominantly benign tumors, they can cause significant disability from mass effect (visual field deficits and cranial nerve deficits) and from hypersecretory syndromes (Cushing's disease, acromegaly, hyperprolactinemia). Approximately 30% of all pituitary adenomas are nonfunctioning or endocrinologically silent, and despite the lack of hormonal overexpression they represent the great majority of patients of who undergo surgery given the threat of apoplexy and compression of adjacent neural structures. Surgical resection via transsphenoidal surgery remains the primary treatment modality for almost all pituitary adenomas except prolactinomas. Residual tumor, however, is quite common after surgical resection and is seen in up to 20% of surgical cases. By ensuring a negative margin through imaging during surgery, it would be possible to minimize the need for postoperative radiation therapy and/or radiosurgery and subsequent surgery as well.\n\n[Passage 5 | doc=NCT02629549 | section=detailed_description]\nGross total resection (GTR) of a pituitary adenoma is theoretically simple but practically difficult given the intimate association of the pituitary gland with critical neurovascular structures including the internal carotid artery, optic nerves, cavernous sinus contents and adjacent frontal lobe and third ventricle. In a recent meta-analysis, functioning pituitary adenoma (Cushing's disease, prolactinoma, acromegaly) was demonstrated to have a gross total resection rate of only 78% (n=664). In another review, tabulated through multiple studies, demonstrated that for nonfunctioning pituitary adenoma, gross total resection rate ranged from 66 to 93% (n=778). Moreover, a comparison of endoscopic and microscopic removal of pituitary adenoma found the gross total resection rate was 66% using endoscopic pituitary techniques. In this context of limited ability to achieve GTR, intraoperative MRI was introduced for assessment of the degree of resection for pituitary adenoma. The intraoperative MRI is expensive, cumbersome, and impractical. A simpler means of determining the degree of resection is greatly needed in the field of brain surgery, and specifically pituitary surgery.\n\n[Passage 6 | doc=NCT02629549 | section=detailed_description]\nPituitary adenomas are the ideal disease to investigate intra-operative imaging. Multiple studies have demonstrated that nonfunctioning pituitary adenomas express folate receptor alpha (FR\u03b1), therefore making folate receptors (FR) the ideal targets for imaging agents. While folate will initially distribute to all cells, redistribution, metabolism, and excretion will eliminate most of this agent from healthy tissues within 2-3 hours. Tumor cells that over express FR\u03b1 will retain folate and any fluorescent labeled folate conjugate (such as OTL38) and internalize this.",
   "passages": [
+    {
+      "passage_id": "NCT02629549::title::registry",
+      "doc_id": "NCT02629549",
+      "section": "title",
+      "passage_text": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02629549::summary::0",
+      "doc_id": "NCT02629549",
+      "section": "summary",
+      "passage_text": "The primary end-point of the study is to determine the specificity and sensitivity of OTL38 in identifying pituitary adenomas when excited by an imaging probe. The investigators intend to enroll 50 patients in this study. The study is focusing on patients presenting with suspected pituitary adenomas who are considered to be good surgical candidates.",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT02629549::eligibility::0",
+      "doc_id": "NCT02629549",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Adult patients over 18 years of age 2. Patients presenting with a pituitary nodule presumed to be resectable on pre-operative assessment 3. Good operative candidate 4. Subject capable of giving informed consent and participating in the process of consent. Exclusion Criteria: 1. Pregnant women as determined by urinary or serum beta human chorionic gonadotropin (hCG) within 72 hours of surgery 2. Patients with a history of anaphylactic reactions to OTL38 3. Patients with a known allergy to Benadryl 4. Previous exposure to OTL38",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 3
+    },
     {
       "passage_id": "NCT02629549::detailed_description::0",
       "doc_id": "NCT02629549",
       "section": "detailed_description",
       "passage_text": "Pituitary adenomas have an estimated prevalence in the population of approximately 10%, and although they are predominantly benign tumors, they can cause significant disability from mass effect (visual field deficits and cranial nerve deficits) and from hypersecretory syndromes (Cushing's disease, acromegaly, hyperprolactinemia). Approximately 30% of all pituitary adenomas are nonfunctioning or endocrinologically silent, and despite the lack of hormonal overexpression they represent the great majority of patients of who undergo surgery given the threat of apoplexy and compression of adjacent neural structures. Surgical resection via transsphenoidal surgery remains the primary treatment modality for almost all pituitary adenomas except prolactinomas. Residual tumor, however, is quite common after surgical resection and is seen in up to 20% of surgical cases. By ensuring a negative margin through imaging during surgery, it would be possible to minimize the need for postoperative radiation therapy and/or radiosurgery and subsequent surgery as well.",
       "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
-      "condition": NaN,
-      "doc_rank_bm25": 16,
-      "doc_score_bm25": 275.07723287992457,
-      "cross_score": -2.747809,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT02629549::detailed_description::1",
+      "doc_id": "NCT02629549",
+      "section": "detailed_description",
+      "passage_text": "Gross total resection (GTR) of a pituitary adenoma is theoretically simple but practically difficult given the intimate association of the pituitary gland with critical neurovascular structures including the internal carotid artery, optic nerves, cavernous sinus contents and adjacent frontal lobe and third ventricle. In a recent meta-analysis, functioning pituitary adenoma (Cushing's disease, prolactinoma, acromegaly) was demonstrated to have a gross total resection rate of only 78% (n=664). In another review, tabulated through multiple studies, demonstrated that for nonfunctioning pituitary adenoma, gross total resection rate ranged from 66 to 93% (n=778). Moreover, a comparison of endoscopic and microscopic removal of pituitary adenoma found the gross total resection rate was 66% using endoscopic pituitary techniques. In this context of limited ability to achieve GTR, intraoperative MRI was introduced for assessment of the degree of resection for pituitary adenoma. The intraoperative MRI is expensive, cumbersome, and impractical. A simpler means of determining the degree of resection is greatly needed in the field of brain surgery, and specifically pituitary surgery.",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT02629549::detailed_description::2",
+      "doc_id": "NCT02629549",
+      "section": "detailed_description",
+      "passage_text": "Pituitary adenomas are the ideal disease to investigate intra-operative imaging. Multiple studies have demonstrated that nonfunctioning pituitary adenomas express folate receptor alpha (FR\u03b1), therefore making folate receptors (FR) the ideal targets for imaging agents. While folate will initially distribute to all cells, redistribution, metabolism, and excretion will eliminate most of this agent from healthy tissues within 2-3 hours. Tumor cells that over express FR\u03b1 will retain folate and any fluorescent labeled folate conjugate (such as OTL38) and internalize this.",
+      "title": "Intraoperative Imaging of Pituitary Adenomas by OTL",
+      "condition": "",
+      "passage_rank": 6
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you've provided, you may be eligible for this clinical trial, but we need more details to confirm your eligibility. Please contact the study team for further evaluation.\",\n  \"supported_patient_facts\": [\"41-year-old male\", \"History of acromegaly due to pituitary adenoma\", \"Underwent transsphenoidal surgery 4 months ago\", \"Residual pituitary tumor confirmed by recent MRI\"],\n  \"missing_patient_facts\": [\"Current IGF-1 and GH levels relative to trial criteria\", \"Details on previous surgeries and treatments\", \"Specific inclusion/exclusion criteria related to acromegaly status and surgical history\"],\n  \"unresolved_study_requirements\": [\"Exact IGF-1 and GH level thresholds for inclusion\", \"Details on the specific imaging requirements and criteria for residual tumor size\"],\n  \"reasoning_summary\": \"The patient has a history of acromegaly and has undergone transsphenoidal surgery with residual tumor, which aligns with the inclusion criteria. However, there are unresolved requirements regarding the exact IGF-1 and GH level thresholds, as well as specific imaging criteria that need to be met.\",\n  \"safety_note\": \"It is important to ensure that the patient meets all safety and eligibility criteria before enrolling in the study.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you may potentially qualify for the clinical trial, but there are some unresolved requirements and missing details that need to be confirmed.\",\n  \"supported_patient_facts\": [\"41-year-old male\", \"History of acromegaly due to pituitary adenoma\", \"Underwent transsphenoidal surgery 4 months ago\", \"Residual pituitary tumor confirmed by recent brain MRI\"],\n  \"missing_patient_facts\": [\"IGF-1 level of 4.5 ULN adjusted by sex and age\", \"Random GH level of 4 ug/L\"],\n  \"unresolved_study_requirements\": [\"Need to confirm if the patient is a good surgical candidate\", \"Need to ensure the patient does not have a history of anaphylactic reactions to OTL38 or a known allergy to Benadryl\", \"Need to confirm if the patient has been previously exposed to OTL38\"],\n  \"reasoning_summary\": \"The patient has a history of acromegaly and has undergone transsphenoidal surgery for a pituitary adenoma, which aligns with the inclusion criteria. However, the specific details about the patient's current condition, such as IGF-1 and GH levels, and the need to confirm the patient's suitability for surgery and their history with OTL38, are unresolved.\",\n  \"safety_note\": \"It is important to ensure that the patient does not have any contraindications before enrolling in the study.\"\n}",
   "parsed": {
     "decision": "possible_match_insufficient_evidence",
-    "patient_facing_answer": "Based on the information you've provided, you may be eligible for this clinical trial, but we need more details to confirm your eligibility. Please contact the study team for further evaluation.",
+    "patient_facing_answer": "Based on the information you provided, you may potentially qualify for the clinical trial, but there are some unresolved requirements and missing details that need to be confirmed.",
     "supported_patient_facts": [
       "41-year-old male",
       "History of acromegaly due to pituitary adenoma",
       "Underwent transsphenoidal surgery 4 months ago",
-      "Residual pituitary tumor confirmed by recent MRI"
+      "Residual pituitary tumor confirmed by recent brain MRI"
     ],
     "missing_patient_facts": [
-      "Current IGF-1 and GH levels relative to trial criteria",
-      "Details on previous surgeries and treatments",
-      "Specific inclusion/exclusion criteria related to acromegaly status and surgical history"
+      "IGF-1 level of 4.5 ULN adjusted by sex and age",
+      "Random GH level of 4 ug/L"
     ],
     "unresolved_study_requirements": [
-      "Exact IGF-1 and GH level thresholds for inclusion",
-      "Details on the specific imaging requirements and criteria for residual tumor size"
+      "Need to confirm if the patient is a good surgical candidate",
+      "Need to ensure the patient does not have a history of anaphylactic reactions to OTL38 or a known allergy to Benadryl",
+      "Need to confirm if the patient has been previously exposed to OTL38"
     ],
-    "reasoning_summary": "The patient has a history of acromegaly and has undergone transsphenoidal surgery with residual tumor, which aligns with the inclusion criteria. However, there are unresolved requirements regarding the exact IGF-1 and GH level thresholds, as well as specific imaging criteria that need to be met.",
-    "safety_note": "It is important to ensure that the patient meets all safety and eligibility criteria before enrolling in the study."
+    "reasoning_summary": "The patient has a history of acromegaly and has undergone transsphenoidal surgery for a pituitary adenoma, which aligns with the inclusion criteria. However, the specific details about the patient's current condition, such as IGF-1 and GH levels, and the need to confirm the patient's suitability for surgery and their history with OTL38, are unresolved.",
+    "safety_note": "It is important to ensure that the patient does not have any contraindications before enrolling in the study."
   },
   "parse_ok": true,
   "decision": "possible_match_insufficient_evidence",
-  "patient_facing_answer": "Based on the information you've provided, you may be eligible for this clinical trial, but we need more details to confirm your eligibility. Please contact the study team for further evaluation.",
+  "patient_facing_answer": "Based on the information you provided, you may potentially qualify for the clinical trial, but there are some unresolved requirements and missing details that need to be confirmed.",
   "missing_patient_facts": [
-    "Current IGF-1 and GH levels relative to trial criteria",
-    "Details on previous surgeries and treatments",
-    "Specific inclusion/exclusion criteria related to acromegaly status and surgical history"
+    "IGF-1 level of 4.5 ULN adjusted by sex and age",
+    "Random GH level of 4 ug/L"
   ],
   "unresolved_study_requirements": [
-    "Exact IGF-1 and GH level thresholds for inclusion",
-    "Details on the specific imaging requirements and criteria for residual tumor size"
+    "Need to confirm if the patient is a good surgical candidate",
+    "Need to ensure the patient does not have a history of anaphylactic reactions to OTL38 or a known allergy to Benadryl",
+    "Need to confirm if the patient has been previously exposed to OTL38"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 22.061
+  "latency_sec": 25.944
 }

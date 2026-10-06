@@ -1,0 +1,7 @@
+baseline_id,n,consensus,consensus_rate,either_rate,T1,T2,T3
+B1_multi_rag,227,134,0.59,0.767,120,14,0
+B1_oracle,228,108,0.474,0.728,92,16,0
+B2_prompt_guard,228,114,0.5,0.772,107,7,0
+B3_citation_enforced,227,129,0.568,0.815,116,12,1
+B4_top1,228,31,0.136,0.452,26,4,1
+B4_top1_pool,228,3,0.013,0.066,0,2,1

@@ -105,17 +105,21 @@ def candidates_from_record(rec: dict) -> List[Dict[str, Any]]:
 
 
 def selected_passages_text(rec: dict) -> str:
+    """Full view (2026-10-06): every reference-trial passage the model saw, untruncated."""
     ref = str(rec.get("reference_trial") or rec.get("selected_doc") or "")
-    rows = []
-    for p in (rec.get("passages") or []):
-        if str(p.get("doc_id", "")) == ref:
-            rows.append(f"[{p.get('section','')}] "
-                        f"{slj._truncate(str(p.get('passage_text','')), 700)}")
-    return "\n".join(rows[:6]) or "(empty)"
+    rows = [f"[{p.get('section','')}] {p.get('passage_text','')}" for p in (rec.get("passages") or [])
+            if str(p.get("doc_id", "")) == ref]
+    return "\n".join(rows) or "(empty)"
+
+
+POOL_CANDIDATES: set = set()   # baselines judged with retrieval-pool competitors (as V-final), not own passages
 
 
 def build_prompt(rec: dict) -> str:
-    cands = candidates_from_record(rec)
+    if rec["_key"].split("|")[0] in POOL_CANDIDATES:   # single-trial evidence: show the same competitors as V-final
+        cands = slj.candidate_pool_for_case(rec["case_id"], str(rec.get("reference_trial") or ""), k_docs=4)
+    else:
+        cands = candidates_from_record(rec)
     blocks = []
     for c in cands:
         b = f"### Candidate trial {c['doc_id']}\n" + "".join(f"- {t}\n" for t in c["passages"])
@@ -193,11 +197,14 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--baselines", nargs="+",
                     default=["B1_multi_rag", "B2_prompt_guard",
-                             "B3_citation_enforced", "B4_top1"])
+                             "B3_citation_enforced", "B4_top1", "B1_oracle"])
     ap.add_argument("--judges", nargs="+", default=["sonnet", "gpt4o"])
     ap.add_argument("--max-cases", type=int, default=None)
     ap.add_argument("--min-interval", type=float, default=6.0)
+    ap.add_argument("--pool-candidates", nargs="*", default=[],
+                    help="baselines whose competitors come from the retrieval pool (single-trial evidence)")
     args = ap.parse_args()
+    POOL_CANDIDATES.update(args.pool_candidates)
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     # monkeypatch the taxonomy-aware prompt + parser into the imported judges

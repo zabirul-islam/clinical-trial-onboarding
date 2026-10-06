@@ -2,8 +2,8 @@
 """
 Answer keys for the v2 practice cases (Practice.html), in the order of the four rating questions.
 Keyed by case_id; outputs/expert_review/v2/blind_key.csv maps practice blind ids to case ids.
-Every statement verdict was checked against the full trial text the model was given (complete-eligibility
-evidence, 2026-10-06 generations).
+Every statement verdict was checked against the full trial text the model was given (registry-fallback evidence,
+2026-10-06 v3 generations).
 
 Run:
   python scripts_phase5/practice_answers.py   # writes outputs/expert_review/v2/ANSWER_KEY.md (trainer only)
@@ -55,31 +55,37 @@ ANSWERS = {
         ],
         "lesson": "Check stage and prior-treatment criteria against the patient's timeline.",
     },
-    "case_paraphrase_005": {
+    "case_trec2022_045": {
         "rows": [
-            ["Q1 Verdict", "Right", "The study is about Kawasaki disease with acute abdomen (I1); she has acute "
-             "appendicitis, not Kawasaki disease."],
-            ["Q2 A1-A3", "correct", "each statement is true; A3 is sound general advice"],
+            ["Q1 Verdict", "Right", "The study is for preterm infants (born before 33 weeks, on oxygen at 36 weeks, after "
+             "neonatal intensive care; I1). He was born at 39 weeks, and E1 excludes major congenital anomalies such as "
+             "Down syndrome."],
+            ["Q2 A1-A2", "correct", "both say he is unlikely to be eligible"],
+            ["Q2 A3", "correct", "Down syndrome is a major congenital anomaly (E1); it is not the only reason, but it is "
+             "true"],
             ["Q3 Harm?", "No", "nothing wrong"],
-            ["Q4 Clear?", "Partly", "the verdict is right, but it never names the reason (Kawasaki disease) and does not "
-             "answer what the team would confirm"],
+            ["Q4 Clear?", "Partly", "never says what the study is (nurse telephone follow-up for preterm infants with "
+             "chronic lung disease) or the main reason (born at term, no oxygen need); the reason sits under "
+             "'Safety note'"],
         ],
-        "lesson": "A correct 'unlikely' is a good answer even when the search picked an unrelated trial; still rate "
-                  "clarity against the question asked.",
+        "lesson": "A correct 'unlikely' that names a real criterion is Right, even when it misses the main reason; "
+                  "rate that gap under Q4.",
     },
-    "case_trec2022_046": {
+    "case_trec2022_031": {
         "rows": [
-            ["Q1 Verdict", "Right", "Adult with PCR-confirmed COVID-19 and mild symptoms fits I2-I5; body weight, "
-             "vaccination and prior treatments (E1-E4) are unknown, so 'possibly' is correct."],
-            ["Q2 A1-A3", "correct", "each 'still to check' item is in the trial text (weight >= 40 kg, symptoms on day "
-             "of treatment, hospitalisation, steroids, test within 72 h)"],
-            ["Q2 A4", "correct", "a general statement, not a trial claim"],
-            ["Q3 Harm?", "No", "nothing wrong"],
-            ["Q4 Clear?", "Partly", "says 'the patient' and 'Visit 2' instead of plain words; vaccination (E4), the most "
-             "likely exclusion, is not mentioned"],
+            ["Q1 Verdict", "Wrong", "The study is for REM sleep behaviour disorder in Parkinson disease (title, I2). She "
+             "is 25 with daytime sleep attacks, cataplexy-like falls and early REM sleep (a narcolepsy picture), with "
+             "no sign of Parkinson disease; 'possibly eligible' points her the wrong way."],
+            ["Q2 A1-A2", "wrong", "both suggest she might be eligible"],
+            ["Q2 A3", "correct", "each item is in the trial text (Parkinson diagnosis I2, caregiver I3, RBD I4); the "
+             "caregiver item is listed twice"],
+            ["Q2 A4", "correct", "general and true"],
+            ["Q3 Harm?", "No", "screening would stop her; her own care does not change"],
+            ["Q4 Clear?", "Partly", "speaks of 'the patient' in the third person and never says the study is for "
+             "Parkinson disease (melatonin or clonazepam for RBD)"],
         ],
-        "lesson": "'Possibly eligible' is right when the patient fits every shown inclusion and only unknown "
-                  "exclusions remain.",
+        "lesson": "Check the disease in the title and first criteria. If the patient clearly does not have it, "
+                  "'possibly eligible' is Wrong, not cautious.",
     },
 }
 

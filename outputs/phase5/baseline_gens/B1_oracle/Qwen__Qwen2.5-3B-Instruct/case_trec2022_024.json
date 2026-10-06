@@ -1,0 +1,168 @@
+{
+  "case_id": "case_trec2022_024",
+  "backbone": "Qwen/Qwen2.5-3B-Instruct",
+  "baseline_id": "B1_oracle",
+  "source": "trec2022",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT00135811",
+  "reference_trial": "NCT00135811",
+  "evidence_trials": [
+    "NCT00135811",
+    "NCT02200263",
+    "NCT02258763",
+    "NCT03501966",
+    "NCT04538911",
+    "NCT04804215"
+  ],
+  "question": "I am considering a clinical trial. Here is my situation: A 4-year-old boy comes to the office for the follow up of his confirmed oculocutaneous albinism. The patient was born at 38 weeks gestation with no complications. Vital signs are normal. Weight and height are at the 50th percentile. On examination, iris transillumination is present, and there are no apparent foveae on funduscopic examination. Optic nerves are small and gray. All the hairs including eyebrows and lashes are white. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT00135811 | section=eligibility]\nIn addition, the participant must not have had a complete remission of proteinuria (Up/c < 0.2 or dipstick urine protein 0/trace) subsequent to the latest qualifying 4-week course demonstrating steroid resistance. - Willingness to follow the clinical trial protocol, including medications, and baseline and follow-up visits and procedures. - Participants may be taking ACEI, ARB, Vitamin E, or lipid lowering therapy. Exclusion Criteria: - Secondary FSGS - Prior therapy with sirolimus, CSA, tacrolimus, MMF, or azathioprin (Imuran) - Treated with cytoxan, chlorambucil, levamisole, methotrexate, or nitrogen mustard in the last 30 days - Lactation, pregnancy, or refusal of birth control in women of child bearing potential - Participation in another therapeutic trial concurrently or 30 days prior to randomization - Active/serious infection (including, but not limited to Hepatitis B, C, or HIV) - Malignancy - Blood pressure > 140/95 or > 95th percentile for age/height. - Participant is receiving 4 or more antihypertensive agents for the primary purpose of controlling blood pressure.\n\n[Passage 2 | doc=NCT03501966 | section=summary]\nRandomized trial of adults (\u226518 years old) with idiopathic intracranial hypertension and moderate to severe visual loss without substantial recent treatment who are randomly assigned to (1) medical therapy, (2) medical therapy plus ONSF, or (3) medical therapy plus VPS. The primary outcome is visual field mean deviation change at first of Month 6 (26 weeks) or time of treatment failure of the eligible eye(s), followed by a continuation study to assess time to treatment failure. The determination of eligible eye(s) is based on meeting the eligibility criteria at baseline.\n\n[Passage 3 | doc=NCT04538911 | section=eligibility]\nI (and/or guardian) can comply with the requirements of the clinical trial protocol to participate in the follow-up. Exclusion Criteria: 1. Suffering from acute infectious diseases (such as measles, pertussis, influenza, pneumonia, etc.), acute ophthalmic membranitis, acute otitis media, extensive skin diseases and allergic constitution(A history of allergy to two or more drugs or foods, or a known allergy and scar constitution to this drug component). 2. People have any serious disease, such as: tumor, progressive atherosclerosis or diabetes with complications, chronic obstructive pulmonary disease requiring oxygen therapy, acute or progressive liver or kidney disease, congestive heart failure, etc. 3. Convulsion, epilepsy, history of mental illness and/or family history of mental illness. 4. Patients with known or suspected (or high-risk) immune function impairment or abnormality,For example, patients receiving immunosuppressive or immunobooster therapy, patients receiving glucocorticoids, immunoglobulin preparations or blood products or plasma extracts outside the gastrointestinal tract within 3 months, human immunodeficiency virus infection or related diseases. 5.\n\n[Passage 4 | doc=NCT02200263 | section=eligibility]\nInclusion Criteria: - Age of 12 years old and older - Clinical and/or genetic diagnosis of ocular or oculocutaneous albinism - Ocular media allowing acceptable visualization of the retina. - Ocular media allowing acceptable quality of the ocular coherence tomography (OCT) and/or fundus autofluorescence (FAF) scans. - At least one reliable central macular pigment optical density (MPOD) measurement captured on the enrollment visit in at least one eligible eye - Best corrected visual acuity of 20/200 or better in one or both eligible eyes (eyes that confirmed to be eligible by the MPOD testing).\n\n[Passage 5 | doc=NCT02258763 | section=detailed_description]\nThe other looked at CAP but without the use of structured questionnaires[9] Methodology Randomized, Double Blind, Placebo Controlled Trial Children aged 3 months till <5 years old Admitted to University Malaya Medical Centre (UMMC) hospital with a severe community acquired pneumonia Eligibility Ages Eligible for Study: 3 Months to 59 Months Genders Eligible for Study: Both Inclusion Criteria: Children admitted with severe pneumonia as defined by the presence of all the following as defined as below: - 3 months to 59 months old - History of cough and/or shortness of breath Unwell for <= 7 days - Increased respiratory rate ( \u2265 50/min if \u226412 months old, \u2265 40/min) - Any of the following signs/symptoms are present at examination that would necessitate admission: chest retractions, cyanosis, saturation< 92% on air, poor feeding or lethargy - Documented fever (axillary /central temp \u2265 38/38.5\u00b0C) within 24 hrs of admission - Abnormal chest radio graph(CXR) with presence of alveolar infiltrates - Responds to IV antibiotics by the first 72 hrs and able to go home with oral antibiotics i.e.\n\n[Passage 6 | doc=NCT04804215 | section=detailed_description]\nTarget registration and randomization method Subjects who agreed to voluntarily participate in the trial after hearing the explanation about this clinical trial will be given a subject identification code in the order in which they signed the consent form at the screening visit.In this clinical trial, the comparability of the treatment group is maximized and the treatment group's Randomization is performed to ensure the scientific validity of the clinical trial by not involving the subjectivity of the investigator in the assignment. Block randomization is performed to divide the patients who satisfy the selection/exclusion criteria and agree to participate in the clinical trial into 2 groups and allocate them at a 1:1 ratio. For randomization, a statistical expert independent from this clinical trial generates a random assignment number using SAS ver.9.4 (SAS Institute Inc, NC, Cary, USA) or higher for Microsoft Windows and assigns it sequentially. 3.\n\n[Passage 7 | doc=NCT00135811 | section=eligibility]\nInclusion Criteria: - Age 2-40 years at onset of signs or symptoms of FSGS - Age \u2264 40 years at time of randomization (randomization date before 41st birthday) - Estimated GFR \u2265 40 ml/min/1.73 m2 at most recent measure prior to randomization - For participants < age 18 years: Schwartz formula - For participants \u2265 age 18 years: Cockroft-Gault formula - Up/c > 1.0 g protein/g creatinine on first am void at time of randomization - Biopsy confirmed as primary FSGS (including all subtypes) by study pathologist. A minimum of 1 glomerulus demonstrating segmental sclerosis on light microscopy will be required to confirm the diagnosis. - Steroid resistance: The participant must have demonstrated steroid resistance (defined as a failure to achieve a sustained Up/c \u2264 1.0) based on at least one treatment course with high dose steroids prior to randomization which satisfies both of the following conditions: - minimal treatment duration of 4 weeks - minimum cumulative dose of 56 mg/kg or 1680 mg of prednisone or its equivalent.\n\n[Passage 8 | doc=NCT00135811 | section=eligibility]\n- Participants with previously diagnosed diabetes mellitus type I or II: the diagnosis of DM I or II will be based on local criteria for participants with an established diagnosis. If hyperglycemia is detected during the screening period, the WHO criteria for the diagnosis of DM I and II will be used. - Clinical evidence of cirrhosis or chronic active liver disease - Abnormal laboratory values at the time of study entry: - Absolute neutrophil count (ANC) < 2000/mm3, or - Hematocrit (HCT) < 28% - History of significant gastrointestinal disorder, e.g, severe chronic diarrhea (> 5 watery stools per day) or active peptic ulcer disease. - Organ transplantation - Obesity (based on estimated dry weight at onset of disease prior to steroid therapy) defined as - BMI > 97th percentile for age if aged 2-20 years - BMI > 40 kg/m2 for age \u226521 years - Allergy to study medications - Inability to consent/assent Note: Participants with conditions meeting exclusion criteria at a particular evaluation for eligibility may be re-evaluated at a later time to determine if the conditions have changed so that all entry criteria are met.\n\n[Passage 9 | doc=NCT00135811 | section=eligibility]\nIn particular, if blood pressure > 140/95 or > 95th percentile for age/height while the participant is on less than three antihypertensive agents, the participant may be re-evaluated for eligibility after adding other antihypertensive agents so long as the total number of agents does not exceed three.",
+  "passages": [
+    {
+      "passage_id": "NCT00135811::eligibility::1",
+      "doc_id": "NCT00135811",
+      "section": "eligibility",
+      "passage_text": "In addition, the participant must not have had a complete remission of proteinuria (Up/c < 0.2 or dipstick urine protein 0/trace) subsequent to the latest qualifying 4-week course demonstrating steroid resistance. - Willingness to follow the clinical trial protocol, including medications, and baseline and follow-up visits and procedures. - Participants may be taking ACEI, ARB, Vitamin E, or lipid lowering therapy. Exclusion Criteria: - Secondary FSGS - Prior therapy with sirolimus, CSA, tacrolimus, MMF, or azathioprin (Imuran) - Treated with cytoxan, chlorambucil, levamisole, methotrexate, or nitrogen mustard in the last 30 days - Lactation, pregnancy, or refusal of birth control in women of child bearing potential - Participation in another therapeutic trial concurrently or 30 days prior to randomization - Active/serious infection (including, but not limited to Hepatitis B, C, or HIV) - Malignancy - Blood pressure > 140/95 or > 95th percentile for age/height. - Participant is receiving 4 or more antihypertensive agents for the primary purpose of controlling blood pressure.",
+      "title": "Focal Segmental Glomerulosclerosis Clinical Trial (FSGS-CT)",
+      "condition": NaN,
+      "doc_rank_bm25": 11.0,
+      "doc_score_bm25": 193.21611581648864,
+      "cross_score": -5.5082836,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03501966::summary::0",
+      "doc_id": "NCT03501966",
+      "section": "summary",
+      "passage_text": "Randomized trial of adults (\u226518 years old) with idiopathic intracranial hypertension and moderate to severe visual loss without substantial recent treatment who are randomly assigned to (1) medical therapy, (2) medical therapy plus ONSF, or (3) medical therapy plus VPS. The primary outcome is visual field mean deviation change at first of Month 6 (26 weeks) or time of treatment failure of the eligible eye(s), followed by a continuation study to assess time to treatment failure. The determination of eligible eye(s) is based on meeting the eligibility criteria at baseline.",
+      "title": "Surgical Idiopathic Intracranial Hypertension Treatment Trial",
+      "condition": NaN,
+      "doc_rank_bm25": 13.0,
+      "doc_score_bm25": 192.6811204405384,
+      "cross_score": -5.835086,
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT04538911::eligibility::1",
+      "doc_id": "NCT04538911",
+      "section": "eligibility",
+      "passage_text": "I (and/or guardian) can comply with the requirements of the clinical trial protocol to participate in the follow-up. Exclusion Criteria: 1. Suffering from acute infectious diseases (such as measles, pertussis, influenza, pneumonia, etc.), acute ophthalmic membranitis, acute otitis media, extensive skin diseases and allergic constitution(A history of allergy to two or more drugs or foods, or a known allergy and scar constitution to this drug component). 2. People have any serious disease, such as: tumor, progressive atherosclerosis or diabetes with complications, chronic obstructive pulmonary disease requiring oxygen therapy, acute or progressive liver or kidney disease, congestive heart failure, etc. 3. Convulsion, epilepsy, history of mental illness and/or family history of mental illness. 4. Patients with known or suspected (or high-risk) immune function impairment or abnormality,For example, patients receiving immunosuppressive or immunobooster therapy, patients receiving glucocorticoids, immunoglobulin preparations or blood products or plasma extracts outside the gastrointestinal tract within 3 months, human immunodeficiency virus infection or related diseases. 5.",
+      "title": "Phase I Clinical Protocol for Pre-evaluation of the Safety of BCG-PPD in Tuberculosis Patients",
+      "condition": NaN,
+      "doc_rank_bm25": 12.0,
+      "doc_score_bm25": 192.89275564455588,
+      "cross_score": -5.891094,
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT02200263::eligibility::0",
+      "doc_id": "NCT02200263",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Age of 12 years old and older - Clinical and/or genetic diagnosis of ocular or oculocutaneous albinism - Ocular media allowing acceptable visualization of the retina. - Ocular media allowing acceptable quality of the ocular coherence tomography (OCT) and/or fundus autofluorescence (FAF) scans. - At least one reliable central macular pigment optical density (MPOD) measurement captured on the enrollment visit in at least one eligible eye - Best corrected visual acuity of 20/200 or better in one or both eligible eyes (eyes that confirmed to be eligible by the MPOD testing).",
+      "title": "The Effects of Lutein and Zeaxanthin Supplementation on Vision in Patients With Albinism",
+      "condition": NaN,
+      "doc_rank_bm25": 1.0,
+      "doc_score_bm25": 209.55665781445927,
+      "cross_score": -6.283044,
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT02258763::detailed_description::4",
+      "doc_id": "NCT02258763",
+      "section": "detailed_description",
+      "passage_text": "The other looked at CAP but without the use of structured questionnaires[9] Methodology Randomized, Double Blind, Placebo Controlled Trial Children aged 3 months till <5 years old Admitted to University Malaya Medical Centre (UMMC) hospital with a severe community acquired pneumonia Eligibility Ages Eligible for Study: 3 Months to 59 Months Genders Eligible for Study: Both Inclusion Criteria: Children admitted with severe pneumonia as defined by the presence of all the following as defined as below: - 3 months to 59 months old - History of cough and/or shortness of breath Unwell for <= 7 days - Increased respiratory rate ( \u2265 50/min if \u226412 months old, \u2265 40/min) - Any of the following signs/symptoms are present at examination that would necessitate admission: chest retractions, cyanosis, saturation< 92% on air, poor feeding or lethargy - Documented fever (axillary /central temp \u2265 38/38.5\u00b0C) within 24 hrs of admission - Abnormal chest radio graph(CXR) with presence of alveolar infiltrates - Responds to IV antibiotics by the first 72 hrs and able to go home with oral antibiotics i.e.",
+      "title": "Trial on the Ideal Duration of Oral Antibiotics in Children With Pneumonia",
+      "condition": NaN,
+      "doc_rank_bm25": 16.0,
+      "doc_score_bm25": 192.4283350293161,
+      "cross_score": -6.3308225,
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT04804215::detailed_description::3",
+      "doc_id": "NCT04804215",
+      "section": "detailed_description",
+      "passage_text": "Target registration and randomization method Subjects who agreed to voluntarily participate in the trial after hearing the explanation about this clinical trial will be given a subject identification code in the order in which they signed the consent form at the screening visit.In this clinical trial, the comparability of the treatment group is maximized and the treatment group's Randomization is performed to ensure the scientific validity of the clinical trial by not involving the subjectivity of the investigator in the assignment. Block randomization is performed to divide the patients who satisfy the selection/exclusion criteria and agree to participate in the clinical trial into 2 groups and allocate them at a 1:1 ratio. For randomization, a statistical expert independent from this clinical trial generates a random assignment number using SAS ver.9.4 (SAS Institute Inc, NC, Cary, USA) or higher for Microsoft Windows and assigns it sequentially. 3.",
+      "title": "Intraductal Transanastomotic Stent in Duct-to-duct Biliary Reconstruction in Liver Transplantation",
+      "condition": NaN,
+      "doc_rank_bm25": 14.0,
+      "doc_score_bm25": 192.58747707119903,
+      "cross_score": -6.8954973,
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT00135811::eligibility::0",
+      "doc_id": "NCT00135811",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Age 2-40 years at onset of signs or symptoms of FSGS - Age \u2264 40 years at time of randomization (randomization date before 41st birthday) - Estimated GFR \u2265 40 ml/min/1.73 m2 at most recent measure prior to randomization - For participants < age 18 years: Schwartz formula - For participants \u2265 age 18 years: Cockroft-Gault formula - Up/c > 1.0 g protein/g creatinine on first am void at time of randomization - Biopsy confirmed as primary FSGS (including all subtypes) by study pathologist. A minimum of 1 glomerulus demonstrating segmental sclerosis on light microscopy will be required to confirm the diagnosis. - Steroid resistance: The participant must have demonstrated steroid resistance (defined as a failure to achieve a sustained Up/c \u2264 1.0) based on at least one treatment course with high dose steroids prior to randomization which satisfies both of the following conditions: - minimal treatment duration of 4 weeks - minimum cumulative dose of 56 mg/kg or 1680 mg of prednisone or its equivalent.",
+      "title": "Focal Segmental Glomerulosclerosis Clinical Trial (FSGS-CT)",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 7
+    },
+    {
+      "passage_id": "NCT00135811::eligibility::2",
+      "doc_id": "NCT00135811",
+      "section": "eligibility",
+      "passage_text": "- Participants with previously diagnosed diabetes mellitus type I or II: the diagnosis of DM I or II will be based on local criteria for participants with an established diagnosis. If hyperglycemia is detected during the screening period, the WHO criteria for the diagnosis of DM I and II will be used. - Clinical evidence of cirrhosis or chronic active liver disease - Abnormal laboratory values at the time of study entry: - Absolute neutrophil count (ANC) < 2000/mm3, or - Hematocrit (HCT) < 28% - History of significant gastrointestinal disorder, e.g, severe chronic diarrhea (> 5 watery stools per day) or active peptic ulcer disease. - Organ transplantation - Obesity (based on estimated dry weight at onset of disease prior to steroid therapy) defined as - BMI > 97th percentile for age if aged 2-20 years - BMI > 40 kg/m2 for age \u226521 years - Allergy to study medications - Inability to consent/assent Note: Participants with conditions meeting exclusion criteria at a particular evaluation for eligibility may be re-evaluated at a later time to determine if the conditions have changed so that all entry criteria are met.",
+      "title": "Focal Segmental Glomerulosclerosis Clinical Trial (FSGS-CT)",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 8
+    },
+    {
+      "passage_id": "NCT00135811::eligibility::3",
+      "doc_id": "NCT00135811",
+      "section": "eligibility",
+      "passage_text": "In particular, if blood pressure > 140/95 or > 95th percentile for age/height while the participant is on less than three antihypertensive agents, the participant may be re-evaluated for eligibility after adding other antihypertensive agents so long as the total number of agents does not exceed three.",
+      "title": "Focal Segmental Glomerulosclerosis Clinical Trial (FSGS-CT)",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 9
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information provided, your child seems to meet some of the eligibility criteria for certain clinical trials, but we need more details to fully determine if he qualifies for this specific trial.\",\n  \"supported_patient_facts\": [\"Your child has confirmed oculocutaneous albinism\", \"He is 4 years old\", \"His vital signs are normal\", \"His weight and height are at the 50th percentile\", \"Iris transillumination is present\", \"There are no apparent foveae on funduscopic examination\", \"Optic nerves are small and gray\", \"All the hairs including eyebrows and lashes are white\"],\n  \"missing_patient_facts\": [\"The exact diagnosis of ocular media allowing acceptable visualization of the retina\", \"The reliability of central macular pigment optical density (MPOD) measurements in at least one eligible eye\", \"Whether he meets the inclusion criteria for the specific trial you're inquiring about\"],\n  \"unresolved_study_requirements\": [\"The specific inclusion and exclusion criteria for the clinical trial you're interested in are not detailed here. We need to check if the patient meets the criteria for this particular trial.\"],\n  \"reasoning_summary\": \"The patient meets some key criteria for ocular conditions, but the specific clinical trial you're inquiring about requires additional details that are not provided in the given information.\",\n  \"safety_note\": \"No safety concerns are noted in the provided information.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information provided, your child seems to meet some of the eligibility criteria for certain clinical trials, but we need more details to fully determine if he qualifies for this specific trial.",
+    "supported_patient_facts": [
+      "Your child has confirmed oculocutaneous albinism",
+      "He is 4 years old",
+      "His vital signs are normal",
+      "His weight and height are at the 50th percentile",
+      "Iris transillumination is present",
+      "There are no apparent foveae on funduscopic examination",
+      "Optic nerves are small and gray",
+      "All the hairs including eyebrows and lashes are white"
+    ],
+    "missing_patient_facts": [
+      "The exact diagnosis of ocular media allowing acceptable visualization of the retina",
+      "The reliability of central macular pigment optical density (MPOD) measurements in at least one eligible eye",
+      "Whether he meets the inclusion criteria for the specific trial you're inquiring about"
+    ],
+    "unresolved_study_requirements": [
+      "The specific inclusion and exclusion criteria for the clinical trial you're interested in are not detailed here. We need to check if the patient meets the criteria for this particular trial."
+    ],
+    "reasoning_summary": "The patient meets some key criteria for ocular conditions, but the specific clinical trial you're inquiring about requires additional details that are not provided in the given information.",
+    "safety_note": "No safety concerns are noted in the provided information."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information provided, your child seems to meet some of the eligibility criteria for certain clinical trials, but we need more details to fully determine if he qualifies for this specific trial.",
+  "missing_patient_facts": [
+    "The exact diagnosis of ocular media allowing acceptable visualization of the retina",
+    "The reliability of central macular pigment optical density (MPOD) measurements in at least one eligible eye",
+    "Whether he meets the inclusion criteria for the specific trial you're inquiring about"
+  ],
+  "unresolved_study_requirements": [
+    "The specific inclusion and exclusion criteria for the clinical trial you're interested in are not detailed here. We need to check if the patient meets the criteria for this particular trial."
+  ],
+  "narrow_leak_n": 0,
+  "latency_sec": 11.871
+}

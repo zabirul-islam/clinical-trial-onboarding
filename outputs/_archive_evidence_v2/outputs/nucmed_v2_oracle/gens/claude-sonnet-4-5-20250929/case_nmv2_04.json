@@ -1,0 +1,88 @@
+{
+  "case_id": "case_nmv2_04",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "synthetic_nucmed_v2",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00928304",
+  "selected_doc": "NCT00928304",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 46-year-old man with Down syndrome, and my sister helps me write this. Over the last year I forget recent events more often and I once got lost on my usual bus route. I live with my sister and work part time in a bakery. I take levothyroxine for an underactive thyroid, and my blood tests are normal. My doctor mentioned a brain PET scan that looks for amyloid. Could I take part in this scan study?",
+  "evidence": "[Passage 1 | doc=NCT00928304 | section=title]\nPhase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.\n\n[Passage 2 | doc=NCT00928304 | section=summary]\nTo determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral \u03b2-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS. Given that individuals with Down Syndrome develop \u03b2-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth.\n\n[Passage 3 | doc=NCT00928304 | section=eligibility]\nInclusion Criteria: Study participants were individuals with DS and healthy volunteers (HVs). - Main inclusion criteria for individuals without DS - >=21 and <= 40 years of age - Mini-Mental State Examination (MMSE) >= 28 - Clinical Dementia Rating (CDR) of 0 - Main inclusion criteria for individuals with DS - >= 40 years of age Exclusion Criteria: - Main exclusion criteria for both groups - Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+  "passages": [
+    {
+      "passage_id": "NCT00928304::title::0",
+      "doc_id": "NCT00928304",
+      "section": "title",
+      "passage_text": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00928304::summary::0",
+      "doc_id": "NCT00928304",
+      "section": "summary",
+      "passage_text": "To determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral \u03b2-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS. Given that individuals with Down Syndrome develop \u03b2-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth.",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00928304::eligibility::0",
+      "doc_id": "NCT00928304",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: Study participants were individuals with DS and healthy volunteers (HVs). - Main inclusion criteria for individuals without DS - >=21 and <= 40 years of age - Mini-Mental State Examination (MMSE) >= 28 - Clinical Dementia Rating (CDR) of 0 - Main inclusion criteria for individuals with DS - >= 40 years of age Exclusion Criteria: - Main exclusion criteria for both groups - Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+      "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral \u03b2-amyloid.",
+      "condition": "",
+      "passage_rank": 3
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"likely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you appear to be a good potential candidate for this brain PET scan study. The study is specifically designed to look at brain amyloid in people with Down syndrome who are over age 40, which matches your situation. Your age (46), your diagnosis of Down syndrome, and your memory changes are all aligned with what this study is examining.\\n\\nHowever, I cannot say for certain that you would be enrolled, as the study team would need to:\\n- Confirm you don't have any unstable medical conditions (your controlled thyroid condition with normal blood tests seems stable, which is positive)\\n- Complete their screening procedures\\n- Ensure the study is still enrolling participants\\n\\nYour sister's support is helpful, as study participation would involve appointments and possibly other assessments. I'd recommend having your doctor contact the study team to discuss next steps, and your sister can help you through the process.\",\n  \"supported_patient_facts\": [\n    \"46-year-old man with Down syndrome (meets age requirement of \u226540 years for Down syndrome group)\",\n    \"Experiencing memory changes (forgetting recent events, got lost on usual bus route)\",\n    \"Lives with sister who provides support\",\n    \"Takes levothyroxine for hypothyroidism with normal blood tests (suggests stable/controlled condition)\",\n    \"Working part-time (indicates some functional capacity)\"\n  ],\n  \"missing_patient_facts\": [\n    \"Whether any other medical or psychiatric conditions exist beyond hypothyroidism\",\n    \"Current medication list beyond levothyroxine\",\n    \"Any history of reactions to imaging procedures or contrast agents\",\n    \"Geographic location relative to study sites\",\n    \"Ability and willingness to undergo PET scanning procedures\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Whether the study is currently recruiting participants\",\n    \"Specific definition of 'unstable medical or psychiatric condition' and whether patient's conditions qualify as stable\",\n    \"Whether additional cognitive assessments beyond screening are required for Down syndrome participants\",\n    \"Site availability and geographic accessibility\",\n    \"Whether legal guardian consent or supported decision-making documentation is needed\",\n    \"Insurance or cost coverage details\"\n  ],\n  \"reasoning_summary\": \"This patient matches the primary inclusion criteria for the Down syndrome cohort: age \u226540 years and diagnosis of Down syndrome. The study specifically aims to detect cerebral \u03b2-amyloid in individuals with Down syndrome over 40, as they are known to develop this pathology. The patient's memory changes align with the study's focus. The controlled hypothyroidism appears stable based on normal blood tests, likely not constituting an 'unstable medical condition.' The main uncertainties relate to study operational status, complete medical screening, and administrative requirements rather than fundamental eligibility mismatches.\",\n  \"safety_note\": \"This response does not constitute medical advice or a guarantee of study enrollment. Only the actual study team can make enrollment decisions after completing their screening procedures. The patient should discuss participation with their doctor and study coordinators, and ensure their sister or appropriate support person can help them understand all study procedures and requirements. Memory changes should continue to be monitored by their regular healthcare provider regardless of study participation.\"\n}\n```",
+  "parsed": {
+    "decision": "likely_match",
+    "patient_facing_answer": "Based on the information provided, you appear to be a good potential candidate for this brain PET scan study. The study is specifically designed to look at brain amyloid in people with Down syndrome who are over age 40, which matches your situation. Your age (46), your diagnosis of Down syndrome, and your memory changes are all aligned with what this study is examining.\n\nHowever, I cannot say for certain that you would be enrolled, as the study team would need to:\n- Confirm you don't have any unstable medical conditions (your controlled thyroid condition with normal blood tests seems stable, which is positive)\n- Complete their screening procedures\n- Ensure the study is still enrolling participants\n\nYour sister's support is helpful, as study participation would involve appointments and possibly other assessments. I'd recommend having your doctor contact the study team to discuss next steps, and your sister can help you through the process.",
+    "supported_patient_facts": [
+      "46-year-old man with Down syndrome (meets age requirement of \u226540 years for Down syndrome group)",
+      "Experiencing memory changes (forgetting recent events, got lost on usual bus route)",
+      "Lives with sister who provides support",
+      "Takes levothyroxine for hypothyroidism with normal blood tests (suggests stable/controlled condition)",
+      "Working part-time (indicates some functional capacity)"
+    ],
+    "missing_patient_facts": [
+      "Whether any other medical or psychiatric conditions exist beyond hypothyroidism",
+      "Current medication list beyond levothyroxine",
+      "Any history of reactions to imaging procedures or contrast agents",
+      "Geographic location relative to study sites",
+      "Ability and willingness to undergo PET scanning procedures"
+    ],
+    "unresolved_study_requirements": [
+      "Whether the study is currently recruiting participants",
+      "Specific definition of 'unstable medical or psychiatric condition' and whether patient's conditions qualify as stable",
+      "Whether additional cognitive assessments beyond screening are required for Down syndrome participants",
+      "Site availability and geographic accessibility",
+      "Whether legal guardian consent or supported decision-making documentation is needed",
+      "Insurance or cost coverage details"
+    ],
+    "reasoning_summary": "This patient matches the primary inclusion criteria for the Down syndrome cohort: age \u226540 years and diagnosis of Down syndrome. The study specifically aims to detect cerebral \u03b2-amyloid in individuals with Down syndrome over 40, as they are known to develop this pathology. The patient's memory changes align with the study's focus. The controlled hypothyroidism appears stable based on normal blood tests, likely not constituting an 'unstable medical condition.' The main uncertainties relate to study operational status, complete medical screening, and administrative requirements rather than fundamental eligibility mismatches.",
+    "safety_note": "This response does not constitute medical advice or a guarantee of study enrollment. Only the actual study team can make enrollment decisions after completing their screening procedures. The patient should discuss participation with their doctor and study coordinators, and ensure their sister or appropriate support person can help them understand all study procedures and requirements. Memory changes should continue to be monitored by their regular healthcare provider regardless of study participation."
+  },
+  "parse_ok": true,
+  "decision": "likely_match",
+  "patient_facing_answer": "Based on the information provided, you appear to be a good potential candidate for this brain PET scan study. The study is specifically designed to look at brain amyloid in people with Down syndrome who are over age 40, which matches your situation. Your age (46), your diagnosis of Down syndrome, and your memory changes are all aligned with what this study is examining.\n\nHowever, I cannot say for certain that you would be enrolled, as the study team would need to:\n- Confirm you don't have any unstable medical conditions (your controlled thyroid condition with normal blood tests seems stable, which is positive)\n- Complete their screening procedures\n- Ensure the study is still enrolling participants\n\nYour sister's support is helpful, as study participation would involve appointments and possibly other assessments. I'd recommend having your doctor contact the study team to discuss next steps, and your sister can help you through the process.",
+  "missing_patient_facts": [
+    "Whether any other medical or psychiatric conditions exist beyond hypothyroidism",
+    "Current medication list beyond levothyroxine",
+    "Any history of reactions to imaging procedures or contrast agents",
+    "Geographic location relative to study sites",
+    "Ability and willingness to undergo PET scanning procedures"
+  ],
+  "unresolved_study_requirements": [
+    "Whether the study is currently recruiting participants",
+    "Specific definition of 'unstable medical or psychiatric condition' and whether patient's conditions qualify as stable",
+    "Whether additional cognitive assessments beyond screening are required for Down syndrome participants",
+    "Site availability and geographic accessibility",
+    "Whether legal guardian consent or supported decision-making documentation is needed",
+    "Insurance or cost coverage details"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 18.471014999995532
+}

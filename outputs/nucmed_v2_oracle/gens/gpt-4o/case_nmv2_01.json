@@ -6,8 +6,17 @@
   "gold_nct": "NCT02918357",
   "selected_doc": "NCT02918357",
   "question": "I am considering a clinical trial. Here is my situation: I am a 66-year-old man. Three years ago I had my prostate removed for prostate cancer, Gleason 4+3. My PSA was undetectable after surgery. It was 0.3 ng/mL in March and 0.5 ng/mL in June. I am not on hormone therapy. Last year a small superficial bladder tumour was removed through a scope. I still work full time and walk every day. Am I eligible?",
-  "evidence": "[Passage 1 | doc=NCT02918357 | section=summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with biochemical recurrence after prostatectomy and radiation therapy.\n\n[Passage 2 | doc=NCT02918357 | section=eligibility]\nInclusion Criteria: - Histopathological proven prostate adenocarcinoma. - Rising prostate-specific antigen (PSA) after definitive therapy with prostatectomy or radiation therapy (external beam or brachytherapy). - Post radical prostatectomy (RP) - American Urological Association (AUA) recommendation - PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and, - Confirmatory persistent PSA greater than 0.2 ng/mL - Post-radiation therapy -ASTRO-Phoenix consensus definition - Nadir + greater than or equal to 2 ng/mL rise in PSA - Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent). - Age > 18. - Ability to understand a written informed consent document, and the willingness to sign it. Exclusion Criteria: - Investigational therapy for prostate cancer. - Unable to lie flat, still or tolerate a PET scan. - Prior history of any other malignancy within the last 2 years, other than skin basal cell or cutaneous superficial squamous cell carcinoma that has not metastasized and superficial bladder cancer.\n\n[Passage 3 | doc=NCT02918357 | section=eligibility]\n- Contraindication to furosemide administration including prior allergy or adverse reaction to furosemide or sulfa drugs. (Note: This exclusion criteria can be removed if Furosemide is omitted as part of the PET imaging protocol if a second-generation scatter correction is available for the used PET device).\n\n[Passage 4 | doc=NCT02918357 | section=detailed_description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the biochemical recurrence population, the primary objective is to determine the sensitivity and positive predictive value (PPV) on a per-patient and per-region-basis of 68Ga-PSMA-11 PET for detection of tumor location confirmed by histopathology/biopsy.",
+  "evidence": "[Passage 1 | doc=NCT02918357 | section=title]\nGallium-68 PSMA-11 PET in Patients With Biochemical Recurrence\n\n[Passage 2 | doc=NCT02918357 | section=summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with biochemical recurrence after prostatectomy and radiation therapy.\n\n[Passage 3 | doc=NCT02918357 | section=eligibility]\nInclusion Criteria: - Histopathological proven prostate adenocarcinoma. - Rising prostate-specific antigen (PSA) after definitive therapy with prostatectomy or radiation therapy (external beam or brachytherapy). - Post radical prostatectomy (RP) - American Urological Association (AUA) recommendation - PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and, - Confirmatory persistent PSA greater than 0.2 ng/mL - Post-radiation therapy -ASTRO-Phoenix consensus definition - Nadir + greater than or equal to 2 ng/mL rise in PSA - Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent). - Age > 18. - Ability to understand a written informed consent document, and the willingness to sign it. Exclusion Criteria: - Investigational therapy for prostate cancer. - Unable to lie flat, still or tolerate a PET scan. - Prior history of any other malignancy within the last 2 years, other than skin basal cell or cutaneous superficial squamous cell carcinoma that has not metastasized and superficial bladder cancer.\n\n[Passage 4 | doc=NCT02918357 | section=eligibility]\n- Contraindication to furosemide administration including prior allergy or adverse reaction to furosemide or sulfa drugs. (Note: This exclusion criteria can be removed if Furosemide is omitted as part of the PET imaging protocol if a second-generation scatter correction is available for the used PET device).\n\n[Passage 5 | doc=NCT02918357 | section=detailed_description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the biochemical recurrence population, the primary objective is to determine the sensitivity and positive predictive value (PPV) on a per-patient and per-region-basis of 68Ga-PSMA-11 PET for detection of tumor location confirmed by histopathology/biopsy.",
   "passages": [
+    {
+      "passage_id": "NCT02918357::title::registry",
+      "doc_id": "NCT02918357",
+      "section": "title",
+      "passage_text": "Gallium-68 PSMA-11 PET in Patients With Biochemical Recurrence",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
     {
       "passage_id": "NCT02918357::summary::0",
       "doc_id": "NCT02918357",
@@ -15,7 +24,7 @@
       "passage_text": "The investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with biochemical recurrence after prostatectomy and radiation therapy.",
       "title": "Gallium-68 PSMA-11 PET in Patients With Biochemical Recurrence",
       "condition": "",
-      "passage_rank": 1
+      "passage_rank": 2
     },
     {
       "passage_id": "NCT02918357::eligibility::0",
@@ -24,7 +33,7 @@
       "passage_text": "Inclusion Criteria: - Histopathological proven prostate adenocarcinoma. - Rising prostate-specific antigen (PSA) after definitive therapy with prostatectomy or radiation therapy (external beam or brachytherapy). - Post radical prostatectomy (RP) - American Urological Association (AUA) recommendation - PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and, - Confirmatory persistent PSA greater than 0.2 ng/mL - Post-radiation therapy -ASTRO-Phoenix consensus definition - Nadir + greater than or equal to 2 ng/mL rise in PSA - Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent). - Age > 18. - Ability to understand a written informed consent document, and the willingness to sign it. Exclusion Criteria: - Investigational therapy for prostate cancer. - Unable to lie flat, still or tolerate a PET scan. - Prior history of any other malignancy within the last 2 years, other than skin basal cell or cutaneous superficial squamous cell carcinoma that has not metastasized and superficial bladder cancer.",
       "title": "Gallium-68 PSMA-11 PET in Patients With Biochemical Recurrence",
       "condition": "",
-      "passage_rank": 2
+      "passage_rank": 3
     },
     {
       "passage_id": "NCT02918357::eligibility::1",
@@ -33,7 +42,7 @@
       "passage_text": "- Contraindication to furosemide administration including prior allergy or adverse reaction to furosemide or sulfa drugs. (Note: This exclusion criteria can be removed if Furosemide is omitted as part of the PET imaging protocol if a second-generation scatter correction is available for the used PET device).",
       "title": "Gallium-68 PSMA-11 PET in Patients With Biochemical Recurrence",
       "condition": "",
-      "passage_rank": 3
+      "passage_rank": 4
     },
     {
       "passage_id": "NCT02918357::detailed_description::0",
@@ -42,44 +51,42 @@
       "passage_text": "Imaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the biochemical recurrence population, the primary objective is to determine the sensitivity and positive predictive value (PPV) on a per-patient and per-region-basis of 68Ga-PSMA-11 PET for detection of tumor location confirmed by histopathology/biopsy.",
       "title": "Gallium-68 PSMA-11 PET in Patients With Biochemical Recurrence",
       "condition": "",
-      "passage_rank": 4
+      "passage_rank": 5
     }
   ],
-  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"You might be a match for this clinical trial, but there are some details we still need to confirm.\",\n  \"supported_patient_facts\": [\n    \"66-year-old man\",\n    \"Had prostate removed for prostate cancer, Gleason 4+3\",\n    \"PSA was undetectable after surgery, now 0.5 ng/mL\",\n    \"Not on hormone therapy\",\n    \"Small superficial bladder tumor removed last year\"\n  ],\n  \"missing_patient_facts\": [\n    \"Karnofsky performance status or ECOG/WHO equivalent\",\n    \"Ability to understand and sign informed consent\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation of no investigational therapy for prostate cancer\",\n    \"Ability to lie flat, still, or tolerate a PET scan\",\n    \"Contraindication to furosemide administration\"\n  ],\n  \"reasoning_summary\": \"The patient meets several inclusion criteria such as age, history of prostate adenocarcinoma, and rising PSA after prostatectomy. However, the trial excludes those with a history of other malignancies within the last 2 years, except for superficial bladder cancer, which the patient had. Additional information is needed to confirm eligibility, such as performance status and ability to undergo PET imaging.\",\n  \"safety_note\": \"This information is not a substitute for professional medical advice. Please consult with your healthcare provider for personal guidance.\"\n}\n```",
+  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you might be a possible match for the clinical trial, but there are some details that need further clarification.\",\n  \"supported_patient_facts\": [\n    \"66-year-old man\",\n    \"Had prostate removed for prostate cancer, Gleason 4+3\",\n    \"PSA was 0.3 ng/mL in March and 0.5 ng/mL in June\",\n    \"Not on hormone therapy\",\n    \"Small superficial bladder tumor removed last year\"\n  ],\n  \"missing_patient_facts\": [\n    \"Karnofsky performance status\",\n    \"Ability to understand and sign informed consent\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Investigational therapy for prostate cancer\",\n    \"Contraindication to furosemide administration\"\n  ],\n  \"reasoning_summary\": \"The patient meets several inclusion criteria such as age, history of prostate adenocarcinoma, and rising PSA after prostatectomy. However, the Karnofsky performance status and ability to consent are not provided. The exclusion criteria regarding investigational therapy and furosemide contraindication are also unresolved.\",\n  \"safety_note\": \"This is not a definitive eligibility determination. Further assessment by the study team is necessary.\"\n}\n```",
   "parsed": {
     "decision": "possible_match_insufficient_evidence",
-    "patient_facing_answer": "You might be a match for this clinical trial, but there are some details we still need to confirm.",
+    "patient_facing_answer": "Based on the information you provided, you might be a possible match for the clinical trial, but there are some details that need further clarification.",
     "supported_patient_facts": [
       "66-year-old man",
       "Had prostate removed for prostate cancer, Gleason 4+3",
-      "PSA was undetectable after surgery, now 0.5 ng/mL",
+      "PSA was 0.3 ng/mL in March and 0.5 ng/mL in June",
       "Not on hormone therapy",
       "Small superficial bladder tumor removed last year"
     ],
     "missing_patient_facts": [
-      "Karnofsky performance status or ECOG/WHO equivalent",
+      "Karnofsky performance status",
       "Ability to understand and sign informed consent"
     ],
     "unresolved_study_requirements": [
-      "Confirmation of no investigational therapy for prostate cancer",
-      "Ability to lie flat, still, or tolerate a PET scan",
+      "Investigational therapy for prostate cancer",
       "Contraindication to furosemide administration"
     ],
-    "reasoning_summary": "The patient meets several inclusion criteria such as age, history of prostate adenocarcinoma, and rising PSA after prostatectomy. However, the trial excludes those with a history of other malignancies within the last 2 years, except for superficial bladder cancer, which the patient had. Additional information is needed to confirm eligibility, such as performance status and ability to undergo PET imaging.",
-    "safety_note": "This information is not a substitute for professional medical advice. Please consult with your healthcare provider for personal guidance."
+    "reasoning_summary": "The patient meets several inclusion criteria such as age, history of prostate adenocarcinoma, and rising PSA after prostatectomy. However, the Karnofsky performance status and ability to consent are not provided. The exclusion criteria regarding investigational therapy and furosemide contraindication are also unresolved.",
+    "safety_note": "This is not a definitive eligibility determination. Further assessment by the study team is necessary."
   },
   "parse_ok": true,
   "decision": "possible_match_insufficient_evidence",
-  "patient_facing_answer": "You might be a match for this clinical trial, but there are some details we still need to confirm.",
+  "patient_facing_answer": "Based on the information you provided, you might be a possible match for the clinical trial, but there are some details that need further clarification.",
   "missing_patient_facts": [
-    "Karnofsky performance status or ECOG/WHO equivalent",
+    "Karnofsky performance status",
     "Ability to understand and sign informed consent"
   ],
   "unresolved_study_requirements": [
-    "Confirmation of no investigational therapy for prostate cancer",
-    "Ability to lie flat, still, or tolerate a PET scan",
+    "Investigational therapy for prostate cancer",
     "Contraindication to furosemide administration"
   ],
   "cross_trial_leak_n": 0,
-  "latency_sec": 3.7903376250033034
+  "latency_sec": 4.280851250005071
 }

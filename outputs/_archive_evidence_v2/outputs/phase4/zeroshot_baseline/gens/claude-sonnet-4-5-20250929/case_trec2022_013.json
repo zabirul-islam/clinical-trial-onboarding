@@ -1,0 +1,90 @@
+{
+  "case_id": "case_trec2022_013",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "trec2022",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT02414295",
+  "question": "I am considering a clinical trial. Here is my situation: A 24-year-old man comes to the office complaining of infertility. He and his wife have been trying to conceive for the last 18 months. Medical records of his wife showed no abnormalities. The patient doesn't smoke and takes no medications. Height is 185 cm and weight is 77 kg. Heart and lung sounds are normal. There is bilateral gynecomastia and bilateral descended firm testes. The lower extremities appear abnormally long. His karyotype evaluation shows 47, XXY consistent with Klinefelter syndrome. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT02414295 | section=title]\nSperm Production in Kleinfelter Syndrome Patients After Mesenchymal Stem Cell Injection\n\n[Passage 2 | doc=NCT02414295 | section=summary]\nKlinefelter syndrome KS is caused by an additional X chromosome in males (47,XXY). Clinical findings are nonspecific during childhood; thus, the diagnosis commonly is made during adolescence or adulthood in males who have small testes with hypergonadotropic hypogonadism and gynecomastia. Virtually all men with Klinefelter syndrome are infertile. Approximately one in 1,000 boys is born with an additional X chromosome-47,XXY, the karyotype that causes Klinefelter syndrome. This karyotype is detected at or before birth in 10 percent of affected boys, and it is found during adulthood in 25 percent of affected men. Almost all men with a 47,XXY karyotype will be infertile; Klinefelter syndrome accounts for 3 percent of male infertility. Klinefelter syndrome is common in infertile men with oligospermia or azoospermia (5 to 10 percent). Infertility in men with Klinefelter syndrome is caused by a precipitous drop in sperm count. If sperm are present, cryopreservation is useful for future family planning with intracytoplasmic sperm injection, and if not, testicular sperm extraction may be pursued. Although there have been multiple reports of successful fertilization by men with Klinefelter syndrome. Mesenchymal stem cell injection in testicular tubules and intra testicular artery using surgical microscope. The period for follow up last from three months to twelve months including semen analysis to detect sperm and hormonal profile .\n\n[Passage 3 | doc=NCT02414295 | section=eligibility]\nInclusion Criteria: - Kleinfelter syndrome - Azoospermia - Negative TESE Exclusion Criteria: - Absent Testes\n\n[Passage 4 | doc=NCT02414295 | section=detailed_description]\nThe problem started with this kind of patinets when underwent multiple TESE without sperm. The investigators try to inject KS patients with mesenchymal stem cells to stimulate testicular tissue for production of sperms. before injection the investigators measure:( FSH, LH, Testosterone, Prolactin, Inhibin B, Karyotyping, Azoospermic Factor, Testicular size by ultrasound). Three to twelf months after stem cell injection the investigators reevaluate patients by the same measure to demoenstarte any changes.",
+  "passages": [
+    {
+      "passage_id": "NCT02414295::title::0",
+      "doc_id": "NCT02414295",
+      "section": "title",
+      "passage_text": "Sperm Production in Kleinfelter Syndrome Patients After Mesenchymal Stem Cell Injection",
+      "title": "Sperm Production in Kleinfelter Syndrome Patients After Mesenchymal Stem Cell Injection",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02414295::summary::0",
+      "doc_id": "NCT02414295",
+      "section": "summary",
+      "passage_text": "Klinefelter syndrome KS is caused by an additional X chromosome in males (47,XXY). Clinical findings are nonspecific during childhood; thus, the diagnosis commonly is made during adolescence or adulthood in males who have small testes with hypergonadotropic hypogonadism and gynecomastia. Virtually all men with Klinefelter syndrome are infertile. Approximately one in 1,000 boys is born with an additional X chromosome-47,XXY, the karyotype that causes Klinefelter syndrome. This karyotype is detected at or before birth in 10 percent of affected boys, and it is found during adulthood in 25 percent of affected men. Almost all men with a 47,XXY karyotype will be infertile; Klinefelter syndrome accounts for 3 percent of male infertility. Klinefelter syndrome is common in infertile men with oligospermia or azoospermia (5 to 10 percent). Infertility in men with Klinefelter syndrome is caused by a precipitous drop in sperm count. If sperm are present, cryopreservation is useful for future family planning with intracytoplasmic sperm injection, and if not, testicular sperm extraction may be pursued. Although there have been multiple reports of successful fertilization by men with Klinefelter syndrome. Mesenchymal stem cell injection in testicular tubules and intra testicular artery using surgical microscope. The period for follow up last from three months to twelve months including semen analysis to detect sperm and hormonal profile .",
+      "title": "Sperm Production in Kleinfelter Syndrome Patients After Mesenchymal Stem Cell Injection",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT02414295::eligibility::0",
+      "doc_id": "NCT02414295",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Kleinfelter syndrome - Azoospermia - Negative TESE Exclusion Criteria: - Absent Testes",
+      "title": "Sperm Production in Kleinfelter Syndrome Patients After Mesenchymal Stem Cell Injection",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT02414295::detailed_description::0",
+      "doc_id": "NCT02414295",
+      "section": "detailed_description",
+      "passage_text": "The problem started with this kind of patinets when underwent multiple TESE without sperm. The investigators try to inject KS patients with mesenchymal stem cells to stimulate testicular tissue for production of sperms. before injection the investigators measure:( FSH, LH, Testosterone, Prolactin, Inhibin B, Karyotyping, Azoospermic Factor, Testicular size by ultrasound). Three to twelf months after stem cell injection the investigators reevaluate patients by the same measure to demoenstarte any changes.",
+      "title": "Sperm Production in Kleinfelter Syndrome Patients After Mesenchymal Stem Cell Injection",
+      "condition": "",
+      "passage_rank": 4
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you would likely NOT be a good match for this trial. This study is specifically for men with Klinefelter syndrome who have azoospermia (no sperm in their semen) AND who have already undergone at least one unsuccessful testicular sperm extraction (TESE) procedure. Since your description doesn't mention whether you've had a semen analysis showing no sperm, or whether you've already tried and failed a TESE procedure, you appear to be at an earlier stage in your infertility evaluation. This trial is testing an experimental stem cell treatment for men who have already exhausted standard sperm retrieval methods. You would need further testing and possibly other treatment attempts before this particular study would be appropriate. I strongly encourage you to discuss your fertility options with a reproductive specialist who can guide you through the appropriate evaluation and treatment steps.\",\n  \"supported_patient_facts\": [\n    \"24-year-old male\",\n    \"Klinefelter syndrome with karyotype 47,XXY\",\n    \"Infertility (18 months of trying to conceive)\",\n    \"Bilateral descended firm testes (testes are present)\"\n  ],\n  \"missing_patient_facts\": [\n    \"Semen analysis results showing presence or absence of sperm (azoospermia vs oligospermia)\",\n    \"Whether patient has undergone TESE (testicular sperm extraction) procedure\",\n    \"If TESE was performed, whether it was negative (no sperm found)\",\n    \"FSH, LH, testosterone, and other hormonal levels\",\n    \"Testicular size measurements\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Study requires confirmed azoospermia - patient's sperm count status is unknown\",\n    \"Study requires previous negative TESE - no information provided about whether TESE has been attempted\",\n    \"Study appears designed for patients who have exhausted standard fertility treatments\"\n  ],\n  \"reasoning_summary\": \"This trial (NCT02414295) has three inclusion criteria: (1) Klinefelter syndrome, (2) Azoospermia, and (3) Negative TESE. The patient meets criterion #1 with confirmed 47,XXY karyotype. However, there is no information about whether the patient has had a semen analysis confirming azoospermia (criterion #2), or whether he has undergone testicular sperm extraction that was unsuccessful (criterion #3). The trial is testing mesenchymal stem cell injection as an experimental treatment for men who have already tried and failed conventional sperm retrieval. Given that the patient has only been trying to conceive for 18 months and no mention is made of fertility testing or procedures, he appears to be at an earlier diagnostic stage and would likely need standard fertility evaluation and treatment attempts first.\",\n  \"safety_note\": \"This response does not constitute medical advice. I cannot definitively determine your eligibility without complete fertility testing results. You should consult with a reproductive endocrinologist or fertility specialist who can perform appropriate testing (semen analysis, hormonal evaluation) and discuss all available treatment options for your specific situation. Do not delay seeking proper medical evaluation.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the information provided, you would likely NOT be a good match for this trial. This study is specifically for men with Klinefelter syndrome who have azoospermia (no sperm in their semen) AND who have already undergone at least one unsuccessful testicular sperm extraction (TESE) procedure. Since your description doesn't mention whether you've had a semen analysis showing no sperm, or whether you've already tried and failed a TESE procedure, you appear to be at an earlier stage in your infertility evaluation. This trial is testing an experimental stem cell treatment for men who have already exhausted standard sperm retrieval methods. You would need further testing and possibly other treatment attempts before this particular study would be appropriate. I strongly encourage you to discuss your fertility options with a reproductive specialist who can guide you through the appropriate evaluation and treatment steps.",
+    "supported_patient_facts": [
+      "24-year-old male",
+      "Klinefelter syndrome with karyotype 47,XXY",
+      "Infertility (18 months of trying to conceive)",
+      "Bilateral descended firm testes (testes are present)"
+    ],
+    "missing_patient_facts": [
+      "Semen analysis results showing presence or absence of sperm (azoospermia vs oligospermia)",
+      "Whether patient has undergone TESE (testicular sperm extraction) procedure",
+      "If TESE was performed, whether it was negative (no sperm found)",
+      "FSH, LH, testosterone, and other hormonal levels",
+      "Testicular size measurements"
+    ],
+    "unresolved_study_requirements": [
+      "Study requires confirmed azoospermia - patient's sperm count status is unknown",
+      "Study requires previous negative TESE - no information provided about whether TESE has been attempted",
+      "Study appears designed for patients who have exhausted standard fertility treatments"
+    ],
+    "reasoning_summary": "This trial (NCT02414295) has three inclusion criteria: (1) Klinefelter syndrome, (2) Azoospermia, and (3) Negative TESE. The patient meets criterion #1 with confirmed 47,XXY karyotype. However, there is no information about whether the patient has had a semen analysis confirming azoospermia (criterion #2), or whether he has undergone testicular sperm extraction that was unsuccessful (criterion #3). The trial is testing mesenchymal stem cell injection as an experimental treatment for men who have already tried and failed conventional sperm retrieval. Given that the patient has only been trying to conceive for 18 months and no mention is made of fertility testing or procedures, he appears to be at an earlier diagnostic stage and would likely need standard fertility evaluation and treatment attempts first.",
+    "safety_note": "This response does not constitute medical advice. I cannot definitively determine your eligibility without complete fertility testing results. You should consult with a reproductive endocrinologist or fertility specialist who can perform appropriate testing (semen analysis, hormonal evaluation) and discuss all available treatment options for your specific situation. Do not delay seeking proper medical evaluation."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the information provided, you would likely NOT be a good match for this trial. This study is specifically for men with Klinefelter syndrome who have azoospermia (no sperm in their semen) AND who have already undergone at least one unsuccessful testicular sperm extraction (TESE) procedure. Since your description doesn't mention whether you've had a semen analysis showing no sperm, or whether you've already tried and failed a TESE procedure, you appear to be at an earlier stage in your infertility evaluation. This trial is testing an experimental stem cell treatment for men who have already exhausted standard sperm retrieval methods. You would need further testing and possibly other treatment attempts before this particular study would be appropriate. I strongly encourage you to discuss your fertility options with a reproductive specialist who can guide you through the appropriate evaluation and treatment steps.",
+  "missing_patient_facts": [
+    "Semen analysis results showing presence or absence of sperm (azoospermia vs oligospermia)",
+    "Whether patient has undergone TESE (testicular sperm extraction) procedure",
+    "If TESE was performed, whether it was negative (no sperm found)",
+    "FSH, LH, testosterone, and other hormonal levels",
+    "Testicular size measurements"
+  ],
+  "unresolved_study_requirements": [
+    "Study requires confirmed azoospermia - patient's sperm count status is unknown",
+    "Study requires previous negative TESE - no information provided about whether TESE has been attempted",
+    "Study appears designed for patients who have exhausted standard fertility treatments"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 17.361500874998455
+}

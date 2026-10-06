@@ -127,6 +127,8 @@ def run_audit() -> pd.DataFrame:
             continue
         for bb_dir in sorted(baseline_dir.glob("*")):
             for fp in sorted(bb_dir.glob("*.json")):
+                if fp.name.endswith(".nli_redacted.json"):
+                    continue
                 rec = json.loads(fp.read_text())
                 ref = rec.get("reference_trial") or rec.get("selected_doc") or ""
                 pool = rec.get("evidence_trials")

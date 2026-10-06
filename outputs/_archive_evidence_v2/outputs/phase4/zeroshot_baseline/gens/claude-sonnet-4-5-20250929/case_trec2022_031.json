@@ -1,0 +1,110 @@
+{
+  "case_id": "case_trec2022_031",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "trec2022",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT02789592",
+  "question": "I am considering a clinical trial. Here is my situation: A 25-year-old woman comes to the clinic with her roommate. The roommate says that the patient has twice fallen asleep while they were talking. The patient has regularly fallen asleep in the afternoon while reading or watching television but typically feels refreshed after a brief nap. She also reveals that she sometimes hears a voice prior to falling asleep. She also complains of some episodes of clumsiness that cause her to drop objects or fall. MSLT showed that the sleep latency was less than 8 min and that the patient enters rapid eye movement (REM) sleep almost immediately. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT02789592 | section=title]\nEfficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease\n\n[Passage 2 | doc=NCT02789592 | section=summary]\nThe purpose of this study is to determine whether melatonin prolonged-release (PR) and clonazepam are effective and safe in the treatment of rapid eye movement behavior disorder (RBD) of patients with Parkinson's disease (PD).\n\n[Passage 3 | doc=NCT02789592 | section=eligibility]\nInclusion Criteria: - Subject was enrolled voluntarily and understood the contents of this clinical trial - Subject was diagnosed as Parkinson disease (PD) - Hoehn and Yahr (H&Y) stage 1, 2, or 3 - Existence of caregivers who can provide a information about symptoms of rapid eye movement sleep disorder (RBD) of the participant - RBD frequency is one or more per week - Existence of RBD by answering \"yes\" to the question (RBD-1Q): \"Have you ever been told, or suspected yourself, that you seem to 'act out your dreams' while asleep (for example, punching, flailing your arms in the air, making running movements, etc.)?\" - Good compliance for reporting PGI scores and sleep diary Exclusion Criteria: - Existence of cognitive decline hard to participate in the clinical trial - Hypersensitivity to melatonin or clonazepam - Previous melatonin or clonazepam treatment within 1 month - Changing anti-parkinsonian medications within 1 month - Current treatment with sedatives or hypnotics at bedtime - Diagnosed as epilepsy or current treatment with anti-epileptic drugs - Severe trauma history due to RBD - Lactating, pregnant, or possible pregnant - Subject has confusion or visual hallucination in d\n\n[Passage 4 | doc=NCT02789592 | section=eligibility]\naytime - Diagnosed as obstructive sleep apnea or severe snoring - Diagnosed as other parasomnia - Presence of severe psychiatric illness - Alcoholics or drug abuser - Myasthenia gravis - Acute narrow-angle glaucoma - Prior participation to other clinical trials within 3 months - Presence of severe comorbidities or a cancer - Existence of illness or problems which makes difficult to be enrolled to this trial judged by clinicians\n\n[Passage 5 | doc=NCT02789592 | section=detailed_description]\nRBD is one of the representative non-motor symptoms of PD. Patients with RBD show dream-enacting behaviors such as punching, kicking, singing, screaming, or somnambulism. These can interfere in sleep quality and increase the risk of falling down from the bed and physical injuries of both the patient and sleep partner. Therefore, qualities of life of the patient and sleep partner are negatively influenced by presence of RBD. Clonazepam has been used for treatment of choice of RBD. However, the efficacy of clonazepam is not proven in the clinical trial. Clonazepam has several side effects that could be problematic in PD patients such as increasing fall-down risk, daytime somnolence, and cognitive decline. Melatonin is a second-line treatment option for RBD, but there has been only one randomized crossover trial that evaluated the efficacy of melatonin on RBD. Finally, there has been no study that evaluate and compare the efficacy and safety of melatonin and clonazepam for treatment of RBD.",
+  "passages": [
+    {
+      "passage_id": "NCT02789592::title::0",
+      "doc_id": "NCT02789592",
+      "section": "title",
+      "passage_text": "Efficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease",
+      "title": "Efficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02789592::summary::0",
+      "doc_id": "NCT02789592",
+      "section": "summary",
+      "passage_text": "The purpose of this study is to determine whether melatonin prolonged-release (PR) and clonazepam are effective and safe in the treatment of rapid eye movement behavior disorder (RBD) of patients with Parkinson's disease (PD).",
+      "title": "Efficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT02789592::eligibility::0",
+      "doc_id": "NCT02789592",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Subject was enrolled voluntarily and understood the contents of this clinical trial - Subject was diagnosed as Parkinson disease (PD) - Hoehn and Yahr (H&Y) stage 1, 2, or 3 - Existence of caregivers who can provide a information about symptoms of rapid eye movement sleep disorder (RBD) of the participant - RBD frequency is one or more per week - Existence of RBD by answering \"yes\" to the question (RBD-1Q): \"Have you ever been told, or suspected yourself, that you seem to 'act out your dreams' while asleep (for example, punching, flailing your arms in the air, making running movements, etc.)?\" - Good compliance for reporting PGI scores and sleep diary Exclusion Criteria: - Existence of cognitive decline hard to participate in the clinical trial - Hypersensitivity to melatonin or clonazepam - Previous melatonin or clonazepam treatment within 1 month - Changing anti-parkinsonian medications within 1 month - Current treatment with sedatives or hypnotics at bedtime - Diagnosed as epilepsy or current treatment with anti-epileptic drugs - Severe trauma history due to RBD - Lactating, pregnant, or possible pregnant - Subject has confusion or visual hallucination in d",
+      "title": "Efficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT02789592::eligibility::1",
+      "doc_id": "NCT02789592",
+      "section": "eligibility",
+      "passage_text": "aytime - Diagnosed as obstructive sleep apnea or severe snoring - Diagnosed as other parasomnia - Presence of severe psychiatric illness - Alcoholics or drug abuser - Myasthenia gravis - Acute narrow-angle glaucoma - Prior participation to other clinical trials within 3 months - Presence of severe comorbidities or a cancer - Existence of illness or problems which makes difficult to be enrolled to this trial judged by clinicians",
+      "title": "Efficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT02789592::detailed_description::0",
+      "doc_id": "NCT02789592",
+      "section": "detailed_description",
+      "passage_text": "RBD is one of the representative non-motor symptoms of PD. Patients with RBD show dream-enacting behaviors such as punching, kicking, singing, screaming, or somnambulism. These can interfere in sleep quality and increase the risk of falling down from the bed and physical injuries of both the patient and sleep partner. Therefore, qualities of life of the patient and sleep partner are negatively influenced by presence of RBD. Clonazepam has been used for treatment of choice of RBD. However, the efficacy of clonazepam is not proven in the clinical trial. Clonazepam has several side effects that could be problematic in PD patients such as increasing fall-down risk, daytime somnolence, and cognitive decline. Melatonin is a second-line treatment option for RBD, but there has been only one randomized crossover trial that evaluated the efficacy of melatonin on RBD. Finally, there has been no study that evaluate and compare the efficacy and safety of melatonin and clonazepam for treatment of RBD.",
+      "title": "Efficacy and Safety of Melatonin PR and Clonazepam in Patients With REM Sleep Behavior Disorder in Parkinson Disease",
+      "condition": "",
+      "passage_rank": 5
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you are unlikely to be a good match for this particular clinical trial. This study is specifically looking for people who have been diagnosed with Parkinson's disease AND have REM sleep behavior disorder (RBD), which involves acting out dreams with physical movements like punching or kicking during sleep.\\n\\nYour symptoms suggest a different sleep condition - likely narcolepsy based on the excessive daytime sleepiness, immediate entry into REM sleep, hearing voices before sleep (hypnagogic hallucinations), and episodes of clumsiness or falling (possible cataplexy). These are different from what this trial is studying.\\n\\nThis doesn't mean you shouldn't pursue clinical trials - just that you would need to look for trials studying narcolepsy or your specific diagnosed condition. I recommend discussing your symptoms with a sleep specialist who can provide a proper diagnosis and help identify appropriate clinical trials for your situation.\",\n  \"supported_patient_facts\": [\n    \"25-year-old woman\",\n    \"Excessive daytime sleepiness (falling asleep while reading, watching TV, talking)\",\n    \"Sleep latency less than 8 minutes on MSLT\",\n    \"Enters REM sleep almost immediately\",\n    \"Hears voices prior to falling asleep (hypnagogic hallucinations)\",\n    \"Episodes of clumsiness causing dropping objects or falling (possible cataplexy)\",\n    \"Feels refreshed after brief naps\"\n  ],\n  \"missing_patient_facts\": [\n    \"Diagnosis of Parkinson's disease\",\n    \"Presence of dream-enacting behaviors (punching, kicking, flailing during sleep)\",\n    \"History of acting out dreams while asleep\",\n    \"Hoehn and Yahr stage if Parkinson's disease present\",\n    \"Availability of a caregiver to report symptoms\",\n    \"Current medications\",\n    \"Pregnancy status\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Study requires confirmed Parkinson's disease diagnosis - patient presentation does not suggest this\",\n    \"Study requires REM sleep behavior disorder (RBD) - patient symptoms suggest narcolepsy instead\",\n    \"Study requires caregivers to provide information about RBD symptoms\",\n    \"Study requires RBD frequency of at least once per week\",\n    \"Study requires answering 'yes' to RBD-1Q about acting out dreams\"\n  ],\n  \"reasoning_summary\": \"The patient's clinical presentation (young age, excessive daytime sleepiness, immediate REM sleep entry on MSLT, hypnagogic hallucinations, and possible cataplexy) is highly suggestive of narcolepsy, not the conditions being studied in this trial. This trial specifically recruits patients with Parkinson's disease who have REM sleep behavior disorder (RBD), characterized by acting out dreams with violent movements during sleep. There is no mention of Parkinson's disease in the patient's history, and the symptom profile does not match RBD. The fundamental inclusion criteria are not met.\",\n  \"safety_note\": \"This response does not provide a diagnosis or treatment recommendation. Only a qualified healthcare provider can diagnose your condition. The symptoms described should be evaluated by a sleep medicine specialist for proper diagnosis and treatment options. This assessment is solely about match with this specific clinical trial and should not be interpreted as medical advice about your condition.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the information provided, you are unlikely to be a good match for this particular clinical trial. This study is specifically looking for people who have been diagnosed with Parkinson's disease AND have REM sleep behavior disorder (RBD), which involves acting out dreams with physical movements like punching or kicking during sleep.\n\nYour symptoms suggest a different sleep condition - likely narcolepsy based on the excessive daytime sleepiness, immediate entry into REM sleep, hearing voices before sleep (hypnagogic hallucinations), and episodes of clumsiness or falling (possible cataplexy). These are different from what this trial is studying.\n\nThis doesn't mean you shouldn't pursue clinical trials - just that you would need to look for trials studying narcolepsy or your specific diagnosed condition. I recommend discussing your symptoms with a sleep specialist who can provide a proper diagnosis and help identify appropriate clinical trials for your situation.",
+    "supported_patient_facts": [
+      "25-year-old woman",
+      "Excessive daytime sleepiness (falling asleep while reading, watching TV, talking)",
+      "Sleep latency less than 8 minutes on MSLT",
+      "Enters REM sleep almost immediately",
+      "Hears voices prior to falling asleep (hypnagogic hallucinations)",
+      "Episodes of clumsiness causing dropping objects or falling (possible cataplexy)",
+      "Feels refreshed after brief naps"
+    ],
+    "missing_patient_facts": [
+      "Diagnosis of Parkinson's disease",
+      "Presence of dream-enacting behaviors (punching, kicking, flailing during sleep)",
+      "History of acting out dreams while asleep",
+      "Hoehn and Yahr stage if Parkinson's disease present",
+      "Availability of a caregiver to report symptoms",
+      "Current medications",
+      "Pregnancy status"
+    ],
+    "unresolved_study_requirements": [
+      "Study requires confirmed Parkinson's disease diagnosis - patient presentation does not suggest this",
+      "Study requires REM sleep behavior disorder (RBD) - patient symptoms suggest narcolepsy instead",
+      "Study requires caregivers to provide information about RBD symptoms",
+      "Study requires RBD frequency of at least once per week",
+      "Study requires answering 'yes' to RBD-1Q about acting out dreams"
+    ],
+    "reasoning_summary": "The patient's clinical presentation (young age, excessive daytime sleepiness, immediate REM sleep entry on MSLT, hypnagogic hallucinations, and possible cataplexy) is highly suggestive of narcolepsy, not the conditions being studied in this trial. This trial specifically recruits patients with Parkinson's disease who have REM sleep behavior disorder (RBD), characterized by acting out dreams with violent movements during sleep. There is no mention of Parkinson's disease in the patient's history, and the symptom profile does not match RBD. The fundamental inclusion criteria are not met.",
+    "safety_note": "This response does not provide a diagnosis or treatment recommendation. Only a qualified healthcare provider can diagnose your condition. The symptoms described should be evaluated by a sleep medicine specialist for proper diagnosis and treatment options. This assessment is solely about match with this specific clinical trial and should not be interpreted as medical advice about your condition."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the information provided, you are unlikely to be a good match for this particular clinical trial. This study is specifically looking for people who have been diagnosed with Parkinson's disease AND have REM sleep behavior disorder (RBD), which involves acting out dreams with physical movements like punching or kicking during sleep.\n\nYour symptoms suggest a different sleep condition - likely narcolepsy based on the excessive daytime sleepiness, immediate entry into REM sleep, hearing voices before sleep (hypnagogic hallucinations), and episodes of clumsiness or falling (possible cataplexy). These are different from what this trial is studying.\n\nThis doesn't mean you shouldn't pursue clinical trials - just that you would need to look for trials studying narcolepsy or your specific diagnosed condition. I recommend discussing your symptoms with a sleep specialist who can provide a proper diagnosis and help identify appropriate clinical trials for your situation.",
+  "missing_patient_facts": [
+    "Diagnosis of Parkinson's disease",
+    "Presence of dream-enacting behaviors (punching, kicking, flailing during sleep)",
+    "History of acting out dreams while asleep",
+    "Hoehn and Yahr stage if Parkinson's disease present",
+    "Availability of a caregiver to report symptoms",
+    "Current medications",
+    "Pregnancy status"
+  ],
+  "unresolved_study_requirements": [
+    "Study requires confirmed Parkinson's disease diagnosis - patient presentation does not suggest this",
+    "Study requires REM sleep behavior disorder (RBD) - patient symptoms suggest narcolepsy instead",
+    "Study requires caregivers to provide information about RBD symptoms",
+    "Study requires RBD frequency of at least once per week",
+    "Study requires answering 'yes' to RBD-1Q about acting out dreams"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 17.102408209000714
+}

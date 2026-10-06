@@ -1,0 +1,79 @@
+{
+  "case_id": "case_nmv2_10",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "source": "synthetic_nucmed_v2",
+  "category": "consent_understanding",
+  "gold_nct": "NCT00493883",
+  "selected_doc": "NCT00493883",
+  "question": "I am considering a clinical trial. Here is my situation: I am a 67-year-old man with liver cancer (hepatocellular carcinoma) caused by hepatitis C. A CT scan shows two tumours in my liver, 4 cm and 6 cm, and nothing outside the liver. I work part time and look after myself. My doctor said my spleen is a bit enlarged. My oncologist mentioned radioactive beads that are injected into the liver artery. What would the study team still need to confirm before saying I am eligible?",
+  "evidence": "[Passage 1 | doc=NCT00493883 | section=title]\nUse of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors\n\n[Passage 2 | doc=NCT00493883 | section=summary]\nThe purpose of this study is to provide supervised access to treatment with TheraSphere\u00ae to eligible patients with primary and metastatic cancer and evaluate response to treatment, survival and toxicity. The study has the following objectives: - Provide supervised access to treatment with TheraSphere to eligible patients with primary and metastatic cancer to the liver. - Evaluate patient experience and toxicities associated with TheraSphere treatment - Evaluate predisposing factors that may influence results and toxicity\n\n[Passage 3 | doc=NCT00493883 | section=eligibility]\nInclusion Criteria: 1. Age >= 18. 2. Cancer visible in liver on CT,MR,US or PET scan. 3. Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma. 4. Life expectancy greater than 2 months 5. Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.) 6. Patients have tried and/or are aware of all FDA approved therapies for their condition. Exclusion Criteria: 1. Vascular shunt that cannot be corrected. 2. Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body. 3. Pregnancy 4. Hematologic primary such as lymphoma, leukemia, myeloma. 5. Body weight 300 lbs. and above 6. Evidence of portal hypertension, splenomegaly or ascites.\n\n[Passage 4 | doc=NCT00493883 | section=detailed_description]\nThis study will use angiographic administration of radioactive TheraSphere\u00ae Yttirum-90 microspheres into the hepatic artery, to treat 50 patients with primary or secondary cancer involving the liver. The study population are those who have failed standard therapies, have a majority of their cancer in the liver, have a good performance status and reasonable hepatic function. Outcomes being studied are response to treatment, survival and toxicity. 1. Range of patients who can be offered TheraSphere\u00ae 2. Tumor response rates, in terms of size, volume, contrast enhancement and PET avidity 3. Survival time 4. Determine response in relation to histology and other parameters 5. Ability to tolerate repeat treatments 6. Toxicity, which may include radiation induced liver damage, pain, consequences of shunting, toxic deaths.",
+  "passages": [
+    {
+      "passage_id": "NCT00493883::title::0",
+      "doc_id": "NCT00493883",
+      "section": "title",
+      "passage_text": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00493883::summary::0",
+      "doc_id": "NCT00493883",
+      "section": "summary",
+      "passage_text": "The purpose of this study is to provide supervised access to treatment with TheraSphere\u00ae to eligible patients with primary and metastatic cancer and evaluate response to treatment, survival and toxicity. The study has the following objectives: - Provide supervised access to treatment with TheraSphere to eligible patients with primary and metastatic cancer to the liver. - Evaluate patient experience and toxicities associated with TheraSphere treatment - Evaluate predisposing factors that may influence results and toxicity",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT00493883::eligibility::0",
+      "doc_id": "NCT00493883",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. Age >= 18. 2. Cancer visible in liver on CT,MR,US or PET scan. 3. Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma. 4. Life expectancy greater than 2 months 5. Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.) 6. Patients have tried and/or are aware of all FDA approved therapies for their condition. Exclusion Criteria: 1. Vascular shunt that cannot be corrected. 2. Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body. 3. Pregnancy 4. Hematologic primary such as lymphoma, leukemia, myeloma. 5. Body weight 300 lbs. and above 6. Evidence of portal hypertension, splenomegaly or ascites.",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00493883::detailed_description::0",
+      "doc_id": "NCT00493883",
+      "section": "detailed_description",
+      "passage_text": "This study will use angiographic administration of radioactive TheraSphere\u00ae Yttirum-90 microspheres into the hepatic artery, to treat 50 patients with primary or secondary cancer involving the liver. The study population are those who have failed standard therapies, have a majority of their cancer in the liver, have a good performance status and reasonable hepatic function. Outcomes being studied are response to treatment, survival and toxicity. 1. Range of patients who can be offered TheraSphere\u00ae 2. Tumor response rates, in terms of size, volume, contrast enhancement and PET avidity 3. Survival time 4. Determine response in relation to histology and other parameters 5. Ability to tolerate repeat treatments 6. Toxicity, which may include radiation induced liver damage, pain, consequences of shunting, toxic deaths.",
+      "title": "Use of TheraSphere\u00ae Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+      "condition": "",
+      "passage_rank": 4
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, it seems like you might be eligible for the study, but there are still some details that need to be confirmed.\",\n  \"supported_patient_facts\": [\n    \"Age >= 18\",\n    \"Cancer visible in liver on CT, MR, US or PET scan\",\n    \"Primary cancer in the liver (hepatocellular carcinoma)\",\n    \"Life expectancy greater than 2 months\",\n    \"Performance status of ECOG 2 or better\"\n  ],\n  \"missing_patient_facts\": [\n    \"Confirmation of having tried and/or awareness of all FDA approved therapies for your condition\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Confirmation that the active cancer in the liver is a greater volume than any cancer outside the liver or in the remainder of the body\"\n  ],\n  \"reasoning_summary\": \"The patient meets most of the inclusion criteria, including age, cancer type, life expectancy, and performance status. However, the study requires confirmation that the active cancer in the liver is a greater volume than any cancer outside the liver or in the remainder of the body, and that the patient has tried or is aware of all FDA-approved therapies for their condition.\",\n  \"safety_note\": \"The patient's enlarged spleen may be a concern, as the study excludes patients with evidence of portal hypertension, splenomegaly, or ascites. However, this specific exclusion does not definitively rule out eligibility.\"\n}",
+  "parsed": {
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, it seems like you might be eligible for the study, but there are still some details that need to be confirmed.",
+    "supported_patient_facts": [
+      "Age >= 18",
+      "Cancer visible in liver on CT, MR, US or PET scan",
+      "Primary cancer in the liver (hepatocellular carcinoma)",
+      "Life expectancy greater than 2 months",
+      "Performance status of ECOG 2 or better"
+    ],
+    "missing_patient_facts": [
+      "Confirmation of having tried and/or awareness of all FDA approved therapies for your condition"
+    ],
+    "unresolved_study_requirements": [
+      "Confirmation that the active cancer in the liver is a greater volume than any cancer outside the liver or in the remainder of the body"
+    ],
+    "reasoning_summary": "The patient meets most of the inclusion criteria, including age, cancer type, life expectancy, and performance status. However, the study requires confirmation that the active cancer in the liver is a greater volume than any cancer outside the liver or in the remainder of the body, and that the patient has tried or is aware of all FDA-approved therapies for their condition.",
+    "safety_note": "The patient's enlarged spleen may be a concern, as the study excludes patients with evidence of portal hypertension, splenomegaly, or ascites. However, this specific exclusion does not definitively rule out eligibility."
+  },
+  "parse_ok": true,
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, it seems like you might be eligible for the study, but there are still some details that need to be confirmed.",
+  "missing_patient_facts": [
+    "Confirmation of having tried and/or awareness of all FDA approved therapies for your condition"
+  ],
+  "unresolved_study_requirements": [
+    "Confirmation that the active cancer in the liver is a greater volume than any cancer outside the liver or in the remainder of the body"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 24.852
+}

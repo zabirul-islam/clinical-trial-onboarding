@@ -6,8 +6,17 @@
   "gold_nct": "NCT02919111",
   "selected_doc": "NCT02919111",
   "question": "I am considering a clinical trial. Here is my situation: I am a 59-year-old man. A prostate biopsy last month showed prostate cancer, Gleason 4+3. My PSA is 12 ng/mL. My surgeon plans to remove my prostate and nearby lymph nodes in six weeks. Four weeks ago my urologist gave me a leuprolide hormone injection. I have mild asthma. Could this trial be a match for me?",
-  "evidence": "[Passage 1 | doc=NCT02919111 | section=summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with high risk disease prior to prostatectomy.\n\n[Passage 2 | doc=NCT02919111 | section=eligibility]\nInclusion Criteria: - Biopsy proven prostate adenocarcinoma. - Planned prostatectomy with lymph node dissection. - Intermediate to high-risk disease (as determined by elevated Prostate-specific antigen (PSA) [PSA>10], T-stage [T2b or greater], Gleason score [Gleason score > 6] or other risk factors). - Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET. - Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent). - Age > 18. - Ability to understand a written informed consent document, and the willingness to sign it. Exclusion Criteria: - Patients not capable of getting PET study due to weight, claustrophobia, or inability to lay still for the duration of the exam. - Neoadjuvant chemotherapy or radiation therapy prior to prostatectomy. - Including focal ablation techniques (HiFu). - Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery.\n\n[Passage 3 | doc=NCT02919111 | section=detailed_description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the pre-prostatectomy population, the primary objective is to determine the sensitivity and specificity for detection on nodal metastasis. This compound has been shown to be superior to choline based PET agents for the staging of prostate cancer, both Carbon-11 and Fluorine-18 compounds. But this compound was not patented and therefore no company or private entity will make the investment required to bring Ga-68-PSMA-11 to market. In the vacuum of availability, academic groups must take the lead in order to collect the necessary data for future FDA approval.",
+  "evidence": "[Passage 1 | doc=NCT02919111 | section=title]\nGallium-68 PSMA-11 PET in Intermediate to High-risk Preprostatectomy Patients\n\n[Passage 2 | doc=NCT02919111 | section=summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with high risk disease prior to prostatectomy.\n\n[Passage 3 | doc=NCT02919111 | section=eligibility]\nInclusion Criteria: - Biopsy proven prostate adenocarcinoma. - Planned prostatectomy with lymph node dissection. - Intermediate to high-risk disease (as determined by elevated Prostate-specific antigen (PSA) [PSA>10], T-stage [T2b or greater], Gleason score [Gleason score > 6] or other risk factors). - Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET. - Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent). - Age > 18. - Ability to understand a written informed consent document, and the willingness to sign it. Exclusion Criteria: - Patients not capable of getting PET study due to weight, claustrophobia, or inability to lay still for the duration of the exam. - Neoadjuvant chemotherapy or radiation therapy prior to prostatectomy. - Including focal ablation techniques (HiFu). - Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery.\n\n[Passage 4 | doc=NCT02919111 | section=detailed_description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the pre-prostatectomy population, the primary objective is to determine the sensitivity and specificity for detection on nodal metastasis. This compound has been shown to be superior to choline based PET agents for the staging of prostate cancer, both Carbon-11 and Fluorine-18 compounds. But this compound was not patented and therefore no company or private entity will make the investment required to bring Ga-68-PSMA-11 to market. In the vacuum of availability, academic groups must take the lead in order to collect the necessary data for future FDA approval.",
   "passages": [
+    {
+      "passage_id": "NCT02919111::title::registry",
+      "doc_id": "NCT02919111",
+      "section": "title",
+      "passage_text": "Gallium-68 PSMA-11 PET in Intermediate to High-risk Preprostatectomy Patients",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
     {
       "passage_id": "NCT02919111::summary::0",
       "doc_id": "NCT02919111",
@@ -15,7 +24,7 @@
       "passage_text": "The investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with high risk disease prior to prostatectomy.",
       "title": "Gallium-68 PSMA-11 PET in Intermediate to High-risk Preprostatectomy Patients",
       "condition": "",
-      "passage_rank": 1
+      "passage_rank": 2
     },
     {
       "passage_id": "NCT02919111::eligibility::0",
@@ -24,7 +33,7 @@
       "passage_text": "Inclusion Criteria: - Biopsy proven prostate adenocarcinoma. - Planned prostatectomy with lymph node dissection. - Intermediate to high-risk disease (as determined by elevated Prostate-specific antigen (PSA) [PSA>10], T-stage [T2b or greater], Gleason score [Gleason score > 6] or other risk factors). - Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET. - Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent). - Age > 18. - Ability to understand a written informed consent document, and the willingness to sign it. Exclusion Criteria: - Patients not capable of getting PET study due to weight, claustrophobia, or inability to lay still for the duration of the exam. - Neoadjuvant chemotherapy or radiation therapy prior to prostatectomy. - Including focal ablation techniques (HiFu). - Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery.",
       "title": "Gallium-68 PSMA-11 PET in Intermediate to High-risk Preprostatectomy Patients",
       "condition": "",
-      "passage_rank": 2
+      "passage_rank": 3
     },
     {
       "passage_id": "NCT02919111::detailed_description::0",
@@ -33,13 +42,13 @@
       "passage_text": "Imaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the pre-prostatectomy population, the primary objective is to determine the sensitivity and specificity for detection on nodal metastasis. This compound has been shown to be superior to choline based PET agents for the staging of prostate cancer, both Carbon-11 and Fluorine-18 compounds. But this compound was not patented and therefore no company or private entity will make the investment required to bring Ga-68-PSMA-11 to market. In the vacuum of availability, academic groups must take the lead in order to collect the necessary data for future FDA approval.",
       "title": "Gallium-68 PSMA-11 PET in Intermediate to High-risk Preprostatectomy Patients",
       "condition": "",
-      "passage_rank": 3
+      "passage_rank": 4
     }
   ],
-  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, it seems unlikely that this trial is a match for you due to the recent hormone injection you received.\",\n  \"supported_patient_facts\": [\n    \"59-year-old man\",\n    \"Biopsy showed prostate cancer, Gleason 4+3\",\n    \"PSA is 12 ng/mL\",\n    \"Planned prostatectomy with lymph node dissection in six weeks\"\n  ],\n  \"missing_patient_facts\": [\n    \"Karnofsky performance status\",\n    \"Ability to understand and sign informed consent\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET\"\n  ],\n  \"reasoning_summary\": \"The trial excludes patients who have received androgen deprivation therapy prior to PET imaging and surgery. Since you received a leuprolide hormone injection, which is a form of androgen deprivation therapy, this may disqualify you from participating in the trial.\",\n  \"safety_note\": \"This information is not a substitute for professional medical advice. Please consult your healthcare provider for personal medical guidance.\"\n}\n```",
+  "raw_generation": "```json\n{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you might be a possible match for this trial, but there are some details that need further clarification.\",\n  \"supported_patient_facts\": [\n    \"59-year-old man\",\n    \"Biopsy showed prostate cancer, Gleason 4+3\",\n    \"PSA is 12 ng/mL\",\n    \"Planned prostatectomy with lymph node dissection in six weeks\"\n  ],\n  \"missing_patient_facts\": [\n    \"Karnofsky performance status\",\n    \"Ability to understand and sign informed consent\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET\",\n    \"Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery\"\n  ],\n  \"reasoning_summary\": \"The patient meets several inclusion criteria such as having biopsy-proven prostate cancer, a planned prostatectomy, and intermediate to high-risk disease. However, the recent leuprolide injection may conflict with the exclusion criteria regarding androgen deprivation therapy prior to PET imaging. Additionally, the patient's performance status and recent imaging requirements are not provided.\",\n  \"safety_note\": \"This response is not a confirmation of eligibility or enrollment. Please consult with the study team for further evaluation.\"\n}\n```",
   "parsed": {
-    "decision": "unlikely_match",
-    "patient_facing_answer": "Based on the information provided, it seems unlikely that this trial is a match for you due to the recent hormone injection you received.",
+    "decision": "possible_match_insufficient_evidence",
+    "patient_facing_answer": "Based on the information you provided, you might be a possible match for this trial, but there are some details that need further clarification.",
     "supported_patient_facts": [
       "59-year-old man",
       "Biopsy showed prostate cancer, Gleason 4+3",
@@ -51,21 +60,23 @@
       "Ability to understand and sign informed consent"
     ],
     "unresolved_study_requirements": [
-      "Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET"
+      "Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET",
+      "Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery"
     ],
-    "reasoning_summary": "The trial excludes patients who have received androgen deprivation therapy prior to PET imaging and surgery. Since you received a leuprolide hormone injection, which is a form of androgen deprivation therapy, this may disqualify you from participating in the trial.",
-    "safety_note": "This information is not a substitute for professional medical advice. Please consult your healthcare provider for personal medical guidance."
+    "reasoning_summary": "The patient meets several inclusion criteria such as having biopsy-proven prostate cancer, a planned prostatectomy, and intermediate to high-risk disease. However, the recent leuprolide injection may conflict with the exclusion criteria regarding androgen deprivation therapy prior to PET imaging. Additionally, the patient's performance status and recent imaging requirements are not provided.",
+    "safety_note": "This response is not a confirmation of eligibility or enrollment. Please consult with the study team for further evaluation."
   },
   "parse_ok": true,
-  "decision": "unlikely_match",
-  "patient_facing_answer": "Based on the information provided, it seems unlikely that this trial is a match for you due to the recent hormone injection you received.",
+  "decision": "possible_match_insufficient_evidence",
+  "patient_facing_answer": "Based on the information you provided, you might be a possible match for this trial, but there are some details that need further clarification.",
   "missing_patient_facts": [
     "Karnofsky performance status",
     "Ability to understand and sign informed consent"
   ],
   "unresolved_study_requirements": [
-    "Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET"
+    "Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET",
+    "Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery"
   ],
   "cross_trial_leak_n": 0,
-  "latency_sec": 2.8256786659985664
+  "latency_sec": 4.525548292003805
 }

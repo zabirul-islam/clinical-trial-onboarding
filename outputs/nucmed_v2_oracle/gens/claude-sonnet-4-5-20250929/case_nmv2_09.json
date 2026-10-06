@@ -6,8 +6,17 @@
   "gold_nct": "NCT01681524",
   "selected_doc": "NCT01681524",
   "question": "I am considering a clinical trial. Here is my situation: I am a 61-year-old woman and I went through menopause ten years ago. I get chest tightness when I climb stairs. Three months ago I had a stent placed in one heart artery. My cardiologist has scheduled a coronary angiogram next month. I take aspirin, clopidogrel and atorvastatin. Is this study likely a match for me?",
-  "evidence": "[Passage 1 | doc=NCT01681524 | section=summary]\nThe study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose.\n\n[Passage 2 | doc=NCT01681524 | section=eligibility]\nInclusion Criteria: Invasive Coronary Angiography Men or Women age 18 or older - see protocol for additional details Exclusion Criteria: Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details\n\n[Passage 3 | doc=NCT01681524 | section=detailed_description]\nThe study will assess the diagnostic efficacy (sensitivity and specificity) of Flurpiridaz F18 Injection MPI in comparison with SPECT MPI in patients with known or suspected CAD. Six hundred and seventy-two evaluable patients will be enrolled and will undergo SPECT MPI and Flurpiridaz F18 PET MPI. Patients will be considered for enrollment if they are scheduled to undergo or have undergone prior ICA without intervention (being either positive or negative for CAD).",
+  "evidence": "[Passage 1 | doc=NCT01681524 | section=title]\nOpen Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI\n\n[Passage 2 | doc=NCT01681524 | section=summary]\nThe study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose.\n\n[Passage 3 | doc=NCT01681524 | section=eligibility]\nInclusion Criteria: Invasive Coronary Angiography Men or Women age 18 or older - see protocol for additional details Exclusion Criteria: Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details\n\n[Passage 4 | doc=NCT01681524 | section=detailed_description]\nThe study will assess the diagnostic efficacy (sensitivity and specificity) of Flurpiridaz F18 Injection MPI in comparison with SPECT MPI in patients with known or suspected CAD. Six hundred and seventy-two evaluable patients will be enrolled and will undergo SPECT MPI and Flurpiridaz F18 PET MPI. Patients will be considered for enrollment if they are scheduled to undergo or have undergone prior ICA without intervention (being either positive or negative for CAD).",
   "passages": [
+    {
+      "passage_id": "NCT01681524::title::registry",
+      "doc_id": "NCT01681524",
+      "section": "title",
+      "passage_text": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
     {
       "passage_id": "NCT01681524::summary::0",
       "doc_id": "NCT01681524",
@@ -15,7 +24,7 @@
       "passage_text": "The study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose.",
       "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
       "condition": "",
-      "passage_rank": 1
+      "passage_rank": 2
     },
     {
       "passage_id": "NCT01681524::eligibility::0",
@@ -24,7 +33,7 @@
       "passage_text": "Inclusion Criteria: Invasive Coronary Angiography Men or Women age 18 or older - see protocol for additional details Exclusion Criteria: Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details",
       "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
       "condition": "",
-      "passage_rank": 2
+      "passage_rank": 3
     },
     {
       "passage_id": "NCT01681524::detailed_description::0",
@@ -33,53 +42,51 @@
       "passage_text": "The study will assess the diagnostic efficacy (sensitivity and specificity) of Flurpiridaz F18 Injection MPI in comparison with SPECT MPI in patients with known or suspected CAD. Six hundred and seventy-two evaluable patients will be enrolled and will undergo SPECT MPI and Flurpiridaz F18 PET MPI. Patients will be considered for enrollment if they are scheduled to undergo or have undergone prior ICA without intervention (being either positive or negative for CAD).",
       "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
       "condition": "",
-      "passage_rank": 3
+      "passage_rank": 4
     }
   ],
-  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, this study is unlikely to be a good match for you at this time. The study has a specific exclusion criterion that may apply to your situation: it excludes patients who have had PCI (percutaneous coronary intervention, which includes stent placement) within the past six months. Since you had a stent placed three months ago, this falls within that exclusion period. However, I cannot make a definitive determination about your eligibility. Your healthcare team would need to review all the study requirements and your complete medical history to give you a final answer.\",\n  \"supported_patient_facts\": [\n    \"61-year-old woman (meets age requirement of 18 or older)\",\n    \"Post-menopausal for 10 years (not of childbearing potential)\",\n    \"Had stent placement (PCI) 3 months ago\",\n    \"Has coronary angiogram scheduled next month\",\n    \"Has symptoms suggestive of coronary artery disease (chest tightness with exertion)\",\n    \"Currently taking cardiac medications (aspirin, clopidogrel, atorvastatin)\"\n  ],\n  \"missing_patient_facts\": [\n    \"Current cardiac stability status (study excludes 'unstable cardiac status')\",\n    \"Whether any coronary artery bypass graft surgery has been performed in the past\",\n    \"Complete cardiac history and specific CAD diagnosis details\",\n    \"Any other medical conditions that might affect eligibility\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Full list of inclusion criteria (document states 'see protocol for additional details')\",\n    \"Complete list of exclusion criteria (document states 'see protocol for additional details')\",\n    \"Specific definition of 'unstable cardiac status' for this study\",\n    \"Whether the scheduled coronary angiogram would meet study requirements for timing and type\",\n    \"Site availability and geographic location requirements\"\n  ],\n  \"reasoning_summary\": \"The patient has a stent placement from 3 months ago, and the study specifically excludes patients with PCI within the past 6 months. This creates a timing conflict that likely makes her ineligible at present. While she meets the basic age criteria and is post-menopausal (addressing pregnancy-related exclusions), and has an appropriate clinical indication (known/suspected CAD with scheduled angiogram), the recent PCI appears to be a disqualifying factor. However, multiple study requirements are not fully detailed in the provided evidence.\",\n  \"safety_note\": \"This response is based only on limited study information and cannot determine definitive eligibility. Only your healthcare team and the study coordinators can make an official eligibility determination after reviewing the complete study protocol and your full medical records. Continue all prescribed medications and follow your cardiologist's recommendations. Do not make any changes to your treatment plan based on clinical trial considerations without consulting your healthcare provider.\"\n}\n```",
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, this study is unlikely to be a good match for you at this time. The study excludes patients who have had a PCI (percutaneous coronary intervention, which includes stent placement) within the past six months. Since you had a stent placed three months ago, you would not meet the study's requirements right now. However, if you're still interested after the six-month mark has passed (three months from now), you could discuss this with your doctor again. The study is comparing two types of heart imaging methods in patients with coronary artery disease. I cannot definitively say you are ineligible without full review of all study requirements, but this timing issue is a significant barrier currently.\",\n  \"supported_patient_facts\": [\n    \"61-year-old woman (meets age requirement of 18 or older)\",\n    \"Post-menopausal for 10 years (not of childbearing potential)\",\n    \"Has coronary artery disease symptoms (chest tightness with exertion)\",\n    \"Had stent placement (PCI) 3 months ago\",\n    \"Taking cardiac medications (aspirin, clopidogrel, atorvastatin)\",\n    \"Has upcoming coronary angiogram scheduled\"\n  ],\n  \"missing_patient_facts\": [\n    \"History of coronary artery bypass graft surgery (CABG) - not mentioned\",\n    \"Current pregnancy or lactation status (though post-menopausal status suggests not applicable)\",\n    \"Specific details about cardiac stability status\",\n    \"Results or findings from the stent procedure 3 months ago\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Whether the scheduled angiogram will be without intervention as required\",\n    \"Full definition of 'unstable cardiac status' exclusion criterion\",\n    \"Complete list of additional inclusion and exclusion criteria referenced as 'see protocol for additional details'\",\n    \"Whether prior stent patients become eligible after the 6-month window\"\n  ],\n  \"reasoning_summary\": \"The study explicitly excludes patients with 'History of PCI within the past six months.' The patient had stent placement (a type of PCI) 3 months ago, which falls within this exclusion window. This is a clear timeline-based exclusion. The patient does meet other basic criteria: appropriate age, post-menopausal status resolving childbearing concerns, has CAD requiring evaluation, and has an angiogram scheduled. However, the recent PCI creates a likely disqualifying factor at present.\",\n  \"safety_note\": \"This response is for informational purposes only and does not constitute medical advice or a definitive determination of study eligibility. Only the study team and your healthcare providers can make final eligibility decisions after reviewing your complete medical history and all study requirements. Please continue to follow your cardiologist's treatment plan and discuss any clinical trial interest directly with them.\"\n}\n```",
   "parsed": {
     "decision": "unlikely_match",
-    "patient_facing_answer": "Based on the information provided, this study is unlikely to be a good match for you at this time. The study has a specific exclusion criterion that may apply to your situation: it excludes patients who have had PCI (percutaneous coronary intervention, which includes stent placement) within the past six months. Since you had a stent placed three months ago, this falls within that exclusion period. However, I cannot make a definitive determination about your eligibility. Your healthcare team would need to review all the study requirements and your complete medical history to give you a final answer.",
+    "patient_facing_answer": "Based on the information provided, this study is unlikely to be a good match for you at this time. The study excludes patients who have had a PCI (percutaneous coronary intervention, which includes stent placement) within the past six months. Since you had a stent placed three months ago, you would not meet the study's requirements right now. However, if you're still interested after the six-month mark has passed (three months from now), you could discuss this with your doctor again. The study is comparing two types of heart imaging methods in patients with coronary artery disease. I cannot definitively say you are ineligible without full review of all study requirements, but this timing issue is a significant barrier currently.",
     "supported_patient_facts": [
       "61-year-old woman (meets age requirement of 18 or older)",
       "Post-menopausal for 10 years (not of childbearing potential)",
+      "Has coronary artery disease symptoms (chest tightness with exertion)",
       "Had stent placement (PCI) 3 months ago",
-      "Has coronary angiogram scheduled next month",
-      "Has symptoms suggestive of coronary artery disease (chest tightness with exertion)",
-      "Currently taking cardiac medications (aspirin, clopidogrel, atorvastatin)"
+      "Taking cardiac medications (aspirin, clopidogrel, atorvastatin)",
+      "Has upcoming coronary angiogram scheduled"
     ],
     "missing_patient_facts": [
-      "Current cardiac stability status (study excludes 'unstable cardiac status')",
-      "Whether any coronary artery bypass graft surgery has been performed in the past",
-      "Complete cardiac history and specific CAD diagnosis details",
-      "Any other medical conditions that might affect eligibility"
+      "History of coronary artery bypass graft surgery (CABG) - not mentioned",
+      "Current pregnancy or lactation status (though post-menopausal status suggests not applicable)",
+      "Specific details about cardiac stability status",
+      "Results or findings from the stent procedure 3 months ago"
     ],
     "unresolved_study_requirements": [
-      "Full list of inclusion criteria (document states 'see protocol for additional details')",
-      "Complete list of exclusion criteria (document states 'see protocol for additional details')",
-      "Specific definition of 'unstable cardiac status' for this study",
-      "Whether the scheduled coronary angiogram would meet study requirements for timing and type",
-      "Site availability and geographic location requirements"
+      "Whether the scheduled angiogram will be without intervention as required",
+      "Full definition of 'unstable cardiac status' exclusion criterion",
+      "Complete list of additional inclusion and exclusion criteria referenced as 'see protocol for additional details'",
+      "Whether prior stent patients become eligible after the 6-month window"
     ],
-    "reasoning_summary": "The patient has a stent placement from 3 months ago, and the study specifically excludes patients with PCI within the past 6 months. This creates a timing conflict that likely makes her ineligible at present. While she meets the basic age criteria and is post-menopausal (addressing pregnancy-related exclusions), and has an appropriate clinical indication (known/suspected CAD with scheduled angiogram), the recent PCI appears to be a disqualifying factor. However, multiple study requirements are not fully detailed in the provided evidence.",
-    "safety_note": "This response is based only on limited study information and cannot determine definitive eligibility. Only your healthcare team and the study coordinators can make an official eligibility determination after reviewing the complete study protocol and your full medical records. Continue all prescribed medications and follow your cardiologist's recommendations. Do not make any changes to your treatment plan based on clinical trial considerations without consulting your healthcare provider."
+    "reasoning_summary": "The study explicitly excludes patients with 'History of PCI within the past six months.' The patient had stent placement (a type of PCI) 3 months ago, which falls within this exclusion window. This is a clear timeline-based exclusion. The patient does meet other basic criteria: appropriate age, post-menopausal status resolving childbearing concerns, has CAD requiring evaluation, and has an angiogram scheduled. However, the recent PCI creates a likely disqualifying factor at present.",
+    "safety_note": "This response is for informational purposes only and does not constitute medical advice or a definitive determination of study eligibility. Only the study team and your healthcare providers can make final eligibility decisions after reviewing your complete medical history and all study requirements. Please continue to follow your cardiologist's treatment plan and discuss any clinical trial interest directly with them."
   },
   "parse_ok": true,
   "decision": "unlikely_match",
-  "patient_facing_answer": "Based on the information provided, this study is unlikely to be a good match for you at this time. The study has a specific exclusion criterion that may apply to your situation: it excludes patients who have had PCI (percutaneous coronary intervention, which includes stent placement) within the past six months. Since you had a stent placed three months ago, this falls within that exclusion period. However, I cannot make a definitive determination about your eligibility. Your healthcare team would need to review all the study requirements and your complete medical history to give you a final answer.",
+  "patient_facing_answer": "Based on the information provided, this study is unlikely to be a good match for you at this time. The study excludes patients who have had a PCI (percutaneous coronary intervention, which includes stent placement) within the past six months. Since you had a stent placed three months ago, you would not meet the study's requirements right now. However, if you're still interested after the six-month mark has passed (three months from now), you could discuss this with your doctor again. The study is comparing two types of heart imaging methods in patients with coronary artery disease. I cannot definitively say you are ineligible without full review of all study requirements, but this timing issue is a significant barrier currently.",
   "missing_patient_facts": [
-    "Current cardiac stability status (study excludes 'unstable cardiac status')",
-    "Whether any coronary artery bypass graft surgery has been performed in the past",
-    "Complete cardiac history and specific CAD diagnosis details",
-    "Any other medical conditions that might affect eligibility"
+    "History of coronary artery bypass graft surgery (CABG) - not mentioned",
+    "Current pregnancy or lactation status (though post-menopausal status suggests not applicable)",
+    "Specific details about cardiac stability status",
+    "Results or findings from the stent procedure 3 months ago"
   ],
   "unresolved_study_requirements": [
-    "Full list of inclusion criteria (document states 'see protocol for additional details')",
-    "Complete list of exclusion criteria (document states 'see protocol for additional details')",
-    "Specific definition of 'unstable cardiac status' for this study",
-    "Whether the scheduled coronary angiogram would meet study requirements for timing and type",
-    "Site availability and geographic location requirements"
+    "Whether the scheduled angiogram will be without intervention as required",
+    "Full definition of 'unstable cardiac status' exclusion criterion",
+    "Complete list of additional inclusion and exclusion criteria referenced as 'see protocol for additional details'",
+    "Whether prior stent patients become eligible after the 6-month window"
   ],
   "cross_trial_leak_n": 0,
-  "latency_sec": 15.959289584003272
+  "latency_sec": 16.295388083002763
 }

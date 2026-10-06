@@ -461,15 +461,13 @@ def _answer_blob(d: Dict[str, Any]) -> str:
 
 
 def _selected_passages_text(d: Dict[str, Any]) -> str:
+    # Full view (2026-10-06): the judge sees ALL selected-trial text the generator saw. The earlier view (first 6
+    # passages, 700 chars each) hid later criteria and produced false leak flags (author review of the 10 flags).
     p = d.get("passages")
+    sel = str(d.get("selected_doc") or d.get("reference_trial") or "")
     if isinstance(p, list) and p:
-        rows = []
-        for x in p[:6]:
-            if isinstance(x, dict):
-                rows.append(
-                    f"[{x.get('section', '')}] "
-                    f"{_truncate(str(x.get('passage_text', '')), 700)}"
-                )
+        rows = [f"[{x.get('section', '')}] {x.get('passage_text', '')}" for x in p
+                if isinstance(x, dict) and (not sel or str(x.get("doc_id", sel)) == sel)]
         if rows:
             return "\n".join(rows)
     ev = d.get("evidence")

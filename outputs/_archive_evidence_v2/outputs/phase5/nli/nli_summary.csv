@@ -1,0 +1,13 @@
+metric,value
+nli_checkpoint,DeBERTa-v3-large-mnli-fever-anli-ling-wanli
+chosen_threshold,0.95
+dev_benign_drop_at_T,0.088
+n_dev_claims,68
+evidence,complete-eligibility evidence (2026-10-06 re-run); selected premise = all text the generator saw
+consensus_leaks_total,10
+consensus_leaks_in_rejected_outputs,4 (no parseable claims; format check rejects them)
+consensus_leaks_redacted,4 of 6 parseable
+per_claim_drop_overall,0.121 (518/4267)
+per_claim_drop_accept_regime,0.126 (147/1166)
+per_claim_drop_abstain_regime,0.120 (371/3101)
+interpretation,removes 4/6 parseable consensus leaks at ~12% per-claim utility cost

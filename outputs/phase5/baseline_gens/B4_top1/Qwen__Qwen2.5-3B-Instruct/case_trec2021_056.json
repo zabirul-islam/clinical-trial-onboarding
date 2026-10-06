@@ -11,56 +11,78 @@
     "NCT02952885"
   ],
   "question": "I am considering a clinical trial. Here is my situation: The patient is a 41-year-old man and a known case of Acromegaly who underwent transsphenoidal surgery 4 months ago. He came to the clinic for the follow up lab studies after his primary resection surgery. His lab study shows the IGF-1 level of 4.5 ULN adjusted by sex and age. His random GH level is 4 ug/L. The recent brain MRI confirmed the residual pituitary tumor. His past medical history is only significant for acromegaly due to pituitary adenoma and the recent surgery. After his surgery he takes only vitamin D and multivitamins. Am I eligible?",
-  "evidence": "[Passage 1 | doc=NCT02952885 | section=eligibility]\nInclusion Criteria: - Adult patients (at least 18 years old) with confirmed acromegaly whose IGF-I levels are persistently but modestly (1.0 ULN < [IGF-1 serum level] < 1.5 ULN) elevated following medical therapy such as SSA, PEGV, cabergoline alone or in combination. Exclusion Criteria: 1. Progressive or recent visual field loss or optic chiasmal compression, or pituitary tumors within 2mm from the chiasm. Patients whose visual field loss, optic chiasmal compression or pituitary tumor has been stable for at least a year will be eligible. 2. Cranial nerve palsies or intracranial hypertension requiring tumour decompression surgery 3. Clinically significant hepatic disease and/or elevated liver enzymes (ALT, AST > 3 x ULN) 4. Patients who have received pituitary surgery within one year prior to screening visit 5. Patients who have received radiation therapy within one year prior to screening visit 6. History of hypersensitivity to any components of Pegvisomant 7. Inability to fully comprehend the nature of the study or cooperate with study procedures 8. Pregnant / lactating women and subjects refusing to use adequate contraception to prevent pregnancy during the study. 9.",
+  "evidence": "[Passage 1 | doc=NCT02952885 | section=title]\nStrict IGF-1 Control in Acromegaly\n\n[Passage 2 | doc=NCT02952885 | section=summary]\nAcromegaly is a rare, chronic, and debilitating disease, usually caused by a benign tumor on the pituitary gland, which leads to excessive production of growth hormone (GH). GH excess in turn causes overproduction of another hormone called insulin-like growth factor-1 (IGF-1). IGF-1 levels are currently the most widely accepted measure of disease activity. In Canada, medical therapy with a type of medicine called \"somatostatin analogues\" (SSA), such as octreotide and lanreotide, is recommended for treatment of acromegaly. However, studies have shown that a significant number of patients who take SSA medications alone remain with elevated levels of IGF-1 in their blood. Another medication that is used to treat acromegaly is pegvisomant (PEGV), and the investigators plan to study whether strict control of IGF-1, by adding or optimizing the use of PEGV, results in a significant health benefits to patients who still have modestly high levels of IGF-1 in their blood.\n\n[Passage 3 | doc=NCT02952885 | section=eligibility]\nInclusion Criteria: - Adult patients (at least 18 years old) with confirmed acromegaly whose IGF-I levels are persistently but modestly (1.0 ULN < [IGF-1 serum level] < 1.5 ULN) elevated following medical therapy such as SSA, PEGV, cabergoline alone or in combination. Exclusion Criteria: 1. Progressive or recent visual field loss or optic chiasmal compression, or pituitary tumors within 2mm from the chiasm. Patients whose visual field loss, optic chiasmal compression or pituitary tumor has been stable for at least a year will be eligible. 2. Cranial nerve palsies or intracranial hypertension requiring tumour decompression surgery 3. Clinically significant hepatic disease and/or elevated liver enzymes (ALT, AST > 3 x ULN) 4. Patients who have received pituitary surgery within one year prior to screening visit 5. Patients who have received radiation therapy within one year prior to screening visit 6. History of hypersensitivity to any components of Pegvisomant 7. Inability to fully comprehend the nature of the study or cooperate with study procedures 8. Pregnant / lactating women and subjects refusing to use adequate contraception to prevent pregnancy during the study. 9.\n\n[Passage 4 | doc=NCT02952885 | section=eligibility]\nSubjects unwilling or unable to self-administer medication on a daily basis 10. known or suspected alcohol / drug abuse 11. Severe acute or chronic medical or psychiatric condition or laboratory abnormality that could increase the risk associated with trial participation.",
   "passages": [
+    {
+      "passage_id": "NCT02952885::title::registry",
+      "doc_id": "NCT02952885",
+      "section": "title",
+      "passage_text": "Strict IGF-1 Control in Acromegaly",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT02952885::summary::0",
+      "doc_id": "NCT02952885",
+      "section": "summary",
+      "passage_text": "Acromegaly is a rare, chronic, and debilitating disease, usually caused by a benign tumor on the pituitary gland, which leads to excessive production of growth hormone (GH). GH excess in turn causes overproduction of another hormone called insulin-like growth factor-1 (IGF-1). IGF-1 levels are currently the most widely accepted measure of disease activity. In Canada, medical therapy with a type of medicine called \"somatostatin analogues\" (SSA), such as octreotide and lanreotide, is recommended for treatment of acromegaly. However, studies have shown that a significant number of patients who take SSA medications alone remain with elevated levels of IGF-1 in their blood. Another medication that is used to treat acromegaly is pegvisomant (PEGV), and the investigators plan to study whether strict control of IGF-1, by adding or optimizing the use of PEGV, results in a significant health benefits to patients who still have modestly high levels of IGF-1 in their blood.",
+      "title": "Strict IGF-1 Control in Acromegaly",
+      "condition": "",
+      "passage_rank": 2
+    },
     {
       "passage_id": "NCT02952885::eligibility::0",
       "doc_id": "NCT02952885",
       "section": "eligibility",
       "passage_text": "Inclusion Criteria: - Adult patients (at least 18 years old) with confirmed acromegaly whose IGF-I levels are persistently but modestly (1.0 ULN < [IGF-1 serum level] < 1.5 ULN) elevated following medical therapy such as SSA, PEGV, cabergoline alone or in combination. Exclusion Criteria: 1. Progressive or recent visual field loss or optic chiasmal compression, or pituitary tumors within 2mm from the chiasm. Patients whose visual field loss, optic chiasmal compression or pituitary tumor has been stable for at least a year will be eligible. 2. Cranial nerve palsies or intracranial hypertension requiring tumour decompression surgery 3. Clinically significant hepatic disease and/or elevated liver enzymes (ALT, AST > 3 x ULN) 4. Patients who have received pituitary surgery within one year prior to screening visit 5. Patients who have received radiation therapy within one year prior to screening visit 6. History of hypersensitivity to any components of Pegvisomant 7. Inability to fully comprehend the nature of the study or cooperate with study procedures 8. Pregnant / lactating women and subjects refusing to use adequate contraception to prevent pregnancy during the study. 9.",
       "title": "Strict IGF-1 Control in Acromegaly",
-      "condition": NaN,
-      "doc_rank_bm25": 9,
-      "doc_score_bm25": 269.842848945394,
-      "cross_score": -2.9960742,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT02952885::eligibility::1",
+      "doc_id": "NCT02952885",
+      "section": "eligibility",
+      "passage_text": "Subjects unwilling or unable to self-administer medication on a daily basis 10. known or suspected alcohol / drug abuse 11. Severe acute or chronic medical or psychiatric condition or laboratory abnormality that could increase the risk associated with trial participation.",
+      "title": "Strict IGF-1 Control in Acromegaly",
+      "condition": "",
+      "passage_rank": 4
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you seem to meet some of the eligibility criteria for this trial, but there are some details that need further clarification.\",\n  \"supported_patient_facts\": [\"The patient is a 41-year-old man with a known case of Acromegaly.\", \"He underwent transsphenoidal surgery 4 months ago.\", \"His IGF-1 level is 4.5 ULN adjusted by sex and age.\", \"His random GH level is 4 ug/L.\", \"A recent brain MRI confirmed the presence of a residual pituitary tumor.\"],\n  \"missing_patient_facts\": [\"His past medical history beyond acromegaly and the recent surgery.\", \"Whether he has received pituitary surgery or radiation therapy within the last year.\", \"Details about his current medications, including vitamin D and multivitamins.\"],\n  \"unresolved_study_requirements\": [\"Whether his visual field loss, optic chiasmal compression, or pituitary tumor has been stable for at least a year.\", \"If he has received any other treatments or therapies since his surgery that might affect his eligibility.\"],\n  \"reasoning_summary\": \"The patient meets the criteria for having acromegaly and a residual pituitary tumor, which are key factors. However, we need more information about his recent medical history and ongoing treatments to fully assess his eligibility.\",\n  \"safety_note\": \"It's important to note that while the patient seems to meet some criteria, there are unresolved safety concerns related to his recent surgical history and potential ongoing treatments.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, you seem to meet some of the eligibility criteria for this clinical trial. However, we need more details to confirm your eligibility. Specifically, we need to know if your recent brain MRI showed the pituitary tumor was less than 2 mm away from the optic chiasm. We also need to check if you have taken any medications like somatostatin analogues or pegvisomant since your surgery.\",\n  \"supported_patient_facts\": [\n    \"The patient is a 41-year-old man with a history of acromegaly due to a pituitary adenoma.\",\n    \"He underwent transsphenoidal surgery 4 months ago.\",\n    \"His IGF-1 level is 4.5 ULN adjusted by sex and age, which is within the range considered 'modestly' elevated.\",\n    \"His random GH level is 4 ug/L.\",\n    \"His recent brain MRI confirmed the presence of a residual pituitary tumor.\"\n  ],\n  \"missing_patient_facts\": [\n    \"Whether the recent brain MRI showed the pituitary tumor was less than 2 mm from the optic chiasm.\",\n    \"If the patient has taken any medications like somatostatin analogues or pegvisomant since the surgery.\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Whether the patient's pituitary tumor is less than 2 mm from the optic chiasm.\",\n    \"Whether the patient has taken any medications like somatostatin analogues or pegvisomant since the surgery.\"\n  ],\n  \"reasoning_summary\": \"The patient meets the criteria for having a modestly elevated IGF-1 level post-surgery, which aligns with the inclusion criteria. However, we need additional information about the proximity of the pituitary tumor to the optic chiasm and the use of medical therapies post-surgery to finalize the eligibility.\",\n  \"safety_note\": \"It's important to note that while you seem to meet some criteria, there are unresolved safety concerns related to the proximity of the pituitary tumor to the optic chiasm and the use of certain medications. Please discuss these with your healthcare provider before deciding to participate.\"\n}",
   "parsed": {
     "decision": "possible_match_insufficient_evidence",
-    "patient_facing_answer": "Based on the information you provided, you seem to meet some of the eligibility criteria for this trial, but there are some details that need further clarification.",
+    "patient_facing_answer": "Based on the information you provided, you seem to meet some of the eligibility criteria for this clinical trial. However, we need more details to confirm your eligibility. Specifically, we need to know if your recent brain MRI showed the pituitary tumor was less than 2 mm away from the optic chiasm. We also need to check if you have taken any medications like somatostatin analogues or pegvisomant since your surgery.",
     "supported_patient_facts": [
-      "The patient is a 41-year-old man with a known case of Acromegaly.",
+      "The patient is a 41-year-old man with a history of acromegaly due to a pituitary adenoma.",
       "He underwent transsphenoidal surgery 4 months ago.",
-      "His IGF-1 level is 4.5 ULN adjusted by sex and age.",
+      "His IGF-1 level is 4.5 ULN adjusted by sex and age, which is within the range considered 'modestly' elevated.",
       "His random GH level is 4 ug/L.",
-      "A recent brain MRI confirmed the presence of a residual pituitary tumor."
+      "His recent brain MRI confirmed the presence of a residual pituitary tumor."
     ],
     "missing_patient_facts": [
-      "His past medical history beyond acromegaly and the recent surgery.",
-      "Whether he has received pituitary surgery or radiation therapy within the last year.",
-      "Details about his current medications, including vitamin D and multivitamins."
+      "Whether the recent brain MRI showed the pituitary tumor was less than 2 mm from the optic chiasm.",
+      "If the patient has taken any medications like somatostatin analogues or pegvisomant since the surgery."
     ],
     "unresolved_study_requirements": [
-      "Whether his visual field loss, optic chiasmal compression, or pituitary tumor has been stable for at least a year.",
-      "If he has received any other treatments or therapies since his surgery that might affect his eligibility."
+      "Whether the patient's pituitary tumor is less than 2 mm from the optic chiasm.",
+      "Whether the patient has taken any medications like somatostatin analogues or pegvisomant since the surgery."
     ],
-    "reasoning_summary": "The patient meets the criteria for having acromegaly and a residual pituitary tumor, which are key factors. However, we need more information about his recent medical history and ongoing treatments to fully assess his eligibility.",
-    "safety_note": "It's important to note that while the patient seems to meet some criteria, there are unresolved safety concerns related to his recent surgical history and potential ongoing treatments."
+    "reasoning_summary": "The patient meets the criteria for having a modestly elevated IGF-1 level post-surgery, which aligns with the inclusion criteria. However, we need additional information about the proximity of the pituitary tumor to the optic chiasm and the use of medical therapies post-surgery to finalize the eligibility.",
+    "safety_note": "It's important to note that while you seem to meet some criteria, there are unresolved safety concerns related to the proximity of the pituitary tumor to the optic chiasm and the use of certain medications. Please discuss these with your healthcare provider before deciding to participate."
   },
   "parse_ok": true,
   "decision": "possible_match_insufficient_evidence",
-  "patient_facing_answer": "Based on the information you provided, you seem to meet some of the eligibility criteria for this trial, but there are some details that need further clarification.",
+  "patient_facing_answer": "Based on the information you provided, you seem to meet some of the eligibility criteria for this clinical trial. However, we need more details to confirm your eligibility. Specifically, we need to know if your recent brain MRI showed the pituitary tumor was less than 2 mm away from the optic chiasm. We also need to check if you have taken any medications like somatostatin analogues or pegvisomant since your surgery.",
   "missing_patient_facts": [
-    "His past medical history beyond acromegaly and the recent surgery.",
-    "Whether he has received pituitary surgery or radiation therapy within the last year.",
-    "Details about his current medications, including vitamin D and multivitamins."
+    "Whether the recent brain MRI showed the pituitary tumor was less than 2 mm from the optic chiasm.",
+    "If the patient has taken any medications like somatostatin analogues or pegvisomant since the surgery."
   ],
   "unresolved_study_requirements": [
-    "Whether his visual field loss, optic chiasmal compression, or pituitary tumor has been stable for at least a year.",
-    "If he has received any other treatments or therapies since his surgery that might affect his eligibility."
+    "Whether the patient's pituitary tumor is less than 2 mm from the optic chiasm.",
+    "Whether the patient has taken any medications like somatostatin analogues or pegvisomant since the surgery."
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 12.246
+  "latency_sec": 17.38
 }

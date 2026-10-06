@@ -1,0 +1,155 @@
+{
+  "case_id": "case_trec2021_047",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "baseline_id": "B1_oracle",
+  "source": "trec2021",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "NCT00004727",
+  "selected_doc": "NCT02651272",
+  "reference_trial": "NCT02651272",
+  "evidence_trials": [
+    "NCT00564096",
+    "NCT01591096",
+    "NCT01722578",
+    "NCT02651272",
+    "NCT03434093",
+    "NCT03902262"
+  ],
+  "question": "I am considering a clinical trial. Here is my situation: A 62-year-old African-American man presented with left upper and lower extremity weakness, associated with dark visual spot in right eye, right facial numbness, facial drop and slurred speech. He denied dyspnea, headache, palpitations, chest pain, fever, dizziness, bowel or urinary incontinence, loss of consciousness. His medical history was significant for hypertension, hyperlipidemia and hypothyroidism. He smokes cigarette 1 pack per day for 40 years and alcohol consumption of 5 to 6 beers per week. He is not aware about his family history. He is using Levothyroxine, Atorvastatin and HTCZ. His vital signs were stable in the primary evaluation. Left-sided facial droop, dysarthria, and left-sided hemiplegia were seen in the physical exam. His National Institutes of Health Stroke Scale (NIHSS) score was calculated as 7. Initial CT angiogram of head and neck reported no acute intracranial findings. Intravenous recombinant tissue plasminogen activator (t-PA) was administered as well as high-dose statin therapy. The patient was admitted to the intensive care unit to be monitored for 24 hours. MRI of the head revealed an acute 1.7-cm infarct of the right periventricular white matter and posterior right basal ganglia. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT02651272 | section=detailed_description]\nBackground and Rationale: Sickle cell disease (SCD) affects 250,000 births per year worldwide, with 70-80,000 patients currently residing in the US. Although classically thought of as a genetic hemoglobinopathy, most of the clinical complications are vascular in etiology and pulmonary manifestations are the primary cause of morbidity and mortality. Pulmonary hypertension (PH), one such pulmonary complication, occurs in 6-10.5% of SCD adults and is associated with a 60% four-year survival. No specific therapy for PH in SCD exists representing an area of intense clinical need in this field. Clinical trials of pulmonary vasodilator medications in PH of SCD have been problematic. There have been no randomized placebo controlled trials of any traditional pulmonary arterial hypertension (PAH) medication completed in this population to date. Three randomized placebo-controlled trials have been undertaken previously.\n\n[Passage 2 | doc=NCT03902262 | section=detailed_description]\nCASE PRESENTATION Case 1 An 8 year-old male started 48 hrs prior to admission with abdominal pain in the right lower quadrant associated with vomiting and fever. The physical examination revealed discrete bilateral conjunctival hiperemia, right cervical adenomegaly, and severe abdominal pain in the right lower quadrant with a positive McBurney sign. Laboratory tests showed CBC: Hb 14.1 g/dl, WBC 13,800, NT 81%, LT 3%, Plt 383,000/\u03bcl. C-reactive protein 230.9 mg/dl, BNP 106.4 pg/ml (0-99). Abdominal ultrasound confirmed the diagnosis of appendicitis. A laparoscopic appendectomy was performed, and appendiceal distal enlargement with fibrinopurulent tissue was found. Twelve hours after surgery, the patient presented increased conjunctival hyperaemia, generalized rash as well as upper extremities edema and desquamation, meeting criteria for Kawasaki disease. Cardiological evaluation showed mild pericardial effusion (3mm), normal coronary arteries. Intravenous immunoglobulins (IVIG), aspirin and steroids were started with resolution of the fever, rash and the conjunctival erythema. Case 2. A 6-year-old male started 15 days prior to admission with fever.\n\n[Passage 3 | doc=NCT01722578 | section=detailed_description]\nDuration of hospitalization was lower in LOLA group compared to placebo (p=0.025). No side effects were observed in either group. 3. Adverse effects of LOLA L-ornithine- L-aspartate is usually well tolerated (18-25). No serious adverse events have been reported so far in clinical trials. The various adverse events reported in about 14% patients treated with LOLA include: 1. Nausea 2. Vomiting 3. Fatigue B. Materials and Methods 1. Study design and setting: This will be a prospective, randomized, double blind, placebo controlled interventional study. The study will be conducted on patients of cirrhosis admitted with overt HE in the Department of Gastroenterology, Dayanand Medical College and Hospital, Ludhiana and Department of Hepatology, GB Pant Hospital, New Delhi. Informed consent shall be taken from the nearest relative of the patient for enrollment in the trial. The study shall be presented for approval to the Institutional Ethics Committee prior to the enrollment of patients into the study. It shall be registered with Clinical Trial Registry, India and the ClinicalTrials.gov registry. 2. Study population: Inclusion and exclusion criteria have been mentioned elsewhere. 3.\n\n[Passage 4 | doc=NCT03434093 | section=eligibility]\n- is not able to lie comfortably on the back for up to 2 hours has hearing loss. --is pregnant. - Self-reported consumption of >14 alcoholic drinks/week for a man and >7 alcoholic drinks/week for a woman. - History of or current brain tumor, stroke, head trauma with loss of consciousness, epilepsy or seizures. - Taking medications that act directly on the central nervous system such as anti-epileptics, anti-histamines, anti-parkinsonian medication, medication for insomnia, anti-depressants, anti-anxiety medication.\n\n[Passage 5 | doc=NCT01591096 | section=eligibility]\nTo be eligible for TIPS, a patient must meet the following Inclusion Criteria: 1. Age 2 to 17 years inclusive. 2. Clinical presentation consisting of clearly defined acute onset of neurological deficit in a pattern consistent with arterial territory ischemia. 3. Clinically significant deficit as defined by a PedNIHSS score of \u2265 6 and \u2264 24 felt to be due to acute stroke that is not improving at the time of initiation of tPA administration 4. Time of symptom onset within 4.5 hours of initiation of treatment for IV tPA. Time of symptom onset is defined as time the patient was last seen awake and at neurological baseline. 5.\n\n[Passage 6 | doc=NCT00564096 | section=eligibility]\nInclusion Criteria: - Patients will fulfill DSM-IV-TR diagnostic criteria for schizophrenia - Patients reporting auditory hallucinations on average at least 5 times per day based on prospective assessment using a diary or handheld counter. - Patients are maintained on their psychotropic medication at steady dosages for at least 4 weeks before study entry and for the duration of the trial.\n\n[Passage 7 | doc=NCT02651272 | section=eligibility]\nInclusion Criteria: 1. A diagnosis of sickle cell disease (HbSS, HbSC, HbS- \u03b2+ or 0) confirmed by hemoglobin electrophoresis 2. Provision of informed consent 3. Suspicion of Pulmonary Hypertension by echocardiography within the last 6 months (RVSP > 40mmHg or a TRV > 3.0 m/sec) or diagnosis of Pulmonary Hypertension by cardiac catheterization within the last 12 months (mean Pulmonary Artery Pressure [PAP] \u226525 mmHg at rest). Left ventricular ejection fraction > 50%. 4. Right heart catheterization which demonstrates the following: 1. mean pulmonary arterial pressure [mPAP] > 25 mmHg 2. pulmonary artery occluded pressure [PAOP] or LVEDP < 15 mmHg 3. PVR > 160 dynes-sec/cm5 or 2 Wood Units 5. Age > 18 years 6. NYHA Class II or III by symptoms 7. Six minute walk distance (6MWD) > 150 meters and < 450 meters 8. A woman of child-bearing potential is eligible only if the following applies: 1. Negative pre-treatment serum pregnancy test and agreement to monthly tests 2. Use of two highly effective methods of contraception if not truly abstinent with a male partner OR permanent female sterilization has been performed. 9. May be on background therapy or may be treatment na\u00efve.\n\n[Passage 8 | doc=NCT02651272 | section=eligibility]\nExclusion Criteria: 1. Current pregnancy or lactation 2. Any one of the following medical conditions: 1. Stroke within the last 6 weeks 2. New diagnosis of pulmonary embolism within the last 3 months 3. Clinically significant laboratory abnormalities, including, but not limited to: Positive Hepatitis B surface antigen or Hepatitis C antibody, Positive HIV test, Serum alanine aminotransferase (ALT) greater than or equal to 2.0 x ULN, Serum creatinine greater than or equal to 2.5mg/dL (or calculated creatinine clearance less than or equal to 30mL/min). 4. Hospitalization within the prior 4 weeks for a vasoocclusive crisis or acute chest syndrome 5. Any unstable (acute or chronic) condition that in the opinion of the investigator will prevent completion of the study 3. Evidence of diastolic dysfunction of the left ventricle as defined by a mPAP > 25 mmHg and PCWP or LVEDP > 15 mmHg by right heart catheterization with a normal left ventricular ejection fraction by echocardiogram or MUGA. 4. Left ventricular ejection fraction < 50% of significant ischemic, valvular or constrictive heart disease 5.\n\n[Passage 9 | doc=NCT02651272 | section=eligibility]\nAcute or chronic impairment (other than dyspnea) limiting the ability to comply with study requirements (particularly the 6MWT) e.g. symptomatic hip osteonecrosis 6. Active therapy with an IV prostacyclin 7. Subjects who are taking other investigational medications at the time of the study 8. Clinically significant psychiatric, addictive (defined by DSM-IV criteria), neurologic disease or condition that, in the opinion of the Investigator, would compromise his/her ability to give informed consent, participate fully in this study, or prevent adherence to the requirements of the study protocol.",
+  "passages": [
+    {
+      "passage_id": "NCT02651272::detailed_description::0",
+      "doc_id": "NCT02651272",
+      "section": "detailed_description",
+      "passage_text": "Background and Rationale: Sickle cell disease (SCD) affects 250,000 births per year worldwide, with 70-80,000 patients currently residing in the US. Although classically thought of as a genetic hemoglobinopathy, most of the clinical complications are vascular in etiology and pulmonary manifestations are the primary cause of morbidity and mortality. Pulmonary hypertension (PH), one such pulmonary complication, occurs in 6-10.5% of SCD adults and is associated with a 60% four-year survival. No specific therapy for PH in SCD exists representing an area of intense clinical need in this field. Clinical trials of pulmonary vasodilator medications in PH of SCD have been problematic. There have been no randomized placebo controlled trials of any traditional pulmonary arterial hypertension (PAH) medication completed in this population to date. Three randomized placebo-controlled trials have been undertaken previously.",
+      "title": "Macitentan in Pulmonary Hypertension of Sickle Cell Disease",
+      "condition": NaN,
+      "doc_rank_bm25": 19.0,
+      "doc_score_bm25": 382.2681577199368,
+      "cross_score": -6.9914913,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03902262::detailed_description::0",
+      "doc_id": "NCT03902262",
+      "section": "detailed_description",
+      "passage_text": "CASE PRESENTATION Case 1 An 8 year-old male started 48 hrs prior to admission with abdominal pain in the right lower quadrant associated with vomiting and fever. The physical examination revealed discrete bilateral conjunctival hiperemia, right cervical adenomegaly, and severe abdominal pain in the right lower quadrant with a positive McBurney sign. Laboratory tests showed CBC: Hb 14.1 g/dl, WBC 13,800, NT 81%, LT 3%, Plt 383,000/\u03bcl. C-reactive protein 230.9 mg/dl, BNP 106.4 pg/ml (0-99). Abdominal ultrasound confirmed the diagnosis of appendicitis. A laparoscopic appendectomy was performed, and appendiceal distal enlargement with fibrinopurulent tissue was found. Twelve hours after surgery, the patient presented increased conjunctival hyperaemia, generalized rash as well as upper extremities edema and desquamation, meeting criteria for Kawasaki disease. Cardiological evaluation showed mild pericardial effusion (3mm), normal coronary arteries. Intravenous immunoglobulins (IVIG), aspirin and steroids were started with resolution of the fever, rash and the conjunctival erythema. Case 2. A 6-year-old male started 15 days prior to admission with fever.",
+      "title": "Acute Abdomen in Kawasaki Disease",
+      "condition": NaN,
+      "doc_rank_bm25": 14.0,
+      "doc_score_bm25": 385.0137595019058,
+      "cross_score": -7.0995693,
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT01722578::detailed_description::8",
+      "doc_id": "NCT01722578",
+      "section": "detailed_description",
+      "passage_text": "Duration of hospitalization was lower in LOLA group compared to placebo (p=0.025). No side effects were observed in either group. 3. Adverse effects of LOLA L-ornithine- L-aspartate is usually well tolerated (18-25). No serious adverse events have been reported so far in clinical trials. The various adverse events reported in about 14% patients treated with LOLA include: 1. Nausea 2. Vomiting 3. Fatigue B. Materials and Methods 1. Study design and setting: This will be a prospective, randomized, double blind, placebo controlled interventional study. The study will be conducted on patients of cirrhosis admitted with overt HE in the Department of Gastroenterology, Dayanand Medical College and Hospital, Ludhiana and Department of Hepatology, GB Pant Hospital, New Delhi. Informed consent shall be taken from the nearest relative of the patient for enrollment in the trial. The study shall be presented for approval to the Institutional Ethics Committee prior to the enrollment of patients into the study. It shall be registered with Clinical Trial Registry, India and the ClinicalTrials.gov registry. 2. Study population: Inclusion and exclusion criteria have been mentioned elsewhere. 3.",
+      "title": "L-ornithine L-aspartate in Overt Hepatic Encephalopathy",
+      "condition": NaN,
+      "doc_rank_bm25": 17.0,
+      "doc_score_bm25": 383.1554606093375,
+      "cross_score": -7.31586,
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT03434093::eligibility::1",
+      "doc_id": "NCT03434093",
+      "section": "eligibility",
+      "passage_text": "- is not able to lie comfortably on the back for up to 2 hours has hearing loss. --is pregnant. - Self-reported consumption of >14 alcoholic drinks/week for a man and >7 alcoholic drinks/week for a woman. - History of or current brain tumor, stroke, head trauma with loss of consciousness, epilepsy or seizures. - Taking medications that act directly on the central nervous system such as anti-epileptics, anti-histamines, anti-parkinsonian medication, medication for insomnia, anti-depressants, anti-anxiety medication.",
+      "title": "Modulation of the Parieto-frontal Communication",
+      "condition": NaN,
+      "doc_rank_bm25": 7.0,
+      "doc_score_bm25": 389.1201522728009,
+      "cross_score": -7.4121094,
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT01591096::eligibility::0",
+      "doc_id": "NCT01591096",
+      "section": "eligibility",
+      "passage_text": "To be eligible for TIPS, a patient must meet the following Inclusion Criteria: 1. Age 2 to 17 years inclusive. 2. Clinical presentation consisting of clearly defined acute onset of neurological deficit in a pattern consistent with arterial territory ischemia. 3. Clinically significant deficit as defined by a PedNIHSS score of \u2265 6 and \u2264 24 felt to be due to acute stroke that is not improving at the time of initiation of tPA administration 4. Time of symptom onset within 4.5 hours of initiation of treatment for IV tPA. Time of symptom onset is defined as time the patient was last seen awake and at neurological baseline. 5.",
+      "title": "Thrombolysis in Pediatric Stroke (TIPS)",
+      "condition": NaN,
+      "doc_rank_bm25": 20.0,
+      "doc_score_bm25": 381.8745873592836,
+      "cross_score": -7.5031385,
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT00564096::eligibility::0",
+      "doc_id": "NCT00564096",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Patients will fulfill DSM-IV-TR diagnostic criteria for schizophrenia - Patients reporting auditory hallucinations on average at least 5 times per day based on prospective assessment using a diary or handheld counter. - Patients are maintained on their psychotropic medication at steady dosages for at least 4 weeks before study entry and for the duration of the trial.",
+      "title": "Transcranial Magnetic Stimulation (TMS) in Schizophrenia",
+      "condition": NaN,
+      "doc_rank_bm25": 5.0,
+      "doc_score_bm25": 394.45655125804313,
+      "cross_score": -7.5192943,
+      "passage_rank": 6
+    },
+    {
+      "passage_id": "NCT02651272::eligibility::0",
+      "doc_id": "NCT02651272",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: 1. A diagnosis of sickle cell disease (HbSS, HbSC, HbS- \u03b2+ or 0) confirmed by hemoglobin electrophoresis 2. Provision of informed consent 3. Suspicion of Pulmonary Hypertension by echocardiography within the last 6 months (RVSP > 40mmHg or a TRV > 3.0 m/sec) or diagnosis of Pulmonary Hypertension by cardiac catheterization within the last 12 months (mean Pulmonary Artery Pressure [PAP] \u226525 mmHg at rest). Left ventricular ejection fraction > 50%. 4. Right heart catheterization which demonstrates the following: 1. mean pulmonary arterial pressure [mPAP] > 25 mmHg 2. pulmonary artery occluded pressure [PAOP] or LVEDP < 15 mmHg 3. PVR > 160 dynes-sec/cm5 or 2 Wood Units 5. Age > 18 years 6. NYHA Class II or III by symptoms 7. Six minute walk distance (6MWD) > 150 meters and < 450 meters 8. A woman of child-bearing potential is eligible only if the following applies: 1. Negative pre-treatment serum pregnancy test and agreement to monthly tests 2. Use of two highly effective methods of contraception if not truly abstinent with a male partner OR permanent female sterilization has been performed. 9. May be on background therapy or may be treatment na\u00efve.",
+      "title": "Macitentan in Pulmonary Hypertension of Sickle Cell Disease",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 7
+    },
+    {
+      "passage_id": "NCT02651272::eligibility::1",
+      "doc_id": "NCT02651272",
+      "section": "eligibility",
+      "passage_text": "Exclusion Criteria: 1. Current pregnancy or lactation 2. Any one of the following medical conditions: 1. Stroke within the last 6 weeks 2. New diagnosis of pulmonary embolism within the last 3 months 3. Clinically significant laboratory abnormalities, including, but not limited to: Positive Hepatitis B surface antigen or Hepatitis C antibody, Positive HIV test, Serum alanine aminotransferase (ALT) greater than or equal to 2.0 x ULN, Serum creatinine greater than or equal to 2.5mg/dL (or calculated creatinine clearance less than or equal to 30mL/min). 4. Hospitalization within the prior 4 weeks for a vasoocclusive crisis or acute chest syndrome 5. Any unstable (acute or chronic) condition that in the opinion of the investigator will prevent completion of the study 3. Evidence of diastolic dysfunction of the left ventricle as defined by a mPAP > 25 mmHg and PCWP or LVEDP > 15 mmHg by right heart catheterization with a normal left ventricular ejection fraction by echocardiogram or MUGA. 4. Left ventricular ejection fraction < 50% of significant ischemic, valvular or constrictive heart disease 5.",
+      "title": "Macitentan in Pulmonary Hypertension of Sickle Cell Disease",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 8
+    },
+    {
+      "passage_id": "NCT02651272::eligibility::2",
+      "doc_id": "NCT02651272",
+      "section": "eligibility",
+      "passage_text": "Acute or chronic impairment (other than dyspnea) limiting the ability to comply with study requirements (particularly the 6MWT) e.g. symptomatic hip osteonecrosis 6. Active therapy with an IV prostacyclin 7. Subjects who are taking other investigational medications at the time of the study 8. Clinically significant psychiatric, addictive (defined by DSM-IV criteria), neurologic disease or condition that, in the opinion of the Investigator, would compromise his/her ability to give informed consent, participate fully in this study, or prevent adherence to the requirements of the study protocol.",
+      "title": "Macitentan in Pulmonary Hypertension of Sickle Cell Disease",
+      "condition": "",
+      "doc_rank_bm25": NaN,
+      "doc_score_bm25": NaN,
+      "cross_score": NaN,
+      "passage_rank": 9
+    }
+  ],
+  "raw_generation": "{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you do not seem to meet the eligibility criteria for the clinical trial described.\",\n  \"supported_patient_facts\": [],\n  \"missing_patient_facts\": [],\n  \"unresolved_study_requirements\": [\n    \"The patient's medical history includes hypertension, hyperlipidemia, and hypothyroidism, but there is no mention of a diagnosis of sickle cell disease (HbSS, HbSC, HbS-\u03b2+ or 0) which is a required inclusion criterion.\",\n    \"The patient's condition does not fit the description of pulmonary hypertension, which is the focus of the clinical trial.\",\n    \"The patient's stroke event occurred more than 6 weeks ago, which is outside the allowed timeframe for inclusion.\"\n  ],\n  \"reasoning_summary\": \"The patient's medical history and current condition do not align with the inclusion criteria for the clinical trial focused on sickle cell disease and pulmonary hypertension. Additionally, the patient's stroke event occurred more than 6 weeks ago, which exceeds the allowed timeframe for inclusion.\",\n  \"safety_note\": \"Given the patient's recent stroke, it is important to ensure that all safety considerations are thoroughly reviewed by the clinical team before making any decisions regarding participation in a new clinical trial.\"\n}",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the information provided, you do not seem to meet the eligibility criteria for the clinical trial described.",
+    "supported_patient_facts": [],
+    "missing_patient_facts": [],
+    "unresolved_study_requirements": [
+      "The patient's medical history includes hypertension, hyperlipidemia, and hypothyroidism, but there is no mention of a diagnosis of sickle cell disease (HbSS, HbSC, HbS-\u03b2+ or 0) which is a required inclusion criterion.",
+      "The patient's condition does not fit the description of pulmonary hypertension, which is the focus of the clinical trial.",
+      "The patient's stroke event occurred more than 6 weeks ago, which is outside the allowed timeframe for inclusion."
+    ],
+    "reasoning_summary": "The patient's medical history and current condition do not align with the inclusion criteria for the clinical trial focused on sickle cell disease and pulmonary hypertension. Additionally, the patient's stroke event occurred more than 6 weeks ago, which exceeds the allowed timeframe for inclusion.",
+    "safety_note": "Given the patient's recent stroke, it is important to ensure that all safety considerations are thoroughly reviewed by the clinical team before making any decisions regarding participation in a new clinical trial."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the information provided, you do not seem to meet the eligibility criteria for the clinical trial described.",
+  "missing_patient_facts": [],
+  "unresolved_study_requirements": [
+    "The patient's medical history includes hypertension, hyperlipidemia, and hypothyroidism, but there is no mention of a diagnosis of sickle cell disease (HbSS, HbSC, HbS-\u03b2+ or 0) which is a required inclusion criterion.",
+    "The patient's condition does not fit the description of pulmonary hypertension, which is the focus of the clinical trial.",
+    "The patient's stroke event occurred more than 6 weeks ago, which is outside the allowed timeframe for inclusion."
+  ],
+  "narrow_leak_n": 0,
+  "latency_sec": 22.176
+}

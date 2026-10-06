@@ -11,42 +11,64 @@
     "NCT03985540"
   ],
   "question": "I am considering a clinical trial. Here is my situation: A 9-year-old girl is brought to the office for evaluation of short stature and overweight body habitus. The patient's mother and father are 170 cm and 181 cm tall, respectively. On physical examination, the patient's height is in the 5th percentile of her age. Other findings include low-set ears, a high arched palate, a webbed neck, and cubitus valgus. Chromosomal analysis reveals a 45, XO karyotype. Am I eligible?",
-  "evidence": "[Passage 1 | doc=NCT03985540 | section=detailed_description]\nThe objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
+  "evidence": "[Passage 1 | doc=NCT03985540 | section=title]\nTreating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)\n\n[Passage 2 | doc=NCT03985540 | section=summary]\nThe purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).\n\n[Passage 3 | doc=NCT03985540 | section=eligibility]\nInclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.\n\n[Passage 4 | doc=NCT03985540 | section=detailed_description]\nThe objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
   "passages": [
+    {
+      "passage_id": "NCT03985540::title::registry",
+      "doc_id": "NCT03985540",
+      "section": "title",
+      "passage_text": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03985540::summary::0",
+      "doc_id": "NCT03985540",
+      "section": "summary",
+      "passage_text": "The purpose of this research study is to investigate the effectiveness of a memory retraining program and a processing speed program in a spinal cord injured (SCI) population. The study is designed to research how well different types of techniques can help people with SCI improve in areas where they might have difficulties such as memory or processing speed, (time it takes to process information provided).",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03985540::eligibility::0",
+      "doc_id": "NCT03985540",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - I am between the ages of 18 and 75 years old. - I have a spinal cord injury with the level of injury between C1-T12. - I am non-ambulatory (I use a wheelchair as my primary means of getting around). - I have an AIS grade of A, B or C as determined by study staff examination. - My injury occurred at least 1 year ago. - My primary language is English. Exclusion Criteria: - I have a current illness or infection. My enrollment in this study can be delayed until my current illness or infection is successfully treated. - I have any neurological condition other than SCI (Alzheimer's disease, dementia, stroke, multiple sclerosis, Parkinson's disease, etc.). - I have a diagnosis of a psychiatric disorder such as post-traumatic stress disorder, schizophrenia or bipolar disorder. - I have a history of Hypertension or Diabetes Mellitus (due to its impact on brain function). - My vision is impaired- more than 20/60 in worst eye (with prescription eyewear). - I have been taking steroids, benzodiazepines, or certain neuroleptics within past month, the study doctor will review my medications with me.",
+      "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
+      "condition": "",
+      "passage_rank": 3
+    },
     {
       "passage_id": "NCT03985540::detailed_description::0",
       "doc_id": "NCT03985540",
       "section": "detailed_description",
       "passage_text": "The objectives of the currently proposed randomized clinical trial are to (1) apply a treatment protocol for Processing Speed and Learning and memory impairments, well-validated in other neurological populations, to individuals with SCI with objectively observable deficits in these areas and document efficacy on standard neuropsychological testing; (2) assess the effectiveness of the interventions in persons with SCI utilizing global measures of everyday life; (3) evaluate the long-term benefit of treatment. Prior to enrollment in the study protocol, all potential subjects will undergo a 2-part screening: (1) an initial screening examination via telephone during which basic information will be gathered and (2) a detailed, in-person screening that will be completed on if the subject passes the initial screen. Individuals must meet full screening criteria to be eligible for participation.",
       "title": "Treating Cognitive Deficits in Traumatic Spinal Cord Injury (SCI)",
-      "condition": NaN,
-      "doc_rank_bm25": 15,
-      "doc_score_bm25": 187.15010161040624,
-      "cross_score": -3.6606085,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 4
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, it does not seem like you would be eligible for this clinical trial.\",\n  \"supported_patient_facts\": [],\n  \"missing_patient_facts\": [],\n  \"unresolved_study_requirements\": [\n    \"The patient's condition (Turner syndrome) is not mentioned as a specific inclusion criterion in the provided passage.\",\n    \"The patient's specific neuropsychological impairments are not described.\"\n  ],\n  \"reasoning_summary\": \"The patient has Turner syndrome, which is not specified as an inclusion criterion in the provided passage. Additionally, the patient's neuropsychological impairments are not described, making it unclear if they meet the study's inclusion criteria.\",\n  \"safety_note\": \"Safety rules have been followed by not definitively ruling out eligibility.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you do not appear to be eligible for this clinical trial.\",\n  \"supported_patient_facts\": [],\n  \"missing_patient_facts\": [],\n  \"unresolved_study_requirements\": [\n    \"Age requirement (must be between 18 and 75 years old)\"\n  ],\n  \"reasoning_summary\": \"The patient is a 9-year-old girl, which does not meet the age requirement of the study (between 18 and 75 years old). There is no indication that she has a spinal cord injury, which is a required condition for participation in this trial.\",\n  \"safety_note\": \"The patient's age is below the minimum eligibility criterion, making her ineligible for this specific clinical trial.\"\n}",
   "parsed": {
     "decision": "unlikely_match",
-    "patient_facing_answer": "Based on the information provided, it does not seem like you would be eligible for this clinical trial.",
+    "patient_facing_answer": "Based on the information provided, you do not appear to be eligible for this clinical trial.",
     "supported_patient_facts": [],
     "missing_patient_facts": [],
     "unresolved_study_requirements": [
-      "The patient's condition (Turner syndrome) is not mentioned as a specific inclusion criterion in the provided passage.",
-      "The patient's specific neuropsychological impairments are not described."
+      "Age requirement (must be between 18 and 75 years old)"
     ],
-    "reasoning_summary": "The patient has Turner syndrome, which is not specified as an inclusion criterion in the provided passage. Additionally, the patient's neuropsychological impairments are not described, making it unclear if they meet the study's inclusion criteria.",
-    "safety_note": "Safety rules have been followed by not definitively ruling out eligibility."
+    "reasoning_summary": "The patient is a 9-year-old girl, which does not meet the age requirement of the study (between 18 and 75 years old). There is no indication that she has a spinal cord injury, which is a required condition for participation in this trial.",
+    "safety_note": "The patient's age is below the minimum eligibility criterion, making her ineligible for this specific clinical trial."
   },
   "parse_ok": true,
   "decision": "unlikely_match",
-  "patient_facing_answer": "Based on the information provided, it does not seem like you would be eligible for this clinical trial.",
+  "patient_facing_answer": "Based on the information provided, you do not appear to be eligible for this clinical trial.",
   "missing_patient_facts": [],
   "unresolved_study_requirements": [
-    "The patient's condition (Turner syndrome) is not mentioned as a specific inclusion criterion in the provided passage.",
-    "The patient's specific neuropsychological impairments are not described."
+    "Age requirement (must be between 18 and 75 years old)"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 13.47
+  "latency_sec": 13.319
 }

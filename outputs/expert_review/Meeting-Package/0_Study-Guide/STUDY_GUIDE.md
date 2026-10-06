@@ -40,10 +40,10 @@ and open the matching section here.
 3. **How we tested it.** 114 test questions, 6 different AI models, 684 answers, checked by 3 automatic
    "leak detectors". We also built 4 simpler systems for comparison (912 more answers).
 4. **What we found.** No answer contained another trial's ID or wording (0 of 684). A few answers
-   (10 of 684, 1.5%) were flagged by both AI judges as repeating another trial's content in *different
-   words*; only 6 of them would reach a patient, and on your review **none** is actually borrowed (7 judge
-   mistakes, 3 model errors with no other-trial source). The simpler systems mixed trials in **51–59%** of
-   answers; our design: **1.5%** flagged, 0 confirmed.
+   (12 of 684, 1.8%) were flagged by both AI judges as repeating another trial's content in *different
+   words*; only 7 of them would reach a patient, and on your review **none** is actually borrowed (10 judge
+   mistakes, 2 model errors blocked by the format check). The simpler systems mixed trials in **50–59%** of
+   answers; our design: **1.8%** flagged, 0 confirmed.
 5. **What is next.** The safety checks so far were done by AI judges. Now **clinicians** (Dr. Pucar,
    Dr. Whitlow) review a sample of the answers. That expert review is what the meetings are about.
 
@@ -138,21 +138,22 @@ text is passed to the model, or if the trial database changes without updating t
   another trial than by the chosen one? If yes, the sentence is removed.
 - **Evidence fix (October 2026).** An earlier version gave the model only 6 pieces of the trial, picked in
   alphabetical section order, so for 38 of 112 trials it never saw the eligibility criteria. We fixed this
-  (title → summary → **all** eligibility → description) and **re-ran everything**; every number here is
-  from the re-run. The old run is kept as a comparison in the Supplement.
+  (title → summary → **all** eligibility → description) and **re-ran everything**. A second fix fills sections
+  the passage file dropped (short titles and criteria) from the registry record, and the leak judges now read
+  the full trial text. Every number here is from this final run; the older runs are compared in the Supplement.
 
 ## 1.4 The results (slides 10–13; backup 32–34)
 
 | # | Result | What it means |
 |--|-------------------------------------|-------------------------------------|
 | 1 | **0 of 684** answers contained another trial's NCT number or unique wording | the structural design works for the obvious kind of mixing; statistically the true rate is at most 0.54% (3.2% with a stricter, clustered calculation) |
-| 2 | **10 of 684 (1.46%)** answers repeated another trial's content in other words (both judges agreed) | a small hidden channel remains. On your review: **none** borrowed from another trial — 7 judge mistakes (the flagged text is in the chosen trial, e.g. a pituitary-surgery exclusion, or is the patient's own fact) and 3 model errors with no other-trial source. Only 6 of the 10 (0.9%) would actually reach a patient; the other 4 failed the format check and were replaced by a safe message |
-| 3 | The 10 are **not** concentrated in hard cases (3/212 in hard cases vs 6/244 in the others); they are most common in the **smallest model** (Qwen-3B 3.5% vs 0.9% for GPT-4o and 0% for Sonnet) | risk falls with stronger models. *(The first draft said the errors cluster in hard cases; with the fixed evidence that no longer holds.)* |
-| 4 | Normal RAG, "use one trial" prompts and citation rules mixed trials in **51–59%** of answers; single-trial systems: **1.3% (B4)** and **1.5% (ours)** | telling the model to be careful does not work; only *structurally* giving it one trial works |
-| 5 | The NLI checker removed **4 of the 6** patient-visible ones, but **3 of those 4 were harmless** (judge mistakes), at a **12.1%** loss of sentences | on single-trial answers it mostly removes good text; kept as an optional extra, not a default |
-| 6 | Best model: **Qwen-2.5-7B, 3.97 / 5** on factual accuracy; Qwen-2.5-3B is **33% faster** (13.8 s vs 20.7 s) and still safe | a small model can run on a local server; good for privacy and speed |
+| 2 | **12 of 684 (1.75%)** answers were flagged as repeating another trial's content in other words (both judges agreed; judges now see the full trial) | on your review **none** is borrowed from another trial — 10 judge mistakes (the patient's own facts, e.g. octreotide treatment, or text in the chosen trial) and 2 model errors. Only 7 of the 12 (1.0%) would reach a patient, all judge mistakes; the other 5 failed the format check and were replaced by a safe message |
+| 3 | The flags **are** concentrated in hard cases (9/212 vs 2/244) and in the **smallest model** (Qwen-3B 4.4% vs 0% for GPT-4o and 0.9% for Sonnet) | none is a real leak, so this shows where the judges are least sure, not where content is borrowed |
+| 4 | Normal RAG, "use one trial" prompts and citation rules mixed trials in **50–59%** of answers (**47%** even when given the trial's full criteria); single-trial systems: **3.1% (B4)** and **3.1% (ours)** on the same two models | telling the model to be careful does not work; only *structurally* giving it one trial works |
+| 5 | The NLI checker removed **2 of the 7** patient-visible ones, **both harmless** (judge mistakes), at a **12.1%** loss of sentences | on single-trial answers it mostly removes good text; kept as an optional extra, not a default |
+| 6 | Best model: **Qwen-2.5-7B, 4.02 / 5** on factual accuracy; Qwen-2.5-3B is **39% faster** (12.5 s vs 20.4 s) and still safe | a small model can run on a local server; good for privacy and speed |
 | 7 | Of 82 "abstain" cases, only **18 (22%)** actually had a good trial available; 64 (78%) did not | when the system says "which study do you mean?", it is usually right to |
-| 8 | Leftover risk falls as models get stronger: **0.035 → 0.009 (GPT-4o) and 0 (Claude)** | for real use we recommend a large (frontier) model |
+| 8 | Flags fall as models get stronger: **0.044 → 0 (GPT-4o) and 0.009 (Claude)** | for real use we recommend a large (frontier) model |
 
 **Which slide shows which result:** slide 10 = rows 1–2 · slide 11 = row 4 · slide 12 = rows 3, 5, 8 ·
 slide 13 = rows 6–7 · backup 32 = six models · backup 33 = judge agreement · backup 34 = comparison systems.
@@ -161,38 +162,39 @@ slide 13 = rows 6–7 · backup 32 = six models · backup 33 = judge agreement �
 
 | Model | Type | Valid form | Lexical leak | Semantic leak |
 |----------------|-------------------|------|------|------|
-| Qwen-2.5-3B | small, open | 0.74 | 0 | 0.035 |
-| Qwen-2.5-7B | small, open | 0.86 | 0 | 0.009 |
-| Llama-3.1-8B | small, open | 0.27 | 0 | 0.018 |
-| Mistral-7B | small, open | 0.10 | 0 | 0.018 |
-| GPT-4o | large, commercial | 1.00 | 0 | 0.009 |
-| Claude Sonnet 4.5 | large, commercial | 1.00 | 0 | 0.000 |
+| Qwen-2.5-3B | small, open | 0.73 | 0 | 0.044 |
+| Qwen-2.5-7B | small, open | 0.84 | 0 | 0.018 |
+| Llama-3.1-8B | small, open | 0.27 | 0 | 0.009 |
+| Mistral-7B | small, open | 0.09 | 0 | 0.026 |
+| GPT-4o | large, commercial | 1.00 | 0 | 0.000 |
+| Claude Sonnet 4.5 | large, commercial | 1.00 | 0 | 0.009 |
 
-Quality: Qwen-2.5-7B best, factual accuracy 3.97 / 5 (95% CI 3.78–4.17).
+Quality: Qwen-2.5-7B best, factual accuracy 4.02 / 5 (95% CI 3.83–4.20).
 
 **The four comparison systems** (backup slide 34; slide 11 shows the semantic column as bars):
 
 | System | What changes | Lexical | Semantic |
 |------------------|---------------------------------|------|------|
-| B1 normal RAG | model sees several trials | 2.2% | 58.3% |
-| B2 prompt-only | + "use only one trial" | 5.3% | 50.9% |
-| B3 citation rule | + cite every sentence | 21.1% | 59.0% |
-| B4 top-1 | always the top trial, no gates | 0% | 1.3% |
-| Ours | one trial or ask | 0% | 1.5% |
+| B1 normal RAG | model sees several trials | 2.2% | 59.0% |
+| B1 + criteria | + the trial's full criteria | 1.8% | 47.4% |
+| B2 prompt-only | + "use only one trial" | 5.3% | 50.0% |
+| B3 citation rule | + cite every sentence | 21.1% | 56.8% |
+| B4 top-1 | always the top trial, no gates | 0% | 3.1% |
+| Ours (same 2 models) | one trial or ask | 0% | 3.1% |
 
-B1–B3 errors are mostly *borrowed from another trial* (T1: 107–125 each); B4 has none. B4 is as safe
+B1–B3 errors are mostly *borrowed from another trial* (T1: 107–120 each); even with the trial's full criteria, normal RAG leaks 47%. B4 is as safe
 here, but when two trials tie it may pick the wrong one — our gates ask instead.
 
 **Other results (only if asked):**
 
 - *Removing any single gate* still gave 0 lexical leaks (dropping the re-ranker gate admitted 27 more
   cases, dominance 10, generic flag 6) → safety comes from the gates *together*.
-- *Judge agreement* (backup slide 33) on the leak flag was low (Cohen's κ = 0.11) even though they agreed on 83.6% of
-  answers — because leaks are rare, κ is pulled down. Either judge alone flagged 122 / 684. On quality
-  scores, agreement was moderate (Spearman 0.46–0.54).
+- *Judge agreement* (backup slide 33) on the leak flag was low (Cohen's κ = 0.20) even though they agreed on 88.3% of
+  answers — because leaks are rare, κ is pulled down. Either judge alone flagged 92 / 684. On quality
+  scores, agreement was moderate (Spearman 0.44–0.53).
 - The selector's internal score is **not** a probability (negative Brier skill) — we only use its yes/no
   decision.
-- Single top-trial (B4) also had the best quality among the baselines (3.47 vs 2.88–3.12), so safety
+- Single top-trial (B4) also had the best quality among the baselines (3.60 vs 2.88–3.12), so safety
   did not cost usefulness.
 
 ## 1.5 How it would be used — deployment (slide 14; backup 37)
@@ -344,7 +346,7 @@ RPI's research compliance office for that determination. **No scoring starts unt
 
 1. AI answers about trials can **mix trials**; it sounds convincing.
 2. Giving the AI **one trial or asking** removes the obvious mixing (0 / 684) and almost all of the rest
-   (1.5% vs 51–59%).
+   (3.1% vs 50–59% on the same models; none of our flags was a real leak).
 3. Next step: **your clinical review**, then submission.
 
 # 4. Backup topics
@@ -375,7 +377,7 @@ step on real nuclear-medicine trials; in the coordinator workflow the coordinato
 2. Safety and quality so far are judged by **AI judges**; the clinician review is in progress.
 3. **No patients or coordinators** have used it yet — we have not measured understanding, workload or enrolment.
 4. 114 questions and one trial database: a **finite test**, not a guarantee for every disease, language or hospital.
-5. The **paraphrase check relies on AI judges**: 7 of their 10 joint flags were mistakes, and leaks they miss are not measured — your review is the check.
+5. The **paraphrase check relies on AI judges**: 10 of their 12 joint flags were mistakes, and leaks they miss are not measured — your review is the check.
 6. The selector score is **not a calibrated probability**.
 7. Real use needs a **large model** and a privacy-safe hosting choice.
 8. The search is thrown off by **first-person wording** ("I", "my"); a simple fix (remove common words) is
@@ -390,11 +392,11 @@ step on real nuclear-medicine trials; in the coordinator workflow the coordinato
 2. *Why not just tell the AI "use only one trial"?* (slide 11) — We tested that (B2). It still mixed trials in
    51% of answers. Instructions are not enough; the model must only *see* one trial.
 3. *Then why not always take the top search result?* (slide 11) — We tested that too (B4): it is about as safe
-   (1.3%). But when two trials are nearly tied, the top result may be the wrong trial. Our gates detect
+   (3.1%, the same as ours). But when two trials are nearly tied, the top result may be the wrong trial. Our gates detect
    that and ask the patient instead of guessing.
-4. *Is 1.5% good enough?* (slide 12) — For a patient talking alone to an AI, no system should be trusted
+4. *Is 1.8% good enough?* (slide 12) — For a patient talking alone to an AI, no system should be trusted
    blindly. That is why the intended use is coordinator-supervised, and why the NLI checker and a
-   large model help (0.9% flagged with GPT-4o, 0% with Claude). And on review, none of the 10 flags was a
+   large model help (0% flagged with GPT-4o, 0.9% with Claude). And on review, none of the 12 flags was a
    real borrowed fact.
 5. *Why so many "abstain" answers (82 of 114)?* (slide 13) — Many test questions were deliberately vague or had
    many similar trials. In 78% of those, no good trial existed, so asking was correct.
@@ -408,8 +410,8 @@ step on real nuclear-medicine trials; in the coordinator workflow the coordinato
 10. *How is this different from TrialGPT?* (slide 6) — TrialGPT ranks trials and checks criteria for matching.
     We focus on the *patient-facing answer* staying inside one trial, with an option to abstain and a
     full audit trail.
-11. *How do you know the AI judges are right?* (backup 33) — We don't fully; they disagreed often (κ 0.11), and on
-    manual review 7 of the 10 were judge mistakes. That is exactly why we need your clinical review.
+11. *How do you know the AI judges are right?* (backup 33) — We don't fully; they disagreed often (κ 0.20), and on
+    manual review 10 of the 12 were judge mistakes. That is exactly why we need your clinical review.
 12. *What is the NLI checker?* (slide 12) — A model that tests whether a sentence follows from a text. If a
     sentence is better supported by another trial than by the chosen one, it is removed.
 13. *What is "lexical" vs "semantic" leak?* (slide 10) — Lexical: another trial's ID or unique words appear
@@ -470,8 +472,12 @@ step on real nuclear-medicine trials; in the coordinator workflow the coordinato
 
 35. *Did the AI see the whole trial?* — In the first run, no: a bug picked 6 pieces of each trial in
     alphabetical section order, so 38 of 112 trials reached the AI with no eligibility criteria. We fixed it
-    (complete eligibility every time) and re-ran all 684 answers, the judges and the fact-checker. Most
-    numbers moved a little; one claim (errors cluster in hard cases) no longer holds and was removed.
+    (complete eligibility every time) and re-ran all 684 answers. Then a review card showed a trial with no
+    criteria: the passage file silently dropped any section shorter than ~80 characters (half of all trial
+    titles, 2,944 eligibility sections). We now fill those from the registry, so 100% of answers see the
+    title and criteria, re-ran the affected answers, and gave the leak judges the full trial text (they had
+    seen only 6 pieces cut at 700 characters, which caused false flags). B4 now gets the same full evidence
+    and the same judge as our pipeline.
 36. *Why do the nuclear-medicine cases bypass the search?* (backup 36) — The search found the intended trial
     for only 1 of 12 first-person questions. Giving the intended trial tests the part you are rating (the
     answer); the search problem is reported separately, with a fix.

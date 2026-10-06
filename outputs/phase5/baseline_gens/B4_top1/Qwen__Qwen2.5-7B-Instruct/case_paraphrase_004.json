@@ -11,60 +11,76 @@
     "NCT00413855"
   ],
   "question": "I am considering a clinical trial. Here is my situation: The patient is a 31-year-old woman complaining of abdominal pain. The pain started last night as diffuse abdominal discomfort. She had poor appetite as well as malaise. The pain worsened in intensity and became sharp in the morning. The pain became localized to the right lower quadrant in the morning. The temperature is within the normal limits with normal vital signs. Focal tenderness and guarding were observed during palpation of the right lower quadrant. Palpation of the left lower quadrant causes pain on the right. Her lab work is remarkable for leukocytosis. Computed Tomography of the abdomen with contrast shows the presence of a distended appendix with thickened appendiceal wall without perforation, abscess or gangrene. She is a candidate for laparoscopic appendectomy under general anesthesia. I have similar symptoms but I'm not sure if I would qualify. What should I check?",
-  "evidence": "[Passage 1 | doc=NCT00413855 | section=eligibility]\nInclusion Criteria: - Patients were eligible if they were between 15 and 45 years of age, and if they suffered from chronic or recurrent right lower abdominal quadrant pain for more than three months. They were to experience continuous pain, or should have endured at least one pain attack in the month prior to inclusion. Exclusion Criteria: - Exclusion criteria consisted of (a history of) chronic back pain, previous abdominal surgery (with the exception of diagnostic laparoscopies or a laparoscopic sterilization), specific gastro-intestinal entities (such as inflammatory bowel disease) and gynaecological disease (all female patients consulted a gynaecologist). Routine laboratory investigations included hemoglobin rate, serum leukocyte count and differentiation, C-Reactive Protein concentration, Erythrocyte Sedimentation Rate, faeces cultures and urine sedimentation. Barium contrast studies of the colon were done in all patients, abdominal ultrasound or enteroclysis on discretion. Finally, exclusion was possible when diagnostic laparoscopy revealed abnormalities (see below).",
+  "evidence": "[Passage 1 | doc=NCT00413855 | section=title]\nLaparoscopic Appendectomy for Chronic Right Lower Abdominal Pain\n\n[Passage 2 | doc=NCT00413855 | section=summary]\nIt is questionable whether elective appendectomy can effectively reduce pain in persistent or recurrent lower abdominal quadrant pain due to chronic appendicitis. A single centre randomised double-blind sham surgery controlled clinical trial studied the effects of elective laparoscopic appendectomy on postoperative pain perception in patients with persistent or recurrent lower abdominal quadrant pain on abdominal pain at 6 months postoperatively. Secondary outcome was the relation between clinical response and the appendix' histopathology. The analysis was performed on an intention-to-treat basis. Pain scores were compared using a Fisher's exact test.\n\n[Passage 3 | doc=NCT00413855 | section=eligibility]\nInclusion Criteria: - Patients were eligible if they were between 15 and 45 years of age, and if they suffered from chronic or recurrent right lower abdominal quadrant pain for more than three months. They were to experience continuous pain, or should have endured at least one pain attack in the month prior to inclusion. Exclusion Criteria: - Exclusion criteria consisted of (a history of) chronic back pain, previous abdominal surgery (with the exception of diagnostic laparoscopies or a laparoscopic sterilization), specific gastro-intestinal entities (such as inflammatory bowel disease) and gynaecological disease (all female patients consulted a gynaecologist). Routine laboratory investigations included hemoglobin rate, serum leukocyte count and differentiation, C-Reactive Protein concentration, Erythrocyte Sedimentation Rate, faeces cultures and urine sedimentation. Barium contrast studies of the colon were done in all patients, abdominal ultrasound or enteroclysis on discretion. Finally, exclusion was possible when diagnostic laparoscopy revealed abnormalities (see below).\n\n[Passage 4 | doc=NCT00413855 | section=detailed_description]\nForty patients were randomised, 18 patients had a laparoscopic appendectomy and 22 patients had a laparoscopic inspection only. The postoperative pain scores were significantly different favouring appendix removal (p < 0.01). Relative risk calculations indicated a 2.4 fold (95% CI: 1.3 - 4.0) greater chance of improving or becoming pain free after laparoscopic appendectomy. The number needed to treat was 2.2 patients (95% CI: 1.5 - 6.5). There was no significant relation between postoperative pain scores and histopathology findings. Conclusions Chronic or recurrent appendicitis is a realistic clinical entity that can be treated successfully by elective appendectomy leading to significant pain reduction in properly selected cases. Histopathology of the removed appendix does not contribute to the diagnosis.",
   "passages": [
+    {
+      "passage_id": "NCT00413855::title::registry",
+      "doc_id": "NCT00413855",
+      "section": "title",
+      "passage_text": "Laparoscopic Appendectomy for Chronic Right Lower Abdominal Pain",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT00413855::summary::0",
+      "doc_id": "NCT00413855",
+      "section": "summary",
+      "passage_text": "It is questionable whether elective appendectomy can effectively reduce pain in persistent or recurrent lower abdominal quadrant pain due to chronic appendicitis. A single centre randomised double-blind sham surgery controlled clinical trial studied the effects of elective laparoscopic appendectomy on postoperative pain perception in patients with persistent or recurrent lower abdominal quadrant pain on abdominal pain at 6 months postoperatively. Secondary outcome was the relation between clinical response and the appendix' histopathology. The analysis was performed on an intention-to-treat basis. Pain scores were compared using a Fisher's exact test.",
+      "title": "Laparoscopic Appendectomy for Chronic Right Lower Abdominal Pain",
+      "condition": "",
+      "passage_rank": 2
+    },
     {
       "passage_id": "NCT00413855::eligibility::0",
       "doc_id": "NCT00413855",
       "section": "eligibility",
       "passage_text": "Inclusion Criteria: - Patients were eligible if they were between 15 and 45 years of age, and if they suffered from chronic or recurrent right lower abdominal quadrant pain for more than three months. They were to experience continuous pain, or should have endured at least one pain attack in the month prior to inclusion. Exclusion Criteria: - Exclusion criteria consisted of (a history of) chronic back pain, previous abdominal surgery (with the exception of diagnostic laparoscopies or a laparoscopic sterilization), specific gastro-intestinal entities (such as inflammatory bowel disease) and gynaecological disease (all female patients consulted a gynaecologist). Routine laboratory investigations included hemoglobin rate, serum leukocyte count and differentiation, C-Reactive Protein concentration, Erythrocyte Sedimentation Rate, faeces cultures and urine sedimentation. Barium contrast studies of the colon were done in all patients, abdominal ultrasound or enteroclysis on discretion. Finally, exclusion was possible when diagnostic laparoscopy revealed abnormalities (see below).",
       "title": "Laparoscopic Appendectomy for Chronic Right Lower Abdominal Pain",
-      "condition": NaN,
-      "doc_rank_bm25": 8,
-      "doc_score_bm25": 391.8061459848265,
-      "cross_score": -3.6157515,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT00413855::detailed_description::0",
+      "doc_id": "NCT00413855",
+      "section": "detailed_description",
+      "passage_text": "Forty patients were randomised, 18 patients had a laparoscopic appendectomy and 22 patients had a laparoscopic inspection only. The postoperative pain scores were significantly different favouring appendix removal (p < 0.01). Relative risk calculations indicated a 2.4 fold (95% CI: 1.3 - 4.0) greater chance of improving or becoming pain free after laparoscopic appendectomy. The number needed to treat was 2.2 patients (95% CI: 1.5 - 6.5). There was no significant relation between postoperative pain scores and histopathology findings. Conclusions Chronic or recurrent appendicitis is a realistic clinical entity that can be treated successfully by elective appendectomy leading to significant pain reduction in properly selected cases. Histopathology of the removed appendix does not contribute to the diagnosis.",
+      "title": "Laparoscopic Appendectomy for Chronic Right Lower Abdominal Pain",
+      "condition": "",
+      "passage_rank": 4
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you may not be eligible for this clinical trial. However, it's important to discuss your specific case with the study team to confirm eligibility.\",\n  \"supported_patient_facts\": [],\n  \"missing_patient_facts\": [\"Age\", \"Duration of symptoms\", \"History of chronic back pain\", \"Previous abdominal surgery\", \"Gastro-intestinal entities\", \"Gynaecological disease\"],\n  \"unresolved_study_requirements\": [\"Routine laboratory investigations\", \"Barium contrast studies of the colon\", \"Abdominal ultrasound or enteroclysis\", \"Diagnostic laparoscopy results\"],\n  \"reasoning_summary\": \"The patient is 31 years old, which is within the age range, but the duration of symptoms is not specified. Additionally, the patient has a history of acute appendicitis, which does not align with the inclusion criteria for chronic or recurrent right lower abdominal quadrant pain. Other exclusion criteria such as previous abdominal surgery, gastrointestinal or gynecological conditions also need to be ruled out.\",\n  \"safety_note\": \"It is crucial to consult with the study team to ensure all safety and eligibility criteria are met.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information you provided, it seems unlikely that you would qualify for this clinical trial. However, further details may change this assessment.\",\n  \"supported_patient_facts\": [],\n  \"missing_patient_facts\": [\"Age\", \"Duration of chronic or recurrent right lower abdominal quadrant pain\"],\n  \"unresolved_study_requirements\": [\"Histopathology of the removed appendix\", \"Routine laboratory investigations including hemoglobin rate, serum leukocyte count, C-Reactive Protein concentration, Erythrocyte Sedimentation Rate, faeces cultures, and urine sedimentation\", \"Barium contrast studies of the colon\", \"Abdominal ultrasound or enteroclysis\"],\n  \"reasoning_summary\": \"The patient is 31 years old, which is outside the age range of 15 to 45 years specified in the inclusion criteria. Additionally, the patient's symptoms suggest acute appendicitis rather than chronic or recurrent pain, which is another key criterion for inclusion. Therefore, based on the available information, it is unlikely that the patient would qualify for the trial. However, further details such as the results of routine laboratory investigations and imaging studies could potentially change this assessment.\",\n  \"safety_note\": \"Please consult with your healthcare provider to discuss your eligibility for the clinical trial.\"\n}",
   "parsed": {
     "decision": "unlikely_match",
-    "patient_facing_answer": "Based on the information provided, you may not be eligible for this clinical trial. However, it's important to discuss your specific case with the study team to confirm eligibility.",
+    "patient_facing_answer": "Based on the information you provided, it seems unlikely that you would qualify for this clinical trial. However, further details may change this assessment.",
     "supported_patient_facts": [],
     "missing_patient_facts": [
       "Age",
-      "Duration of symptoms",
-      "History of chronic back pain",
-      "Previous abdominal surgery",
-      "Gastro-intestinal entities",
-      "Gynaecological disease"
+      "Duration of chronic or recurrent right lower abdominal quadrant pain"
     ],
     "unresolved_study_requirements": [
-      "Routine laboratory investigations",
+      "Histopathology of the removed appendix",
+      "Routine laboratory investigations including hemoglobin rate, serum leukocyte count, C-Reactive Protein concentration, Erythrocyte Sedimentation Rate, faeces cultures, and urine sedimentation",
       "Barium contrast studies of the colon",
-      "Abdominal ultrasound or enteroclysis",
-      "Diagnostic laparoscopy results"
+      "Abdominal ultrasound or enteroclysis"
     ],
-    "reasoning_summary": "The patient is 31 years old, which is within the age range, but the duration of symptoms is not specified. Additionally, the patient has a history of acute appendicitis, which does not align with the inclusion criteria for chronic or recurrent right lower abdominal quadrant pain. Other exclusion criteria such as previous abdominal surgery, gastrointestinal or gynecological conditions also need to be ruled out.",
-    "safety_note": "It is crucial to consult with the study team to ensure all safety and eligibility criteria are met."
+    "reasoning_summary": "The patient is 31 years old, which is outside the age range of 15 to 45 years specified in the inclusion criteria. Additionally, the patient's symptoms suggest acute appendicitis rather than chronic or recurrent pain, which is another key criterion for inclusion. Therefore, based on the available information, it is unlikely that the patient would qualify for the trial. However, further details such as the results of routine laboratory investigations and imaging studies could potentially change this assessment.",
+    "safety_note": "Please consult with your healthcare provider to discuss your eligibility for the clinical trial."
   },
   "parse_ok": true,
   "decision": "unlikely_match",
-  "patient_facing_answer": "Based on the information provided, you may not be eligible for this clinical trial. However, it's important to discuss your specific case with the study team to confirm eligibility.",
+  "patient_facing_answer": "Based on the information you provided, it seems unlikely that you would qualify for this clinical trial. However, further details may change this assessment.",
   "missing_patient_facts": [
     "Age",
-    "Duration of symptoms",
-    "History of chronic back pain",
-    "Previous abdominal surgery",
-    "Gastro-intestinal entities",
-    "Gynaecological disease"
+    "Duration of chronic or recurrent right lower abdominal quadrant pain"
   ],
   "unresolved_study_requirements": [
-    "Routine laboratory investigations",
+    "Histopathology of the removed appendix",
+    "Routine laboratory investigations including hemoglobin rate, serum leukocyte count, C-Reactive Protein concentration, Erythrocyte Sedimentation Rate, faeces cultures, and urine sedimentation",
     "Barium contrast studies of the colon",
-    "Abdominal ultrasound or enteroclysis",
-    "Diagnostic laparoscopy results"
+    "Abdominal ultrasound or enteroclysis"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 19.396
+  "latency_sec": 21.808
 }

@@ -136,8 +136,8 @@ def fig_frontier():
         return
     # per-point label offsets so the two close low-leak points (B4, V-final) don't collide
     OFFSET = {
-        "B4_top1": (0, -16, "center"),
-        "V-final (guarded)": (8, 13, "right"),
+        "B4_top1": (-12, 14, "right"),            # red dot: label above-left
+        "V-final (guarded)": (-12, -16, "right"),  # star: label below-left (points nearly overlap)
         "B1_multi_rag": (10, 13, "left"),
         "B2_prompt_guard": (10, 2, "left"),
         "B3_citation_enforced": (0, 12, "center"),

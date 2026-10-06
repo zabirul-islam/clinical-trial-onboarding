@@ -3,11 +3,12 @@ nli_checkpoint,DeBERTa-v3-large-mnli-fever-anli-ling-wanli
 chosen_threshold,0.95
 dev_benign_drop_at_T,0.088
 n_dev_claims,68
-evidence,complete-eligibility evidence (2026-10-06 re-run); selected premise = all text the generator saw
-consensus_leaks_total,10
-consensus_leaks_in_rejected_outputs,4 (no parseable claims; format check rejects them)
-consensus_leaks_redacted,4 of 6 parseable
-per_claim_drop_overall,0.121 (518/4267)
-per_claim_drop_accept_regime,0.126 (147/1166)
-per_claim_drop_abstain_regime,0.120 (371/3101)
-interpretation,removes 4/6 parseable consensus leaks at ~12% per-claim utility cost
+evidence,"registry-fallback evidence (2026-10-06 v3): title, summary, complete eligibility of the selected trial; selected premise = all text the generator saw"
+consensus_leaks_total,12
+consensus_leaks_in_rejected_outputs,5 (format check rejects them)
+consensus_leaks_redacted,2 of 12 (both judge over-flags on author review)
+per_claim_drop_overall,0.121 (511/4226)
+per_claim_drop_accept_regime,0.121 (144/1190)
+per_claim_drop_abstain_regime,0.121 (367/3036)
+gens_with_any_drop,275/684
+interpretation,no consensus flag is confirmed cross-trial content; redactions on single-trial evidence remove benign text

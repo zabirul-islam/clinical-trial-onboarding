@@ -39,7 +39,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from trial_evidence import select_trial_evidence  # noqa: E402
+from trial_evidence import load_registry, select_trial_evidence  # noqa: E402
 from tqdm import tqdm
 
 try:
@@ -161,6 +161,8 @@ def main() -> int:
     p.add_argument("--cache", type=str, default="outputs/tables/selector_signals_cache.csv")
     p.add_argument("--cases", type=str, default="data/processed/onboarding_eval_cases_expanded.json")
     p.add_argument("--passages", type=str, default="data/processed/trial_evidence_passages.parquet")
+    p.add_argument("--registry", type=str, default="data/processed/trec_ct_docs.parquet",
+                   help="registry text for sections the passage file dropped")
     p.add_argument("--n-cases", type=int, default=30,
                    help="Pick first N accepted-by-default cases (reproducible)")
     p.add_argument("--seed", type=int, default=42)
@@ -193,6 +195,7 @@ def main() -> int:
     print(f"[info] {len(accepted)} of {len(cache)} cases accepted by defaults; sampling {args.n_cases}")
     pick = accepted.sample(n=min(args.n_cases, len(accepted)),
                            random_state=args.seed).reset_index(drop=True)
+    registry = load_registry(pick["selected_doc"].astype(str), root / args.registry)
 
     rows = []
     for bb in args.backbones:
@@ -207,7 +210,8 @@ def main() -> int:
             case = cases.get(cid, {})
             q = str(case.get("question", ""))
             sel = str(r["selected_doc"])
-            ps = select_trial_evidence(passages_all[passages_all["doc_id"].astype(str) == sel])
+            ps = select_trial_evidence(passages_all[passages_all["doc_id"].astype(str) == sel],
+                                       registry=registry.loc[sel] if sel in registry.index else None)
             if len(ps) == 0:
                 continue
             # assign passage_rank 1..K

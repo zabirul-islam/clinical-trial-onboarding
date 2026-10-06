@@ -1,0 +1,3 @@
+model,n,parse_ok_rate,leak_rate,commit_rate,abstain_rate,mean_latency,mean_answer_chars
+gpt-4o,12,1.0,0.0,0.75,0.0,3.3095212185829346,181.16666666666666
+claude-sonnet-4-5-20250929,12,1.0,0.0,0.6666666666666666,0.0,20.16104086816631,1149.8333333333333

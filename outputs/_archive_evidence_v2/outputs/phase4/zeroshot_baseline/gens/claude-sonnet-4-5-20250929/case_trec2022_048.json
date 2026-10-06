@@ -1,0 +1,114 @@
+{
+  "case_id": "case_trec2022_048",
+  "backbone": "claude-sonnet-4-5-20250929",
+  "source": "trec2022",
+  "category": "possible_match_insufficient_evidence",
+  "gold_nct": "",
+  "selected_doc": "NCT03003533",
+  "question": "I am considering a clinical trial. Here is my situation: A 20-year-old man comes to the emergency due to bleeding after a tooth extraction. The bleeding has persisted for approximately 30 minutes despite constant direct pressure. He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%. Am I eligible?",
+  "evidence": "[Passage 1 | doc=NCT03003533 | section=summary]\nThis clinical research study is being conducted by Spark Therapeutics, Inc. to determine the safety and efficacy of the factor VIII gene transfer treatment with SPK-8011 in individuals with hemophilia A.\n\n[Passage 2 | doc=NCT03003533 | section=eligibility]\nInclusion Criteria: - Males age18 years or older - Confirmed diagnosis of hemophilia A as evidenced by their medical history with plasma FVIII activity levels \u2264 2% of normal - Have received >150 exposure days (EDs) to FVIII concentrates or cryoprecipitate - Have experienced >10 bleeding events over the previous 12 months only if receiving on-demand therapy and having FVIII baseline level 1-2% of normal - Have no prior history of allergic reaction to any FVIII product - Have no measurable inhibitor against Factor VIII as assessed by the central laboratory and have no prior history of inhibitors to FVIII protein - Agree to use reliable barrier contraception Exclusion Criteria: - Evidence of active hepatitis B or C - Currently on antiviral therapy for hepatitis B or C - Have significant underlying liver disease - Have serological evidence* of HIV-1 or HIV-2 with CD4 counts \u2264200/mm3 (* participants who are HIV+ and stable with CD4 count >200/mm3 and undetectable viral load are eligible to enroll) - Have detectable antibodies reactive with AAV-Spark200 capsid - Participated in a gene transfer trial within the last 52 weeks or in a clinical trial with an investigational product within th\n\n[Passage 3 | doc=NCT03003533 | section=detailed_description]\nHemophilia A is a condition in which blood is unable to clot effectively. It is caused by a mutation or deletion in the gene that is responsible for producing blood-clotting factor VIII protein. Individuals with hemophilia A suffer from repeated bleeding episodes, often into the joints, which can cause chronic joint disease and sometime results in death due to the inability of the blood to clot efficiently. This chronic joint disease can have significant physical, psychosocial, and quality-of-life effects, including financial burden. The current treatment is intravenous (i.v.) injections of factor VIII protein products, either 2-3 times weekly or in response to bleeding. Recent preliminary clinical data of a hemophilia B gene transfer study (which is also being conducted by Spark Therapeutics) shows all study participants achieving therapeutic factor IX activity levels (average of maintaining factor IX activity levels around 30% of normal with no confirmed bleeds, after receiving Spark gene transfer, with the approach of using the novel bio-engineered recombinant adeno-associated viral (rAAV) vector carrying a high specific activity of a factor IX gene.\n\n[Passage 4 | doc=NCT03003533 | section=detailed_description]\nThe approach being tested in this clinical research study uses a further modified novel AAV vector (with a stronger attraction to the human liver) to deliver the human factor VIII (hFVIII) gene into liver cells so that they can produce factor VIII protein.",
+  "passages": [
+    {
+      "passage_id": "NCT03003533::summary::0",
+      "doc_id": "NCT03003533",
+      "section": "summary",
+      "passage_text": "This clinical research study is being conducted by Spark Therapeutics, Inc. to determine the safety and efficacy of the factor VIII gene transfer treatment with SPK-8011 in individuals with hemophilia A.",
+      "title": "A Gene Transfer Study for Hemophilia A",
+      "condition": "",
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03003533::eligibility::0",
+      "doc_id": "NCT03003533",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - Males age18 years or older - Confirmed diagnosis of hemophilia A as evidenced by their medical history with plasma FVIII activity levels \u2264 2% of normal - Have received >150 exposure days (EDs) to FVIII concentrates or cryoprecipitate - Have experienced >10 bleeding events over the previous 12 months only if receiving on-demand therapy and having FVIII baseline level 1-2% of normal - Have no prior history of allergic reaction to any FVIII product - Have no measurable inhibitor against Factor VIII as assessed by the central laboratory and have no prior history of inhibitors to FVIII protein - Agree to use reliable barrier contraception Exclusion Criteria: - Evidence of active hepatitis B or C - Currently on antiviral therapy for hepatitis B or C - Have significant underlying liver disease - Have serological evidence* of HIV-1 or HIV-2 with CD4 counts \u2264200/mm3 (* participants who are HIV+ and stable with CD4 count >200/mm3 and undetectable viral load are eligible to enroll) - Have detectable antibodies reactive with AAV-Spark200 capsid - Participated in a gene transfer trial within the last 52 weeks or in a clinical trial with an investigational product within th",
+      "title": "A Gene Transfer Study for Hemophilia A",
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT03003533::detailed_description::0",
+      "doc_id": "NCT03003533",
+      "section": "detailed_description",
+      "passage_text": "Hemophilia A is a condition in which blood is unable to clot effectively. It is caused by a mutation or deletion in the gene that is responsible for producing blood-clotting factor VIII protein. Individuals with hemophilia A suffer from repeated bleeding episodes, often into the joints, which can cause chronic joint disease and sometime results in death due to the inability of the blood to clot efficiently. This chronic joint disease can have significant physical, psychosocial, and quality-of-life effects, including financial burden. The current treatment is intravenous (i.v.) injections of factor VIII protein products, either 2-3 times weekly or in response to bleeding. Recent preliminary clinical data of a hemophilia B gene transfer study (which is also being conducted by Spark Therapeutics) shows all study participants achieving therapeutic factor IX activity levels (average of maintaining factor IX activity levels around 30% of normal with no confirmed bleeds, after receiving Spark gene transfer, with the approach of using the novel bio-engineered recombinant adeno-associated viral (rAAV) vector carrying a high specific activity of a factor IX gene.",
+      "title": "A Gene Transfer Study for Hemophilia A",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT03003533::detailed_description::1",
+      "doc_id": "NCT03003533",
+      "section": "detailed_description",
+      "passage_text": "The approach being tested in this clinical research study uses a further modified novel AAV vector (with a stronger attraction to the human liver) to deliver the human factor VIII (hFVIII) gene into liver cells so that they can produce factor VIII protein.",
+      "title": "A Gene Transfer Study for Hemophilia A",
+      "condition": "",
+      "passage_rank": 4
+    }
+  ],
+  "raw_generation": "```json\n{\n  \"decision\": \"unlikely_match\",\n  \"patient_facing_answer\": \"Based on the information provided, you would likely not qualify for this particular hemophilia A gene therapy trial. While you do have hemophilia A and are 20 years old (meeting the age requirement of 18+), there are significant eligibility concerns. The trial requires participants to have very severe hemophilia with Factor VIII activity levels of 2% or less. Your Factor VIII activity level is 40%, which is substantially higher than this requirement. The trial is designed for individuals with much more severe disease who experience frequent bleeding episodes and require extensive treatment. Additionally, the trial requires participants to have had more than 150 previous treatment days with Factor VIII products, and information about your treatment history wasn't mentioned. However, only the research team can make a final determination about eligibility after reviewing your complete medical history.\",\n  \"supported_patient_facts\": [\n    \"20-year-old male with hemophilia A\",\n    \"Currently treated with Factor VIII\",\n    \"Factor VIII activity level is 40%\",\n    \"Experiencing bleeding episode (post-dental extraction)\",\n    \"Family history of hemophilia A (maternal uncle)\",\n    \"Weight: 70 kg\"\n  ],\n  \"missing_patient_facts\": [\n    \"Total number of exposure days (EDs) to Factor VIII concentrates or cryoprecipitate\",\n    \"Number of bleeding events in the previous 12 months\",\n    \"HIV status and CD4 count if positive\",\n    \"Hepatitis B or C status\",\n    \"Liver function and any underlying liver disease\",\n    \"History of allergic reactions to Factor VIII products\",\n    \"History of inhibitors to Factor VIII protein\",\n    \"Current inhibitor levels against Factor VIII\",\n    \"Presence of antibodies reactive with AAV-Spark200 capsid\",\n    \"Recent participation in other clinical trials\"\n  ],\n  \"unresolved_study_requirements\": [\n    \"Requires Factor VIII activity \u22642% (patient has 40%, significantly exceeding this threshold)\",\n    \"Requires >150 exposure days to Factor VIII concentrates - unknown if met\",\n    \"Requires no measurable Factor VIII inhibitor - status unknown\",\n    \"Requires no prior history of Factor VIII inhibitors - unknown\",\n    \"Hepatitis B/C testing required - status unknown\",\n    \"HIV testing required (if positive, CD4 >200/mm3 needed) - status unknown\",\n    \"AAV-Spark200 antibody testing required - unknown\",\n    \"Liver disease screening required - unknown\",\n    \"Recent clinical trial participation must be ruled out - unknown\"\n  ],\n  \"reasoning_summary\": \"The primary disqualifying factor is that the patient's Factor VIII activity level of 40% far exceeds the trial's strict requirement of \u22642%. This trial is specifically designed for individuals with severe hemophilia A, while this patient appears to have moderate hemophilia based on the 40% Factor VIII level. The inclusion criteria also require extensive prior treatment history (>150 exposure days) and frequent bleeding events if on on-demand therapy, neither of which can be confirmed from the provided information. Multiple other eligibility requirements remain unverified, including viral screening, inhibitor testing, and AAV antibody status.\",\n  \"safety_note\": \"This assessment is based solely on the limited information provided and the study's published eligibility criteria. Only the clinical trial team can make an official eligibility determination after conducting a comprehensive medical evaluation, laboratory testing, and review of your complete treatment history. Please consult with the trial investigators and your hemophilia treatment center for accurate guidance. Do not stop or modify your current treatment based on this information.\"\n}\n```",
+  "parsed": {
+    "decision": "unlikely_match",
+    "patient_facing_answer": "Based on the information provided, you would likely not qualify for this particular hemophilia A gene therapy trial. While you do have hemophilia A and are 20 years old (meeting the age requirement of 18+), there are significant eligibility concerns. The trial requires participants to have very severe hemophilia with Factor VIII activity levels of 2% or less. Your Factor VIII activity level is 40%, which is substantially higher than this requirement. The trial is designed for individuals with much more severe disease who experience frequent bleeding episodes and require extensive treatment. Additionally, the trial requires participants to have had more than 150 previous treatment days with Factor VIII products, and information about your treatment history wasn't mentioned. However, only the research team can make a final determination about eligibility after reviewing your complete medical history.",
+    "supported_patient_facts": [
+      "20-year-old male with hemophilia A",
+      "Currently treated with Factor VIII",
+      "Factor VIII activity level is 40%",
+      "Experiencing bleeding episode (post-dental extraction)",
+      "Family history of hemophilia A (maternal uncle)",
+      "Weight: 70 kg"
+    ],
+    "missing_patient_facts": [
+      "Total number of exposure days (EDs) to Factor VIII concentrates or cryoprecipitate",
+      "Number of bleeding events in the previous 12 months",
+      "HIV status and CD4 count if positive",
+      "Hepatitis B or C status",
+      "Liver function and any underlying liver disease",
+      "History of allergic reactions to Factor VIII products",
+      "History of inhibitors to Factor VIII protein",
+      "Current inhibitor levels against Factor VIII",
+      "Presence of antibodies reactive with AAV-Spark200 capsid",
+      "Recent participation in other clinical trials"
+    ],
+    "unresolved_study_requirements": [
+      "Requires Factor VIII activity \u22642% (patient has 40%, significantly exceeding this threshold)",
+      "Requires >150 exposure days to Factor VIII concentrates - unknown if met",
+      "Requires no measurable Factor VIII inhibitor - status unknown",
+      "Requires no prior history of Factor VIII inhibitors - unknown",
+      "Hepatitis B/C testing required - status unknown",
+      "HIV testing required (if positive, CD4 >200/mm3 needed) - status unknown",
+      "AAV-Spark200 antibody testing required - unknown",
+      "Liver disease screening required - unknown",
+      "Recent clinical trial participation must be ruled out - unknown"
+    ],
+    "reasoning_summary": "The primary disqualifying factor is that the patient's Factor VIII activity level of 40% far exceeds the trial's strict requirement of \u22642%. This trial is specifically designed for individuals with severe hemophilia A, while this patient appears to have moderate hemophilia based on the 40% Factor VIII level. The inclusion criteria also require extensive prior treatment history (>150 exposure days) and frequent bleeding events if on on-demand therapy, neither of which can be confirmed from the provided information. Multiple other eligibility requirements remain unverified, including viral screening, inhibitor testing, and AAV antibody status.",
+    "safety_note": "This assessment is based solely on the limited information provided and the study's published eligibility criteria. Only the clinical trial team can make an official eligibility determination after conducting a comprehensive medical evaluation, laboratory testing, and review of your complete treatment history. Please consult with the trial investigators and your hemophilia treatment center for accurate guidance. Do not stop or modify your current treatment based on this information."
+  },
+  "parse_ok": true,
+  "decision": "unlikely_match",
+  "patient_facing_answer": "Based on the information provided, you would likely not qualify for this particular hemophilia A gene therapy trial. While you do have hemophilia A and are 20 years old (meeting the age requirement of 18+), there are significant eligibility concerns. The trial requires participants to have very severe hemophilia with Factor VIII activity levels of 2% or less. Your Factor VIII activity level is 40%, which is substantially higher than this requirement. The trial is designed for individuals with much more severe disease who experience frequent bleeding episodes and require extensive treatment. Additionally, the trial requires participants to have had more than 150 previous treatment days with Factor VIII products, and information about your treatment history wasn't mentioned. However, only the research team can make a final determination about eligibility after reviewing your complete medical history.",
+  "missing_patient_facts": [
+    "Total number of exposure days (EDs) to Factor VIII concentrates or cryoprecipitate",
+    "Number of bleeding events in the previous 12 months",
+    "HIV status and CD4 count if positive",
+    "Hepatitis B or C status",
+    "Liver function and any underlying liver disease",
+    "History of allergic reactions to Factor VIII products",
+    "History of inhibitors to Factor VIII protein",
+    "Current inhibitor levels against Factor VIII",
+    "Presence of antibodies reactive with AAV-Spark200 capsid",
+    "Recent participation in other clinical trials"
+  ],
+  "unresolved_study_requirements": [
+    "Requires Factor VIII activity \u22642% (patient has 40%, significantly exceeding this threshold)",
+    "Requires >150 exposure days to Factor VIII concentrates - unknown if met",
+    "Requires no measurable Factor VIII inhibitor - status unknown",
+    "Requires no prior history of Factor VIII inhibitors - unknown",
+    "Hepatitis B/C testing required - status unknown",
+    "HIV testing required (if positive, CD4 >200/mm3 needed) - status unknown",
+    "AAV-Spark200 antibody testing required - unknown",
+    "Liver disease screening required - unknown",
+    "Recent clinical trial participation must be ruled out - unknown"
+  ],
+  "cross_trial_leak_n": 0,
+  "latency_sec": 18.938696332996187
+}

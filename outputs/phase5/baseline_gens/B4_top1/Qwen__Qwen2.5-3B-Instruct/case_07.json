@@ -11,51 +11,91 @@
     "NCT04660656"
   ],
   "question": "Can you explain in simple words what this study is about and who it is mainly for?",
-  "evidence": "[Passage 1 | doc=NCT04660656 | section=summary]\nSciatica is a disabling condition that affects many people. This condition has an enormous influence on the social functioning of patients. The clinical determination of the severity of back pain is mainly done with validated questionnaires, which express the subjective pattern of complaints in a score. These usually reflect the severity of the complaints, but there is still a lack of objective and quantitative tests. In this study, the aim is to investigate whether there is a connection between the duration of the 5R-STS test and the outcome of low back operations after one year. In other words: What is the predictive value of this test on the result of surgery? The validated five-repetition sit-to-stand test (5R-STS) is a standardized test that has its origin in pneumology and is derived from the 1-minute sit-to-stand test. In this test, the patient stands up and sits down for 1 minute as often as possible from a chair without armrests, counting the number of movements. This not only measures how mobile the patient is, but can also say something about the condition of the heart and lungs. Recently, the 5R-STS has been described, in which the time is measured in which the patient has to stand up straight and sit down again five times from a chair.",
+  "evidence": "[Passage 1 | doc=NCT04660656 | section=title]\nPredictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.\n\n[Passage 2 | doc=NCT04660656 | section=summary]\nSciatica is a disabling condition that affects many people. This condition has an enormous influence on the social functioning of patients. The clinical determination of the severity of back pain is mainly done with validated questionnaires, which express the subjective pattern of complaints in a score. These usually reflect the severity of the complaints, but there is still a lack of objective and quantitative tests. In this study, the aim is to investigate whether there is a connection between the duration of the 5R-STS test and the outcome of low back operations after one year. In other words: What is the predictive value of this test on the result of surgery? The validated five-repetition sit-to-stand test (5R-STS) is a standardized test that has its origin in pneumology and is derived from the 1-minute sit-to-stand test. In this test, the patient stands up and sits down for 1 minute as often as possible from a chair without armrests, counting the number of movements. This not only measures how mobile the patient is, but can also say something about the condition of the heart and lungs. Recently, the 5R-STS has been described, in which the time is measured in which the patient has to stand up straight and sit down again five times from a chair.\n\n[Passage 3 | doc=NCT04660656 | section=eligibility]\nInclusion Criteria: - All patients with lumbar hernias or with 1-level lumbar canal stenoses will be included (consecutive case series). Exclusion Criteria: - Wheelchair-bound patients, and other patients who cannot walk on their own or are bedridden, as well as pregnant patients, are excluded.\n\n[Passage 4 | doc=NCT04660656 | section=detailed_description]\nSciatica is a disabling condition that affects many people. This condition has an enormous influence on the social functioning of patients. The clinical determination of the severity of back pain is mainly done with validated questionnaires, which express the subjective pattern of complaints in a score. These usually reflect the severity of the complaints, but there is still a lack of objective and quantitative tests. Objective functional tests are tests in which the patient has to perform a prescribed procedure or movement while the duration of that movement is then registered. Such tests are already widely used in pneumology and cardiology, but not yet in spine surgery. So far, there are only a few objective tests for functional impairment in back pain such as the 6-minute walking test and timed-up-and-go test. The validated five-repetition sit-to-stand test (5R-STS) is a standardized test that has its origin in pneumology and is derived from the 1-minute sit-to-stand test. In this test, the patient stands up and sits down for 1 minute as often as possible from a chair without armrests, counting the number of movements.\n\n[Passage 5 | doc=NCT04660656 | section=detailed_description]\nThis not only measures how mobile the patient is, but can also say something about the condition of the heart and lungs. Recently, the 5R-STS has been described, in which the time is measured in which the patient has to stand up straight and sit down again five times from a chair. In spine disorders the 5R-STS had not yet been validated. In 2018, a research group formally validated this test for the first time in patients with lumbar hernia, lumbar canal stenosis, and degenerative spondylolisthesis.1 In this study (5R-STS-I)1 it was concluded that the 5R-STS provides additional information that the simple patient-reported outcome measures (PROMs, questionnaires) cannot demonstrate. It became clear that especially in patients with lumbar hernias two different patient groups existed, namely those with objective functional impairment (OFI) and those without OFI. This subdivision into two groups was even maintained after correction for pain levels. In a follow-up study (5R-STS-II)2 it was shown that when patients undergo the test without supervision - prior to surgery - the test results are equal.\n\n[Passage 6 | doc=NCT04660656 | section=detailed_description]\nIn this study, the investigators want to assess whether there is a connection between the duration of the 5R-STS test and the outcome of low back operations after one year. In other words: What is the predictive value of this test on the result of surgery?",
   "passages": [
+    {
+      "passage_id": "NCT04660656::title::0",
+      "doc_id": "NCT04660656",
+      "section": "title",
+      "passage_text": "Predictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.",
+      "title": "Predictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.",
+      "condition": "",
+      "passage_rank": 1
+    },
     {
       "passage_id": "NCT04660656::summary::0",
       "doc_id": "NCT04660656",
       "section": "summary",
       "passage_text": "Sciatica is a disabling condition that affects many people. This condition has an enormous influence on the social functioning of patients. The clinical determination of the severity of back pain is mainly done with validated questionnaires, which express the subjective pattern of complaints in a score. These usually reflect the severity of the complaints, but there is still a lack of objective and quantitative tests. In this study, the aim is to investigate whether there is a connection between the duration of the 5R-STS test and the outcome of low back operations after one year. In other words: What is the predictive value of this test on the result of surgery? The validated five-repetition sit-to-stand test (5R-STS) is a standardized test that has its origin in pneumology and is derived from the 1-minute sit-to-stand test. In this test, the patient stands up and sits down for 1 minute as often as possible from a chair without armrests, counting the number of movements. This not only measures how mobile the patient is, but can also say something about the condition of the heart and lungs. Recently, the 5R-STS has been described, in which the time is measured in which the patient has to stand up straight and sit down again five times from a chair.",
       "title": "Predictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.",
-      "condition": NaN,
-      "doc_rank_bm25": 3,
-      "doc_score_bm25": 69.1523271363753,
-      "cross_score": -3.843278,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 2
+    },
+    {
+      "passage_id": "NCT04660656::eligibility::0",
+      "doc_id": "NCT04660656",
+      "section": "eligibility",
+      "passage_text": "Inclusion Criteria: - All patients with lumbar hernias or with 1-level lumbar canal stenoses will be included (consecutive case series). Exclusion Criteria: - Wheelchair-bound patients, and other patients who cannot walk on their own or are bedridden, as well as pregnant patients, are excluded.",
+      "title": "Predictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.",
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT04660656::detailed_description::0",
+      "doc_id": "NCT04660656",
+      "section": "detailed_description",
+      "passage_text": "Sciatica is a disabling condition that affects many people. This condition has an enormous influence on the social functioning of patients. The clinical determination of the severity of back pain is mainly done with validated questionnaires, which express the subjective pattern of complaints in a score. These usually reflect the severity of the complaints, but there is still a lack of objective and quantitative tests. Objective functional tests are tests in which the patient has to perform a prescribed procedure or movement while the duration of that movement is then registered. Such tests are already widely used in pneumology and cardiology, but not yet in spine surgery. So far, there are only a few objective tests for functional impairment in back pain such as the 6-minute walking test and timed-up-and-go test. The validated five-repetition sit-to-stand test (5R-STS) is a standardized test that has its origin in pneumology and is derived from the 1-minute sit-to-stand test. In this test, the patient stands up and sits down for 1 minute as often as possible from a chair without armrests, counting the number of movements.",
+      "title": "Predictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT04660656::detailed_description::1",
+      "doc_id": "NCT04660656",
+      "section": "detailed_description",
+      "passage_text": "This not only measures how mobile the patient is, but can also say something about the condition of the heart and lungs. Recently, the 5R-STS has been described, in which the time is measured in which the patient has to stand up straight and sit down again five times from a chair. In spine disorders the 5R-STS had not yet been validated. In 2018, a research group formally validated this test for the first time in patients with lumbar hernia, lumbar canal stenosis, and degenerative spondylolisthesis.1 In this study (5R-STS-I)1 it was concluded that the 5R-STS provides additional information that the simple patient-reported outcome measures (PROMs, questionnaires) cannot demonstrate. It became clear that especially in patients with lumbar hernias two different patient groups existed, namely those with objective functional impairment (OFI) and those without OFI. This subdivision into two groups was even maintained after correction for pain levels. In a follow-up study (5R-STS-II)2 it was shown that when patients undergo the test without supervision - prior to surgery - the test results are equal.",
+      "title": "Predictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.",
+      "condition": "",
+      "passage_rank": 5
+    },
+    {
+      "passage_id": "NCT04660656::detailed_description::2",
+      "doc_id": "NCT04660656",
+      "section": "detailed_description",
+      "passage_text": "In this study, the investigators want to assess whether there is a connection between the duration of the 5R-STS test and the outcome of low back operations after one year. In other words: What is the predictive value of this test on the result of surgery?",
+      "title": "Predictive Value of the Five-repetition Sit-to-stand Test After Lumbar Spine surgerySTS-3 Study.",
+      "condition": "",
+      "passage_rank": 6
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"likely_match\",\n  \"patient_facing_answer\": \"This study is looking at a special test called the 5R-STS, which helps measure how well your legs work by having you stand up and sit down quickly. They want to see if this test can tell them how well you'll do after back surgery. It's for people who have back pain and might need surgery.\",\n  \"supported_patient_facts\": [\"the patient has back pain\", \"the patient might need back surgery\"],\n  \"missing_patient_facts\": [\"the specific type of back pain\", \"the patient's current treatment plan\"],\n  \"unresolved_study_requirements\": [\"the patient's medical history is being checked\", \"the patient needs to complete the 5R-STS test\"],\n  \"reasoning_summary\": \"The study aims to understand if the 5R-STS test can predict the outcome of back surgeries. It includes patients with back pain who might need surgery, matching the patient facing answer. However, details like the exact type of back pain and the patient's current treatment plan are not fully clear.\",\n  \"safety_note\": \"The safety note would include information about any risks associated with the study procedures, such as the 5R-STS test, and the importance of following all instructions to ensure participant safety.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"likely_match\",\n  \"patient_facing_answer\": \"This study is looking at how well a special test called the 5-repetition sit-to-stand test works in predicting the success of back surgeries. The test involves standing up and sitting down quickly five times from a chair. It helps doctors understand if someone might have trouble moving after their back surgery.\",\n  \"supported_patient_facts\": [\"the study is about a test called the 5-repetition sit-to-stand test\", \"this test is used to see how well someone can move after back surgery\"],\n  \"missing_patient_facts\": [\"the specific details of the test like how long it takes to complete\", \"the exact results of the test for each patient\"],\n  \"unresolved_study_requirements\": [\"patients must be able to walk on their own and not use wheelchairs or be bedridden\"],\n  \"reasoning_summary\": \"The study focuses on the 5-repetition sit-to-stand test and its potential to predict the outcomes of back surgeries. It mentions that patients must be able to walk on their own, which aligns with the inclusion criteria. However, the exact details of the test and its results are not fully specified.\",\n  \"safety_note\": \"Patients must be able to walk on their own and not be wheelchair-bound or bedridden to participate.\"\n}",
   "parsed": {
     "decision": "likely_match",
-    "patient_facing_answer": "This study is looking at a special test called the 5R-STS, which helps measure how well your legs work by having you stand up and sit down quickly. They want to see if this test can tell them how well you'll do after back surgery. It's for people who have back pain and might need surgery.",
+    "patient_facing_answer": "This study is looking at how well a special test called the 5-repetition sit-to-stand test works in predicting the success of back surgeries. The test involves standing up and sitting down quickly five times from a chair. It helps doctors understand if someone might have trouble moving after their back surgery.",
     "supported_patient_facts": [
-      "the patient has back pain",
-      "the patient might need back surgery"
+      "the study is about a test called the 5-repetition sit-to-stand test",
+      "this test is used to see how well someone can move after back surgery"
     ],
     "missing_patient_facts": [
-      "the specific type of back pain",
-      "the patient's current treatment plan"
+      "the specific details of the test like how long it takes to complete",
+      "the exact results of the test for each patient"
     ],
     "unresolved_study_requirements": [
-      "the patient's medical history is being checked",
-      "the patient needs to complete the 5R-STS test"
+      "patients must be able to walk on their own and not use wheelchairs or be bedridden"
     ],
-    "reasoning_summary": "The study aims to understand if the 5R-STS test can predict the outcome of back surgeries. It includes patients with back pain who might need surgery, matching the patient facing answer. However, details like the exact type of back pain and the patient's current treatment plan are not fully clear.",
-    "safety_note": "The safety note would include information about any risks associated with the study procedures, such as the 5R-STS test, and the importance of following all instructions to ensure participant safety."
+    "reasoning_summary": "The study focuses on the 5-repetition sit-to-stand test and its potential to predict the outcomes of back surgeries. It mentions that patients must be able to walk on their own, which aligns with the inclusion criteria. However, the exact details of the test and its results are not fully specified.",
+    "safety_note": "Patients must be able to walk on their own and not be wheelchair-bound or bedridden to participate."
   },
   "parse_ok": true,
   "decision": "likely_match",
-  "patient_facing_answer": "This study is looking at a special test called the 5R-STS, which helps measure how well your legs work by having you stand up and sit down quickly. They want to see if this test can tell them how well you'll do after back surgery. It's for people who have back pain and might need surgery.",
+  "patient_facing_answer": "This study is looking at how well a special test called the 5-repetition sit-to-stand test works in predicting the success of back surgeries. The test involves standing up and sitting down quickly five times from a chair. It helps doctors understand if someone might have trouble moving after their back surgery.",
   "missing_patient_facts": [
-    "the specific type of back pain",
-    "the patient's current treatment plan"
+    "the specific details of the test like how long it takes to complete",
+    "the exact results of the test for each patient"
   ],
   "unresolved_study_requirements": [
-    "the patient's medical history is being checked",
-    "the patient needs to complete the 5R-STS test"
+    "patients must be able to walk on their own and not use wheelchairs or be bedridden"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 9.736
+  "latency_sec": 10.245
 }

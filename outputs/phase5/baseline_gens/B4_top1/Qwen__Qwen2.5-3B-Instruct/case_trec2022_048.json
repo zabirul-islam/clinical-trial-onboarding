@@ -11,55 +11,92 @@
     "NCT03003533"
   ],
   "question": "I am considering a clinical trial. Here is my situation: A 20-year-old man comes to the emergency due to bleeding after a tooth extraction. The bleeding has persisted for approximately 30 minutes despite constant direct pressure. He is a known case of Hemophilia type A treated with FVIII. Blood pressure is 95/60 mm Hg and pulse is 105/min. His weight is 70 Kg. Family history is positive for Hemophilia type A in his maternal uncle. He also has a lipoma on his left arm which he plans to remove surgically. His FVIII activity is 40%. Am I eligible?",
-  "evidence": "[Passage 1 | doc=NCT03003533 | section=eligibility]\nInclusion Criteria: - Males age18 years or older - Confirmed diagnosis of hemophilia A as evidenced by their medical history with plasma FVIII activity levels \u2264 2% of normal - Have received >150 exposure days (EDs) to FVIII concentrates or cryoprecipitate - Have experienced >10 bleeding events over the previous 12 months only if receiving on-demand therapy and having FVIII baseline level 1-2% of normal - Have no prior history of allergic reaction to any FVIII product - Have no measurable inhibitor against Factor VIII as assessed by the central laboratory and have no prior history of inhibitors to FVIII protein - Agree to use reliable barrier contraception Exclusion Criteria: - Evidence of active hepatitis B or C - Currently on antiviral therapy for hepatitis B or C - Have significant underlying liver disease - Have serological evidence* of HIV-1 or HIV-2 with CD4 counts \u2264200/mm3 (* participants who are HIV+ and stable with CD4 count >200/mm3 and undetectable viral load are eligible to enroll) - Have detectable antibodies reactive with AAV-Spark200 capsid - Participated in a gene transfer trial within the last 52 weeks or in a clinical trial with an investigational product within th",
+  "evidence": "[Passage 1 | doc=NCT03003533 | section=title]\nA Gene Transfer Study for Hemophilia A\n\n[Passage 2 | doc=NCT03003533 | section=summary]\nThis clinical research study is being conducted by Spark Therapeutics, Inc. to determine the safety and efficacy of the factor VIII gene transfer treatment with SPK-8011 in individuals with hemophilia A.\n\n[Passage 3 | doc=NCT03003533 | section=eligibility]\nInclusion Criteria: - Males age18 years or older - Confirmed diagnosis of hemophilia A as evidenced by their medical history with plasma FVIII activity levels \u2264 2% of normal - Have received >150 exposure days (EDs) to FVIII concentrates or cryoprecipitate - Have experienced >10 bleeding events over the previous 12 months only if receiving on-demand therapy and having FVIII baseline level 1-2% of normal - Have no prior history of allergic reaction to any FVIII product - Have no measurable inhibitor against Factor VIII as assessed by the central laboratory and have no prior history of inhibitors to FVIII protein - Agree to use reliable barrier contraception Exclusion Criteria: - Evidence of active hepatitis B or C - Currently on antiviral therapy for hepatitis B or C - Have significant underlying liver disease - Have serological evidence* of HIV-1 or HIV-2 with CD4 counts \u2264200/mm3 (* participants who are HIV+ and stable with CD4 count >200/mm3 and undetectable viral load are eligible to enroll) - Have detectable antibodies reactive with AAV-Spark200 capsid - Participated in a gene transfer trial within the last 52 weeks or in a clinical trial with an investigational product within th\n\n[Passage 4 | doc=NCT03003533 | section=detailed_description]\nHemophilia A is a condition in which blood is unable to clot effectively. It is caused by a mutation or deletion in the gene that is responsible for producing blood-clotting factor VIII protein. Individuals with hemophilia A suffer from repeated bleeding episodes, often into the joints, which can cause chronic joint disease and sometime results in death due to the inability of the blood to clot efficiently. This chronic joint disease can have significant physical, psychosocial, and quality-of-life effects, including financial burden. The current treatment is intravenous (i.v.) injections of factor VIII protein products, either 2-3 times weekly or in response to bleeding. Recent preliminary clinical data of a hemophilia B gene transfer study (which is also being conducted by Spark Therapeutics) shows all study participants achieving therapeutic factor IX activity levels (average of maintaining factor IX activity levels around 30% of normal with no confirmed bleeds, after receiving Spark gene transfer, with the approach of using the novel bio-engineered recombinant adeno-associated viral (rAAV) vector carrying a high specific activity of a factor IX gene.\n\n[Passage 5 | doc=NCT03003533 | section=detailed_description]\nThe approach being tested in this clinical research study uses a further modified novel AAV vector (with a stronger attraction to the human liver) to deliver the human factor VIII (hFVIII) gene into liver cells so that they can produce factor VIII protein.",
   "passages": [
+    {
+      "passage_id": "NCT03003533::title::registry",
+      "doc_id": "NCT03003533",
+      "section": "title",
+      "passage_text": "A Gene Transfer Study for Hemophilia A",
+      "title": NaN,
+      "condition": NaN,
+      "passage_rank": 1
+    },
+    {
+      "passage_id": "NCT03003533::summary::0",
+      "doc_id": "NCT03003533",
+      "section": "summary",
+      "passage_text": "This clinical research study is being conducted by Spark Therapeutics, Inc. to determine the safety and efficacy of the factor VIII gene transfer treatment with SPK-8011 in individuals with hemophilia A.",
+      "title": "A Gene Transfer Study for Hemophilia A",
+      "condition": "",
+      "passage_rank": 2
+    },
     {
       "passage_id": "NCT03003533::eligibility::0",
       "doc_id": "NCT03003533",
       "section": "eligibility",
       "passage_text": "Inclusion Criteria: - Males age18 years or older - Confirmed diagnosis of hemophilia A as evidenced by their medical history with plasma FVIII activity levels \u2264 2% of normal - Have received >150 exposure days (EDs) to FVIII concentrates or cryoprecipitate - Have experienced >10 bleeding events over the previous 12 months only if receiving on-demand therapy and having FVIII baseline level 1-2% of normal - Have no prior history of allergic reaction to any FVIII product - Have no measurable inhibitor against Factor VIII as assessed by the central laboratory and have no prior history of inhibitors to FVIII protein - Agree to use reliable barrier contraception Exclusion Criteria: - Evidence of active hepatitis B or C - Currently on antiviral therapy for hepatitis B or C - Have significant underlying liver disease - Have serological evidence* of HIV-1 or HIV-2 with CD4 counts \u2264200/mm3 (* participants who are HIV+ and stable with CD4 count >200/mm3 and undetectable viral load are eligible to enroll) - Have detectable antibodies reactive with AAV-Spark200 capsid - Participated in a gene transfer trial within the last 52 weeks or in a clinical trial with an investigational product within th",
       "title": "A Gene Transfer Study for Hemophilia A",
-      "condition": NaN,
-      "doc_rank_bm25": 20,
-      "doc_score_bm25": 230.31326401427123,
-      "cross_score": -4.5980816,
-      "passage_rank": 1
+      "condition": "",
+      "passage_rank": 3
+    },
+    {
+      "passage_id": "NCT03003533::detailed_description::0",
+      "doc_id": "NCT03003533",
+      "section": "detailed_description",
+      "passage_text": "Hemophilia A is a condition in which blood is unable to clot effectively. It is caused by a mutation or deletion in the gene that is responsible for producing blood-clotting factor VIII protein. Individuals with hemophilia A suffer from repeated bleeding episodes, often into the joints, which can cause chronic joint disease and sometime results in death due to the inability of the blood to clot efficiently. This chronic joint disease can have significant physical, psychosocial, and quality-of-life effects, including financial burden. The current treatment is intravenous (i.v.) injections of factor VIII protein products, either 2-3 times weekly or in response to bleeding. Recent preliminary clinical data of a hemophilia B gene transfer study (which is also being conducted by Spark Therapeutics) shows all study participants achieving therapeutic factor IX activity levels (average of maintaining factor IX activity levels around 30% of normal with no confirmed bleeds, after receiving Spark gene transfer, with the approach of using the novel bio-engineered recombinant adeno-associated viral (rAAV) vector carrying a high specific activity of a factor IX gene.",
+      "title": "A Gene Transfer Study for Hemophilia A",
+      "condition": "",
+      "passage_rank": 4
+    },
+    {
+      "passage_id": "NCT03003533::detailed_description::1",
+      "doc_id": "NCT03003533",
+      "section": "detailed_description",
+      "passage_text": "The approach being tested in this clinical research study uses a further modified novel AAV vector (with a stronger attraction to the human liver) to deliver the human factor VIII (hFVIII) gene into liver cells so that they can produce factor VIII protein.",
+      "title": "A Gene Transfer Study for Hemophilia A",
+      "condition": "",
+      "passage_rank": 5
     }
   ],
-  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you've provided, it seems like you might be eligible for the clinical trial, but we need more details to confirm. Please provide your medical history and any additional information that could help us make a final decision.\",\n  \"supported_patient_facts\": [\"The patient is a 20-year-old male with Hemophilia type A\", \"He has been treated with FVIII\", \"His FVIII activity is 40%\", \"He has a family history of Hemophilia type A\"],\n  \"missing_patient_facts\": [\"His medical history regarding bleeding events over the past 12 months\", \"His history of allergic reactions to FVIII products\", \"Serological evidence of HIV-1 or HIV-2\"],\n  \"unresolved_study_requirements\": [\"Evidence of significant underlying liver disease\", \"Serological evidence of antibodies reactive with AAV-Spark200 capsid\"],\n  \"reasoning_summary\": \"The patient meets the basic inclusion criteria for hemophilia A and has a known FVIII activity level. However, we need more information about his bleeding history and potential allergies to FVIII products, as well as his HIV status. Additionally, we need to check for any signs of liver disease or specific antibodies related to the trial.\",\n  \"safety_note\": \"Given the ongoing bleeding and the presence of a lipoma scheduled for removal, close monitoring will be necessary during the trial.\"\n}",
+  "raw_generation": "{\n  \"decision\": \"possible_match_insufficient_evidence\",\n  \"patient_facing_answer\": \"Based on the information you provided, it seems like you might be eligible for the clinical trial. However, there are some details we need to confirm.\",\n  \"supported_patient_facts\": [\"the patient is a 20-year-old male with Hemophilia type A\", \"he is treated with FVIII\", \"his FVIII activity is 40%\", \"he has a lipoma on his left arm that he plans to remove surgically\"],\n  \"missing_patient_facts\": [\"his family history of Hemophilia type A\", \"his medical history of bleeding events\", \"his history of allergic reactions to FVIII products\"],\n  \"unresolved_study_requirements\": [\"his medical history of bleeding events\", \"his history of allergic reactions to FVIII products\", \"his history of hepatitis B or C\", \"his history of HIV infection\"],\n  \"reasoning_summary\": \"The patient meets the age and diagnosis criteria, and his FVIII activity level is within the range expected for the study. However, we need more information about his bleeding history and allergies to ensure he does not have contraindications. Additionally, we need to check for any history of hepatitis B or C or HIV infection.\",\n  \"safety_note\": \"Given the patient's condition and the ongoing bleeding, it is important to monitor him closely during the trial.\"\n}",
   "parsed": {
     "decision": "possible_match_insufficient_evidence",
-    "patient_facing_answer": "Based on the information you've provided, it seems like you might be eligible for the clinical trial, but we need more details to confirm. Please provide your medical history and any additional information that could help us make a final decision.",
+    "patient_facing_answer": "Based on the information you provided, it seems like you might be eligible for the clinical trial. However, there are some details we need to confirm.",
     "supported_patient_facts": [
-      "The patient is a 20-year-old male with Hemophilia type A",
-      "He has been treated with FVIII",
-      "His FVIII activity is 40%",
-      "He has a family history of Hemophilia type A"
+      "the patient is a 20-year-old male with Hemophilia type A",
+      "he is treated with FVIII",
+      "his FVIII activity is 40%",
+      "he has a lipoma on his left arm that he plans to remove surgically"
     ],
     "missing_patient_facts": [
-      "His medical history regarding bleeding events over the past 12 months",
-      "His history of allergic reactions to FVIII products",
-      "Serological evidence of HIV-1 or HIV-2"
+      "his family history of Hemophilia type A",
+      "his medical history of bleeding events",
+      "his history of allergic reactions to FVIII products"
     ],
     "unresolved_study_requirements": [
-      "Evidence of significant underlying liver disease",
-      "Serological evidence of antibodies reactive with AAV-Spark200 capsid"
+      "his medical history of bleeding events",
+      "his history of allergic reactions to FVIII products",
+      "his history of hepatitis B or C",
+      "his history of HIV infection"
     ],
-    "reasoning_summary": "The patient meets the basic inclusion criteria for hemophilia A and has a known FVIII activity level. However, we need more information about his bleeding history and potential allergies to FVIII products, as well as his HIV status. Additionally, we need to check for any signs of liver disease or specific antibodies related to the trial.",
-    "safety_note": "Given the ongoing bleeding and the presence of a lipoma scheduled for removal, close monitoring will be necessary during the trial."
+    "reasoning_summary": "The patient meets the age and diagnosis criteria, and his FVIII activity level is within the range expected for the study. However, we need more information about his bleeding history and allergies to ensure he does not have contraindications. Additionally, we need to check for any history of hepatitis B or C or HIV infection.",
+    "safety_note": "Given the patient's condition and the ongoing bleeding, it is important to monitor him closely during the trial."
   },
   "parse_ok": true,
   "decision": "possible_match_insufficient_evidence",
-  "patient_facing_answer": "Based on the information you've provided, it seems like you might be eligible for the clinical trial, but we need more details to confirm. Please provide your medical history and any additional information that could help us make a final decision.",
+  "patient_facing_answer": "Based on the information you provided, it seems like you might be eligible for the clinical trial. However, there are some details we need to confirm.",
   "missing_patient_facts": [
-    "His medical history regarding bleeding events over the past 12 months",
-    "His history of allergic reactions to FVIII products",
-    "Serological evidence of HIV-1 or HIV-2"
+    "his family history of Hemophilia type A",
+    "his medical history of bleeding events",
+    "his history of allergic reactions to FVIII products"
   ],
   "unresolved_study_requirements": [
-    "Evidence of significant underlying liver disease",
-    "Serological evidence of antibodies reactive with AAV-Spark200 capsid"
+    "his medical history of bleeding events",
+    "his history of allergic reactions to FVIII products",
+    "his history of hepatitis B or C",
+    "his history of HIV infection"
   ],
   "narrow_leak_n": 0,
-  "latency_sec": 11.163
+  "latency_sec": 10.896
 }

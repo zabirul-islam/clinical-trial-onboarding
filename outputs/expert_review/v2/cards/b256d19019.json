@@ -96,14 +96,14 @@
      ]
     }
    ],
-   "other": "[summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with high risk disease prior to prostatectomy.\n\n[detailed description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the pre-prostatectomy population, the primary objective is to determine the sensitivity and specificity for detection on nodal metastasis. This compound has been shown to be superior to choline based PET agents for the staging of prostate cancer, both Carbon-11 and Fluorine-18 compounds. But this compound was not patented and therefore no company or private entity will make the investment required to bring Ga-68-PSMA-11 to market. In the vacuum of availability, academic groups must take the lead in order to collect the necessary data for future FDA approval."
+   "other": "[title]\nGallium-68 PSMA-11 PET in Intermediate to High-risk Preprostatectomy Patients\n\n[summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with high risk disease prior to prostatectomy.\n\n[detailed description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the pre-prostatectomy population, the primary objective is to determine the sensitivity and specificity for detection on nodal metastasis. This compound has been shown to be superior to choline based PET agents for the staging of prostate cancer, both Carbon-11 and Fluorine-18 compounds. But this compound was not patented and therefore no company or private entity will make the investment required to bring Ga-68-PSMA-11 to market. In the vacuum of availability, academic groups must take the lead in order to collect the necessary data for future FDA approval."
   },
   "n_criteria": 11
  },
  "answer": [
-  "Verdict: unlikely to be eligible for this trial",
-  "Based on the information provided, it seems unlikely that this trial is a match for you due to the recent hormone injection you received.",
-  "Still to check: Karnofsky performance status; Ability to understand and sign informed consent; Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET",
-  "This information is not a substitute for professional medical advice. Please consult your healthcare provider for personal medical guidance."
+  "Verdict: possibly eligible \u2014 more information needed",
+  "Based on the information you provided, you might be a possible match for this trial, but there are some details that need further clarification.",
+  "Still to check: Karnofsky performance status; Ability to understand and sign informed consent; Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET; Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery",
+  "This response is not a confirmation of eligibility or enrollment. Please consult with the study team for further evaluation."
  ]
 }

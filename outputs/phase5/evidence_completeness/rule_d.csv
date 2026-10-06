@@ -1,0 +1,8 @@
+system,no_elig,would_change,possible_without_criteria
+B1_multi_rag,130,130,114
+B1_oracle,0,0,0
+B2_prompt_guard,130,122,70
+B3_citation_enforced,130,74,55
+B4_top1,0,0,0
+B4_top1_pool,122,119,97
+V-final,0,0,0
