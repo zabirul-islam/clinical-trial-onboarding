@@ -52,6 +52,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "The AI saw only part of this trial's criteria; no exclusion criteria were shown to it. Judge the answer against what is shown here.",
   "full": {
    "eligibility": [
     {

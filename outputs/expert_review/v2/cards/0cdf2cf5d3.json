@@ -1,5 +1,5 @@
 {
- "blind_id": "e84302f954",
+ "blind_id": "0cdf2cf5d3",
  "group": "general",
  "patient": {
   "facts": [
@@ -74,6 +74,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "",
   "full": {
    "eligibility": [
     {
@@ -121,7 +122,7 @@
  "answer": [
   "Verdict: possibly eligible \u2014 more information needed",
   "Based on the information provided, you may be eligible for the clinical trial, but further details need to be confirmed.",
-  "Still to check: DSM-5 diagnosis of bipolar disorder; Stable major psychotropic drug regimen for at least 3 months; Negative pregnancy test; Confirmation of a DSM-5 diagnosis of bipolar disorder; Verification of a stable major psychotropic drug regimen for at least 3 months; Confirmation of not being of childbearing potential (negative pregnancy test)",
-  "The patient does not have any significant safety concerns based on the provided information."
+  "Still to check: DSM-5 bipolar disorder diagnosis; Stable major psychotropic drug regimen for at least 3 months; Negative pregnancy test; Confirmation of stable BP; Details on current medications and treatments",
+  "The patient should be monitored for any psychiatric symptoms, as the study involves a GLP-1 receptor agonist."
  ]
 }

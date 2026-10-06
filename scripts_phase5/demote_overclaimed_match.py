@@ -73,6 +73,8 @@ def scan() -> pd.DataFrame:
         if not root.exists():
             continue
         for fp in sorted(root.glob("*/*.json")):
+            if fp.name.endswith(".nli_redacted.json"):
+                continue
             try:
                 rec = json.loads(fp.read_text())
             except json.JSONDecodeError:

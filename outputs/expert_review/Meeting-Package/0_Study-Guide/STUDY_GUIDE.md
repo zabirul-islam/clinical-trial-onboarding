@@ -245,7 +245,7 @@ trial and the answer side by side.
 | Column | What it shows |
 |-----------|------------------------------------------|
 | **Patient** (left) | the patient's facts as numbered bullets (P1, P2, …) and the question they ask |
-| **Trial** (middle) | the *only* trial the AI was given: title, a short description, up to 5 inclusion (I1 …) and 5 exclusion (E1 …) criteria — the ones most relevant to this patient. "Show all criteria" opens the complete list the AI saw |
+| **Trial** (middle) | the *only* trial the AI was given: title, a short description, up to 5 inclusion (I1 …) and 5 exclusion (E1 …) criteria — the ones most relevant to this patient. "Show all criteria" opens the complete list the AI saw. A grey note says when the registry lists criteria differently (one list with "must not" items, or no exclusions — normal in ClinicalTrials.gov) or when the AI saw only part of them (the 4 standard-RAG cases) |
 | **AI answer** (right) | the answer as numbered statements (A1 = its verdict), in its own words and order, with ✓ ✗ ? buttons next to each |
 
 ## 2.3 The four questions (slide 18)

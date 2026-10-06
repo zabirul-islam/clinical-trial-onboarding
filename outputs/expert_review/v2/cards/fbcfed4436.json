@@ -51,7 +51,7 @@
    {
     "heading": "Exclusion criteria",
     "prefix": "E",
-    "n_total": 37,
+    "n_total": 40,
     "items": [
      [
       "E1",
@@ -67,16 +67,17 @@
      ],
      [
       "E4",
-      "Absolute neutrophil count <1000/mm3 3. Platelet count <75,000/mm3 4. Bilirubin >3 x the upper limit of normal (ULN), unless isolated hyperbilirubinemia was directly related to the acute infection or known Gilbert's disease"
+      "Bilirubin >3 x the upper limit of normal (ULN), unless isolated hyperbilirubinemia was directly related to the acute infection or known Gilbert's disease"
      ],
      [
       "E5",
-      "Human immunodeficiency virus infection, with either a recent (in the past 6 months) acquired immune deficiency syndrome-defining condition or a CD4 + T lymphocyte count <200/mm3 2. Systemic or hematological malignancy requiring chemotherapeutic or radiologic/immunologic interventions within 6 weeks prior to randomization, or anticipated to begin prior to completion of study"
+      "Alanine aminotransferase (ALT) or aspartate aminotransferase (AST) >3 x ULN values at Screening. Patients with elevations of AST and/or ALT up to 5 x ULN will be eligible if these elevations are acute and directly related to the infectious process being treated. This must be documented"
      ]
     ]
    }
   ],
   "no_eligibility": false,
+  "note": "",
   "full": {
    "eligibility": [
     {
@@ -104,7 +105,9 @@
       "Patient has a known history of serious allergy, hypersensitivity or any serious reaction to carbapenem antibiotics, or to other \u03b2-lactam antibiotics",
       "Patient known to have any of the following laboratory values as defined below:",
       "Hematocrit <25% or hemoglobin <8 g/dL",
-      "Absolute neutrophil count <1000/mm3 3. Platelet count <75,000/mm3 4. Bilirubin >3 x the upper limit of normal (ULN), unless isolated hyperbilirubinemia was directly related to the acute infection or known Gilbert's disease",
+      "Absolute neutrophil count <1000/mm3",
+      "Platelet count <75,000/mm3",
+      "Bilirubin >3 x the upper limit of normal (ULN), unless isolated hyperbilirubinemia was directly related to the acute infection or known Gilbert's disease",
       "Alanine aminotransferase (ALT) or aspartate aminotransferase (AST) >3 x ULN values at Screening. Patients with elevations of AST and/or ALT up to 5 x ULN will be eligible if these elevations are acute and directly related to the infectious process being treated. This must be documented",
       "Alkaline phosphatase (ALP) >3 x ULN. Patients with values >3.0 x ULN and <5.0 x ULN are eligible if this value is acute and directly related to the infectious process being treated. This must be documented.",
       "Estimated creeatinine clearance <50 mL/min",
@@ -118,7 +121,8 @@
       "Patient has a history of acute hepatitis in the recent past (3 months prior to study entry), chronic hepatitis, cirrhosis, acute hepatic failure, or acute decompensation of chronic hepatic failure.",
       "Patient has past or current history of epilepsy or seizure disorders excluding febrile seizures of childhood.",
       "Patient immunocompromised as evidenced by any of the following:",
-      "Human immunodeficiency virus infection, with either a recent (in the past 6 months) acquired immune deficiency syndrome-defining condition or a CD4 + T lymphocyte count <200/mm3 2. Systemic or hematological malignancy requiring chemotherapeutic or radiologic/immunologic interventions within 6 weeks prior to randomization, or anticipated to begin prior to completion of study",
+      "Human immunodeficiency virus infection, with either a recent (in the past 6 months) acquired immune deficiency syndrome-defining condition or a CD4 + T lymphocyte count <200/mm3",
+      "Systemic or hematological malignancy requiring chemotherapeutic or radiologic/immunologic interventions within 6 weeks prior to randomization, or anticipated to begin prior to completion of study",
       "Immunosuppressive therapy, including maintenance corticosteroid therapy (>40 mg/day equivalent prednisolone) for 5 days or more.",
       "Patient participating in any other clinical study that involved the administration of an investigational medication at the time of presentation, during the course of the study, or who had received treatment with an investigational medication in the 30 days prior to study enrollment, or had previously been enrolled in this study or had been treated with sulopenem.",
       "Patient is in a situation or has a condition that, in the investigator's opinion, may interfere with optimal participation in the study.",
@@ -135,7 +139,7 @@
    ],
    "other": "[title]\nSulopenem Versus Ertapenem for Complicated Intra-abdominal Infection (cIAI)\n\n[summary]\nThis is a prospective, Phase 3, randomized, multi-center, double-blind study of the efficacy, tolerability and safety of sulopenem followed by sulopenem-etzadroxil/probenecid versus ertapenem followed by ciprofloxacin-metronidazole for treatment of complicated intra-abdominal infections in adults."
   },
-  "n_criteria": 43
+  "n_criteria": 46
  },
  "answer": [
   "Verdict: possibly eligible \u2014 more information needed",

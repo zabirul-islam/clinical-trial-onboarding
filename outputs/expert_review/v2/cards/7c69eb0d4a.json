@@ -1,18 +1,18 @@
 {
- "blind_id": "26d2f11d8c",
+ "blind_id": "7c69eb0d4a",
  "group": "general",
  "patient": {
   "facts": [
    "A 57-year-old man comes to the emergency department due to constipation.",
    "His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate.",
-   "He also has lower back pain. There is no history of trauma.",
-   "The pain is not relieved with over-the-counter pain medications. His vital signs are within normal limits.",
+   "He also has lower back pain. There is no history of trauma. The pain is not relieved with over-the-counter pain medications. His vital signs are within normal limits.",
    "Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg.",
    "Pinprick in the perianal area does not cause rapid contraction of the anal sphincter.",
-   "The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI."
+   "The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI.",
+   "I have similar symptoms but I'm not sure if I would qualify."
   ],
-  "ask": "Before I agree to anything, what is the study team going to confirm with me?",
-  "original": "I am considering a clinical trial. Here is my situation: A 57-year-old man comes to the emergency department due to constipation. His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain. There is no history of trauma. The pain is not relieved with over-the-counter pain medications. His vital signs are within normal limits. Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg. Pinprick in the perianal area does not cause rapid contraction of the anal sphincter. The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI. Before I agree to anything, what is the study team going to confirm with me?"
+  "ask": "What should I check?",
+  "original": "I am considering a clinical trial. Here is my situation: A 57-year-old man comes to the emergency department due to constipation. His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain. There is no history of trauma. The pain is not relieved with over-the-counter pain medications. His vital signs are within normal limits. Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg. Pinprick in the perianal area does not cause rapid contraction of the anal sphincter. The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI. I have similar symptoms but I'm not sure if I would qualify. What should I check?"
  },
  "trial": {
   "doc": "NCT03829631",
@@ -79,6 +79,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "",
   "full": {
    "eligibility": [
     {
@@ -107,9 +108,12 @@
   "n_criteria": 10
  },
  "answer": [
-  "Verdict: unlikely to be eligible for this trial",
-  "Based on the information you provided, you may not be eligible for this clinical trial.",
-  "Still to check: Duration of low back pain; Specific cause of low back pain; History of back surgery; Pregnancy status; Use of painkillers or lumbar braces previously; Confirmation of benign low back pain; Exclusion of significant compression of the spinal cord/nerves",
-  "Given the patient's symptoms, it is important to rule out conditions such as cauda equina syndrome before considering participation in the study."
+  "Verdict: possibly eligible \u2014 more information needed",
+  "Based on the information you provided, it seems you might be eligible for the clinical trial, but we need to confirm a few details.",
+  "You mentioned having lower back pain and lower back pain that doesn't get better with over-the-counter pain medications. These symptoms align with the inclusion criteria for the study.",
+  "However, we need to check if you meet the other eligibility criteria, such as your age and whether you have any conditions that could affect your participation.",
+  "Also, we need to ensure you haven't had any recent back surgeries or ongoing workers' compensation issues.",
+  "Still to check: your exact age; any history of back surgery or workers' compensation issues; your age; history of back surgery or workers' compensation issues",
+  "Please let us know if you have any concerns or if you experience any worsening symptoms."
  ]
 }

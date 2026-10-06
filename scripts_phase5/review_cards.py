@@ -96,6 +96,25 @@ def _pick(items: list[str], patient: set[str], keep_first: int) -> list[int]:
     return sorted(keep + rest[:MAX_CRIT - len(keep)])
 
 
+def criteria_note(rec: dict, doc: str, elig: list) -> str:
+    """One plain line when the shown criteria are not a full inclusion + exclusion list (empty if they are)."""
+    if not elig:
+        return ""   # the page already warns that the AI had no criteria
+    heads = {g["heading"] for g in elig}
+    both = {"Inclusion criteria", "Exclusion criteria"} <= heads
+    own = " ".join(re.findall(rf"\[Passage \d+ \| doc={re.escape(doc)} \| section=eligibility\]\n(.*?)(?=\n\n\[Passage|\Z)",
+                              str(rec.get("evidence", "")), re.S))
+    if str(rec.get("baseline_id", "")).startswith(("B1", "B2", "B3")) and not both:
+        missing = "inclusion" if "Inclusion criteria" not in heads else "exclusion"
+        return (f"The AI saw only part of this trial's criteria; no {missing} criteria were shown to it. "
+                "Judge the answer against what is shown here.")
+    if "Exclusion criteria" not in heads and re.search(r"Exclusion Criteria", own, re.I):
+        return "The registry lists no exclusion criteria for this trial."
+    if "Exclusion criteria" not in heads:
+        return "The registry lists all criteria in one list; items saying \u2018must not\u2019 work as exclusions."
+    return ""
+
+
 def trial_card(rec: dict, title: str = "") -> dict:
     doc = rec.get("selected_doc") or ""
     ev = parse_evidence(str(rec.get("evidence", "")))
@@ -135,7 +154,7 @@ def trial_card(rec: dict, title: str = "") -> dict:
             labelled.append([f"{g['prefix']}{num[g['prefix']]}", it])
         g["items"] = labelled
     return {"doc": doc, "title": title, "about": about, "groups": [g for g in groups if g["items"]],
-            "no_eligibility": not t["eligibility"],
+            "no_eligibility": not t["eligibility"], "note": criteria_note(rec, doc, t["eligibility"]),
             "full": {"eligibility": t["eligibility"], "other": t["other"]},
             "n_criteria": sum(len(g["items"]) for g in t["eligibility"])}
 

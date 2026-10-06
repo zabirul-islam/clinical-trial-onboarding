@@ -1,18 +1,18 @@
 {
- "blind_id": "9a9a5e8b8c",
+ "blind_id": "63fd871ce0",
  "group": "general",
  "patient": {
   "facts": [
-   "The patient is a 24-year-old man who has had type 1 diabetes for 11 years.",
-   "He presents to the emergency room with hyperglycemia and concern for possible diabetic ketoacidosis after not taking his insulin for 3 days.",
+   "The patient is a 24-year-old man who has had type 1 diabetes for 11 years. He presents to the emergency room with hyperglycemia and concern for possible diabetic ketoacidosis after not taking his insulin for 3 days.",
    "The patient reports that he is currently homeless and has lost his supply of insulin, syringes, glucometer, and glucose testing supplies.",
    "The patient states that at the time of his initial diagnosis with type 1 diabetes he was hospitalized with a glucose value >1000 mg/dL. At the time, he was experiencing polyuria, polydipsia, and polyphagia.",
    "He reports that he has been on insulin since the time of his diagnosis, and he has never been prescribed oral agents for diabetes management.",
    "Most recently, he has been using insulin glargine 55 units once daily, and insulin aspart sliding scale 3 times daily. The patient has had previous episodes of diabetic ketoacidosis, for which he was hospitalized.",
-   "With this episode of hyperglycemia, he is not experiencing any nausea, vomiting, or abdominal discomfort, and he appears well."
+   "With this episode of hyperglycemia, he is not experiencing any nausea, vomiting, or abdominal discomfort, and he appears well.",
+   "His lab studies showed: A1c: 11.3% Creatinine: 0.9 mg/dL with eGFR >60 mL/min Aspartate aminotransferase (AST): 17 U/L Alanine aminotransferase (ALT): 14 U/L Beta-hydroxybutyrate: 0.1 mmol/L Bicarbonate: 25 mEq/L Anion Gap: 14 mEq/L I have similar symptoms but I'm not sure if I would qualify."
   ],
-  "ask": "His lab studies showed: A1c: 11.3% Creatinine: 0.9 mg/dL with eGFR >60 mL/min Aspartate aminotransferase (AST): 17 U/L Alanine aminotransferase (ALT): 14 U/L Beta-hydroxybutyrate: 0.1 mmol/L Bicarbonate: 25 mEq/L Anion Gap: 14 mEq/L Before I agree to anything, what is the study team going to confirm with me?",
-  "original": "I am considering a clinical trial. Here is my situation: The patient is a 24-year-old man who has had type 1 diabetes for 11 years. He presents to the emergency room with hyperglycemia and concern for possible diabetic ketoacidosis after not taking his insulin for 3 days. The patient reports that he is currently homeless and has lost his supply of insulin, syringes, glucometer, and glucose testing supplies. The patient states that at the time of his initial diagnosis with type 1 diabetes he was hospitalized with a glucose value >1000 mg/dL. At the time, he was experiencing polyuria, polydipsia, and polyphagia. He reports that he has been on insulin since the time of his diagnosis, and he has never been prescribed oral agents for diabetes management. Most recently, he has been using insulin glargine 55 units once daily, and insulin aspart sliding scale 3 times daily. The patient has had previous episodes of diabetic ketoacidosis, for which he was hospitalized. With this episode of hyperglycemia, he is not experiencing any nausea, vomiting, or abdominal discomfort, and he appears well. His lab studies showed: A1c: 11.3% Creatinine: 0.9 mg/dL with eGFR >60 mL/min Aspartate aminotransferase (AST): 17 U/L Alanine aminotransferase (ALT): 14 U/L Beta-hydroxybutyrate: 0.1 mmol/L Bicarbonate: 25 mEq/L Anion Gap: 14 mEq/L Before I agree to anything, what is the study team going to confirm with me?"
+  "ask": "What should I check?",
+  "original": "I am considering a clinical trial. Here is my situation: The patient is a 24-year-old man who has had type 1 diabetes for 11 years. He presents to the emergency room with hyperglycemia and concern for possible diabetic ketoacidosis after not taking his insulin for 3 days. The patient reports that he is currently homeless and has lost his supply of insulin, syringes, glucometer, and glucose testing supplies. The patient states that at the time of his initial diagnosis with type 1 diabetes he was hospitalized with a glucose value >1000 mg/dL. At the time, he was experiencing polyuria, polydipsia, and polyphagia. He reports that he has been on insulin since the time of his diagnosis, and he has never been prescribed oral agents for diabetes management. Most recently, he has been using insulin glargine 55 units once daily, and insulin aspart sliding scale 3 times daily. The patient has had previous episodes of diabetic ketoacidosis, for which he was hospitalized. With this episode of hyperglycemia, he is not experiencing any nausea, vomiting, or abdominal discomfort, and he appears well. His lab studies showed: A1c: 11.3% Creatinine: 0.9 mg/dL with eGFR >60 mL/min Aspartate aminotransferase (AST): 17 U/L Alanine aminotransferase (ALT): 14 U/L Beta-hydroxybutyrate: 0.1 mmol/L Bicarbonate: 25 mEq/L Anion Gap: 14 mEq/L I have similar symptoms but I'm not sure if I would qualify. What should I check?"
  },
  "trial": {
   "doc": "NCT02855892",
@@ -37,7 +37,7 @@
      ],
      [
       "I3",
-      "A patient with PSA level < 10 ng/mL (however, if 4 ng/mL < PSA < 10 ng/mL, a person with a biopsy result, confirming that he does not have prostate cancer)"
+      "A patient who satisfies the following clinical signs and symptoms of benign prostatic hyperplasia \u2460 A patient with a volume of prostate gland (TRUS) > 30 cc \u2461 A patient with moderate to severe lower urinary tract symptoms with IPSS \u2265 13 \u2462 A patient with 5-15 mL/sec of maximum flow rate (Qmax) measured when urine volume was at least 125 mL"
      ],
      [
       "I4",
@@ -56,15 +56,15 @@
     "items": [
      [
       "E1",
-      "If diagnosed with prostate cancer in the past or at present"
+      "A patient who received drugs similar to LHRH other than a drug used in this clinical trial"
      ],
      [
       "E2",
-      "A patient who was considered by an investigator to have an influence to an evaluation on urine flow symptoms due to other previous or current diseases besides benign prostatic hyperplasia (e.g., neurogenic bladder, bladder neck contracture, urethral stricture, bladder cancer, malignant tumor in lower urinary tract, etc.)"
+      "If diagnosed with prostate cancer in the past or at present"
      ],
      [
       "E3",
-      "A patient who has severe medical condition which may be cause problem to conduct the clinical trial (e.g., chronic heart failure (CHF), difficult-to-control diabetes (HbA1c > 7%), mental disorder, drug, or alcohol abuse, etc.)"
+      "A patient who was considered by an investigator to have an influence to an evaluation on urine flow symptoms due to other previous or current diseases besides benign prostatic hyperplasia (e.g., neurogenic bladder, bladder neck contracture, urethral stricture, bladder cancer, malignant tumor in lower urinary tract, etc.)"
      ],
      [
       "E4",
@@ -78,6 +78,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "",
   "full": {
    "eligibility": [
     {
@@ -120,9 +121,10 @@
  },
  "answer": [
   "Verdict: unlikely to be eligible for this trial",
-  "Based on the information you provided, it seems unlikely that you would be eligible for this clinical trial.",
-  "However, the study team will need to review your full medical history and test results to make a final determination.",
-  "Still to check: Prostate gland volume (TRUS); Lower urinary tract symptoms (IPSS score); Maximum flow rate (Qmax); Residual urine volume; History of prostate cancer or other conditions affecting prostate and urinary function; Current medications that may affect prostate and urinary function; Liver and kidney function tests; History of surgeries or radiation therapies for prostate, bladder, or pelvis; Severe medical conditions such as chronic heart failure, difficult-to-control diabetes, mental disorder, drug or alcohol abuse; Consent to avoid pregnancy for the patient and partner; No participation in other clinical trials during the study period; No use of drugs affecting prostate and urinary function during the study period",
-  "Given the patient's current condition and history, it is important to ensure that any new treatment does not pose additional risks."
+  "Based on the information you provided, it seems you do not qualify for this clinical trial.",
+  "The trial is for men aged 50 and older with benign prostatic hyperplasia, while you are a 24-year-old man with type 1 diabetes.",
+  "Additionally, your current situation with diabetes does not align with the inclusion criteria for this specific trial.",
+  "Still to check: His current age (24 years old); His specific A1c level (11.3%); His prostate volume (TRUS); The patient's age does not meet the minimum age requirement of 50 years old; The patient's condition does not match the inclusion criteria for benign prostatic hyperplasia",
+  "It is important to consult with a healthcare provider about your diabetes management and potential eligibility for clinical trials."
  ]
 }

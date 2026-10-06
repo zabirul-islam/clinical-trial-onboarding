@@ -32,9 +32,10 @@ def _bullets(text: str) -> list[str]:
     if not text:
         return []
     out = []
-    # split on " - " bullets and on inline numbering after a sentence end ("... eligible. 2. Cranial ...");
-    # the lookahead needs "N. " followed by a capital letter, so decimals like "1.5 ULN" never split
-    for it in re.split(r"\s-\s+|(?<=[A-Za-z)\].;:])\s+(?=\d{1,2}\.\s+[A-Z])", text):
+    # split on " - " bullets and on inline list numbering ("... eligible. 2. Cranial ...", "0-10 5. AIS ...",
+    # "deficit. 2. any structural ..."): "N." must be followed by a space and a letter, so decimals like
+    # "1.5 ULN" never split
+    for it in re.split(r"\s-\s+|(?<=\S)\s+(?=\d{1,2}\.\s+[A-Za-z(])", text):
         it = it.strip().strip("-").strip()
         # drop list numbering ("1. ", "2) ", "1.2. ") only -- never a leading value such as "18 years" or "0-6"
         it = re.sub(r"^\d+(\.\d+)*[.)]\s+", "", it).strip()

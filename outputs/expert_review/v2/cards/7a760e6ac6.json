@@ -49,6 +49,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "The registry lists all criteria in one list; items saying \u2018must not\u2019 work as exclusions.",
   "full": {
    "eligibility": [
     {

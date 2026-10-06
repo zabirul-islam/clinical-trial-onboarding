@@ -53,6 +53,7 @@ main{max-width:1560px;margin:0 auto;padding:22px 40px 60px}
 .about{font-size:14px;color:#334155;margin-bottom:6px}
 .grp{margin:8px 0 2px;font-size:13px;font-weight:700;color:#14283c}.grp small{font-weight:400;color:#7a8796}
 .warn{background:#fff1c2;border-radius:7px;padding:6px 10px;font-size:14px;margin:6px 0}
+.note{background:#eef1f5;color:#344;border-radius:7px;padding:6px 10px;font-size:14px;margin:6px 0}
 details{margin-top:8px;font-size:13px}summary{cursor:pointer;color:#2563eb;font-weight:600}
 details .full{background:#f3f5f8;border-radius:7px;padding:8px;margin-top:6px;max-height:340px;overflow:auto}
 .ai li{border-bottom:1px dashed #e3e8ef;padding-bottom:5px}.ai .txt{flex:1}
@@ -116,6 +117,7 @@ function patientHTML(p){
 function trialHTML(t, id){
   let h=`<h3>Trial the AI was given</h3><div class="ttl">${esc(t.title||"(title not shown)")}</div><div class="nct">${esc(t.doc)}</div>`;
   if (t.about.length) h+=`<div class="about">${t.about.map(esc).join(" ")}</div>`;
+  if (t.note) h+=`<div class="note">${esc(t.note)}</div>`;
   if (t.no_eligibility) h+=`<div class="warn">The text given to the AI had <b>no eligibility criteria</b> for this trial.</div>`;
   t.groups.forEach(g=>{ h+=`<div class="grp">${esc(g.heading)} <small>(${g.items.length} of ${g.n_total} shown)</small></div><ul>`+
     g.items.map(([k,x])=>`<li><span class="tag">${k}</span><span>${esc(x)}</span></li>`).join("")+"</ul>"; });

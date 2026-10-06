@@ -1,5 +1,5 @@
 {
- "blind_id": "4a6e2e04de",
+ "blind_id": "217cfbc674",
  "group": "general",
  "patient": {
   "facts": [
@@ -73,6 +73,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "",
   "full": {
    "eligibility": [
     {
@@ -105,7 +106,7 @@
  "answer": [
   "Verdict: possibly eligible \u2014 more information needed",
   "Based on the information provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed.",
-  "Still to check: Confirmation of asymptomatic status; Echocardiographic core-lab reading to confirm severity of mitral regurgitation; Likelihood of MV repair assessed by the local heart team; Confirmation of no pulmonary hypertension; Confirmation of no atrial fibrillation; Confirmation of no physical inability to undergo surgery; Confirmation of no other life-threatening morbidity; Confirmation of no higher expected surgical risks; Confirmation of no moderate to severe kidney disease",
-  "Given the patient's history of Marfan's syndrome and previous surgeries, it is important to ensure that all safety criteria are met before proceeding."
+  "Still to check: Confirmation of asymptomatic status; Echocardiographic core-lab reading for severity of mitral regurgitation; Likelihood of MV repair assessed by the local heart team; Confirmation of no pulmonary hypertension; Confirmation of no atrial fibrillation; Confirmation of no physical inability to undergo surgery; Confirmation of no other life-threatening morbidity; Confirmation of no higher expected surgical risks; Confirmation of no moderate to severe kidney disease",
+  "Given the patient's history of Marfan's syndrome and previous surgeries, it is important to ensure that all safety and eligibility criteria are met before proceeding."
  ]
 }

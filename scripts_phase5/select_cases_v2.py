@@ -101,6 +101,8 @@ def candidates() -> list[dict]:
     roots += [(b, BASELINE_ROOT / b) for b in N_BASE] + [("V-final", NM_V2_ROOT)]
     for system, root in roots:
         for fp in sorted(root.glob("*/*.json")) if root.exists() else []:
+            if fp.name.endswith(".nli_redacted.json"):     # redacted copies written by nli_redact.py
+                continue
             rec = json.loads(fp.read_text())
             try:
                 card = build_card(rec)

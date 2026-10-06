@@ -1,5 +1,5 @@
 {
- "blind_id": "405d92b9e0",
+ "blind_id": "4c0b63fdd2",
  "group": "general",
  "patient": {
   "facts": [
@@ -26,7 +26,7 @@
    {
     "heading": "Inclusion criteria",
     "prefix": "I",
-    "n_total": 7,
+    "n_total": 8,
     "items": [
      [
       "I1",
@@ -42,7 +42,7 @@
      ],
      [
       "I4",
-      "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l) 5. mIAA confirmed positive within the previous six months."
+      "mIAA confirmed positive within the previous six months."
      ],
      [
       "I5",
@@ -79,6 +79,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "",
   "full": {
    "eligibility": [
     {
@@ -89,7 +90,8 @@
       "Willing to sign Informed Consent Form.",
       "Oral glucose tolerance test (OGTT) performed within 7 weeks prior to randomization in which:",
       "fasting plasma glucose < 110 mg/dL (6.1 mmol/l), and",
-      "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l) 5. mIAA confirmed positive within the previous six months.",
+      "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+      "mIAA confirmed positive within the previous six months.",
       "Two samples with at least one autoantibody other than mIAA positive within the previous six months."
      ]
     },
@@ -118,12 +120,12 @@
    ],
    "other": "[title]\nOral Insulin for Prevention of Diabetes in Relatives at Risk for Type 1 Diabetes Mellitus\n\n[summary]\nType 1 diabetes (T1D) is an autoimmune disease. This means that the immune system (the part of the body which helps fight infections) mistakenly attacks and destroys the cells that produce insulin (islet cells found in the pancreas). As these cells are destroyed, the body's ability to produce insulin decreases. There is evidence suggesting that repeated oral administration of an autoantigen (the same protein that the immune system is reacting to) may introduce a protective immunity and cause the immune system to stop its attack. An earlier, large scale study was done to see if oral insulin could delay or prevent the development of Type 1 diabetes in relatives at risk for developing Type 1 diabetes. The overall results showed that for the entire study population, oral insulin did not delay or prevent Type 1 diabetes. However, an analysis that was done after the conclusion of the trial suggested a potential beneficial effect in a subgroup of participants. The participants who seemed to benefit from oral insulin had higher levels of insulin autoantibodies which are directed against insulin itself ( called mIAA). The Type 1 Diabetes TrialNet study group will further explore the potential role of oral insulin to delay or prevent Type 1 diabetes in a similar group of people. The study will also include a secondary group of individuals at different levels of risk than those in the primary cohort to gather information for future studies.\n\n[detailed description]\nEligible participants will be randomized to receive either oral insulin (7.5 mg of recombinant human insulin crystals) or placebo daily. All participants randomized into this study will be seen at a study site for a follow-up evaluation, three and six months after randomization, and every six months thereafter. Participants will be contacted by phone between 6-monthly clinic visits to assess changes in diabetes status, medication compliance and adverse events. These phone contacts will occur approximately 3 months from the date of the participants previous clinic visit. At the study visits, participants will undergo assessments of their insulin production, immunologic status, and overall health. As the primary outcome measure, subjects will be followed until development of type 1 diabetes or the conclusion of the study. The trial is expected to last approximately 7-8 years or until the required amount of information is gathered."
   },
-  "n_criteria": 24
+  "n_criteria": 25
  },
  "answer": [
-  "Verdict: possibly eligible \u2014 more information needed",
-  "Based on the information you provided, it seems like you might be eligible for the study, but we need to check a few things.",
-  "Still to check: Your current blood sugar levels (FBS: 100 mg/dl) and cholesterol levels (Cholesterol: 190 mg/dl, TG: 140 mg/dl, LDL: 125 mg/dl, HDL: 40 mg/dl) are not mentioned in the eligibility criteria.; The presence of mIAA (insulin autoantibodies) is not confirmed in your case.; We need to confirm whether you have mIAA (insulin autoantibodies) positive within the previous six months.; We need to ensure that you are willing to sign the Informed Consent Form.",
-  "Please note that even though you seem to fit some criteria, there are unresolved aspects that need to be checked to ensure your safety and suitability for the study."
+  "Verdict: unlikely to be eligible for this trial",
+  "Based on the information provided, you may not be eligible for this clinical trial.",
+  "Still to check: mIAA confirmed positive within the previous six months; Two samples with at least one autoantibody other than mIAA positive within the previous six months; OGTT results within 7 weeks prior to randomization; No severe active disease or conditions that may limit life expectancy; No history of treatment with insulin or oral hypoglycemic agents; No ongoing use of medications known to influence glucose",
+  "Due to the patient's current condition and treatment, it is important to ensure that all safety requirements are met before proceeding."
  ]
 }

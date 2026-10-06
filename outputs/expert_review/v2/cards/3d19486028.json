@@ -1,5 +1,5 @@
 {
- "blind_id": "0400381f59",
+ "blind_id": "3d19486028",
  "group": "general",
  "patient": {
   "facts": [
@@ -11,8 +11,8 @@
    "Viral encephalitis/meningitis-->ICH-->seizure/stroke ([**2137**]) =- from severe sinus infxn, caused mild non-focal residual deficits 6.",
    "CSF leak w/ meningitis s/p lumbar drain placement 7. R LE DVT s/p IVC filter placement 8."
   ],
-  "ask": "Knee surgery What are the risks or side-effects I should be aware of in this study?",
-  "original": "I am considering a clinical trial. Here is my situation: This is a 44 year old female with PMH of PCOS, Obesity, HTN who presented with symptoms of cholecystitis and was found incidentally to have a large pericardial effusion. A pericardiocentesis was performed and the fluid analysis was consistent with Burkitt's lymphoma. Pericardial fluid was kappa light chain restricted CD10 positive monotypic B cells expressing FMC-7, CD19, CD20, and myc rearrangement consistent with Burkitt's Lymphoma. A subsequent lumbar puncture and bone marrow biopsy were negative for any involvement which made this a primary cardiac lymphoma. A cardiac MRI showed a mass that was 3cm x 1cm on the lateral wall of the right atrium adjacent to the AV junction. Past Medical History: 1. Rare migraines 2. HTN 3. Obesity 4. PCOS/infertility 5. Viral encephalitis/meningitis-->ICH-->seizure/stroke ([**2137**]) =- from severe sinus infxn, caused mild non-focal residual deficits 6. CSF leak w/ meningitis s/p lumbar drain placement 7. R LE DVT s/p IVC filter placement 8. Knee surgery What are the risks or side-effects I should be aware of in this study?"
+  "ask": "Knee surgery What would I actually need to do if I joined this study?",
+  "original": "I am considering a clinical trial. Here is my situation: This is a 44 year old female with PMH of PCOS, Obesity, HTN who presented with symptoms of cholecystitis and was found incidentally to have a large pericardial effusion. A pericardiocentesis was performed and the fluid analysis was consistent with Burkitt's lymphoma. Pericardial fluid was kappa light chain restricted CD10 positive monotypic B cells expressing FMC-7, CD19, CD20, and myc rearrangement consistent with Burkitt's Lymphoma. A subsequent lumbar puncture and bone marrow biopsy were negative for any involvement which made this a primary cardiac lymphoma. A cardiac MRI showed a mass that was 3cm x 1cm on the lateral wall of the right atrium adjacent to the AV junction. Past Medical History: 1. Rare migraines 2. HTN 3. Obesity 4. PCOS/infertility 5. Viral encephalitis/meningitis-->ICH-->seizure/stroke ([**2137**]) =- from severe sinus infxn, caused mild non-focal residual deficits 6. CSF leak w/ meningitis s/p lumbar drain placement 7. R LE DVT s/p IVC filter placement 8. Knee surgery What would I actually need to do if I joined this study?"
  },
  "trial": {
   "doc": "NCT01634113",
@@ -77,6 +77,7 @@
    }
   ],
   "no_eligibility": false,
+  "note": "",
   "full": {
    "eligibility": [
     {
@@ -112,8 +113,10 @@
  },
  "answer": [
   "Verdict: unlikely to be eligible for this trial",
-  "Based on the information provided, you do not seem to meet the eligibility criteria for this clinical trial.",
-  "Still to check: The patient does not fit the age range of 1 to 5 years old required for this trial.",
-  "This trial is for patients with persistent asthma, and your medical history includes conditions unrelated to asthma such as primary cardiac lymphoma, viral encephalitis, and other significant health issues. These factors make it unlikely that you would be eligible for this specific trial."
+  "Based on the information provided, it seems that this clinical trial may not be a good fit for you.",
+  "The trial is for children aged 1-5 years old with persistent asthma, and you are a 44-year-old female with a history of PCOS, obesity, HTN, and Burkitt's lymphoma.",
+  "You may want to explore other clinical trials that are more suitable for your age and medical conditions.",
+  "Still to check: asthma; inhalation corticosteroid treatment; lung function; cardiac status; malignancy treatment; other significant diseases",
+  "Please consult with your doctor or a clinical trial coordinator to discuss your options and determine the best course of action for your specific situation."
  ]
 }
