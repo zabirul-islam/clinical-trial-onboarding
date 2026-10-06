@@ -40,10 +40,10 @@ and open the matching section here.
 3. **How we tested it.** 114 test questions, 6 different AI models, 684 answers, checked by 3 automatic
    "leak detectors". We also built 4 simpler systems for comparison (912 more answers).
 4. **What we found.** No answer contained another trial's ID or wording (0 of 684). A few answers
-   (10 of 684, 1.5%) repeated another trial's content in *different words*, by the AI judges' count; only
-   6 of them would reach a patient, and on review only 1 of those is genuinely borrowed. The simpler
-   systems mixed trials in **51–59%** of answers; our design: **1.5%**. An extra fact-checker removed 4 of
-   the 6 patient-visible ones, including the genuine one.
+   (10 of 684, 1.5%) were flagged by both AI judges as repeating another trial's content in *different
+   words*; only 6 of them would reach a patient, and on your review **none** is actually borrowed (7 judge
+   mistakes, 3 model errors with no other-trial source). The simpler systems mixed trials in **51–59%** of
+   answers; our design: **1.5%** flagged, 0 confirmed.
 5. **What is next.** The safety checks so far were done by AI judges. Now **clinicians** (Dr. Pucar,
    Dr. Whitlow) review a sample of the answers. That expert review is what the meetings are about.
 
@@ -61,9 +61,8 @@ and let it write an answer.
 
 **What goes wrong.** (slide 5) The search returns pieces from *several* similar trials. The model blends them.
 Example from our audit: the patient-facing answer said a *HER2-positive* rule applied, but the selected
-trial was for *HER2-negative* patients — the rule came from a different trial. Other real examples:
-an exclusion "one year after pituitary surgery" that the selected trial did not have; a treatment plan
-("continued octreotide LAR") that belonged to another study.
+trial was for *HER2-negative* patients — the rule came from a different trial. In the simpler comparison
+systems (B1–B3), about half of all answers contained this kind of mixing.
 
 **Why it matters.** (slide 6) The answer sounds fluent and confident. A patient may wrongly believe they qualify
 (or do not), or expect the wrong procedures, dose or visits. A coordinator then has to undo the confusion.
@@ -147,10 +146,10 @@ text is passed to the model, or if the trial database changes without updating t
 | # | Result | What it means |
 |--|-------------------------------------|-------------------------------------|
 | 1 | **0 of 684** answers contained another trial's NCT number or unique wording | the structural design works for the obvious kind of mixing; statistically the true rate is at most 0.54% (3.2% with a stricter, clustered calculation) |
-| 2 | **10 of 684 (1.46%)** answers repeated another trial's content in other words (both judges agreed) | a small hidden channel remains. On manual review: 3 genuine, 3 mixed-attribution, 4 judge mistakes (they flagged the patient's own facts). Only 6 of the 10 (0.9%) would actually reach a patient — and only 1 of those 6 is genuine; the other 4 failed the format check and were replaced by a safe message |
+| 2 | **10 of 684 (1.46%)** answers repeated another trial's content in other words (both judges agreed) | a small hidden channel remains. On your review: **none** borrowed from another trial — 7 judge mistakes (the flagged text is in the chosen trial, e.g. a pituitary-surgery exclusion, or is the patient's own fact) and 3 model errors with no other-trial source. Only 6 of the 10 (0.9%) would actually reach a patient; the other 4 failed the format check and were replaced by a safe message |
 | 3 | The 10 are **not** concentrated in hard cases (3/212 in hard cases vs 6/244 in the others); they are most common in the **smallest model** (Qwen-3B 3.5% vs 0.9% for GPT-4o and 0% for Sonnet) | risk falls with stronger models. *(The first draft said the errors cluster in hard cases; with the fixed evidence that no longer holds.)* |
 | 4 | Normal RAG, "use one trial" prompts and citation rules mixed trials in **51–59%** of answers; single-trial systems: **1.3% (B4)** and **1.5% (ours)** | telling the model to be careful does not work; only *structurally* giving it one trial works |
-| 5 | The NLI checker removed **4 of the 6** patient-visible ones — including the genuine one — at a **12.1%** loss of sentences | the leftover risk can be cut further, at some cost in detail |
+| 5 | The NLI checker removed **4 of the 6** patient-visible ones, but **3 of those 4 were harmless** (judge mistakes), at a **12.1%** loss of sentences | on single-trial answers it mostly removes good text; kept as an optional extra, not a default |
 | 6 | Best model: **Qwen-2.5-7B, 3.97 / 5** on factual accuracy; Qwen-2.5-3B is **33% faster** (13.8 s vs 20.7 s) and still safe | a small model can run on a local server; good for privacy and speed |
 | 7 | Of 82 "abstain" cases, only **18 (22%)** actually had a good trial available; 64 (78%) did not | when the system says "which study do you mean?", it is usually right to |
 | 8 | Leftover risk falls as models get stronger: **0.035 → 0.009 (GPT-4o) and 0 (Claude)** | for real use we recommend a large (frontier) model |
@@ -376,7 +375,7 @@ step on real nuclear-medicine trials; in the coordinator workflow the coordinato
 2. Safety and quality so far are judged by **AI judges**; the clinician review is in progress.
 3. **No patients or coordinators** have used it yet — we have not measured understanding, workload or enrolment.
 4. 114 questions and one trial database: a **finite test**, not a guarantee for every disease, language or hospital.
-5. The **paraphrase channel** is reduced, not zero; the NLI checker costs 12% of detail.
+5. The **paraphrase check relies on AI judges**: 7 of their 10 joint flags were mistakes, and leaks they miss are not measured — your review is the check.
 6. The selector score is **not a calibrated probability**.
 7. Real use needs a **large model** and a privacy-safe hosting choice.
 8. The search is thrown off by **first-person wording** ("I", "my"); a simple fix (remove common words) is
@@ -395,8 +394,8 @@ step on real nuclear-medicine trials; in the coordinator workflow the coordinato
    that and ask the patient instead of guessing.
 4. *Is 1.5% good enough?* (slide 12) — For a patient talking alone to an AI, no system should be trusted
    blindly. That is why the intended use is coordinator-supervised, and why the NLI checker and a
-   large model reduce it further (0.9% with GPT-4o, 0% with Claude; NLI removes the one genuine case a
-   patient would have seen).
+   large model help (0.9% flagged with GPT-4o, 0% with Claude). And on review, none of the 10 flags was a
+   real borrowed fact.
 5. *Why so many "abstain" answers (82 of 114)?* (slide 13) — Many test questions were deliberately vague or had
    many similar trials. In 78% of those, no good trial existed, so asking was correct.
 6. *What does the patient see when it abstains?* (slide 7) — "I could not identify one reliable study; please
@@ -410,7 +409,7 @@ step on real nuclear-medicine trials; in the coordinator workflow the coordinato
     We focus on the *patient-facing answer* staying inside one trial, with an option to abstain and a
     full audit trail.
 11. *How do you know the AI judges are right?* (backup 33) — We don't fully; they disagreed often (κ 0.11), and on
-    manual review 4 of the 10 were judge mistakes. That is exactly why we need your clinical review.
+    manual review 7 of the 10 were judge mistakes. That is exactly why we need your clinical review.
 12. *What is the NLI checker?* (slide 12) — A model that tests whether a sentence follows from a text. If a
     sentence is better supported by another trial than by the chosen one, it is removed.
 13. *What is "lexical" vs "semantic" leak?* (slide 10) — Lexical: another trial's ID or unique words appear

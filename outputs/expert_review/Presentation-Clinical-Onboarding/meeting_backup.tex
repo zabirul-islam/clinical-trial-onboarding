@@ -67,7 +67,8 @@ Claude Sonnet 4.5 & large, commercial & 1.00 & 0 & 0.000 \\
 \begin{itemize}\setlength{\itemsep}{8pt}
   \item Leak flag: agreed on \textbf{83.6\%} of answers, but Cohen's $\kappa$ = \textbf{0.11} --- leaks are
         rare, which pulls $\kappa$ down. Either judge alone: 122 / 684; both: 10 / 684.
-  \item Manual review of the 10: 3 genuine, 3 mixed attribution, 4 judge over-flags (the patient's own facts).
+  \item Author's review of the 10: none borrowed from another trial; 7 judge over-flags (text is in the chosen
+        trial or is the patient's own fact), 3 model errors with no other-trial source.
   \item Only 6 of the 10 would reach a patient (0.9\%); 4 failed the form check and were replaced.
   \item Quality scores: moderate agreement (Spearman 0.46--0.54).
   \item Lexical 0 / 684: true rate at most 0.54\% (Clopper--Pearson; 3.2\% clustered).
@@ -136,7 +137,8 @@ the fix; the main results use the search as deployed.
   \item Safety so far judged by AI judges --- clinician review in progress.
   \item Not yet tested with patients or coordinators (understanding, workload, enrolment).
   \item A finite test: 114 questions, one trial database, English only.
-  \item The paraphrase channel is reduced, not zero; the fact-checker costs 12\% of sentences.
+  \item The paraphrase check relies on AI judges: 7 of their 10 joint flags were mistakes, and leaks they
+        miss are not measured --- the clinician review is the check.
   \item The search is thrown off by first-person wording (``I'', ``my''); a simple fix is shown.
   \item The selector score is not a calibrated probability.
   \item Real use needs a large model and a privacy-safe hosting choice.

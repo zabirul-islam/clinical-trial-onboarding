@@ -149,13 +149,14 @@ answers with another trial's ID or unique words --- across all 6 models and 6 di
 \textbf{Telling the AI to be careful does not work --- only giving it one trial does.}
 \end{frame}
 
-\begin{frame}{Result 3: the remaining errors are rare and reducible}
+\begin{frame}{Result 3: the remaining flags are rare --- and none was confirmed as mixing}
 \begin{itemize}\setlength{\itemsep}{12pt}
-  \item \textbf{Rare:} only 6 of the 10 reach a patient; on review, only 1 of those 6 is genuinely
-        borrowed from another trial.
+  \item \textbf{Rare:} 10 / 684 flagged by both AI judges; only 6 would reach a patient.
+  \item \textbf{On review, none is borrowed from another trial:} 7 were judge mistakes (the text is in the
+        chosen trial or is the patient's own fact); 3 are model errors with no other-trial source.
   \item \textbf{Smaller with stronger models:} 3.5\% for the smallest model, 0.9\% for GPT-4o, 0\% for Claude.
-  \item \textbf{Reducible:} an extra fact-checker removed \ours{4 of the 6} --- including the genuine one ---
-        at the cost of 12\% of sentences.
+  \item \textbf{Fact-checker:} removed \ours{4 of the 6} visible ones, but 3 of those were harmless ---
+        and it costs 12\% of sentences. Kept as an optional extra.
 \end{itemize}
 \end{frame}
 

@@ -13,7 +13,7 @@ well that works.
 1. **The danger:** AI answers can mix trials — one trial's rules with another trial's procedures.
 2. **The fix is structural:** the model only *sees* one trial. Telling it "be careful" does not work.
 3. **It works:** 0 of 684 answers had another trial's ID or wording; other methods mixed trials in 51–59%, ours 1.5%.
-4. **A small risk remains:** 10 answers flagged by both AI judges; 6 would reach a patient, 1 genuinely borrowed — the fact-checker removed it; larger models leak less.
+4. **A small risk remains:** 10 answers flagged by both AI judges; 6 would reach a patient; on my review none is borrowed (7 judge mistakes, 3 model errors); larger models are flagged less.
 5. **Clinicians must confirm it:** intended use is coordinator-supervised; your expert review is the last step before submission.
 
 ### 10 numbers
@@ -23,10 +23,10 @@ well that works.
 | **114** | test questions (synthetic), 6 disease areas; 32 "one clear trial", 82 "ask the patient" |
 | **6 / 684** | AI models / answers audited (Qwen-3B, Qwen-7B, Llama-8B, Mistral-7B, GPT-4o, Claude Sonnet 4.5) |
 | **0 / 684** | answers with another trial's NCT number or unique words (true rate at most 0.54%) |
-| **10 / 684 = 1.5%** | answers with another trial's content in other words (both AI judges agreed); on review 3 genuine, 3 mixed, 4 judge mistakes |
+| **10 / 684 = 1.5%** | answers with another trial's content in other words (both AI judges agreed); on review 0 borrowed, 3 model errors, 7 judge mistakes |
 | **51–59%** | mixing rate of normal RAG, "use one trial" prompt, citation rule (912 answers) |
 | **1.3% / 1.5%** | always-top-trial (B4) / our pipeline — only single-trial designs are safe |
-| **4 of 6** | patient-visible flags removed by the NLI fact-checker (incl. the genuine one), at 12.1% loss of sentences |
+| **4 of 6** | patient-visible flags removed by the NLI fact-checker, 3 of them harmless, at 12.1% loss of sentences (optional extra) |
 | **3.97 / 5** | best factual-accuracy score (Qwen-2.5-7B); Qwen-2.5-3B is 33% faster (13.8 s vs 20.7 s) |
 | **78%** | of "ask the patient" cases had no good trial — asking was correct |
 | **0.035 → 0.009 / 0** | leftover risk, smallest model → GPT-4o / Claude (use a large model in practice) |
