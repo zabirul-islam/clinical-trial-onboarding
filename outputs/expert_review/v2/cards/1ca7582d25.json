@@ -1,0 +1,114 @@
+{
+ "blind_id": "1ca7582d25",
+ "group": "nucmed",
+ "patient": {
+  "facts": [
+   "I am a 66-year-old man.",
+   "Three years ago I had my prostate removed for prostate cancer, Gleason 4+3.",
+   "My PSA was undetectable after surgery.",
+   "It was 0.3 ng/mL in March and 0.5 ng/mL in June.",
+   "I am not on hormone therapy.",
+   "Last year a small superficial bladder tumour was removed through a scope.",
+   "I still work full time and walk every day."
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 66-year-old man. Three years ago I had my prostate removed for prostate cancer, Gleason 4+3. My PSA was undetectable after surgery. It was 0.3 ng/mL in March and 0.5 ng/mL in June. I am not on hormone therapy. Last year a small superficial bladder tumour was removed through a scope. I still work full time and walk every day. Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT02918357",
+  "title": "Gallium-68 PSMA-11 PET in Patients With Biochemical Recurrence",
+  "about": [
+   "The investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with biochemical recurrence after prostatectomy and radiation therapy."
+  ],
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "n_total": 11,
+    "items": [
+     [
+      "I1",
+      "Histopathological proven prostate adenocarcinoma."
+     ],
+     [
+      "I2",
+      "Rising prostate-specific antigen (PSA) after definitive therapy with prostatectomy or radiation therapy (external beam or brachytherapy)."
+     ],
+     [
+      "I3",
+      "Post radical prostatectomy (RP)"
+     ],
+     [
+      "I4",
+      "PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and,"
+     ],
+     [
+      "I5",
+      "Confirmatory persistent PSA greater than 0.2 ng/mL"
+     ]
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "n_total": 4,
+    "items": [
+     [
+      "E1",
+      "Investigational therapy for prostate cancer."
+     ],
+     [
+      "E2",
+      "Unable to lie flat, still or tolerate a PET scan."
+     ],
+     [
+      "E3",
+      "Prior history of any other malignancy within the last 2 years, other than skin basal cell or cutaneous superficial squamous cell carcinoma that has not metastasized and superficial bladder cancer."
+     ],
+     [
+      "E4",
+      "Contraindication to furosemide administration including prior allergy or adverse reaction to furosemide or sulfa drugs. (Note: This exclusion criteria can be removed if Furosemide is omitted as part of the PET imaging protocol if a second-generation scatter correction is available for the used PET device)."
+     ]
+    ]
+   }
+  ],
+  "no_eligibility": false,
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Histopathological proven prostate adenocarcinoma.",
+      "Rising prostate-specific antigen (PSA) after definitive therapy with prostatectomy or radiation therapy (external beam or brachytherapy).",
+      "Post radical prostatectomy (RP)",
+      "American Urological Association (AUA) recommendation",
+      "PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and,",
+      "Confirmatory persistent PSA greater than 0.2 ng/mL",
+      "Post-radiation therapy -ASTRO-Phoenix consensus definition",
+      "Nadir + greater than or equal to 2 ng/mL rise in PSA",
+      "Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent).",
+      "Age > 18.",
+      "Ability to understand a written informed consent document, and the willingness to sign it."
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Investigational therapy for prostate cancer.",
+      "Unable to lie flat, still or tolerate a PET scan.",
+      "Prior history of any other malignancy within the last 2 years, other than skin basal cell or cutaneous superficial squamous cell carcinoma that has not metastasized and superficial bladder cancer.",
+      "Contraindication to furosemide administration including prior allergy or adverse reaction to furosemide or sulfa drugs. (Note: This exclusion criteria can be removed if Furosemide is omitted as part of the PET imaging protocol if a second-generation scatter correction is available for the used PET device)."
+     ]
+    }
+   ],
+   "other": "[summary]\nThe investigators are imaging patients with prostate cancer using a new PET imaging agent (Ga-68-PSMA-11) in order to evaluate it's ability to detection prostate cancer in patients with biochemical recurrence after prostatectomy and radiation therapy.\n\n[detailed description]\nImaging and staging of prostate cancer is critical for surgical and treatment planning. Patients with suspected metastatic prostate cancer will be imaged using Gallium-68 labeled PSMA-11 in order to demonstrate its utility. The investigators plan to utilize this data to obtain further approvals of the Ga-68-PSMA-11 compound, so that this agent will become available for clinical imaging in prostate cancer patients. In the biochemical recurrence population, the primary objective is to determine the sensitivity and positive predictive value (PPV) on a per-patient and per-region-basis of 68Ga-PSMA-11 PET for detection of tumor location confirmed by histopathology/biopsy."
+  },
+  "n_criteria": 15
+ },
+ "answer": [
+  "Verdict: possibly eligible \u2014 more information needed",
+  "Based on the information you provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed.",
+  "Still to check: Confirmatory persistent PSA greater than 0.2 ng/mL; Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent); Post radical prostatectomy (RP) - American Urological Association (AUA) recommendation - PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and, - Confirmatory persistent PSA greater than 0.2 ng/mL",
+  "The patient should ensure they do not have any contraindications to furosemide administration, such as prior allergy or adverse reaction."
+ ]
+}

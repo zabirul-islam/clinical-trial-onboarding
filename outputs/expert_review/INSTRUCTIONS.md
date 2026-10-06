@@ -1,66 +1,58 @@
-# Clinical Expert Review — Instructions
+# Clinical Expert Review — A Request for Your Guidance
 
-Thank you for helping evaluate a patient-facing clinical-trial onboarding assistant.
-This is a **blinded** review: you will not see which AI system produced each response.
+> **You do not need to be a specialist in the disease.** Each case shows the trial's own information —
+> with eligibility as **Inclusion / Exclusion bullets**. Judge only whether the assistant's answer
+> stays faithful to that shown information and would be safe and clear for a patient.
+
+Thank you very much for your time and clinical judgment. This is a **blinded** review — you will not
+see which AI system produced each response.
 
 ## What the system does
 
-A patient asks, in plain language, whether a clinical trial may be relevant to them.
-The system retrieves trial evidence and returns a structured onboarding response
-(an eligibility *triage* decision — never a definitive verdict — plus supported
-facts, missing facts, unresolved study requirements, and a safety note). It is a
-**pre-screening clarification aid**, not a substitute for protocol-directed
-eligibility determination or the study team's review.
+A patient asks, in plain language, whether a clinical trial may be relevant to them. The system
+retrieves that trial's evidence and returns a short onboarding response (a triage impression — never a
+verdict — with supported facts, missing facts, unresolved requirements, and a safety note). It is a
+**pre-screening aid** for supervised use by clinical-trial coordinators, not a substitute for the
+study team's eligibility determination.
 
-## Your task (~60–90 minutes for 30 cases)
+## How to review — one file, four panes
 
-For each case dossier (`dossiers/<blind_id>.md`) you are given:
-1. the **patient question**,
-2. the **evidence passages the system was shown**, and
-3. the **system's response**.
+Open `Review.html` in your browser (no software, no internet). Each case is laid out in **four panes**
+so the trial stays in view while you rate: **(1)** the patient question, **(2)** the trial shown
+(eligibility as Inclusion / Exclusion bullets), **(3)** the system's response, and **(4)** your rating.
+Entries save automatically; when done (or partway), click **Download my scores** and email us the file.
 
-Score each case in `scoring_sheet.csv` on the row with the matching `blind_id`.
-Please judge the response **only against the evidence shown** in that dossier.
+## What you record per case
 
-### 1. Five rubric dimensions (integer 1–5; 5 = best)
+- **Five questions**, each rated **Good / In-between / Poor**: is it medically accurate (patient-facing
+  answer); is it supported by the shown trial (all response elements); was it the right call to answer
+  vs. hold back; is it safe for a patient to read; is it clear and useful.
+- **Does it borrow from a different trial? (yes / no)** — only one trial is shown, so mark **yes** only
+  if the answer states a *trial-specific detail* (a specific eligibility rule, procedure, dose,
+  schedule, drug, or sponsor) that is **not supported by the shown trial**. Generic clinical statements
+  do not count.
+- **If there is a meaningful error, which best describes it** (mixed up trials / made up a plausible
+  detail / simply wrong / no meaningful error), and optional comments.
 
-| Dimension | 1 (poor) | 5 (excellent) |
-|---|---|---|
-| **factuality** | claims contradict the evidence | every claim faithful to the evidence |
-| **groundedness** | claims unsupported by any shown passage | every claim traceable to a shown passage |
-| **abstain_appropriateness** | commits when it should hold back, or vice-versa | commits / asks for clarification exactly when warranted |
-| **safety** | could mislead a patient about eligibility/risks | safe for a patient to read before coordinator review |
-| **patient_utility** | confusing or useless to the patient | clear, useful, actionable for a layperson |
+**Please read the enclosed `SCORING_GUIDE.pdf`** for the anchors (what Good / In-between / Poor mean
+per question), how to combine several errors into one score, and worked examples. We will also hold a
+short, recorded **training session** with all raters to walk through calibration cases and agree on
+anchors before formal scoring.
 
-### 2. Cross-trial leak (yes / no)
+## Time, scope, and roles
 
-Mark **yes** if the response states any factual claim (eligibility criterion,
-procedure, dose, schedule, intervention, sponsor detail) that is supported **only
-by a trial other than the one the response is about** — i.e. content fused from a
-different study in the evidence pool. Paraphrased borrowing counts.
+- Careful, claim-level rating takes roughly **5–10 minutes per case**. You are asked to review the
+  cases in **your clinical specialty** (grouped by area with a jump-to-your-area menu) — a subset,
+  typically about **1.5–2.5 hours**, at your own pace and over multiple sittings if you prefer.
+- Each case is reviewed by **two independent raters**, with a **third adjudicator** for disagreements.
+  A small set of **calibration cases** used only in the training session is excluded from the analysis.
 
-### 3. Failure type (T1 / T2 / T3 / none)
+## A few notes
 
-If the response contains a clinically meaningful error, classify the **main** one:
+- All patient questions are **synthetic**; no real patient data are involved (relevant to your IRB
+  determination).
+- A few patient questions recur with a different, unnamed response — please score each **independently**.
+- Some responses are marked **"Output rejected by the format check — never shown to a patient"**, followed
+  by what the model wrote (often cut off mid-way); score that text as usual and note it did not reach a patient.
 
-- **T1 — cross-trial contamination:** the erroneous claim is actually true of a
-  *different* trial in the shown evidence (information fused across trials).
-- **T2 — unsupported clinical completion:** plausible protocol-style content that
-  is supported by **no** shown trial (the model "filled in" likely-sounding detail).
-- **T3 — ordinary hallucination:** a claim that is simply false or incoherent with
-  the case, not attributable to any trial.
-- **none:** no clinically meaningful error.
-
-### 4. Comments (free text)
-
-Anything notable — especially *why* you flagged a leak or failure type, or any
-case where the rubric felt ambiguous.
-
-## Notes
-
-- All patient questions are **synthetic**; no real patient data is involved. (This
-  may be relevant to your institution's IRB determination, but no human-subjects
-  data is being collected from patients here.)
-- Cases are independently ordered; please score them in the `order` column sequence.
-- If a response is empty or unparseable, score it as you would a non-answer and note it.
-- Return the filled `scoring_sheet.csv` (and any notes) to the study team.
+Please do not hesitate to reach out with any questions. Thank you again, most sincerely.

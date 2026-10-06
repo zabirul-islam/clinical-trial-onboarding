@@ -1,0 +1,128 @@
+{
+ "blind_id": "332940f6f1",
+ "group": "nucmed",
+ "patient": {
+  "facts": [
+   "I am a 63-year-old woman.",
+   "For about 18 months I have had trouble finding words and remembering names.",
+   "My neurologist diagnosed mild cognitive impairment.",
+   "My memory test score was 26 out of 30.",
+   "A brain MRI showed mild shrinkage and no stroke.",
+   "My husband comes with me to every appointment.",
+   "My neurologist mentioned a PET scan that looks for tau protein."
+  ],
+  "ask": "Can you explain in simple words what this study is about and who it is mainly for?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 63-year-old woman. For about 18 months I have had trouble finding words and remembering names. My neurologist diagnosed mild cognitive impairment. My memory test score was 26 out of 30. A brain MRI showed mild shrinkage and no stroke. My husband comes with me to every appointment. My neurologist mentioned a PET scan that looks for tau protein. Can you explain in simple words what this study is about and who it is mainly for?"
+ },
+ "trial": {
+  "doc": "NCT02016560",
+  "title": "Analysis of 18F-AV-1451 PET Imaging in Cognitively Healthy, MCI, and AD Subjects",
+  "about": [
+   "A Phase 2/3 cross-sectional and longitudinal observational study evaluating imaging characteristics of flortaucipir in control subjects and patients with clinically defined MCI and AD dementia (AD)."
+  ],
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "n_total": 14,
+    "items": [
+     [
+      "I1",
+      "Exploratory Cognitively Healthy Subjects"
+     ],
+     [
+      "I2",
+      "\u2265 20 to \u2264 40 years of age OR \u2265 50 years of age"
+     ],
+     [
+      "I3",
+      "No significant history of cognitive impairment Exploratory MCI Subjects"
+     ],
+     [
+      "I4",
+      "Have MCI consistent with National Institute on Aging-Alzheimer's Association (NIA-AA) working group's diagnostic guidelines for AD"
+     ],
+     [
+      "I5",
+      "Cognitively impaired subjects with either MCI or dementia with a suspected neurodegenerative cause"
+     ]
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "n_total": 9,
+    "items": [
+     [
+      "E1",
+      "Current clinically significant psychiatric disease"
+     ],
+     [
+      "E2",
+      "Evidence of structural brain abnormalities"
+     ],
+     [
+      "E3",
+      "History of moderate or severe traumatic brain injury"
+     ],
+     [
+      "E4",
+      "Current clinically significant cardiovascular disease or ECG abnormalities, oradditional risk factors for Torsades de Pointes"
+     ],
+     [
+      "E5",
+      "Current clinically significant infectious disease, endocrine or metabolic disease, pulmonary, renal or hepatic impairment, or cancer"
+     ]
+    ]
+   }
+  ],
+  "no_eligibility": false,
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Exploratory Cognitively Healthy Subjects",
+      "\u2265 20 to \u2264 40 years of age OR \u2265 50 years of age",
+      "Mini-mental state examination (MMSE) \u2265 29",
+      "No significant history of cognitive impairment Exploratory MCI Subjects",
+      "\u2265 50 years of age",
+      "MMSE \u2265 24",
+      "Have MCI consistent with National Institute on Aging-Alzheimer's Association (NIA-AA) working group's diagnostic guidelines for AD",
+      "Have a study partner that can report on subject's activities of daily living Exploratory AD Subjects",
+      "MMSE > 10",
+      "Have possible or probable AD based on the NIA-AA working group's diagnostic guidelines for AD",
+      "Have a study partner that can report on subject's activities of daily living Confirmatory Subjects",
+      "MMSE \u2265 20 and \u2264 27",
+      "Cognitively impaired subjects with either MCI or dementia with a suspected neurodegenerative cause",
+      "Have a study partner that can report on subject's activities of daily living"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Current clinically significant psychiatric disease",
+      "Evidence of structural brain abnormalities",
+      "History of moderate or severe traumatic brain injury",
+      "Current clinically significant cardiovascular disease or ECG abnormalities, oradditional risk factors for Torsades de Pointes",
+      "Current clinically significant infectious disease, endocrine or metabolic disease, pulmonary, renal or hepatic impairment, or cancer",
+      "History of alcohol or substance abuse or dependence",
+      "Females of childbearing potential who are not surgically sterile, not refraining from sexual activity or not using reliable methods of contraception",
+      "Have received or participated in a trial with investigational medications in the past 30 days",
+      "Have had a non-study related radiopharmaceutical imaging or treatment procedure within 7 days prior to the study imaging session."
+     ]
+    }
+   ],
+   "other": "[title]\nAnalysis of 18F-AV-1451 PET Imaging in Cognitively Healthy, MCI, and AD Subjects\n\n[summary]\nA Phase 2/3 cross-sectional and longitudinal observational study evaluating imaging characteristics of flortaucipir in control subjects and patients with clinically defined MCI and AD dementia (AD).\n\n[detailed description]\nThis study was conducted in 2 phases: a Phase 2 Exploratory Phase and a Phase 3 Confirmatory Phase. An overarching goal of the Exploratory Phase of this protocol was to further investigate the pattern of flortaucipir PET imaging across the disease course, in cognitively healthy subjects through patients with cognitive decline. To accomplish this goal, the protocol investigated flortaucipir results in younger and older cognitively healthy normal volunteers and patients with clinical diagnoses for cognitive complaints, ranging from MCI to mild and moderate AD dementia. Additionally, the Exploratory Phase of this protocol investigated relationships between flortaucipir PET signal and cognitive decline over the 18-month study period. The second, Confirmatory Phase of the study was designed to provide independent validation of the relationships observed in the exploratory analyses of the first phase. In particular, the goal of the second phase was to confirm the relationship between flortaucipir uptake in the brain as measured by PET signals at baseline and the subsequent rate of cognitive decline observed over the 18-month longitudinal follow up."
+  },
+  "n_criteria": 23
+ },
+ "answer": [
+  "Verdict: possibly eligible \u2014 more information needed",
+  "This study is about using a special type of imaging called PET to look for signs of a protein called tau in people with memory problems.",
+  "It is mainly for people who are 50 years old or older and have mild cognitive impairment (MCI) or early stages of Alzheimer's disease.",
+  "Your husband can come with you to appointments, which is good because the study requires a study partner to report on your daily activities.",
+  "Still to check: memory test score (MMSE); brain MRI showing no significant structural abnormalities; no history of moderate or severe traumatic brain injury; no current clinically significant cardiovascular disease or ECG abnormalities; no history of alcohol or substance abuse or dependence; not of childbearing potential or using reliable methods of contraception if female; no recent participation in other clinical trials; no recent radiopharmaceutical imaging or treatment procedures",
+  "It is important to ensure all safety criteria are met before enrollment."
+ ]
+}

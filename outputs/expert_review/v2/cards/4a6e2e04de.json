@@ -1,0 +1,33 @@
+{
+ "blind_id": "4a6e2e04de",
+ "group": "general",
+ "patient": {
+  "facts": [
+   "34 year old woman with Marfan's syndrome and known severe mitral valve prolapse with regurgitation, who was planned for a MV repair but was lost to follow-up.",
+   "She remains symptomatic and is now prepared to undergo mitral valve repair/replacement surgery.",
+   "EF of 65% on TTE."
+  ],
+  "ask": "Past Medical History: Marfans Syndrome MVP with severe mitral regurgitation Gastric reflux disease History of gestational diabetes mellitus Hypertension with pregnancy Obesity c-section x 2 laser eye surgery cataract surgery foot surgery (shorten bone length) Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: 34 year old woman with Marfan's syndrome and known severe mitral valve prolapse with regurgitation, who was planned for a MV repair but was lost to follow-up. She remains symptomatic and is now prepared to undergo mitral valve repair/replacement surgery. EF of 65% on TTE. Past Medical History: Marfans Syndrome MVP with severe mitral regurgitation Gastric reflux disease History of gestational diabetes mellitus Hypertension with pregnancy Obesity c-section x 2 laser eye surgery cataract surgery foot surgery (shorten bone length) Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT03975998",
+  "title": "Dutch-AMR: Early Mitral Valve Repair Versus Watchful Waiting in Asymptomatic Patients With Severe Mitral Regurgitation",
+  "about": [
+   "Rationale: Severe asymptomatic organic Mitral Valve (MV) regurgitation with preserved left ventricular (LV) function is a challenging clinical entity as data on the recommended treatment strategy for these patients are scarce and conflicting, which is reflected in current guidelines."
+  ],
+  "groups": [],
+  "no_eligibility": true,
+  "full": {
+   "eligibility": [],
+   "other": "[summary]\nRationale: Severe asymptomatic organic Mitral Valve (MV) regurgitation with preserved left ventricular (LV) function is a challenging clinical entity as data on the recommended treatment strategy for these patients are scarce and conflicting, which is reflected in current guidelines. European guidelines advocate a more conservative strategy i.e. watchful waiting, with yearly echocardiography, whilst American guidelines are more in favour of early surgery to reconstruct the MV, i.e. MV repair (in contrast to MV replacement) in order to prevent future LV dysfunction and complaints. A number of non-randomised trials show a favourable outcome of early surgery: in the study of Enriquez-Sarano et al. for instance, the early surgery strategy has shown to be associated with improved long-term survival, decreased cardiac mortality, and decreased morbidity compared with the conservative management [1]. On the other hand, non-randomised trials describe also that a conservative strategy (i.e. watchful waiting) can be safely accomplished. If facilitated surgery is performed in this population (50% at 10 years follow-up according to Rosenhek et al [2]), it has proven to be eventually associated with good perioperative and postoperative outcome when careful follow-up is being carried out [2]. Objective: To compare early MV repair versus watchful waiting in asymptomatic patients with severe organic mitral valve regurgitation and preserved left ventricular function. Study design: Multicenter, registry trial. Study population: 250 Asymptomatic patients (18-75 years old) with severe organic MV regurgitation and preserved left ventricular function. The current European Society of Cardiology (ESC) guidelines on Valvular Heart Disease will be applied [3]. These guidelines are also used in the Netherlands. Accordingly, patients with an indication for MV surgery will not be included. Intervention: Intervention will be early MV repair compared to a watchful waiting strategy."
+  },
+  "n_criteria": 0
+ },
+ "answer": [
+  "Verdict: possibly eligible \u2014 more information needed",
+  "Based on the information provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing details that need to be confirmed.",
+  "Still to check: Exact age (within 18-75 years); Current symptoms and functional status; Confirmation of no indication for MV surgery based on current guidelines; Specific site approval and availability",
+  "It is important to ensure that the patient does not have an indication for MV surgery before enrolling in the trial, as per the study protocol."
+ ]
+}

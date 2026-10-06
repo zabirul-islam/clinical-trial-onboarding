@@ -1,0 +1,76 @@
+{
+ "blind_id": "a972cf9b0b",
+ "group": "nucmed",
+ "patient": {
+  "facts": [
+   "I am a 61-year-old woman and I went through menopause ten years ago.",
+   "I get chest tightness when I climb stairs.",
+   "Three months ago I had a stent placed in one heart artery.",
+   "My cardiologist has scheduled a coronary angiogram next month.",
+   "I take aspirin, clopidogrel and atorvastatin."
+  ],
+  "ask": "Is this study likely a match for me?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 61-year-old woman and I went through menopause ten years ago. I get chest tightness when I climb stairs. Three months ago I had a stent placed in one heart artery. My cardiologist has scheduled a coronary angiogram next month. I take aspirin, clopidogrel and atorvastatin. Is this study likely a match for me?"
+ },
+ "trial": {
+  "doc": "NCT01681524",
+  "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
+  "about": [
+   "The study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose."
+  ],
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "n_total": 2,
+    "items": [
+     [
+      "I1",
+      "Invasive Coronary Angiography Men or Women age 18 or older"
+     ],
+     [
+      "I2",
+      "see protocol for additional details"
+     ]
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "n_total": 1,
+    "items": [
+     [
+      "E1",
+      "Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details"
+     ]
+    ]
+   }
+  ],
+  "no_eligibility": false,
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Invasive Coronary Angiography Men or Women age 18 or older",
+      "see protocol for additional details"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details"
+     ]
+    }
+   ],
+   "other": "[summary]\nThe study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose.\n\n[detailed description]\nThe study will assess the diagnostic efficacy (sensitivity and specificity) of Flurpiridaz F18 Injection MPI in comparison with SPECT MPI in patients with known or suspected CAD. Six hundred and seventy-two evaluable patients will be enrolled and will undergo SPECT MPI and Flurpiridaz F18 PET MPI. Patients will be considered for enrollment if they are scheduled to undergo or have undergone prior ICA without intervention (being either positive or negative for CAD)."
+  },
+  "n_criteria": 3
+ },
+ "answer": [
+  "Verdict: possibly eligible \u2014 more information needed",
+  "Your situation may be a match for the study, but there are some unresolved factors that need to be confirmed.",
+  "Still to check: Exact timing of last PCI procedure; Current stable cardiac status; Whether the patient has undergone prior ICA without intervention (positive or negative for CAD)",
+  "The patient should ensure her current cardiac status is stable before proceeding."
+ ]
+}
