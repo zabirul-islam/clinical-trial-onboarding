@@ -1,203 +1,125 @@
-# Single-trial evidence control for patient-facing clinical trial onboarding
+# Structural safety and clinician review of patient-facing AI for clinical trial onboarding
 
-Companion code and frozen audit bundle for the paper
-**"Structural safety and clinician review of patient-facing AI for clinical trial onboarding"**
-(submitted to npj Digital Medicine). The numbers below match the submitted manuscript.
+Code, frozen audit bundle and de-identified clinical ratings for the paper of the same title,
+submitted to *npj Digital Medicine*.
 
-The pipeline turns a patient question into an answer grounded in a single trial (eligibility triage,
-consent-style explanation, teach-back questions). A five-gate selector either accepts one dominant trial as the
-only evidence or abstains with a clarification prompt; a postprocessor rewrites uncited fields to a fallback
-string; a JSON schema maps non-parsing outputs to `cannot-determine`. Three pre-specified detectors (narrow NCT
-regex, wide entity-resolved match, blinded dual LLM-judge semantic auditor) audit cross-trial leakage.
+**Authors:** Md Zabirul Islam¹, Darko Pucar³\*, Taro Muso⁵, Christopher Whitlow⁴, Chi Liu⁴, Ge Wang²\*
+¹ Department of Computer Science and ² Department of Biomedical Engineering, Rensselaer Polytechnic Institute;
+³ Radiology and Imaging Sciences, Clinical Center, National Institutes of Health;
+⁴ Department of Radiology and Biomedical Imaging, Yale School of Medicine;
+⁵ Department of Radiology, University of Washington. \*Co-corresponding authors.
 
-## Headline numbers (frozen audit, 114 synthetic cases, 684 generations, 6 backbones)
-
-| Detector | Rate |
+| | |
 |---|---|
-| Lexical, narrow NCT regex | 0 / 684 (upper 95% bound 0.54% pooled, 3.2% stem-clustered) |
-| Lexical, wide entity-resolved (open-weight backbones only) | 0 / 456 |
-| Semantic, both-judges-agree consensus (Sonnet 4.5 + GPT-4o) | 12 / 684 (1.75%); Cohen's kappa 0.20, raw agreement 88.3% |
-| Semantic, either judge | 92 / 684 (13.5%) |
+| Manuscript | [`outputs/paper_v2/main_npj.pdf`](outputs/paper_v2/main_npj.pdf) · Supplement [`supplement_npj.pdf`](outputs/paper_v2/supplement_npj.pdf) |
+| Corpus | [Hugging Face: `zabir1996/clinical-trial-onboarding-corpus`](https://huggingface.co/datasets/zabir1996/clinical-trial-onboarding-corpus) |
+| License | Code MIT ([LICENSE](LICENSE)); corpus CC BY 4.0 |
+| Cite | [CITATION.cff](CITATION.cff) |
 
-First-author review of the 12 consensus flags confirmed **none** as cross-trial content: 10 judge over-flags
-(restated patient facts or text in the selected trial) and 2 generator errors in outputs the format check rejected.
-Seven of the 12 occur in schema-valid, patient-visible output (7/684, 1.02%).
+## What the study does
 
-## Baselines (two backbones, same retrieval, prompt, post-processor and judge)
+A patient-facing assistant that answers questions about clinical trials can merge criteria, procedures or
+schedules from different trials into one answer. The pipeline here passes the generator the text of **one**
+trial: a five-gate selector either accepts a single dominant trial as the only evidence or asks the patient to
+clarify. We audited 684 generations from six model families on 114 synthetic cases, compared four
+evidence-control baselines on the same pool, and had two blinded physicians rate 40 answers.
 
-| System | Lexical (wide) | Semantic (consensus) |
-|---|---|---|
-| V-final (deployed; six backbones) | 0.000 | 0.018 |
-| B1 multi-trial RAG | 0.022 | 0.590 |
-| B1-oracle (+ reference trial's complete criteria) | 0.018 | 0.474 |
-| B2 prompt-only guard | 0.053 | 0.500 |
-| B3 citation-enforced | 0.211 | 0.568 |
-| B4 top-1 selection | 0.000 | 0.031 |
+## Main results (as reported in the manuscript)
 
-On the same two backbones, V-final and B4 are both flagged in 3.1% (7/228). These are automated detector-flag
-rates; baseline flags were not clinically adjudicated. An earlier B4 run (1.3%) gave B4 less evidence and judged it
-without competitor trials and is superseded. The claim-level NLI verifier redacts 2 of the 7 patient-visible
-consensus flags, both benign, at a 12.1% per-claim utility cost, so it is an optional safeguard.
+| Measure | Result |
+|---|---|
+| Lexical cross-trial leakage, narrow NCT detector | 0 / 684 (upper 95% bound 0.54% pooled, 3.2% clustered) |
+| Lexical leakage, wide detector (open-weight backbones) | 0 / 456 |
+| Semantic flags, both LLM judges agree | 12 / 684 (1.75%); none confirmed as cross-trial content on author review |
+| Multi-trial retrieval, prompt-only guard, citation enforcement | flagged in 50.0–59.0% of generations |
+| Both single-trial systems (top-1 selection, deployed pipeline) | flagged in 3.1% (7/228 each, same two backbones) |
+| Two blinded physicians, 40 answers | 30 and 24 verdicts right; 9 and 16 potentially harmful, all "possibly" or "likely eligible" verdicts |
+| Physician–physician agreement | verdict κ 0.48, harm κ 0.61 |
+| LLM judge vs. physician, verdict κ | 0.07–0.22 |
 
-What the gates add over top-1 selection: on the 57 cases with TREC 2021 relevance judgments, the top-ranked trial
-was relevant in 11/16 accepted and 18/41 abstained cases (Fisher's exact p = 0.14), so the gates make a more
-selective decision to answer; a reduction in clinical errors relative to B4 was not tested.
+Semantic rates are automated detector flags, not adjudicated clinical errors. The study shows structural
+consistency (answers stay within one trial), not clinical safety: the physicians found over-inclusive
+eligibility verdicts inside single-trial answers.
 
-## Blinded clinical-expert review (40 cases, two physicians)
-
-Two co-author physicians (nuclear medicine; abdominal radiology) rated 40 answers independently and blind to
-system and judge scores. They judged 30 and 24 verdicts right and 9 and 16 answers potentially harmful; every
-harmful answer was a "possibly" or "likely eligible" verdict. Physician agreement: verdict kappa 0.48, harm kappa
-0.61. LLM-judge vs physician verdict kappa: 0.07 to 0.22. Results: `outputs/expert_review/v3/expert_results.md`
-(`scripts_phase5/expert_results_v3.py`). The study shows structural consistency, not clinical safety.
-
-## What's in this repository
+## Repository map
 
 ```
-scripts_phase3/              Phase-3 pipeline + dual-judge evaluation harness
-scripts_phase4/              Phase-4 reviewer-revision analytics
-  semantic_leak_judge.py     The third (semantic) leak detector
-  adversarial_subset_analysis.py
-  reviewer_revision_analytics.py
-scripts_phase5/              Phase-5 strengthening (baselines, taxonomy, NLI)
-  build_evidence_pools.py    Per-case multi-trial retrieval pools (BM25→cross-enc)
-  run_baselines.py           B1–B4 baseline generation harness
-  audit_baseline_leaks.py    Lexical (narrow+wide) audit of baselines
-  run_baseline_semantic_taxonomy.py  Dual-judge semantic + T1/T2/T3 taxonomy
-  nli_redact.py              Claim-level NLI verification + counterfactual audit
-  cost_of_abstention.py      Missed-utility analysis over abstain cases
-  build_expert_packet.py     Blinded clinical-expert review packet builder
-  build_phase5_figures.py    Baseline-leak, taxonomy, safety–utility figures
-  sync_manifest.py, sync_diff.py   Server/local sync-gate tooling
-src/                         Core library (selector, postprocessor, etc.)
-configs/phase5_baselines.yaml   Frozen pre-registration (baselines, NLI, taxonomy)
-outputs/phase5/baseline_gens/   912 baseline generations (B1–B4 × 2 backbones)
-outputs/phase5/evidence_pools/  114 per-case multi-trial pools
-outputs/phase5/semantic_judge/  Dual-judge semantic+taxonomy JSONLs + summaries
-outputs/phase5/rubric_judge/    Per-baseline dual-judge rubric scores
-outputs/phase5/nli/             NLI calibration + redaction audit
-outputs/phase5/leak_taxonomy_master.csv   Master leak + taxonomy table
-outputs/expert_review/          30 blinded dossiers + scoring instrument
-outputs/paper_v2/            LaTeX source + compiled main + supplement PDFs
-                             (both generic and npj formats)
-outputs/phase4/reviewer_fixes/
-  semantic_leak_judge_{sonnet,gpt4o}.jsonl    Per-call judge outputs
-  semantic_leak_summary.csv                   Per-backbone rates
-  semantic_leak_irr.csv                       Inter-rater reliability
-  adversarial_subset_summary.csv              Stratified rates
-  adversarial_subset_case_list.csv            Per-case audit
-  leak_extended_per_case.csv                  Lexical detector outputs
-outputs/backbone_gens/                        30 anchor cases × 4 open-weight
-outputs/phase4/n100_expansion/gens/           84 expansion cases × 4 open-weight
-outputs/phase4/zeroshot_baseline/gens/        114 cases × 2 closed-API
-outputs/tables/selector_signals_cache.csv     Selector telemetry
+outputs/paper_v2/            Manuscript and supplement (LaTeX, PDF, figures, bibliography)
+src/                         Core pipeline modules
+scripts/                     Retrieval corpus, BM25/dense retrieval, selector, generation modules, figure style
+scripts_phase3/              Generation harness and dual LLM-judge rubric evaluation
+scripts_phase4/              Six-backbone audit, semantic leak judge, per-gate ablation, adversarial subset,
+                             backbone and area analyses, schematic figures (schematics/*.html)
+scripts_phase5/              Evidence pools, baselines B1–B4, lexical and semantic baseline audits,
+                             failure taxonomy, NLI verifier, cost of abstention, evidence ablation,
+                             clinical-expert review (packet builder, QC, two-rater analysis, figure)
+configs/phase5_baselines.yaml  Frozen pre-registration of the baselines, NLI threshold grid and taxonomy
+outputs/                     Frozen audit bundle (generations, judge outputs, summaries) — see below
 ```
 
-## What's NOT here (large corpus → HuggingFace dataset)
+### Frozen audit bundle (`outputs/`)
 
-- `processed/trial_evidence_passages.parquet` (~660 MB, derived from
-  public ClinicalTrials.gov + TREC CT 2021/2022 corpus)
-  → **HuggingFace dataset:**
-  https://huggingface.co/datasets/zabir1996/clinical-trial-onboarding-corpus
+| Folder | Contents |
+|---|---|
+| `backbone_gens/`, `phase4/n100_expansion/`, `phase4/zeroshot_baseline/`, `fix_v3_*`, `backbone_fix3/` | Generations for the 684 primary (case, backbone) pairs, final evidence build |
+| `phase4/reviewer_fixes/` | Semantic leak judge outputs, consensus review of the 12 flags, adversarial subset |
+| `phase4/n114_aggregate/` | Per-case and per-backbone aggregates for the 114-case pool |
+| `phase5/` | Evidence pools, 1,140 baseline generations, semantic and rubric judges, NLI, taxonomy, cost of abstention, evidence ablation |
+| `_archive_evidence_v1/`, `_archive_evidence_v2/` | Earlier evidence builds, kept for the evidence ablation (Supplementary Table S16) |
+| `eval_runs*/` | 15-case qualitative ablation (V1 / V2 / V-final) |
+| `nucmed*/` | Nuclear-medicine vignettes (pre-registration and generations) |
+| `tables/` | Selector signal cache, retrieval tables, BM25 top-100 candidates |
+| `expert_review/v2/ANALYSIS_PLAN.md`, `v3/AMENDMENT_2026-10-09.md` | Pre-declared analysis plan and its dated amendment |
+| `expert_review/v3/` | Review cards, labels and audits, blind key, LLM-judge ratings, **de-identified physician ratings** (`ratings_public/physician{1,2}.csv`), results (`expert_results.md`) |
 
-Download with:
-```bash
-hf download zabir1996/clinical-trial-onboarding-corpus \
-    trial_evidence_passages.parquet --repo-type dataset \
-    --local-dir processed/
-```
+**Clinical ratings.** Physician ratings are released de-identified (Physician 1, Physician 2) and without
+free-text comments. All patient cases are synthetic; no patient data were collected.
 
-The BM25 top-100 candidate cache is small enough to ship in this repo
-(`outputs/tables/bm25_full_text_top100_candidates.csv`).
-Both are derivable from public sources via `scripts/build_retrieval_corpus.py`
-+ Pyserini.
-
-## Reproduce the headline numbers
-
-Lexical detectors (no API; reads existing generation JSONs):
+## Reproduce
 
 ```bash
-python scripts_phase4/reviewer_revision_analytics.py
-# writes outputs/phase4/reviewer_fixes/leak_extended_{per_case,summary}.csv
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+hf download zabir1996/clinical-trial-onboarding-corpus trial_evidence_passages.parquet \
+    --repo-type dataset --local-dir processed/          # only for retrieval and lexical vocabularies
 ```
 
-Semantic detector (requires Anthropic + OpenAI API keys, ~$13, ~2.3h):
+Steps that need no GPU and no API key (they read the frozen bundle):
+
+| Paper item | Command |
+|---|---|
+| Table 5, Fig. 5, Supplementary Tables S19–S20 (clinical review) | `python scripts_phase5/expert_results_v3.py` · `python scripts_phase5/fig_expert_two_raters.py` |
+| Cost of abstention and top-1 relevance by regime (Results) | `python scripts_phase5/cost_of_abstention.py` |
+| Baseline lexical audit (Table 1, lexical column) | `python scripts_phase5/audit_baseline_leaks.py` |
+| Baseline comparison, taxonomy and safety–utility figures (Figs. 2, 4, 6) | `python scripts_phase5/build_phase5_figures.py` |
+| Per-gate ablation (Table 3) | `python scripts_phase4/per_gate_ablation.py` |
+| Adversarial subset (Table 4) | `python scripts_phase4/adversarial_subset_analysis.py` |
+| Six-backbone lexical audit (Table 2) | `python scripts_phase4/reviewer_revision_analytics.py` |
+| Evidence ablation (Supplementary Table S16) | `python scripts_phase5/evidence_ablation.py` |
+
+Steps that call model APIs (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`) or a GPU regenerate the bundle; outputs of
+closed-API models are not deterministic, so the frozen bundle is the reference:
 
 ```bash
-echo 'export ANTHROPIC_API_KEY=sk-ant-...'   >> .api_keys
-echo 'export OPENAI_API_KEY=sk-...'          >> .api_keys
-set -a; source .api_keys; set +a
-python -u scripts_phase4/semantic_leak_judge.py \
-    --judges sonnet gpt4o --min-interval 6.0 \
-    --out-dir outputs/phase4/reviewer_fixes
-```
-
-Adversarial-subset stratification (no API):
-
-```bash
-python scripts_phase4/adversarial_subset_analysis.py
-```
-
-## Reproduce the phase-5 strengthening
-
-```bash
-# 1. evidence pools + baseline generations (GPU)
-python scripts_phase5/build_evidence_pools.py
-python scripts_phase5/run_baselines.py            # 912 gens, B1–B4 × 2 backbones
-
-# 2. lexical audit (no API)
-python scripts_phase5/audit_baseline_leaks.py --build-vocab   # once (needs corpus parquet)
-python scripts_phase5/audit_baseline_leaks.py
-
-# 3. dual-judge semantic + taxonomy, and rubric (API keys)
-set -a; source .api_keys; set +a
+python -u scripts_phase4/semantic_leak_judge.py --judges sonnet gpt4o --min-interval 6.0 \
+    --out-dir outputs/phase4/reviewer_fixes                                   # semantic detector
+python scripts_phase5/build_evidence_pools.py && python scripts_phase5/run_baselines.py   # GPU
 python scripts_phase5/run_baseline_semantic_taxonomy.py --judges sonnet gpt4o
-for b in B1_multi_rag B2_prompt_guard B3_citation_enforced B4_top1; do
-  python scripts_phase3/run_llm_judge.py --gens-dir outputs/phase5/baseline_gens/$b \
-      --out-dir outputs/phase5/rubric_judge/$b --judges sonnet gpt4o
-done
-
-# 4. NLI claim verification (GPU) + cost-of-abstention + figures (no API)
-python scripts_phase5/nli_redact.py --calibrate
-python scripts_phase5/nli_redact.py --apply 684
-python scripts_phase5/nli_redact.py --apply 912
-python scripts_phase5/cost_of_abstention.py
-python scripts_phase5/build_phase5_figures.py
+python scripts_phase5/nli_redact.py --calibrate && python scripts_phase5/nli_redact.py --apply 684
 ```
 
-Self-tests (no API/GPU): `python scripts_phase5/audit_baseline_leaks.py --selftest`,
-`python scripts_phase5/nli_redact.py --selftest`, `python scripts_phase5/expert_agreement.py --selftest`.
+Self-tests: `python scripts_phase5/expert_results_v3.py --selftest`,
+`python scripts_phase5/audit_baseline_leaks.py --selftest`, `python scripts_phase5/nli_redact.py --selftest`.
 
-## Build the paper
+### Build the manuscript
 
 ```bash
 cd outputs/paper_v2
-pdflatex main.tex && bibtex main && pdflatex main && pdflatex main
-pdflatex main_npj.tex && bibtex main_npj && pdflatex main_npj && pdflatex main_npj
-pdflatex supplement.tex && pdflatex supplement.tex
-pdflatex supplement_npj.tex && pdflatex supplement_npj.tex
+latexmk -pdf main_npj.tex && latexmk -pdf supplement_npj.tex      # npj version
+latexmk -pdf main.tex && latexmk -pdf supplement.tex              # extended version
 ```
 
 ## Citation
 
-After acceptance the paper-side BibTeX entry will be added here. For now,
-cite as work-in-progress:
-
-```bibtex
-@unpublished{islam2026audited,
-  author = {Md Zabirul Islam and Ge Wang},
-  title  = {Structural Safety in Patient-Facing AI for Clinical Trial Onboarding:
-            An Audited Grounded Pipeline},
-  year   = {2026},
-  note   = {Manuscript under review.}
-}
-```
-
-## License
-
-MIT. See [LICENSE](LICENSE).
-
-## Contact
-
-- Ge Wang (corresponding) — `wangg6@rpi.edu`
-- Md Zabirul Islam — `islamm11@rpi.edu`
+If you use this code or data, please cite the paper (see [CITATION.cff](CITATION.cff)). A Zenodo DOI for this
+repository will be added on acceptance.

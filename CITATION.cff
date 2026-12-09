@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Structural safety and clinician review of patient-facing AI for clinical trial onboarding"
+type: software
+repository-code: "https://github.com/zabirul-islam/clinical-trial-onboarding"
+license: MIT
+authors:
+  - given-names: Md Zabirul
+    family-names: Islam
+    affiliation: "Department of Computer Science, Rensselaer Polytechnic Institute"
+  - given-names: Darko
+    family-names: Pucar
+    affiliation: "Radiology and Imaging Sciences, Clinical Center, National Institutes of Health"
+  - given-names: Taro
+    family-names: Muso
+    affiliation: "Department of Radiology, University of Washington"
+  - given-names: Christopher
+    family-names: Whitlow
+    affiliation: "Department of Radiology and Biomedical Imaging, Yale School of Medicine"
+  - given-names: Chi
+    family-names: Liu
+    affiliation: "Department of Radiology and Biomedical Imaging, Yale School of Medicine"
+  - given-names: Ge
+    family-names: Wang
+    affiliation: "Department of Biomedical Engineering, Rensselaer Polytechnic Institute"
+keywords:
+  - clinical trial onboarding
+  - patient-facing AI
+  - cross-trial leakage
+  - large language models
+  - retrieval-augmented generation
