@@ -58,5 +58,25 @@ outputs/expert_review/blind_key.csv
 outputs/expert_review/selection.csv
 outputs/expert_review/v2/blind_key.csv
 outputs/expert_review/v2/returned/
+outputs/expert_review/v3/returned/
+outputs/expert_review/v3/_cache/
 **/blind_key.csv
 outputs/_archive_evidence_v1/outputs/expert_review/
+
+# fallback-journal research report (local only)
+outputs/paper_v2/journal_fallback_report.md
+
+# Expert review: released = de-identified ratings (v3/ratings_public), judges, v3 blind key (rating finished).
+# Never released: rater free-text comments, raw browser downloads, rater correspondence, IRB, meeting material.
+!outputs/expert_review/v3/blind_key.csv
+outputs/expert_review/v3/expert_comments.md
+outputs/expert_review/my_scores*
+outputs/expert_review/v3/share_*/
+outputs/expert_review/IRB*/
+outputs/expert_review/email_*.md
+outputs/expert_review/reply_*.md
+outputs/expert_review/cover_email_*.md
+outputs/expert_review/meeting_guide_*.md
+outputs/expert_review/irb*.md
+outputs/expert_review/Meeting-Package*
+IRB/

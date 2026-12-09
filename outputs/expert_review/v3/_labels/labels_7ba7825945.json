@@ -1,0 +1,168 @@
+{
+ "7ba7825945": {
+  "patient": [
+   {
+    "label": "25-year-old man",
+    "topic": "Age/Sex",
+    "src": "25-year-old man"
+   },
+   {
+    "label": "Type 1 diabetes confirmed 7 years ago",
+    "topic": "Condition",
+    "src": "type 1 diabetes confirmed with molecular analysis 7 years ago"
+   },
+   {
+    "label": "Cardiomyopathy, to get ACE inhibitors and beta blockers",
+    "topic": "Condition",
+    "src": "diagnosed with cardiomyopathy that will be treated with ACE inhibitors and Beta blockers"
+   },
+   {
+    "label": "NYHA class 2 (mild dyspnea on exertion)",
+    "topic": "Condition",
+    "src": "New York Heart Association class 2"
+   },
+   {
+    "label": "Takes 70/30 insulin and vitamin D",
+    "topic": "Treatment",
+    "src": "His takes 70/30 Insulin and vitamin D supplements"
+   },
+   {
+    "label": "Uncle and grandfather have type 1 diabetes",
+    "topic": "Condition",
+    "src": "positive for DM type 1 in his uncle and his grandfather"
+   },
+   {
+    "label": "FBS 100 mg/dl, HbA1c 6.5%",
+    "topic": "Tests",
+    "src": "FBS: 100 mg/dl HbA1c: 6.5%"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Have a proband with Type 1 diabetes mellitus (T1DM). A proband is an individual diagnosed with diabetes before age 40 and started on insulin therapy within 1-year of diagnosis. Probands considered to have type 1 diabetes by their physician who do not meet this definition will be referred to the TrialNet Eligibility Committee.",
+    "label": "Proband with T1DM (diabetes before age 40, insulin within 1 year); non-matching referred",
+    "topic": "Condition"
+   },
+   {
+    "text": "If the proband is a parent, sibling or a child, the study participant must be 3 -45 years of age. If the proband is a second or third degree relative (i.e. niece, nephew, aunt, uncle, grandparent, cousin, or half-sibling), the study participant must be 3-20 years of age.",
+    "label": "Age 3-45 if proband is parent/sibling/child; 3-20 if second/third degree relative",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Willing to sign Informed Consent Form.",
+    "label": "Willing to sign informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Oral glucose tolerance test (OGTT) performed within 7 weeks prior to randomization in which:",
+    "label": "OGTT within 7 weeks before randomization showing:",
+    "topic": "Tests"
+   },
+   {
+    "text": "fasting plasma glucose < 110 mg/dL (6.1 mmol/l), and",
+    "label": "Fasting plasma glucose < 110 mg/dL (6.1 mmol/l)",
+    "topic": "Tests"
+   },
+   {
+    "text": "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+    "label": "IFG: and 2-hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+    "topic": "Tests"
+   },
+   {
+    "text": "mIAA confirmed positive within the previous six months.",
+    "label": "mIAA confirmed positive within previous six months",
+    "topic": "Tests"
+   },
+   {
+    "text": "Two samples with at least one autoantibody other than mIAA positive within the previous six months.",
+    "label": "Two samples with another autoantibody positive within six months",
+    "topic": "Tests"
+   },
+   {
+    "text": "Does not satisfy the above inclusion criteria. Subjects with mIAA positive but no other autoantibodies positive are not eligible for randomization.",
+    "label": "Not meeting inclusion criteria; mIAA positive alone not eligible",
+    "topic": "Other"
+   },
+   {
+    "text": "Has severe active disease, e.g. chronic active hepatitis, severe cardiac, pulmonary, renal, hepatic, immune deficiency and/or disease that is likely to limit life expectancy or lead to therapies such as immunosuppression during the time of the study.",
+    "label": "Severe active disease (hepatitis, cardiac, pulmonary, renal…)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Prior participation in a trial for prevention of T1DM, e.g. nicotinamide, insulin, immunosuppressive drugs.",
+    "label": "Prior participation in a T1DM prevention trial",
+    "topic": "Treatment"
+   },
+   {
+    "text": "History of treatment with insulin or oral hypoglycemic agent.",
+    "label": "History of insulin or oral hypoglycemic agent treatment",
+    "topic": "Treatment"
+   },
+   {
+    "text": "History of therapy with immunosuppressive drugs or glucocorticoids within the past two years for a period of more than three months.",
+    "label": "Immunosuppressant/glucocorticoid more than three months within past two years",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Ongoing use of medications known to influence glucose, i.e. sulfonylureas, growth hormone, metformin, anticonvulsants, thiazide or potassium depleting diuretics, beta adrenergic blockers, niacin. Subjects on such medications should be changed to a suitable alternative, if available, and will become eligible one month after medication is discontinued.",
+    "label": "Ongoing glucose-influencing drugs (sulfonylureas, metformin, beta blockers…)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Pregnant or intends to become pregnant while on study or lactating.",
+    "label": "Pregnant, intends to become pregnant, or lactating",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Deemed unlikely or unable to comply with the protocol.",
+    "label": "Unlikely or unable to comply with protocol",
+    "topic": "Other"
+   },
+   {
+    "text": "OGTT that reveals Diabetes, Impaired Glucose Tolerance (IGT), or Impaired Fasting Glucose (IFG). Diabetes is defined by:",
+    "label": "OGTT showing diabetes, IGT, or IFG",
+    "topic": "Tests"
+   },
+   {
+    "text": "fasting plasma glucose ³ 126 mg/dL (7 mmol/l), OR",
+    "label": "Fasting plasma glucose 126 mg/dL or higher (7 mmol/l)",
+    "topic": "Tests"
+   },
+   {
+    "text": "2 hour plasma glucose ³ 200 mg/dL (11.1 mmol/l) IGT is defined by:",
+    "label": "2-hour plasma glucose 200 mg/dL or higher (11.1 mmol/l)",
+    "topic": "Tests"
+   },
+   {
+    "text": "fasting plasma glucose < 126 mg/dL (7 mmol/l), and",
+    "label": "IGT also needs fasting plasma glucose < 126 mg/dL (7 mmol/l)",
+    "topic": "Tests"
+   },
+   {
+    "text": "2 hour plasma glucose 140-199 mg/dL (7.8",
+    "label": "IGT: 2-hour plasma glucose 140-199 mg/dL (7.8… (continues on next line)",
+    "topic": "Tests"
+   },
+   {
+    "text": "11mmol/l), IFG is defined by:",
+    "label": "…11 mmol/l); IFG (impaired fasting glucose) is defined by:",
+    "topic": "Tests"
+   },
+   {
+    "text": "fasting plasma glucose 110-125 mg/dL (6.1-6.9 mmol/l) AND",
+    "label": "IFG: fasting plasma glucose 110-125 mg/dL (6.1-6.9 mmol/l), and",
+    "topic": "Tests"
+   },
+   {
+    "text": "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+    "label": "IFG: and 2-hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has HLA DQA1*0102, DQB1*0602 haplotype.",
+    "label": "HLA DQA1*0102, DQB1*0602 haplotype",
+    "topic": "Tests"
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "054221334a": {
+  "patient": [
+   {
+    "label": "76-year-old man",
+    "topic": "Age/Sex",
+    "src": "76-year-old man"
+   },
+   {
+    "label": "Prostate cancer no longer responding to hormone therapy",
+    "topic": "Condition",
+    "src": "prostate cancer that no longer responds to hormone therapy"
+   },
+   {
+    "label": "Bone scan shows many spots in spine and ribs",
+    "topic": "Tests",
+    "src": "A bone scan shows many spots in my spine and ribs"
+   },
+   {
+    "label": "Takes oxycodone daily for bone pain",
+    "topic": "Treatment",
+    "src": "I take oxycodone every day for bone pain"
+   },
+   {
+    "label": "Never had chemotherapy",
+    "topic": "Treatment",
+    "src": "I have never had chemotherapy"
+   },
+   {
+    "label": "Fit for docetaxel and wants it",
+    "topic": "Treatment",
+    "src": "My oncologist says I am fit for docetaxel and I want to have it"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Histologically or cytologically confirmed adenocarcinoma of the prostate",
+    "label": "Confirmed prostate adenocarcinoma",
+    "topic": "Condition"
+   },
+   {
+    "text": "Known hormone refractory disease",
+    "label": "Known hormone refractory disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "Multiple skeletal metastases (≥ 2 hot spots) on bone scintigraphy",
+    "label": "Multiple skeletal metastases (≥ 2 hot spots) on bone scan",
+    "topic": "Tests"
+   },
+   {
+    "text": "No intention to use cytotoxic chemotherapy within the next 6 months",
+    "label": "No intention to use cytotoxic chemotherapy within next 6 months",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Either regular (not occasional) analgesic medication use for cancer related bone pain or treatment with EBRT (External Beam Radiation Therapy) for bone pain",
+    "label": "Regular (not occasional) analgesic use for bone pain, or EBRT for bone pain",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Treatment with an investigational drug within previous 4 weeks, or planned during the treatment period",
+    "label": "Investigational drug within previous 4 weeks, or planned during treatment",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Eligible for first course of docetaxel, i.e. patients who are fit enough, willing and where docetaxel is available",
+    "label": "Eligible for first-course docetaxel (fit, willing, available)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Treatment with cytotoxic chemotherapy within previous 4 weeks, or planned during the treatment period, or failure to recover from adverse events due to cytotoxic chemotherapy administered more than 4 weeks ago",
+    "label": "Cytotoxic chemo within 4 weeks or planned; not recovered from its adverse events",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Systemic radiotherapy with strontium-89, samarium-153, rhenium-186 or rhenium-188 for the treatment of bony metastases within previous 24 weeks",
+    "label": "Strontium-89, samarium-153, rhenium-186 or -188 within previous 24 weeks",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Other malignancy treated within the last 5 years (except non-melanoma skin cancer or low-grade superficial bladder cancer)",
+    "label": "Other malignancy in last 5 years (except non-melanoma skin, low-grade bladder)",
+    "topic": "Condition"
+   },
+   {
+    "text": "History of visceral metastasis, or visceral metastases as assessed by abdominal/pelvic CT or chest x-ray within previous 8 weeks",
+    "label": "History of visceral metastasis, or visceral metastases on imaging within 8 weeks",
+    "topic": "Tests"
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "a972cf9b0b": {
+  "patient": [
+   {
+    "label": "61-year-old woman",
+    "topic": "Age/Sex",
+    "src": "61-year-old woman"
+   },
+   {
+    "label": "Postmenopausal, menopause ten years ago",
+    "topic": "Age/Sex",
+    "src": "I went through menopause ten years ago"
+   },
+   {
+    "label": "Chest tightness on climbing stairs",
+    "topic": "Condition",
+    "src": "I get chest tightness when I climb stairs"
+   },
+   {
+    "label": "Stent placed in one heart artery three months ago",
+    "topic": "Treatment",
+    "src": "Three months ago I had a stent placed in one heart artery"
+   },
+   {
+    "label": "Coronary angiogram scheduled next month",
+    "topic": "Tests",
+    "src": "scheduled a coronary angiogram next month"
+   },
+   {
+    "label": "Takes aspirin, clopidogrel and atorvastatin",
+    "topic": "Treatment",
+    "src": "I take aspirin, clopidogrel and atorvastatin"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Invasive Coronary Angiography Men or Women age 18 or older",
+    "label": "Invasive coronary angiography; men or women age 18 or older",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "see protocol for additional details",
+    "label": "See protocol for additional details",
+    "topic": "Other"
+   },
+   {
+    "text": "Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details",
+    "label": "Pregnant/lactating/fertile without birth control; unstable heart; CABG; PCI in six months",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

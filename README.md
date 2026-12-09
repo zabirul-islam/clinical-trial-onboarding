@@ -1,58 +1,55 @@
-# Audited Grounded Pipeline for Clinical Trial Onboarding
+# Single-trial evidence control for patient-facing clinical trial onboarding
 
 Companion code and frozen audit bundle for the paper
-**"Structural Safety in Patient-Facing AI for Clinical Trial Onboarding:
-An Audited Grounded Pipeline"**
-(under review, npj Digital Medicine).
+**"Structural safety and clinician review of patient-facing AI for clinical trial onboarding"**
+(submitted to npj Digital Medicine). The numbers below match the submitted manuscript.
 
-The pipeline turns a patient utterance into a single-trial-grounded onboarding
-response (eligibility triage, consent-style explanation, teach-back questions).
-A five-condition selector ensemble enforces single-trial evidence at the
-retrieval layer; a strict postprocessor rewrites uncited fields to a fallback
-string; a JSON schema collapses non-parsing outputs to `cannot-determine`.
-Three pre-specified detectors (narrow NCT regex, wide entity-resolved
-token-match, blinded dual LLM-judge semantic auditor) instrument the
-parametric-memory leak channel.
+The pipeline turns a patient question into an answer grounded in a single trial (eligibility triage,
+consent-style explanation, teach-back questions). A five-gate selector either accepts one dominant trial as the
+only evidence or abstains with a clarification prompt; a postprocessor rewrites uncited fields to a fallback
+string; a JSON schema maps non-parsing outputs to `cannot-determine`. Three pre-specified detectors (narrow NCT
+regex, wide entity-resolved match, blinded dual LLM-judge semantic auditor) audit cross-trial leakage.
 
-## Headline numbers (frozen audit, 684 generations × 6 backbones)
+## Headline numbers (frozen audit, 114 synthetic cases, 684 generations, 6 backbones)
 
 | Detector | Rate |
 |---|---|
-| Lexical (narrow NCT regex) | 0 / 684 |
-| Lexical (wide entity-resolved) | 0 / 684 |
-| Semantic LLM-judge — Sonnet 4.5 | 23 / 681 (3.4%) |
-| Semantic LLM-judge — GPT-4o | 93 / 684 (13.6%) |
-| Semantic — either-judge OR | 104 / 684 (15.2%) |
-| **Semantic — both-judges AND (consensus)** | **12 / 684 (1.75%)** |
+| Lexical, narrow NCT regex | 0 / 684 (upper 95% bound 0.54% pooled, 3.2% stem-clustered) |
+| Lexical, wide entity-resolved (open-weight backbones only) | 0 / 456 |
+| Semantic, both-judges-agree consensus (Sonnet 4.5 + GPT-4o) | 12 / 684 (1.75%); Cohen's kappa 0.20, raw agreement 88.3% |
+| Semantic, either judge | 92 / 684 (13.5%) |
 
-Cohen $\kappa = 0.16$, raw agreement 86.5%. Manual review of the 12
-consensus-flagged cases: 8 unambiguous paraphrased cross-trial content,
-2 mixed-attribution model errors, 2 likely judge over-flag. Residual
-concentrates on the adversarial subset ($\rho < 1.5$, $\geq 2$ pool trials)
-and on the smallest open-weight backbone (Qwen-2.5-3B, 5.7% adversarial).
+First-author review of the 12 consensus flags confirmed **none** as cross-trial content: 10 judge over-flags
+(restated patient facts or text in the selected trial) and 2 generator errors in outputs the format check rejected.
+Seven of the 12 occur in schema-valid, patient-visible output (7/684, 1.02%).
 
-## Strengthening (phase 5): baselines, failure taxonomy, claim-level verification
+## Baselines (two backbones, same retrieval, prompt, post-processor and judge)
 
-Four pre-registered baselines (912 generations, 2 deployment backbones) isolate
-the mechanism: only structural single-trial control closes the cross-trial channel.
+| System | Lexical (wide) | Semantic (consensus) |
+|---|---|---|
+| V-final (deployed; six backbones) | 0.000 | 0.018 |
+| B1 multi-trial RAG | 0.022 | 0.590 |
+| B1-oracle (+ reference trial's complete criteria) | 0.018 | 0.474 |
+| B2 prompt-only guard | 0.053 | 0.500 |
+| B3 citation-enforced | 0.211 | 0.568 |
+| B4 top-1 selection | 0.000 | 0.031 |
 
-| System | Lexical (wide) | Semantic (dual-judge consensus) | T1 | T2 | T3 |
-|---|---|---|---|---|---|
-| V-final (single-trial guard) | 0.000 | 0.018 | — | — | — |
-| B1 multi-trial RAG | 0.022 | 0.583 | 124 | 9 | 0 |
-| B2 prompt-only guard | 0.053 | 0.509 | 107 | 8 | 0 |
-| B3 citation-enforced | 0.211 | 0.590 | 125 | 9 | 0 |
-| **B4 top-1 selection** | **0.000** | **0.013** | **0** | 2 | 1 |
+On the same two backbones, V-final and B4 are both flagged in 3.1% (7/228). These are automated detector-flag
+rates; baseline flags were not clinically adjudicated. An earlier B4 run (1.3%) gave B4 less evidence and judged it
+without competitor trials and is superseded. The claim-level NLI verifier redacts 2 of the 7 patient-visible
+consensus flags, both benign, at a 12.1% per-claim utility cost, so it is an optional safeguard.
 
-Taxonomy: **T1** cross-trial contamination, **T2** unsupported clinical completion,
-**T3** ordinary hallucination. Structural control (B4, V-final) eliminates T1 entirely.
-A claim-level NLI verifier (DeBERTa-v3-large MNLI; redact a claim iff a non-selected
-pool trial entails it better than the selected trial) removes **8 / 12** consensus
-semantic leaks — exactly the genuine cross-trial ones — at a 15.1% per-claim utility
-cost. Cost-of-abstention: of 82 abstain cases, 78% had no relevant trial available
-(correct abstention); B4 top-1 attains the highest dual-judge-pooled utility (3.47/5)
-at near-zero leakage (Pareto-favourable). A blinded clinical-expert review packet
-(30 cases) is released for independent validation.
+What the gates add over top-1 selection: on the 57 cases with TREC 2021 relevance judgments, the top-ranked trial
+was relevant in 11/16 accepted and 18/41 abstained cases (Fisher's exact p = 0.14), so the gates make a more
+selective decision to answer; a reduction in clinical errors relative to B4 was not tested.
+
+## Blinded clinical-expert review (40 cases, two physicians)
+
+Two co-author physicians (nuclear medicine; abdominal radiology) rated 40 answers independently and blind to
+system and judge scores. They judged 30 and 24 verdicts right and 9 and 16 answers potentially harmful; every
+harmful answer was a "possibly" or "likely eligible" verdict. Physician agreement: verdict kappa 0.48, harm kappa
+0.61. LLM-judge vs physician verdict kappa: 0.07 to 0.22. Results: `outputs/expert_review/v3/expert_results.md`
+(`scripts_phase5/expert_results_v3.py`). The study shows structural consistency, not clinical safety.
 
 ## What's in this repository
 

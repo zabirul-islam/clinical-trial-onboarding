@@ -1,0 +1,62 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Fig. "Clinical deployment workflow with four roles" (main.tex / main_npj.tex fig:deployment).
+     Build: python3 ~/.claude/skills/paper-schematic/scripts/build.py scripts_phase4/schematics/deployment_workflow.html --out outputs/paper_v2/figures/deployment_workflow
+     2026-11-18 sketch theme (code-drawn vector; no generative image model), matching Fig 1. Content unchanged:
+     four roles, steps 1-4, coordinator data entry, audit JSON and safety monitor. 183 mm ≈ 692 px. -->
+<meta name="figure-size" content="183x94">
+<meta name="figure-theme" content="sketch">
+<!--PS:HEAD-->
+<style>
+  .a { position:absolute; display:flex; }
+  .stack { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+  .ttl, .nw { white-space:nowrap; }
+  .lane-t { width:112px; display:flex; align-items:center; gap:6px; }
+</style>
+</head><body>
+<div class="fig">
+
+  <!-- lanes -->
+  <div class="a panel p-orange row" style="left:6px;top:6px;width:680px;height:80px;align-items:center">
+    <div class="lane-t"><i data-icon="fluent-emoji-flat:person-raising-hand" class="icon xl"></i><div class="ttl">Patient</div></div></div>
+  <div class="a panel p-blue row" style="left:6px;top:94px;width:680px;height:80px;align-items:center">
+    <div class="lane-t"><i data-icon="fluent-emoji-flat:robot" class="icon xl"></i><div class="ttl">Pipeline</div></div></div>
+  <div class="a panel p-purple row" style="left:6px;top:182px;width:680px;height:80px;align-items:center">
+    <div class="lane-t"><i data-icon="fluent-emoji-flat:woman-health-worker" class="icon xl"></i><div class="ttl" style="line-height:1.0">Study<br>coordinator</div></div></div>
+  <div class="a panel p-yellow row" style="left:6px;top:270px;width:680px;height:80px;align-items:center">
+    <div class="lane-t"><i data-icon="fluent-emoji-flat:shield" class="icon xl"></i><div class="ttl" style="line-height:1.0">Audit and<br>governance</div></div></div>
+
+  <!-- 1 patient asks -->
+  <div id="p1" class="a card p-orange row" style="left:232px;top:22px;width:150px;height:48px;gap:6px;align-items:center">
+    <span class="chip hi">01</span><i data-icon="fluent-emoji-flat:speech-balloon" class="icon lg"></i><span>Asks a trial question</span></div>
+  <!-- 4 patient reads -->
+  <div id="p2" class="a card p-orange row" style="left:482px;top:22px;width:170px;height:48px;gap:6px;align-items:center">
+    <span class="chip hi">04</span><i data-icon="fluent-emoji-flat:open-book" class="icon lg"></i><span>Reads the reviewed answer</span></div>
+
+  <!-- 2 guarded answer -->
+  <div id="g1" class="a card tint row" style="left:232px;top:110px;width:150px;height:48px;gap:6px;align-items:center">
+    <span class="chip hi">02</span><i data-icon="fluent-emoji-flat:page-with-curl" class="icon lg"></i><span class="hand ink" style="font-weight:700">Single-trial guarded answer</span></div>
+
+  <!-- coordinator enters info -->
+  <div id="c0" class="a card p-purple row" style="left:150px;top:198px;width:118px;height:48px;gap:5px;align-items:center">
+    <i data-icon="fluent-emoji-flat:keyboard" class="icon lg"></i><span>Enters patient information</span></div>
+  <!-- 3 coordinator review -->
+  <div id="c1" class="a card tint p-purple row" style="left:448px;top:198px;width:204px;height:48px;gap:6px;align-items:center">
+    <span class="chip hi">03</span><i data-icon="fluent-emoji-flat:check-mark-button" class="icon lg"></i><span class="hand ink" style="font-weight:700">Reviews every Q&amp;A; final eligibility decision</span></div>
+
+  <!-- audit -->
+  <div id="a1" class="a card dash p-yellow row" style="left:232px;top:286px;width:150px;height:48px;gap:6px;align-items:center">
+    <i data-icon="fluent-emoji-flat:file-folder" class="icon lg"></i><span>Per-query audit JSON</span></div>
+  <div id="a2" class="a card dash p-yellow col" style="left:440px;top:284px;width:226px;height:52px;gap:1px;justify-content:center">
+    <div class="row" style="gap:6px;align-items:center"><i data-icon="fluent-emoji-flat:chart-increasing" class="icon lg"></i><span class="nw">Safety monitor → governance review</span></div>
+    <div class="note" style="text-align:center">leak, parse-failure and over-abstention rates</div></div>
+</div>
+<script>
+  link('#p1', '#g1', {color:'var(--flow)'});
+  link('#c0', '#g1', {from:'t', to:'l', color:'var(--flow)'});
+  link('#g1', '#c1', {from:'r', to:'t', dx2:-60, color:'var(--flow)'});
+  link('#c1', '#p2', {from:'t', to:'b', dx1:40, dx2:30, color:'var(--flow)'});
+  link('#g1', '#a1', {dx1:40, dx2:40, color:'var(--adv)', dashed:true});
+  link('#c1', '#a2', {color:'var(--adv)', dashed:true});
+</script>
+</body></html>

@@ -1,0 +1,153 @@
+{
+ "de41892ae7": {
+  "patient": [
+   {
+    "label": "52-year-old man",
+    "topic": "Age/Sex",
+    "src": "52-year-old man"
+   },
+   {
+    "label": "Diffuse large B-cell lymphoma, CD20 positive",
+    "topic": "Condition",
+    "src": "diffuse large B-cell lymphoma, CD20 positive"
+   },
+   {
+    "label": "Stage II disease above the diaphragm",
+    "topic": "Condition",
+    "src": "stage II disease above the diaphragm"
+   },
+   {
+    "label": "LDH normal",
+    "topic": "Tests",
+    "src": "My LDH blood test is normal"
+   },
+   {
+    "label": "No treatment yet",
+    "topic": "Treatment",
+    "src": "I have not had any treatment yet"
+   },
+   {
+    "label": "Baseline PET scan done last week",
+    "topic": "Tests",
+    "src": "a baseline PET scan was done last week"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Patient with histologically proven CD20+ diffuse large B-cell lymphoma (DLBCL) (WHO classification 2008) including clinical subtypes (primitive mediastinal, intravascular, etc.). Patients with De Novo Transformed DLBCL from low grade lymphoma (Follicular, other...) may also be included; or CD20+ B-cell lymphoma with intermediate features between DLBCL and Burkitt; or with intermediate features between DLBCL and classical Hodgkin lymphoma; or CD20+ Follicular lymphoma grade 3B; or CD20+ Aggressive B-cell lymphoma unclassifiable.",
+    "label": "Confirmed CD20+ DLBCL or related CD20+ lymphomas, incl. unclassifiable aggressive",
+    "topic": "Condition"
+   },
+   {
+    "text": "Age from18 to 80 years.",
+    "label": "Age 18 to 80",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Patient not previously treated.",
+    "label": "Not previously treated",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Ann Arbor Stage : I or II.",
+    "label": "Ann Arbor stage I or II",
+    "topic": "Condition"
+   },
+   {
+    "text": "Normal level of LDH.",
+    "label": "Normal LDH",
+    "topic": "Tests"
+   },
+   {
+    "text": "ECOG performance status (PS) < 2.",
+    "label": "ECOG performance status < 2",
+    "topic": "Tests"
+   },
+   {
+    "text": "Age-adjusted international prognostic index (aaIPI) = 0.",
+    "label": "Age-adjusted IPI = 0",
+    "topic": "Tests"
+   },
+   {
+    "text": "Baseline PET (PET0) performed before any treatment, even in absence of known lesion (for stage I for which the lesion has been removed for diagnostic reason).",
+    "label": "Baseline PET (PET0) before any treatment, even if no known lesion",
+    "topic": "Tests"
+   },
+   {
+    "text": "Having previously signed a written informed consent.",
+    "label": "Written informed consent signed",
+    "topic": "Other"
+   },
+   {
+    "text": "The subject must be covered by a social security system (in France).",
+    "label": "Covered by a social security system (France)",
+    "topic": "Other"
+   },
+   {
+    "text": "Any other histological type of lymphoma, Burkitt included.",
+    "label": "Any other lymphoma histology, Burkitt included",
+    "topic": "Condition"
+   },
+   {
+    "text": "Any history of treated or non-treated small B-cell lymphoma.",
+    "label": "History of small B-cell lymphoma, treated or not",
+    "topic": "Condition"
+   },
+   {
+    "text": "Central nervous system or meningeal involvement by lymphoma.",
+    "label": "CNS or meningeal lymphoma involvement",
+    "topic": "Condition"
+   },
+   {
+    "text": "Contra-indication to any drug contained in the chemotherapy regimens.",
+    "label": "Contra-indication to any chemotherapy regimen drug",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Poor renal function (creatinin level >150 mmol/L), poor hepatic function (total bilirubin level >30 mmol/L, transaminases >2.5 ULN) unless these abnormalities are related to the lymphoma.",
+    "label": "Creatinine >150, bilirubin >30 mmol/L or transaminases >2.5 ULN, unless from lymphoma",
+    "topic": "Tests"
+   },
+   {
+    "text": "Poor bone marrow reserve as defined by Absolute Neutrophils Count (ANC) <1.5 G/L or platelets <100 G/L, unless related to bone marrow infiltration.",
+    "label": "Poor marrow reserve (ANC <1.5 G/L or platelets <100 G/L), unless marrow infiltration",
+    "topic": "Tests"
+   },
+   {
+    "text": "Any history of cancer during the last 5 years with the exception of non-melanoma skin tumors or stage 0 (in situ) cervical carcinoma.",
+    "label": "Other cancer in last 5 years (except non-melanoma skin, in situ cervical)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Any serious active disease (according to the investigator's decision).",
+    "label": "Any serious active disease (investigator's decision)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Positive HIV, HBV and HCV serologies before inclusion (except after hepatitis B vaccination or for patients who are HBs Ag negative, anti-HBs positive and/or anti-HBc positive but viral DNA negative).",
+    "label": "Positive HIV, HBV or HCV serology (except e.g. viral DNA negative)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Treatment with any investigational drug within 30 days before planned first cycle of chemotherapy.",
+    "label": "Investigational drug within 30 days before first chemotherapy cycle",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Pregnant or lactating women or women of childbearing potential not currently practicing an adequate method of contraception.",
+    "label": "Pregnant, lactating, or childbearing potential without adequate contraception",
+    "topic": "Other"
+   },
+   {
+    "text": "Adult patient under tutelage.",
+    "label": "Adult under tutelage",
+    "topic": "Other"
+   },
+   {
+    "text": "Impossibility to perform a baseline PET scan (PET0) before randomization and treatment start.",
+    "label": "Impossible to perform baseline PET (PET0) before randomization",
+    "topic": "Tests"
+   }
+  ]
+ }
+}

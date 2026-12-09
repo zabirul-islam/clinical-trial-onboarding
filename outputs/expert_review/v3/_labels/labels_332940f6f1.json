@@ -1,0 +1,158 @@
+{
+ "332940f6f1": {
+  "patient": [
+   {
+    "label": "Woman, age 63",
+    "topic": "Age/Sex",
+    "src": "I am a 63-year-old woman"
+   },
+   {
+    "label": "About 18 months of trouble finding words and remembering names",
+    "topic": "Condition",
+    "src": "For about 18 months I have had trouble finding words and remembering names"
+   },
+   {
+    "label": "Diagnosed with mild cognitive impairment",
+    "topic": "Condition",
+    "src": "My neurologist diagnosed mild cognitive impairment"
+   },
+   {
+    "label": "Memory test score 26 out of 30",
+    "topic": "Tests",
+    "src": "My memory test score was 26 out of 30"
+   },
+   {
+    "label": "MRI: mild shrinkage, no stroke",
+    "topic": "Tests",
+    "src": "A brain MRI showed mild shrinkage and no stroke"
+   },
+   {
+    "label": "Husband comes to every appointment",
+    "topic": "Other",
+    "src": "My husband comes with me to every appointment"
+   },
+   {
+    "label": "Neurologist mentioned a tau PET scan",
+    "topic": "Tests",
+    "src": "My neurologist mentioned a PET scan that looks for tau protein."
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Exploratory Cognitively Healthy Subjects",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "≥ 20 to ≤ 40 years of age OR ≥ 50 years of age",
+    "label": "Healthy: age 20 to 40 years or ≥ 50 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Mini-mental state examination (MMSE) ≥ 29",
+    "label": "Healthy: MMSE ≥ 29",
+    "topic": "Tests"
+   },
+   {
+    "text": "No significant history of cognitive impairment Exploratory MCI Subjects",
+    "label": "Healthy: no significant history of cognitive impairment",
+    "topic": "Condition"
+   },
+   {
+    "text": "≥ 50 years of age",
+    "label": "MCI: age ≥ 50 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "MMSE ≥ 24",
+    "label": "MCI: MMSE ≥ 24",
+    "topic": "Tests"
+   },
+   {
+    "text": "Have MCI consistent with National Institute on Aging-Alzheimer's Association (NIA-AA) working group's diagnostic guidelines for AD",
+    "label": "MCI consistent with NIA-AA diagnostic guidelines",
+    "topic": "Condition"
+   },
+   {
+    "text": "Have a study partner that can report on subject's activities of daily living Exploratory AD Subjects",
+    "label": "MCI: has a study partner who can report on daily activities",
+    "topic": "Other"
+   },
+   {
+    "text": "MMSE > 10",
+    "label": "AD: MMSE > 10",
+    "topic": "Tests"
+   },
+   {
+    "text": "Have possible or probable AD based on the NIA-AA working group's diagnostic guidelines for AD",
+    "label": "Possible or probable AD per NIA-AA guidelines",
+    "topic": "Condition"
+   },
+   {
+    "text": "Have a study partner that can report on subject's activities of daily living Confirmatory Subjects",
+    "label": "AD: has a study partner who can report on daily activities",
+    "topic": "Other"
+   },
+   {
+    "text": "MMSE ≥ 20 and ≤ 27",
+    "label": "Confirmatory: MMSE ≥ 20 and ≤ 27",
+    "topic": "Tests"
+   },
+   {
+    "text": "Cognitively impaired subjects with either MCI or dementia with a suspected neurodegenerative cause",
+    "label": "Cognitively impaired: MCI or dementia, suspected neurodegenerative cause",
+    "topic": "Condition"
+   },
+   {
+    "text": "Have a study partner that can report on subject's activities of daily living",
+    "label": "Has a study partner who can report on daily activities",
+    "topic": "Other"
+   },
+   {
+    "text": "Current clinically significant psychiatric disease",
+    "label": "Clinically significant psychiatric disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "Evidence of structural brain abnormalities",
+    "label": "Evidence of structural brain abnormalities",
+    "topic": "Tests"
+   },
+   {
+    "text": "History of moderate or severe traumatic brain injury",
+    "label": "History of moderate or severe traumatic brain injury",
+    "topic": "Condition"
+   },
+   {
+    "text": "Current clinically significant cardiovascular disease or ECG abnormalities, oradditional risk factors for Torsades de Pointes",
+    "label": "Significant cardiovascular disease, ECG abnormality, or Torsades risk",
+    "topic": "Condition"
+   },
+   {
+    "text": "Current clinically significant infectious disease, endocrine or metabolic disease, pulmonary, renal or hepatic impairment, or cancer",
+    "label": "Significant infectious, endocrine, metabolic, lung, kidney, liver disease, or cancer…",
+    "topic": "Condition"
+   },
+   {
+    "text": "History of alcohol or substance abuse or dependence",
+    "label": "History of alcohol or substance abuse or dependence",
+    "topic": "Condition"
+   },
+   {
+    "text": "Females of childbearing potential who are not surgically sterile, not refraining from sexual activity or not using reliable methods of contraception",
+    "label": "Childbearing potential, not sterile, not abstinent, or not using contraception",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Have received or participated in a trial with investigational medications in the past 30 days",
+    "label": "Investigational medication or trial in past 30 days",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Have had a non-study related radiopharmaceutical imaging or treatment procedure within 7 days prior to the study imaging session.",
+    "label": "Non-study radiopharmaceutical imaging or treatment within 7 days before imaging",
+    "topic": "Treatment"
+   }
+  ]
+ }
+}

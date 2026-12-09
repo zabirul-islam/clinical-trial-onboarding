@@ -1,0 +1,68 @@
+{
+ "7ba24fdd5d": {
+  "patient": [
+   {
+    "label": "Age 7 months, male",
+    "topic": "Age/Sex",
+    "src": "7-month-old boy"
+   },
+   {
+    "label": "Constipation since birth, worse with semi-solids",
+    "topic": "Condition",
+    "src": "The patient has had constipation and discomfort with bowel movements since birth. His symptoms worsened after eating semi-solid foods."
+   },
+   {
+    "label": "Inability to defecate for 3 days",
+    "topic": "Condition",
+    "src": "inability to defecate for the past 3 days"
+   },
+   {
+    "label": "Barium X-ray: narrow rectum/rectosigmoid, dilated proximal colon",
+    "topic": "Tests",
+    "src": "Xray with barium shows a narrow rectum and rectosigmoid area. The rest of the colon proximal to this segment is dilated."
+   },
+   {
+    "label": "Biopsy: absent submucosal ganglia in last colon segment",
+    "topic": "Tests",
+    "src": "The rest of the colon proximal to this segment is dilated. Digital rectal exam revealed burst of feces out of the anus. The biopsy showed absence of submucosal ganglia in the last segment of the large intestine."
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Less than 2 per week defecation",
+    "label": "Fewer than 2 defecations per week",
+    "topic": "Condition"
+   },
+   {
+    "text": "Fecal incontinence",
+    "label": "Fecal incontinence",
+    "topic": "Condition"
+   },
+   {
+    "text": "Retentive behavior",
+    "label": "Retentive behavior",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pain at defecation and",
+    "label": "Pain at defecation",
+    "topic": "Condition"
+   },
+   {
+    "text": "Hard stools",
+    "label": "Hard stools",
+    "topic": "Condition"
+   },
+   {
+    "text": "Medication use (calcium, antacid, diuretic and hematinic)",
+    "label": "Medication use (calcium, antacid, diuretic, hematinic)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Organic causes (spina bifid, hypothyroidism, hirschusprung disease, developmental delay neuropsychomotor, kidney disease and metabolic diseases)",
+    "label": "Organic causes: spina bifida, hypothyroidism, Hirschsprung disease…",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

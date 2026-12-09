@@ -1,0 +1,123 @@
+{
+ "bbe5a64cb3": {
+  "patient": [
+   {
+    "label": "Male, age 57",
+    "topic": "Age/Sex",
+    "src": "57-year-old gentleman"
+   },
+   {
+    "label": "CLL with large cell transformation",
+    "topic": "Condition",
+    "src": "CLL and large cell transformation"
+   },
+   {
+    "label": "Four cycles of FCR, excellent response",
+    "topic": "Treatment",
+    "src": "He then completed four cycles of FCR therapy, which he completed back in 09/[**2119**]. He had an excellent response to therapy and was monitored off treatment for approximately two years."
+   },
+   {
+    "label": "Four cycles of PCR, not much response",
+    "topic": "Treatment",
+    "src": "four cycles of PCR, but did not have much in the way of response"
+   },
+   {
+    "label": "Two cycles of R-CVP",
+    "topic": "Treatment",
+    "src": "R-CVP of which he received two cycles"
+   },
+   {
+    "label": "Then Campath; lymphocytosis resolved, bulky nodes persisted",
+    "topic": "Treatment",
+    "src": "He did again not have a significant response, though continued to have an excellent performance status, and he was ultimately switched to Campath therapy. He did have resolution of his lymphocytosis, and his white count has come down nicely, but did not have much in the way of response in terms of reducing his bulky lymphadenopathy."
+   },
+   {
+    "label": "Excellent performance status",
+    "topic": "Tests",
+    "src": "excellent performance status"
+   },
+   {
+    "label": "Biopsy of cervical node showed Richter's transformation",
+    "topic": "Tests",
+    "src": "found to have Richter's transformation"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "ELIGIBILITY FOR BLAST COLLECTION (procurement):",
+    "label": "Heading: eligibility for blast collection",
+    "topic": "skip"
+   },
+   {
+    "text": "Patients with B-CLL (not in Richter's transformation) with measurable disease.",
+    "label": "B-CLL (not in Richter's transformation) with measurable disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "Procurement consent signed and faxed to Research Coordinator",
+    "label": "Procurement consent signed and faxed to coordinator",
+    "topic": "Other"
+   },
+   {
+    "text": "HIV negative (can be pending at this time) ELIGIBILITY FOR VACCINE AND LENALIDOMIDE ADMINISTRATION (protocol entry):",
+    "label": "HIV negative (may be pending); heading: vaccine and lenalidomide eligibility",
+    "topic": "Tests"
+   },
+   {
+    "text": "Manipulated B-CLL cells available (at least 6 injections)",
+    "label": "Manipulated B-CLL cells available (at least 6 injections)",
+    "topic": "Other"
+   },
+   {
+    "text": "Patients with B-CLL (not in Richter's transformation) with measurable disease",
+    "label": "B-CLL (not in Richter's transformation) with measurable disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients must have a life expectancy of at least 10 weeks.",
+    "label": "Life expectancy of at least 10 weeks",
+    "topic": "Other"
+   },
+   {
+    "text": "Patients must be less than 75 years old",
+    "label": "Age less than 75 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Patients must have ECOG performance status of 0-2.",
+    "label": "ECOG performance status 0-2",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patients must have recovered from the toxic effects of all prior chemotherapy before entering this study:",
+    "label": "Recovered from toxic effects of all prior chemotherapy",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Absolute neutrophil count (ANC) of greater than or equal to 500/microL",
+    "label": "ANC ≥ 500/microL",
+    "topic": "Tests"
+   },
+   {
+    "text": "Absolute lymphocyte count (ALC) greater than or equal 200/microL,",
+    "label": "ALC ≥ 200/microL",
+    "topic": "Tests"
+   },
+   {
+    "text": "Hemoglobin greater than or equal 8 g/dL",
+    "label": "Hemoglobin ≥ 8 g/dL",
+    "topic": "Tests"
+   },
+   {
+    "text": "Platelet count greater than or equal 50,000/microL.",
+    "label": "Platelets ≥ 50,000/microL",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patients must be willing to practice appropriate birth control methods during the study and for 28 days after their participation in the treatment portion of the study is concluded.",
+    "label": "Willing to use birth control during study and for 28 days after treatment portion",
+    "topic": "Other"
+   }
+  ]
+ }
+}

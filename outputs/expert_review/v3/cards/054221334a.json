@@ -1,0 +1,173 @@
+{
+ "blind_id": "054221334a",
+ "group": "nucmed",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "76-year-old man",
+    "topic": "Age/Sex",
+    "src": "76-year-old man",
+    "id": "P1"
+   },
+   {
+    "label": "Prostate cancer no longer responding to hormone therapy",
+    "topic": "Condition",
+    "src": "prostate cancer that no longer responds to hormone therapy",
+    "id": "P2"
+   },
+   {
+    "label": "Takes oxycodone daily for bone pain",
+    "topic": "Treatment",
+    "src": "I take oxycodone every day for bone pain",
+    "id": "P3"
+   },
+   {
+    "label": "Never had chemotherapy",
+    "topic": "Treatment",
+    "src": "I have never had chemotherapy",
+    "id": "P4"
+   },
+   {
+    "label": "Fit for docetaxel and wants it",
+    "topic": "Treatment",
+    "src": "My oncologist says I am fit for docetaxel and I want to have it",
+    "id": "P5"
+   },
+   {
+    "label": "Bone scan shows many spots in spine and ribs",
+    "topic": "Tests",
+    "src": "A bone scan shows many spots in my spine and ribs",
+    "id": "P6"
+   }
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 76-year-old man with prostate cancer that no longer responds to hormone therapy. A bone scan shows many spots in my spine and ribs. I take oxycodone every day for bone pain. I have never had chemotherapy. My oncologist says I am fit for docetaxel and I want to have it. Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT00699751",
+  "title": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+  "about": [
+   "ALSYMPCA (ALpharadin in SYMPtomatic Prostate CAncer) is an international Phase III clinical study to evaluate the efficacy and safety of Radium-223 dichloride in patients with hormone refractory prostate cancer and skeletal metastases."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Confirmed prostate adenocarcinoma",
+      "topic": "Condition",
+      "text": "Histologically or cytologically confirmed adenocarcinoma of the prostate",
+      "id": "I1"
+     },
+     {
+      "label": "Known hormone refractory disease",
+      "topic": "Condition",
+      "text": "Known hormone refractory disease",
+      "id": "I2"
+     },
+     {
+      "label": "No intention to use cytotoxic chemotherapy within next 6 months",
+      "topic": "Treatment",
+      "text": "No intention to use cytotoxic chemotherapy within the next 6 months",
+      "id": "I3"
+     },
+     {
+      "label": "Regular (not occasional) analgesic use for bone pain, or EBRT for bone pain",
+      "topic": "Treatment",
+      "text": "Either regular (not occasional) analgesic medication use for cancer related bone pain or treatment with EBRT (External Beam Radiation Therapy) for bone pain",
+      "id": "I4"
+     },
+     {
+      "label": "Multiple skeletal metastases (≥ 2 hot spots) on bone scan",
+      "topic": "Tests",
+      "text": "Multiple skeletal metastases (≥ 2 hot spots) on bone scintigraphy",
+      "id": "I5"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 5
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Other malignancy in last 5 years (except non-melanoma skin, low-grade bladder)",
+      "topic": "Condition",
+      "text": "Other malignancy treated within the last 5 years (except non-melanoma skin cancer or low-grade superficial bladder cancer)",
+      "id": "E1"
+     },
+     {
+      "label": "Investigational drug within previous 4 weeks, or planned during treatment",
+      "topic": "Treatment",
+      "text": "Treatment with an investigational drug within previous 4 weeks, or planned during the treatment period",
+      "id": "E2"
+     },
+     {
+      "label": "Eligible for first-course docetaxel (fit, willing, available)",
+      "topic": "Treatment",
+      "text": "Eligible for first course of docetaxel, i.e. patients who are fit enough, willing and where docetaxel is available",
+      "id": "E3"
+     },
+     {
+      "label": "Cytotoxic chemo within 4 weeks or planned; not recovered from its adverse events",
+      "topic": "Treatment",
+      "text": "Treatment with cytotoxic chemotherapy within previous 4 weeks, or planned during the treatment period, or failure to recover from adverse events due to cytotoxic chemotherapy administered more than 4 weeks ago",
+      "id": "E4"
+     },
+     {
+      "label": "Strontium-89, samarium-153, rhenium-186 or -188 within previous 24 weeks",
+      "topic": "Treatment",
+      "text": "Systemic radiotherapy with strontium-89, samarium-153, rhenium-186 or rhenium-188 for the treatment of bony metastases within previous 24 weeks",
+      "id": "E5"
+     },
+     {
+      "label": "History of visceral metastasis, or visceral metastases on imaging within 8 weeks",
+      "topic": "Tests",
+      "text": "History of visceral metastasis, or visceral metastases as assessed by abdominal/pelvic CT or chest x-ray within previous 8 weeks",
+      "id": "E6"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 6
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Histologically or cytologically confirmed adenocarcinoma of the prostate",
+      "Known hormone refractory disease",
+      "Multiple skeletal metastases (≥ 2 hot spots) on bone scintigraphy",
+      "No intention to use cytotoxic chemotherapy within the next 6 months",
+      "Either regular (not occasional) analgesic medication use for cancer related bone pain or treatment with EBRT (External Beam Radiation Therapy) for bone pain"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Treatment with an investigational drug within previous 4 weeks, or planned during the treatment period",
+      "Eligible for first course of docetaxel, i.e. patients who are fit enough, willing and where docetaxel is available",
+      "Treatment with cytotoxic chemotherapy within previous 4 weeks, or planned during the treatment period, or failure to recover from adverse events due to cytotoxic chemotherapy administered more than 4 weeks ago",
+      "Systemic radiotherapy with strontium-89, samarium-153, rhenium-186 or rhenium-188 for the treatment of bony metastases within previous 24 weeks",
+      "Other malignancy treated within the last 5 years (except non-melanoma skin cancer or low-grade superficial bladder cancer)",
+      "History of visceral metastasis, or visceral metastases as assessed by abdominal/pelvic CT or chest x-ray within previous 8 weeks"
+     ]
+    }
+   ],
+   "other": "[title]\nA Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases\n\n[summary]\nALSYMPCA (ALpharadin in SYMPtomatic Prostate CAncer) is an international Phase III clinical study to evaluate the efficacy and safety of Radium-223 dichloride in patients with hormone refractory prostate cancer and skeletal metastases.\n\n[detailed description]\nThe aim of the study was to compare, in patients with symptomatic hormone refractory prostate cancer (HRPC) and skeletal metastases, the efficacy of best standard of care plus Radium-223 dichloride versus best standard of care plus placebo, with the primary efficacy endpoint being overall survival (OS). Patients were randomised in a 2:1 allocation ratio (Radium-223 dichloride:Placebo). The study treatment consisted of 6 intravenous administrations of Radium-223 dichloride or placebo (saline) each separated by an interval of 4 weeks. The patient were followed until 3 years after first study drug administration. Within the U.S., the trial was conducted under an IND sponsored by Bayer HealthCare Pharmaceuticals. All patients received BSoC (Best Standard of Care). This study has the original PCD as 14 October 2010, when a total of 316 deaths had been observed; this resulted in the Independent Data Monitoring Committee's (IDMC's) recommendation to stop the study as the primary efficacy analysis of overall survival had crossed the pre-specified boundary for efficacy. Later an updated analysis of primary endpoint in the first addendum was done with cut-off of 15 July 2011."
+  },
+  "n_criteria": 11
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "Based on the information you provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed.",
+  "Still to check: Whether you are currently receiving best standard of care (BSoC); Confirmation of histologically or cytologically confirmed adenocarcinoma of the prostate; Confirmation that you are fit enough for docetaxel; Confirmation that docetaxel is available at your location",
+  "It is important to ensure all study requirements are met and that the patient is receiving appropriate care before proceeding."
+ ]
+}

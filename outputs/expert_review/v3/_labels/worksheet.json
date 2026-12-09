@@ -1,0 +1,1334 @@
+[
+ {
+  "blind_id": "e0c322ca3a",
+  "order": 1,
+  "doc": "NCT00119704",
+  "patient": "I am considering a clinical trial. Here is my situation: A 17-year-old male comes to the office due to several months of right elbow pain. The pain is worse with activity and limits his workouts and activities. He has tried over-the-counter medications with limited relief. Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment. He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy. Am I eligible?",
+  "trial_title": "Treatment of Tennis Elbow With Botulinum Toxin",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Patients aged 18 years and up",
+     "Pain at the lateral side of the elbow",
+     "Pain at the lateral epicondyle during resisted dorsiflexion of the wrist with the elbow in full extension",
+     "Pain for longer than 3 months"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Previous operations (including previous steroid injections for the disorder)",
+     "Nerve entrapment",
+     "Pregnancy and while breast-feeding",
+     "Presence of systemic neuromuscular disorders such as myasthenia gravis"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "bbe5a64cb3",
+  "order": 2,
+  "doc": "NCT01604031",
+  "patient": "I am considering a clinical trial. Here is my situation: This is a 57-year-old gentleman with CLL and large cell transformation. He presented with his disease back in [**10/2119**] with an elevated white count and LDH. He was without any splenomegaly or any cytopenias at that time. He did have some bulky lymphadenopathy. He then completed four cycles of FCR therapy, which he completed back in 09/[**2119**]. He had an excellent response to therapy and was monitored off treatment for approximately two years. He then presented in [**7-/2122**] with a rising white count, approximately 50% lymphocytes, and a mildly elevated LDH. He also had some mild worsening palpable lymphadenopathy. He then received four cycles of PCR, but did not have much in the way of response and his treatment regimen was switched to R-CVP of which he received two cycles. He did again not have a significant response, though continued to have an excellent performance status, and he was ultimately switched to Campath therapy. He did have resolution of his lymphocytosis, and his white count has come down nicely, but did not have much in the way of response in terms of reducing his bulky lymphadenopathy. He then eventually had developed an enlarging left cervical node which was biopsied and was found to have Richter's transformation. Am I eligible?",
+  "trial_title": "Treatment of B-CLL With Autologous IL2 and CD40 Ligand-Expressing Tumor Cells + Lenalidomide",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "ELIGIBILITY FOR BLAST COLLECTION (procurement):",
+     "Patients with B-CLL (not in Richter's transformation) with measurable disease.",
+     "Procurement consent signed and faxed to Research Coordinator",
+     "HIV negative (can be pending at this time) ELIGIBILITY FOR VACCINE AND LENALIDOMIDE ADMINISTRATION (protocol entry):",
+     "Manipulated B-CLL cells available (at least 6 injections)",
+     "Patients with B-CLL (not in Richter's transformation) with measurable disease",
+     "Patients must have a life expectancy of at least 10 weeks.",
+     "Patients must be less than 75 years old",
+     "Patients must have ECOG performance status of 0-2.",
+     "Patients must have recovered from the toxic effects of all prior chemotherapy before entering this study:",
+     "Absolute neutrophil count (ANC) of greater than or equal to 500/microL",
+     "Absolute lymphocyte count (ALC) greater than or equal 200/microL,",
+     "Hemoglobin greater than or equal 8 g/dL",
+     "Platelet count greater than or equal 50,000/microL.",
+     "Patients must be willing to practice appropriate birth control methods during the study and for 28 days after their participation in the treatment portion of the study is concluded."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "6b8722d9ed",
+  "order": 3,
+  "doc": "NCT04698525",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 15 year old girl with the history of recurrent bilateral headache. The attacks come 2 times or more per week and each episode lasts around a day or a half. The pain is pulsating in quality and severe in intensity, causing trouble in her routine physical activity. The attacks are associated with nausea and photophobia. She recently noticed that that there are more attacks around her menstrual period. She is diagnosed with the migraine headache and is under treatment. She is a high-school student and living with her both parents. She is a book worm and spend her free time in a public library near her home. She is also interested in writing stories and has several short stories in English. She rarely does exercise. Her BMI is 21 with the BP of 100/60. There is nothing remarkable in her physical exam. Am I eligible?",
+  "trial_title": "Comparative Study Between Valproate and Memantine in the Prophylactic Management of Episodic Migraine.",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Men and women from 18 to 65 years old.",
+     "Diagnosis of migraine according to the ICHD-III of the IHS at least one year before the study.",
+     "You must have at least 4-14 migraine attacks per month.",
+     "Not receiving prophylactic treatment for migraine",
+     "Sign informed consent"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Pregnant or lactating patients.",
+     "Patients with another type of non-migraine headache.",
+     "Allergy to Sodium Valproate and/or Memantine",
+     "Being a carrier of systemic disease (infectious, immunological, or metabolic processes) or cardiovascular (myocardial, coronary, or valvular disease) prevents their participation in the study."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "fb29f0e34f",
+  "order": 4,
+  "doc": "NCT03835351",
+  "patient": "I am considering a clinical trial. Here is my situation: A 49-year-old man comes to the office because of the bulging in his groin. Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases. His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair. Am I eligible?",
+  "trial_title": "Urinary Retention After Laparoscopic Inguinal Hernia Repair: Comparing the Use of the Intraoperative Urinary Catheter",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "18 years of age or older",
+     "Able to give informed consent",
+     "Unilateral or bilateral inguinal hernia",
+     "Scheduled for elective inguinal hernia repair",
+     "Eligible to tolerate general anesthesia",
+     "Eligible to undergo minimally invasive inguinal hernia repair"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Diagnosed with benign prostate hyperplasia (BPH)",
+     "Younger than 18 years old",
+     "Unable to give informed consent",
+     "Emergent inguinal hernia repairs ( acute incarceration or strangulation)",
+     "Unable to tolerate general anesthesia",
+     "Not eligible for minimally invasive inguinal hernia repair"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "217cfbc674",
+  "order": 5,
+  "doc": "NCT03975998",
+  "patient": "I am considering a clinical trial. Here is my situation: 34 year old woman with Marfan's syndrome and known severe mitral valve prolapse with regurgitation, who was planned for a MV repair but was lost to follow-up. She remains symptomatic and is now prepared to undergo mitral valve repair/replacement surgery. EF of 65% on TTE. Past Medical History: Marfans Syndrome MVP with severe mitral regurgitation Gastric reflux disease History of gestational diabetes mellitus Hypertension with pregnancy Obesity c-section x 2 laser eye surgery cataract surgery foot surgery (shorten bone length) Am I eligible?",
+  "trial_title": "Dutch-AMR: Early Mitral Valve Repair Versus Watchful Waiting in Asymptomatic Patients With Severe Mitral Regurgitation",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "18-75 years.",
+     "Asymptomatic patients. \"Asymptomatic\" is defined as absence of subjective limitations of exercise capacity or complaints expressed by the patient and confirmed by the treating cardiologist.",
+     "Severe organic mitral valve regurgitation. \"Severe organic mitral valve regurgitation\" is defined as non-ischemic mitral valve regurgitation with an organic cause (intrinsic valve lesion) as determined by echocardiographic core-lab reading based on the criteria for definition of severe MR as issued by the ESC guidelines [4]. For practical reasons, referring cardiologists can use an ESC guidelines based index that was validated in the investigator's core-lab (Jansen et al, Practical echocardiographic semi-quantitative scoring system to determine severity of mitral regurgitation. Abstract presentation at ESC EUROECHO Congress 2011 and annual spring congress 2012 Netherlands Society of Cardiology).",
+     "Preserved left ventricular function, \"Preserved left ventricular function\" is defined as left ventricular ejection fraction >60% and left ventricular end-systolic dimension <45 mm (no indexed value, measured by echocardiography).",
+     "The likelihood of MV repair should be more than 90% determined by the local heart team with a cardiologist and cardiothoracic surgeon."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Pulmonary hypertension (>50 mmHg at rest).",
+     "Atrial fibrillation, either on 12-lead ECG or holter-monitoring.",
+     "Physical inability as determined by the heart team to undergo surgery.",
+     "Other life-threatening morbidity.",
+     "Higher expected surgical risks in advance, according to the dedicated heart team.",
+     "Patients with moderate to severe kidney disease (estimated glomerular filtration rate (eGFR) less than 30 mL/min).",
+     "Flail leaflet together with a left ventricular end systolic diameter (LVESD) ≥40 mm (no indexed value)"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "8c84bc6852",
+  "order": 6,
+  "doc": "NCT02750826",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 45-year-old postmenopausal woman with cytologically confirmed breast cancer. A core biopsy revealed a 3 cm invasive ductal breast carcinoma in the left upper outer quadrant. The tumor is HER2-positive and ER/PR negative. Axillary sampling revealed 5 positive lymph nodes. CXR was remarkable for metastatic lesions. The patient is using multivitamins and iron supplements. She does not smoke or consume alcohol. She is not sexually active and has no children. She is a candidate for tumor resection and agrees to do so prior to chemotherapy. Am I eligible?",
+  "trial_title": "Breast Cancer WEight Loss Study (BWEL Study)",
+  "criteria": [
+   {
+    "heading": "Eligibility criteria",
+    "items": [
+     "Documentation of Disease: 1.1 Subjects must have histologically confirmed invasive breast cancer and registration must occur within 14 months after the first histologic diagnosis of invasive breast cancer.",
+     "A core biopsy interpreted as invasive cancer meets this criterion; if no core biopsy is performed, the date of first histologic diagnosis will be the date of first surgical procedure that identifies invasive cancer (biopsy, lumpectomy or mastectomy).",
+     "Neoadjuvant subjects should have no evidence of clinical T4 disease prior to chemotherapy and surgery; eligibility for neoadjuvant patients can be defined by either clinical stage prior to therapy or pathologic stage at surgery; if patient is eligible based on either, they are eligible for the study.",
+     "Bilateral breast carcinoma is allowed provided diagnoses are synchronous",
+     "that is, within 3 months of one another",
+     "and at least one of the two breast carcinomas meet the eligibility criteria and neither Her-2 positive or inflammatory.",
+     "No evidence of metastatic disease 1.2 Her-2 negative, defined as:",
+     "In-situ hybridization (ISH) ratio of < 2.0 (if performed)",
+     "Immunohistochemistry (IHC) staining of 0-2+ (if performed)",
+     "Deemed to not be a candidate for Her-2 directed therapy. 1.3 Eligible tumor-node-metastasis (TNM) Stages include:",
+     "Estrogen receptor (ER) and Progesterone receptor (PR) negative (defined as <1% staining for ER and PR by IHC): T2 or T3 N0, T0-3N1-3. Note: Patients with T1, N1mi disease are NOT eligible.",
+     "ER and/or PR positive (defined as ≥ 1% staining for ER and/or PR on IHC): T0-3N1-3 or T3N0. Note: Patients with T0N0, T1N0, T2N0 or T1N1mi and T2N1mi disease are NOT eligible.",
+     "The eligibility of neo-adjuvant subjects can be assessed on the basis of clinical (c)TNM or pathologic (yp)TNM. The same eligible TNM combinations apply; patients may be eligible if they meet eligibility requirements at either time point, as long as they do not have T4 disease prior to therapy. 1.4 No history of invasive breast cancer in 5 years prior to study registration other than the current diagnosis (prior ductal breast carcinoma in situ [DCIS] at any time is acceptable). 1.5 Patients must have had a bilateral mammogram within 12 months prior to registration, unless the initial surgery was a total mastectomy, in which case only a mammogram of the remaining breast is required. (Subjects with bilateral total mastectomies do not require imaging). 1.6 Investigations, including chest X-ray or computed tomography (CT) chest, bone scan (with radiographs of suspicious areas) and abdominal ultrasound or liver scan or CT abdomen have been performed between the first histologic diagnosis and the time of registration as detailed below.",
+     "Chest X-Ray, 2 view (or Chest CT, or positron emission tomography [PET]/CT) is mandatory",
+     "Bone scans (with x-rays of abnormal areas) are required only if alanine aminotransferase (ALT), aspartate aminotransferase (AST) or Alkaline Phosphatase is elevated or if there are signs or symptoms of metastatic disease",
+     "Abdominal imaging is required only if ALT, AST or Alkaline Phosphatase is elevated or if there are signs or symptoms of metastatic disease",
+     "Prior Treatment 2.1 All adjuvant or neoadjuvant chemotherapy, radiation, and surgery completed at least 21 days prior to registration. 2.2 All triple negative patients must receive chemotherapy of the treating physician's choice. 2.3 ER/PR+ patients must receive chemotherapy (of the treating physician's choice) unless Oncotype Dx or another genomic predictor score indicates that they are at low or intermediate risk of disease recurrence with endocrine therapy alone. 2.4 Patients may have breast reconstruction during protocol participation, but definitive breast cancer surgery must be completed at least 21 days prior to registration. Concomitant biologic therapy, hormonal therapy, and bisphosphonates are acceptable. 2.5 Surgical margins must be clear of invasive carcinoma. If there is microscopic residual ductal in situ disease present at lumpectomy or total mastectomy margins, further excision is highly recommended. If further excision is not undertaken, the subject may still be entered on study, provided that in addition to breast or chest wall irradiation, a boost to the tumor bed is delivered. In situ lobular disease at the margin is acceptable. 2.6 All subjects (both adjuvant and neoadjuvant) must have sentinel lymph node biopsy and/or axillary lymph node dissection. Sentinel lymph node biopsy alone is allowed in the following instances:",
+     "Sentinel lymph node biopsy is negative: pN0",
+     "Sentinel lymph node biopsy is positive for isolated tumor cells only: pN0 (i+)",
+     "Clinically node negative, T1-2 tumors with sentinel lymph node biopsy positive in < 2 lymph nodes without matted nodes and undergoing breast conserving surgery and tangential whole breast irradiation, or undergoing mastectomy and chest wall irradiation.",
+     "For patients who had a positive node prior to neoadjuvant chemotherapy, sentinel node alone is allowed after neoadjuvant therapy if:",
+     "Sentinel node biopsy is negative after chemotherapy and either at least 2 sentinel nodes were removed or a clip was placed in the involved node prior to treatment.",
+     "=< 2 lymph nodes are positive for cancer and the patient is participating in A011202",
+     "All women who undergo breast conserving therapy must receive concomitant radiotherapy. Radiation after mastectomy is to be administered according to prespecified institutional guidelines. Radiation must be completed at least 21 days prior to registration.",
+     "Patients with hormone receptor positive breast cancer as defined above must receive at least 5 years of adjuvant hormonal therapy in the form of tamoxifen or an aromatase inhibitor, alone or in combination with ovarian suppression. (NOTE: for patients with ER and PR staining in less than 5% of cells, hormonal therapy for at least 5 years is strongly recommended but not required). Hormonal therapy can be initiated prior to or during protocol therapy.",
+     "Participants must be women",
+     "Age ≥ 18 years",
+     "Eastern Cooperative Oncology Group (ECOG) Performance Status 0 or 1",
+     "Comorbid Conditions 6.1 No history of other malignancy within the past 4 years, except for malignancies with a >95% likelihood of cure (e.g. non-melanoma skin cancer, papillary thyroid cancer, in situ cervical cancer). Patients cannot have metastatic breast or other cancer. 6.2 No diabetes mellitus currently treated with insulin or sulfonylureas. 6.3 No history of serious digestive and/or absorptive problems, including inflammatory bowel disease and chronic diarrhea that preclude adherence to the study diet. 6.4 No history of severe cardiovascular, respiratory or musculoskeletal disease or joint problems that preclude moderate physical activity. Examples would include unstable angina, recent myocardial infarction, oxygen-dependent pulmonary disease, and osteoarthritis requiring imminent joint replacement. Moderate arthritis that does not preclude physical activity is not a reason for ineligibility. 6.5 No prior bariatric surgery or planning to undergo this procedure within the next 2 years after study registration. 6.6 No comorbid conditions that would cause life expectancy of less than 5 years. 6.7 No history of psychiatric disorders that would preclude participation in the study intervention (e.g. untreated major depression or psychosis, substance abuse, severe personality disorder) or prevent the patient from giving informed consent.",
+     "Other 7.1 BMI ≥27 kg/m2 documented within 56 days prior to study registration. The most recent BMI obtained must be used for eligibility. If most recent BMI is <27 then the patient is not eligible to enroll. 7.2 Self-reported ability to walk at least 2 blocks (at any pace). 7.3 Not participating in another weight loss, physical activity or dietary intervention clinical trial. Co-enrollment in some trials involving pharmacologic therapy is allowed. Participants in both arms are also allowed to pursue weight loss and physical activity programs on their own, as long as these programs are not provided as part of a clinical trial. 7.4 Able to read and comprehend English. Eligibility is restricted to individuals who can comprehend and read English given that participation in the study will require the ability to read lifestyle intervention materials and communicate with a coach through 42 phone calls over 2 years. The study team plans to make the intervention available in Spanish in the future."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "ad93ab181e",
+  "order": 7,
+  "doc": "NCT02515110",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 42 year-old postmenopausal woman who had a screening sonogram which revealed an abnormality in the right breast. She had no palpable masses on breast exam. Core biopsy was done and revealed a 1.8 cm infiltrating ductal breast carcinoma in the left upper outer quadrant. Lumpectomy was done and the surgical margins were clear. The tumor was HER2-positive and ER/PR negative. Axillary sampling revealed 1 positive lymph node out of 12 sampled. CXR was unremarkable. She is using “well women” multivitamins daily and no other medication. She smokes frequently and consumes alcohol occasionally. She is in a relation with only one partner and has a history of 3 pregnancies and live births. She breastfed all three children. Am I eligible?",
+  "trial_title": "Hypofractionated Regional Nodal Irradiation Clinical Trial for Women With Breast Cancer",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Karnofsky performance status of 70-100%",
+     "Histologic documentation of invasive adenocarcinoma of the breast",
+     "One of the breast disease stages listed below:",
+     "Note: In the definitions below, definitive surgery is defined as the final surgery performed to obtain clear surgical margins",
+     "Neoadjuvant chemotherapy was not administered ** If neoadjuvant chemotherapy was NOT administered, pathologic staging must be T1-3, N1-2a following definitive surgery",
+     "Neoadjuvant chemotherapy was administered",
+     "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N0, pathologic staging must be T1-3, N1-2a following definitive surgery",
+     "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N1, pathologic staging must be T0-3, N0-2a following definitive surgery",
+     "If prior to initiation of neoadjuvant chemotherapy there was cytologic or pathologic confirmation of axillary nodal involvement (per any of the criteria listed below), pathologic staging must be T0-3, N0-2a following definitive surgery",
+     "Positive fine-needle aspiration (FNA) (ie, demonstrating malignant cells)",
+     "Positive core needle biopsy (ie, demonstrating invasive adenocarcinoma)",
+     "Positive sentinel lymph node biopsy (ie, demonstrating invasive adenocarcinoma)",
+     "Complete resection of known breast disease by one of the following surgeries:",
+     "Lumpectomy with sentinel lymph node or axillary lymph node dissection",
+     "Mastectomy alone with sentinel lymph node or axillary lymph node dissection",
+     "Mastectomy plus reconstruction with sentinel lymph node or axillary lymph node dissection",
+     "Margins of the resected specimen or re-excision specimen must be histologically free of invasive tumor and ductal carcinoma in situ (DCIS) as determined by the pathologist * Notes: Additional operative procedures may be performed to obtain clear margins; focally positive margins are acceptable based on technical feasibility of additional surgery and/or the potential for benefit with further surgery based on the extent and location of the positive margin (eg, focally positive deep margin at the pectoralis fascia); also, patients with margins positive for lobular carcinoma in situ (LCIS) are eligible without additional resection",
+     "Estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) testing performed on the primary breast tumor; when applicable, testing must have been performed prior to neoadjuvant chemotherapy",
+     "Interval between the last surgery for breast cancer (including re-excision of margins) or the completion of adjuvant chemotherapy and study enrollment must be =< 56 days (ie, a maximum of 8 weeks) * Note: Radiotherapy must begin within 10 weeks following the last surgery for breast cancer or the last dose of adjuvant chemotherapy",
+     "Recovery from surgery with the incision completely healed and no signs of infection",
+     "If adjuvant chemotherapy was administered, chemotherapy-related toxicity that may interfere with delivery of external beam radiation therapy (EBRT) should have resolved",
+     "Women who are not postmenopausal or have not undergone hysterectomy must have a documented negative pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+     "Age >= 60 years",
+     "Age < 60 years and amenorrheic for at least 1 year with follicle-stimulating hormone (FSH) and plasma estradiol levels in the postmenopausal range",
+     "Bilateral oophorectomy",
+     "Women of child-bearing potential (WCBP) must agree to use a medically accepted form of pregnancy prevention for the duration of study treatment",
+     "Ability to understand and willingness to sign the consent form written in English pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+     "Ability to understand and willingness to sign the consent form written in English"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Known definitive clinical or radiologic evidence of metastatic disease",
+     "T4 tumors including inflammatory breast cancer",
+     "Clinical nodal staging of N2 or N3 disease",
+     "Pathologic nodal staging of N2b, N2c, or N3 disease",
+     "Microscopic positive margins after definitive surgery * Note: Patients with microscopically focally positive margins following lumpectomy or mastectomy are not excluded if re-excision is not technically feasible and/or there is no benefit to further surgery based on the extent and location of the positive margin",
+     "Any history, not including the index cancer, of ipsilateral or contralateral invasive breast cancer or ipsilateral or contralateral DCIS treated with radiation therapy (RT) * Note: Patients with synchronous or previous ipsilateral LCIS are eligible",
+     "Any radiation therapy (RT) for the currently diagnosed breast cancer prior to study enrollment",
+     "History of ipsilateral or contralateral breast or thoracic RT for any condition",
+     "History of ipsilateral or contralateral axillary surgery for any condition",
+     "History of lymphedema involving the ipsilateral or contralateral arm at present or at any time in the past",
+     "Synchronous contralateral breast cancer requiring RT",
+     "Overall geometry (eg, breast size if intact breast) precludes the ability to achieve dosimetric requirements * Note: Set-up devices for breast positioning are permitted",
+     "Unresolved post-surgical complications (eg, significant infection) with healing difficulties",
+     "Active collagen vascular disease, specifically dermatomyositis with a creatine phosphokinase (CPK) level above normal or with an active skin rash, systemic lupus erythematosus, or scleroderma",
+     "Pregnancy or breastfeeding",
+     "Diagnosis or treatment for a non-breast malignancy within 5 years of study registration, with the following exceptions: complete resection of basal cell carcinoma or squamous cell carcinoma of the skin and any in situ malignancy after curative therapy",
+     "Medical, psychological, or social condition that, in the opinion of the investigator, may increase the patient's risk or limit the patient's adherence with study requirements"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "b973f3db1b",
+  "order": 8,
+  "doc": "NCT02609009",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 14-year-old boy complaining of scoliosis and back pain. He has no other medical condition. He used to be able to play routine activities such as basketball and soccer, however, he recently has problem doing them. The pain is in his leg and back and aggravated by physical activities. He prefer lying down most of the time. He is not happy with his body gesture and complaints of shoulder imbalance and shifting his head to right. Patient is a well-dressed and well-nourished adolescent who is alert and cooperative. The left shoulder is slightly higher than the right shoulder. The scoliotic curve is measured as 45 degree. The patients is candidate for scoliosis surgery according to perioperative MEP monitoring Am I eligible?",
+  "trial_title": "Back Pain and Spinal Manipulation in Adolescent Scoliosis",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Adolescents 10 to 17-year-old of either gender",
+     "Both, parents and adolescents speak either English or French",
+     "Adolescents with a diagnosis of AIS established by one of the participating orthopaedists.",
+     "Pain score over 3 on scale of 0-10",
+     "AIS associated with mechanical back pain of at least six consecutive weeks duration with or without radiating pain to the lower extremity. Mechanical back pain is defined as pain not associated with specific identifiable aetiologies"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "suffering from any metabolic, malignant or any serious organic or progressive neurological deficit.",
+     "any structural disturbances of the spine is present (e.g.: osteoporosis, disc herniation, spondylolisthesis, hip dysplasia and others),",
+     "previous back surgery for AIS",
+     "ongoing treatment for back pain by other health care providers",
+     "pregnancy",
+     "contraindications to SMT, other than previously mentioned, such as inflammatory or infectious conditions, blood clotting and connective tissue disorders"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "345b93892e",
+  "order": 9,
+  "doc": "NCT04822701",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 38-year-old man with cough and body ache that started 3 days ago. He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx. Am I eligible?",
+  "trial_title": "A Study to Test BI 767551 in People With Mild to Moderate Symptoms of COVID-19",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "phase II and III:",
+     "≥ 18 years old, males and females",
+     "Signed and dated written informed consent in accordance with International Council on Harmonisation",
+     "Good Clinical Practice (ICH-GCP) and local legislation prior to admission to the trial",
+     "Documentation of laboratory-confirmed Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection, as determined by a molecular test (antigen or nucleic acid) from any respiratory tract specimen (nasopharyngeal (NP) or nasal swab or saliva) collected no more than 72 hours prior to start of treatment",
+     "Patients experienced mild to moderate Coronavirus Disease 2019 (COVID-19)-related symptoms or measured fever for no more than 5 days prior to start of treatment where symptoms are defined by fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore throat, body pain or muscle pain/ aches, chills, headache, nasal obstruction or congestion, loss of smell or taste, nausea, diarrhea, vomiting, or dysgeusia",
+     "One or more of the following signs/symptoms present on day of start of treatment: fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "ed9434aee0",
+  "order": 10,
+  "doc": "NCT00921609",
+  "patient": "I am considering a clinical trial. Here is my situation: A 35-year-old woman presents with history of acne and mild hirsutism. The primary evaluation revealed elevated testosterone levels. She recently noticed gradual enlargement of her hands and feet and recognized that her ring is getting small for her finger. There is some irregularity in her menstrual cycle as well as some nipple discharge. She also has positive history for snoring and headache. The physical examination revealed subtle facial features of acromegaly and prognathism. Visual fields are normal by confrontation. Hirsutism, soft tissue thickening and diaphoresis of the hands and feet are noted. Laboratory evaluation in the fasting state reveals IGF-1 of 968 ng/mL and random GH of 19.7 ng/mL. MRI reveals a macroadenoma with no invasion. She is on stable doses of octreotide LAR since her diagnosis was confirmed. She is married and has 2 children. She is using IUD as her contraceptive method. What would I actually need to do if I joined this study?",
+  "trial_title": "Peri-operative Dynamics of the Growth Hormone Axis in Subjects With Acromegaly",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Male or Female age 18-90",
+     "Diagnosed with acromegaly from a pituitary adenoma visualized by MRI, and with elevated IGF-1 levels compared to age and gender matched control values and nadir GH response to OGTT>1mg/L",
+     "Having already agreed to undergo surgical resection of their pituitary adenoma prior to study entry",
+     "Must provide informed consent"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Inability to complete the protocol due to intercurrent medical or psychiatric illness",
+     "Pregnant or breastfeeding",
+     "Use of insulin",
+     "Use of estrogen, progesterone, testosterone or thyroid hormone will be allowed as long as the dose is stable during the study"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "9c6607103d",
+  "order": 11,
+  "doc": "NCT02899611",
+  "patient": "I am considering a clinical trial. Here is my situation: 41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe. The patient first developed seizures at age 13 found by family to have a generalized convulsion. He had a second seizure two years after his first episode. He was maintained on Dilantin and phenobarbital. The patient went 20 years without another seizure. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free. The patient had no further events during the hospital course and was back at his baseline at the time of discharge. Full EEG reports are pending at the time of dictation. Past Medical History: Epilepsy as above, CHF, depression Am I eligible?",
+  "trial_title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Subject is 18 to 65 years old.",
+     "Subject does not have coagulopathy, ventricular anatomic distortion or abnormally low brain weight or significant volume loss etc. and is approved to have surgery.",
+     "Subject had onset of epilepsy after age 5, had normal brain development up to age 5, and has full scale IQ > 70 by testing or functional assessment.",
+     "Subject has brain volume which is not noted to be abnormally small due to atrophy by either the radiologist reading on MRI scan or the treating clinicians (the neurosurgeon) review of the MRI scan.",
+     "Subject has had confirmed epilepsy for a minimum of 1 year, with diagnosis of focal seizures with temporal lobe onset, with or without secondarily generalized seizures, as defined by the International League Against Epilepsy (ILAE) Classification of Epileptic Seizures (1981).",
+     "In the opinion of the investigator, subject has disabling seizures. Disabling refers to seizures that are severe enough to cause injuries, or significantly impair functional ability in domains including employment, psychosocial education and mobility.",
+     "Subject has had a CT or MRI of the brain to rule out progressive structural lesions.",
+     "Subject has had an EEG or video EEG or invasive monitoring within the past 3 yrs consistent with partial seizures (a normal interictal EEG is consistent with partial seizures)",
+     "Subject has previously failed at least 3 AEDs in single or combination use.",
+     "Subject is taking currently approved AED medication(s) (but is not on valproate or divalproex sodium) and has been on a stable dosing regimen for 1 month prior to Screening.",
+     "Subject has completed all investigations necessary to satisfy the PI that noninvasive therapies are not likely to be satisfactorily successful.",
+     "For the 3 months before informed consent an average of four or more clinically significant focal seizures of temporal lobe onset, with or without secondary generalization, per month. Only seizures with objectively visible manifestations should be counted. The subject should have no period longer than 30 days in the 3 months prior to enrollment with less than 2 seizures. Seizures of hippocampal origin are preferred if the seizure origin is known or determined from imaging and seizure localization.",
+     "Subject has seizures that are distinct, stereotypical events that can be reliably counted, in the opinion of the Investigator, by the subject or caregiver.",
+     "Subject has hearing, vision, and physical abilities adequate to perform assessments, with or without corrective aids, including keeping a seizure and medication diary during study follow-up.",
+     "Subject understands study procedures and has voluntarily provided signed, informed consent in accordance with institutional and local regulatory requirements.",
+     "Medically refractory for more than one year.",
+     "Needs be literate in English or native language of the country of the study enrollment to complete neuropsychological testing.",
+     "Subject can be reasonably expected to maintain a seizure diary alone or with the assistance of a competent individual.",
+     "Women of childbearing potential must be using a medically accepted method of contraception and have a negative qualitative β-human chorionic growth hormone (β-HCG) pregnancy test result from a urine or blood sample collected at Screening. Non-childbearing potential is defined as any female who is post menopausal since the last 1 year or has had hysterectomy or bilateral oophorectomy or is surgically sterilized. Medically accepted forms of birth control include:",
+     "Intrauterine device in place for at least 3 months",
+     "Adequate barrier methods (e.g., diaphragm and foam), or an oral contraceptive in combination with another method (e.g., spermicidal cream). An oral contraceptive alone is not considered adequate for this study. If on hepatic inducing AEDs which could lower serum hormone levels (phenytoin, phenobarbital, primidone, carbamazepine, oxcarbazepine, topiramate, zonisamide, rufinamide, lacosamide) then an oral contraceptive must have minimum dosage equivalent to 50 µg daily of ethinyl estradiol."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Subject has any significant neurologic disease other than epilepsy.",
+     "Subject has history, within 12 months prior to Screening, of repetitive seizures that cannot be counted.",
+     "Subject has pseudoseizures or seizures secondary to illicit drug or alcohol use, neoplasia, active CNS infection, demyelinating disease, degenerative neurological disease, progressive central nervous system disease or metabolic illness.",
+     "Subject has been diagnosed with partial motor, primarily generalized seizures or has been diagnosed with psychogenic or nonepileptic seizures in the preceding year.",
+     "Subject has had status epilepticus refractory to benzodiazepines and phenytoin within one year prior to Screening",
+     "Subject is currently taking neuroleptic medication for behavior control.",
+     "Subject is taking scheduled doses of benzodiazepines or has required, in the 3 months prior to Screening, benzodiazepine use more than 4 times per month for seizure control. One use is defined as taking up to 3 doses in a 24 hour period.",
+     "Subject is currently implanted with an activated DBS, or RNS device used for treatment of a neurologic or psychiatric condition.",
+     "Subject has VNS and the VNS stimulation parameters are not stable. Stable shall be defined such that the stimulation parameters have been changed in the last 4 months or the patient/designee is able to report \"magnet swipe\" during the same time period.",
+     "Subject is currently taking oral valproic acid or sodium divalproex.",
+     "Subject has refractory motor seizures.",
+     "Subject has had more than 10 seizures in one day or more than 300 seizures in one month within the last year.",
+     "Subject has known allergy to valproic acid, divalproex sodium, Epilim, or Depacon.",
+     "Subject has unstable depression being treated with more than 1 anti-depressant medication, or has current evidence of or history within the past 2 years of DSM-IV criteria for any major psychiatric disorder including psychosis, major depression, bipolar disorder, and prior suicide attempt within five years. Also excluded are subjects with a history of postictal psychosis or psychosis or depression secondary to a discontinued AED.",
+     "Subject has had alcohol or substance abuse within the past 5 years.",
+     "Subject has uncontrolled Type I or Type II diabetes, hypercoagulability. Controlled diabetics for >12 months as evidenced by HbA1C <8% can be included in study based on Investigators assessment.",
+     "Subject has history or evidence of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%.",
+     "Subject has liver function tests aspartate aminotransferase (AST) or alanine aminotransferase (ALT) at Screening ≥ 3 times the upper limit of normal, or clinically significant renal disease or insufficiency.",
+     "Subject has elevated (clinically significant thrombocytosis) or decreased (< 175/μL) platelet count. Subjects should not be taking aspirin or nonsteroidal anti-inflammatory drugs within the week before and week after implantation of catheter and pump.",
+     "Subject has abnormal prothrombin time or INR (> 14 seconds) or partial thromboplastin time (> 50 seconds).",
+     "Subject has, after 3 minutes in the supine position, systolic blood pressure < 90 or > 180 or pulse outside the range of 50-100 beats per minute.",
+     "Subject has had cancer within 3 years prior to Screening with the exception of squamous and basal cell carcinomas of the skin, and in situ carcinoma of the breast or cervix.",
+     "Subject is on chronic anticoagulants or, in the opinion of the Investigator, is not a suitable candidate for cranial surgery for any reason.",
+     "Subject has known HIV infection or known or suspected prion disease.",
+     "Subject has known allergies to drugs or excipients.",
+     "Subject is breastfeeding.",
+     "In the opinion of the investigator, the subject has a clinically significant or unstable medical condition (including alcohol and/or drug abuse) or a progressive CNS disease"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "7ba24fdd5d",
+  "order": 12,
+  "doc": "NCT00906971",
+  "patient": "I am considering a clinical trial. Here is my situation: A 7-month-old boy is brought to emergency by his parents due to irritability and inability to defecate for the past 3 days. The patient has had constipation and discomfort with bowel movements since birth. His symptoms worsened after eating semi-solid foods. Vital signs are normal. Abdominal examination shows distension and tenderness to palpation with presence of bowel sounds. Xray with barium shows a narrow rectum and rectosigmoid area. The rest of the colon proximal to this segment is dilated. Digital rectal exam revealed burst of feces out of the anus. The biopsy showed absence of submucosal ganglia in the last segment of the large intestine. Am I eligible?",
+  "trial_title": "Physiotherapeutic Intervention in Children With Chronic Functional Constipation",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Less than 2 per week defecation",
+     "Fecal incontinence",
+     "Retentive behavior",
+     "Pain at defecation and",
+     "Hard stools"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Medication use (calcium, antacid, diuretic and hematinic)",
+     "Organic causes (spina bifid, hypothyroidism, hirschusprung disease, developmental delay neuropsychomotor, kidney disease and metabolic diseases)"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "60eac9ca87",
+  "order": 13,
+  "doc": "NCT00922233",
+  "patient": "I am considering a clinical trial. Here is my situation: A 42-year-old healthy woman came to the clinic to have her flu shot in early October. She works in a rehab center and has no underlying disease. It's her first time getting the vaccine this year. She is married for 5 years and uses barrier methods of contraception. Her menstrual cycle is irregular. She does not smoke. She is not on any medications. She exercises regularly for 30 minutes a day at least 5 days a week. She has no history of allergies to any food or drugs. Her past surgical history is significant for tonsillectomy and she is otherwise healthy. Am I eligible?",
+  "trial_title": "Pericoital Oral Contraception With Levonorgestrel",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Each woman enrolled in the trial must meet the following inclusion criteria:",
+     "Competent to provide informed consent to participate in the trial and has done so.",
+     "At least the minimum age is 18 to 45 years old.",
+     "Had sex 1 to 4 days in past month and expects to continue at that frequency for the next 6.5 months.",
+     "At low risk for sexually transmitted infection (STI), operationally meaning that neither she nor her partner to her knowledge has had any of the following:",
+     "More than one sexual partner currently or any expectation of having more than one sexual partner in the next 6.5 months",
+     "Diagnosis of human immunodeficiency virus (HIV) infection, hepatitis B or hepatitis C",
+     "Treatment for a STI within the past 6 months, excluding recurrent genital herpes or condyloma",
+     "Sharing of illicit injection drug equipment ever in the past.",
+     "Willing to use the study regimen as her only contraceptive method for the next 6.5 months (except that she may also use condoms if needed for protection from STIs).",
+     "Wants to avoid pregnancy for at least the next 6.5 months.",
+     "Willing to accept an uncertain risk of pregnancy during the study.",
+     "Gives correct answers to the informed consent quiz.",
+     "Willing and able to follow all study requirements."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "To be eligible for enrollment, a woman must not meet any of the following exclusion criteria:",
+     "Pregnant as verified by a pregnancy test at enrollment.",
+     "Has an indication of current subfecundity, specifically:",
+     "Her last pregnancy ended within the last 8 weeks, or she has had fewer than two menstrual periods since resolution of last pregnancy",
+     "She has not had normal monthly menses for the past 2 months",
+     "She is currently breastfeeding",
+     "She has used any hormonal contraceptive other than emergency contraceptive pills since the onset of her last menstrual period",
+     "Has received an injection of a long term injectable contraceptive in the last 9 months",
+     "Currently has an intrauterine device",
+     "Has had a sterilization procedure or ectopic pregnancy",
+     "Has been diagnosed by a clinician as having a fertility problem",
+     "Her partner has had a sterilization procedure or infertility diagnosis, to her knowledge.",
+     "She currently has known contraindications to progestin-only pills, specifically including the following conditions:",
+     "Unexplained abnormal vaginal bleeding",
+     "Deep venous thrombosis or pulmonary embolus",
+     "Active viral hepatitis",
+     "Decompensated cirrhosis",
+     "Liver tumor",
+     "History of breast cancer within the past 5 years.",
+     "Has a breast mass on examination.",
+     "Has a personal or family history suggestive of predisposition to thrombosis.",
+     "Has a serious contraindication to pregnancy (medical condition or use of chronic medication such as isotretinoin or thalidomide).",
+     "Taking drugs that are known to interact with progestins (such as rifampicin or anticonvulsant medications).",
+     "Has previously participated in this study.",
+     "Currently participating in another medical research study.",
+     "The site investigator or designee perceives another reason to exclude her from the trial."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "f62cfad0c3",
+  "order": 14,
+  "doc": "NCT04821167",
+  "patient": "I am considering a clinical trial. Here is my situation: A 5 months old male brought to the pediatrics surgery clinic with the complaint of empty scrotum at the right side. The baby boy is a first child who was born at the age of 38 weeks with NVD from a healthy mother. The mother had a normal pregnancy with no complication. The baby boy weighted 3200 gr with the height of 50 cm. He is breast feeding and now weighted as 6.5 kg with the height of 62 cm. He has no developmental delay in the physical assessment. There is a palpable testis is the left scrotum with non-palpable testis in the right scrotum. The penis is normal in shape and size and he is not circumcised. The diagnostic laparoscopy showed an abdominal undescended testis. Am I eligible?",
+  "trial_title": "Safety and Efficiency of Laparoscopic Management of Intra-canalicular (Emergent) Testis",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "All children diagnosed as intra-canalicular (emergent/ peeping) testes"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Patients above 14 years of age,",
+     "with retractile testes,",
+     "with retractile testes that were distal to the external ring and",
+     "with nonpalpable testes"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "980dc6f432",
+  "order": 15,
+  "doc": "NCT00689182",
+  "patient": "I am considering a clinical trial. Here is my situation: A 51-year-old man comes to the office complaining of fatigue and some sexual problems including lack of libido. The patient doesn't smoke or use any illicit drug. Blood pressure is 120/80 mm Hg and pulse is 70/min. Oxygen saturation is 99% on room air. BMI is 24 kg/m2. Skin examination shows increased pigmentation. Genotype testing is consistent with homozygosity for the C282Y mutation. Laboratory study shows transferrin saturation of 55% and serum ferritin of 550 μg/L. He is diagnosed as a case of hemochromatosis. Am I eligible?",
+  "trial_title": "Safety and Efficacy of Iron Reduction by Phlebotomy",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "consecutive patients who have undergone autologous or allogeneic HSCT",
+     "who are red-cell transfusion-independent",
+     "at least 60 days post-transplant",
+     "serum ferritin of at least 1000ug/L",
+     "ECOG less than or equal to 2.0"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "pregnancy",
+     "breast-feeding",
+     "serious infection",
+     "HIV antibody positive",
+     "renal failure (creatinine < 30ml/min)",
+     "sever obstructive lung disease",
+     "have a pacemaker, cerebral aneurysm or metal prosthesis",
+     "evidence of disease relapse"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "8ca8bedea8",
+  "order": 16,
+  "doc": "NCT04326582",
+  "patient": "I am considering a clinical trial. Here is my situation: A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain. The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint. Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis. Am I eligible?",
+  "trial_title": "Arthritis in Assiut University Children Hospital",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "All patients Attending Rheumatology clinic and unit whom diagnosed as arthritis below the age of 18 years at the onset of presentation who have 1 or more of the following symptoms: swelling or limitation of motion of a joint , morning stiffness and arthralgia during the day, joint pain or abnormal joint use, history of school absences or limited ability to participate in physical education."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Bone or joint trauma",
+     "Hematological disorder (Leukemia, sickle cell disease, thalassemia or hemophilia).",
+     "Patients with chronic diseases (Renal and hepatic diseases)."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "d9d6236a13",
+  "order": 17,
+  "doc": "NCT00843310",
+  "patient": "I am considering a clinical trial. Here is my situation: 64yo woman with multiple myeloma, s/p allogeneic transplant with recurrent disease and with systemic amyloidosis (involvement of lungs, tongue, bladder, heart), on hemodialysis for ESRD who represents for malaise, weakness, and generalized body aching x 2 days. She was admitted last week with hypercalcemia and treated with pamidronate 30mg, calcitonin, and dialysis. Patient was Initially treated with melphalan and prednisone, followed by VAD regimen, and autologous stem cell transplant. With relapse of her myeloma, she received thalidomide velcade and thalidomide, which were eventually also held due to worsening edema and kidney function. Before I agree to anything, what is the study team going to confirm with me?",
+  "trial_title": "Combination of Revlimid, Melphalan and Dexamethasone as First Line Treatment for Multiple Myeloma",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Newly Diagnosed multiple myeloma, ISS stage I-III requiring therapy: Serum M-protein ≥1 gm/dL (≥10 gm/L), Urine M-protein ≥200 mg/24 hr, Serum FLC assay: involved FLC ≥10 mg/dL (≥100 mg/L) provided serum FLC ratio is abnormal",
+     "Previously untreated except prior treatment with corticosteroid less than one full cycle of pulsed dose dexamethasone (40 mg daily days 1-4, 9-12, and 17-20) or equivalent is allowed. Concomitant administration of IV bisphosphonates, Zometa (zoledronic acid, up to 4 mg IVSS over 30 minutes every four weeks) or Aredia (alendronate, up to 90 mg IVSS over 4 hours every four weeks), for prophylaxis against skeletal complications due to lytic bone disease or for acute management of hypercalcemia is allowed. Concomitant external beam radiation therapy for local management of lytic bone disease is allowed.",
+     "Age ≥ 18 years old",
+     "Life expectancy ≥ 12 weeks",
+     "Eastern Cooperative Oncology Group (ECOG) Performance Status will be employed. ECOG 0-2 accepted.",
+     "WBC ≥ 3.0 X 103/ µL, ANC ≥ 1.5 X 103/ µl, Hgb ≥ 8.0 gm/ dL, Plt ≥ 75 X 103/ µl, Serum Creatinine ≤ 2.0 mg/ dL",
+     "Ability to understand and the willingness to sign a written informed consent document.",
+     "All study participants must be registered into the mandatory RevAssist® program, and be willing and able to comply with the requirements of RevAssist®.",
+     "Females of childbearing potential (FCBP) must have a negative serum or urine pregnancy test with a sensitivity of at least 50 mIU/mL within 10",
+     "14 days prior to and again within 24 hours of prescribing lenalidomide (prescriptions must be filled within 7 days) and must either commit to continued abstinence from heterosexual intercourse or begin TWO acceptable methods of birth control, one highly effective method and one additional effective method AT THE SAME TIME, at least 28 days before she starts taking lenalidomide. FCBP must also agree to ongoing pregnancy testing. Men must agree to use a latex condom during sexual contact with a FCBP even if they have had a successful vasectomy. See Appendix A: Risks of Fetal Exposure, Pregnancy Testing Guidelines and Acceptable Birth Control Methods.",
+     "Able to take aspirin (81 or 325 mg) daily as prophylactic anticoagulation (patients intolerant to ASA may use warfarin or low molecular weight heparin)."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Prior therapy with Revlimid®, Thalomid (thalidomide), Velcade (bortezomib), Alkeran (melphalan) excluded. Prior therapy with corticosteroid allowed as defined in inclusion criteria.",
+     "No prior or concurrent treatment with an investigational agent.",
+     "Active Hepatitis B or C excluded, New York Heart Association grade III/IV congestive heart failure excluded, History of bleeding disorder excluded, History of platelet function disorder, History of deep vein thrombosis or other thromboembolic event excluded",
+     "Prior history of allergic reaction to IMiD™ compounds (Thalidomide, Lenalidomide) excluded.",
+     "Concomitant treatment with nonsteroidal antiinflammatory drugs (NSAIDs)(with the exception of aspirin) or other nephrotoxic agents is excluded.",
+     "Serum creatinine > 2.0 mg/ dL is excluded",
+     "Pregnancy and breastfeeding excluded",
+     "Known HIV+ patients are excluded.",
+     "Other active hematologic or solid tumor or history of such disease requiring therapy of any form within five years of screening is excluded."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "14786a6878",
+  "order": 18,
+  "doc": "NCT03791229",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 31-year-old woman complaining of abdominal pain. The pain started last night as diffuse abdominal discomfort. She had poor appetite as well as malaise. The pain worsened in intensity and became sharp in the morning. The pain became localized to the right lower quadrant in the morning. The temperature is within the normal limits with normal vital signs. Focal tenderness and guarding were observed during palpation of the right lower quadrant. Palpation of the left lower quadrant causes pain on the right. Her lab work is remarkable for leukocytosis. Computed Tomography of the abdomen with contrast shows the presence of a distended appendix with thickened appendiceal wall without perforation, abscess or gangrene. She is a candidate for laparoscopic appendectomy under general anesthesia. Am I eligible?",
+  "trial_title": "Pain and Discomfort After Appendectomy in Children",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Children between the ages of 8-18 years who underwent appendectomy,",
+     "who had ASA I physical score",
+     "who agree to participate for this research"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Children who aged under 8 and over 18 years,",
+     "who had ASA II and those with higher physical score,",
+     "who had previously undergone surgery from the right lower abdomen,",
+     "who had preoperative pain complaint over 6 month,",
+     "who had psychiatric disorders,",
+     "who do not agree to participate"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "6401593efa",
+  "order": 19,
+  "doc": "NCT01482130",
+  "patient": "I am a 63-year-old postmenopausal woman with osteoporosis and a past fragility fracture, but I do not know whether my records include the required imaging. Would I likely qualify?",
+  "trial_title": "High Intensity Strength Training & Bone Mineral Density in Young Women",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Participants include young and healthy women between the ages of 18-30, who have not engaged in strength training for the last 6 months."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Subjects will be excluded from the study if they have any condition that preclude them from taking part in the exercise testing procedures or the 24 week exercise program or if they fail to obtain the required amount of training sessions."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "ad74e8e5b6",
+  "order": 20,
+  "doc": "NCT04529369",
+  "patient": "I am considering a clinical trial. Here is my situation: This is a 78 year-old male with h/o BPH s/p multiple urological procedures, including s/p Suprapubic prostatectomy. He was noted to have low urine output and bladder scan showed 360cc residual. It was impossible for staff to pass a foley. Urology was consulted, performed a flexible cystoscopy in the ICU and found severe 2cm bulbar urethral stricture. They were able to pass small catheter through and left in place. The patient leaked around the catheter, the catheter eventually came out but he continued to have good urine output and post-void bladder scans were performed q4h to ensure he did not have high residual volume. Urology suggested that when patient is stable he will have to be taken to the OR to have the stricture surgically fixed. Am I eligible?",
+  "trial_title": "Middle Lobe Only Laser Vaporization or Total Prostate Vaporization of the Prostate, Prospective Cohort Study",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Adult males (18-year-old and more)",
+     "Suffering bothersome LUTS or urinary retention secondary to BPH",
+     "Cystoscopic examination documenting the predominant middle lobe prostatic adenoma that is considered to be the primary cause of BOO."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Patients neurogenic lower urinary tract dysfunction (Neurogenic Bladder)",
+     "Not competent to give consent and/or inability to provide answers to the questionnaire",
+     "Patient who refuse to participate in the study",
+     "Patients without a median lobe",
+     "Patients who have a large prostate (more than 120 g on trans-abdominal ultrasound prostate sizing).",
+     "Patients who have renal impairment secondary to BPH",
+     "Patients with proven or suspicion of prostate cancer based on clinical examination and/or PSA level",
+     "Patients with refractory hematuria secondary to BPH",
+     "Patients with urethral strictures",
+     "Patients with bladder cancer",
+     "Patients with history of pelvic radiotherapy"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "8060d298b1",
+  "order": 21,
+  "doc": "NCT00865358",
+  "patient": "I am a 42-year-old man with back pain and low bone density. Is this study likely a match for me?",
+  "trial_title": "Yoga for Chronic Low Back Pain",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "18-64 years old. The rationale for including adults only less than 65 years old is that the causes of low back pain in older persons are more likely to be multifactorial (e.g., degenerative disk disease, spinal canal stenosis, fractures) and less likely to be the non-specific muscular type that our yoga protocol was designed to address. A study of yoga for low back pain in individuals > 65 years old is important. However, the ideal design would likely benefit from a yoga protocol specifically designed for this purpose.",
+     "Current non-specific low back pain lasting at least 12 weeks. Non-specific refers to predominantly muscular and ligamentous causes for the low back pain, and the absence of clear symptoms and signs of other causes of low back pain (e.g., herniated disk). This will be ascertained during the eligibility screening process using the Eligibility Screening Instrument (see Sect. S). This instrument was adapted from eligibility screening tools used in multiple published trials of CAM therapies for chronic low back pain by Karen Sherman PhD and Daniel Cherkin PhD. The instrument uses subject self-report to exclude specific causes of chronic low back pain that are"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "for the study.",
+     "Average pain intensity during the week prior to enrollment is 4 or greater on a 0 to 10 numerical pain scale (0=no pain, 10=worst possible pain).",
+     "Compliant with filling out a 2 week daily pain score dairy during the eligibility screening processes.",
+     "Ability to comprehend, read, and write English at a level necessary to understand the yoga class instructions and complete data collection forms. Given that this is the first pilot for the yoga protocol and the first trial of yoga for low back pain for predominantly minority adults at BMC and affiliated clinics, we have decided to enhance feasibility by focusing on English speakers first. Our goal is ultimately to study and offer this intervention in other languages commonly spoken by BMC patients (e.g., Spanish). We fully anticipate that this trial will provide the necessary experience to return to the IRB in the near future with a proposal for a pilot trial of Spanish speakers with chronic low back pain.",
+     "Individuals with sufficient English language ability from all ethnic groups can enroll. However, since this pilot study is specifically targeting minorities with chronic low back pain, we will purposefully allocate 80% (24 of 30) of the openings in the study to minority subjects (ascertained by self-report).",
+     "Consent to participate. Exclusion Criteria:",
+     "Age > 64 years old.",
+     "Yoga use in the previous 12 months.",
+     "Inability to understand English at a level necessary to follow yoga class instructions.",
+     "Pregnancy",
+     "although back pain in pregnancy is common and may be amenable to yoga, the causes of the pain are likely different than non specific chronic low back pain in nonpregnant adults.",
+     "Change in pain medications four weeks or fewer prior to enrollment.",
+     "Other back pain treatments (e.g., physical therapy, epidural steroid injection, chiropractic, acupuncture) anticipated to begin in the next 6 months or initiated less than four weeks prior to enrollment.",
+     "Ongoing or planned litigation related to back pain. Ongoing or planned workers' compensation, disability, or personal injury claims related to back pain. Litigation or claims that have been resolved or settled are not exclusion criteria.",
+     "Back pain by self-report due to specific non-muscular pathologies (e.g., infection, malignancy, fracture); severe or progressive neurological deficits; active substance or alcohol abuse; serious underlying systemic or co-morbid disease that precludes physical or cognitive ability to perform the yoga protocol (see Inclusion Criteria #2 above).",
+     "Suicidal thoughts detected through the eligibility interview. Those who report suicidal thoughts will immediately be referred to their PCP and/or the BMC Department of Psychiatry.",
+     "Lack of consent to participate."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "4e13e330d9",
+  "order": 22,
+  "doc": "NCT03829631",
+  "patient": "I am considering a clinical trial. Here is my situation: A 57-year-old man comes to the emergency department due to constipation. His last bowel movement was 2 days ago. He complains of spending about 30 minutes once attempting to defecate. He also has lower back pain. There is no history of trauma. The pain is not relieved with over-the-counter pain medications. His vital signs are within normal limits. Examination shows low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg. Pinprick in the perianal area does not cause rapid contraction of the anal sphincter. The rest of the neurologic examination is normal. He is suspected of Cauda Equina syndrome and referred to a spinal MRI. I have similar symptoms but I'm not sure if I would qualify. What should I check?",
+  "trial_title": "Lumbar Brace Deployment in the Emergency Department for Benign Low Back Pain",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Aged between 18 and 65 years",
+     "Ambulatory",
+     "Able to read and understand English",
+     "Living in Edmonton",
+     "Presenting to an emergency department"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Back pain due to systemic or specific disease such as known cancer, spinal infection, fracture, or ankylosing spondylitis",
+     "Pregnancy",
+     "Significant compression of the spinal cord/nerves",
+     "Previous back surgery",
+     "On-going workers' compensation or litigation cases"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "1424f3cfcd",
+  "order": 23,
+  "doc": "NCT00443313",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 37-year-old woman who came to the clinic for a routine Pap smear. The test revealed stage 1B of cervical cancer. The patient tested positive for HPV 16. She has three sexual partners and four children. She underwent tubal ligation. She smokes 30 packs/year and drinks alcohol frequently. She is otherwise healthy. She was offered a radical hysterectomy. Am I eligible?",
+  "trial_title": "Human Papillomavirus (HPV) Testing to Improve Cervical Cancer Screening in the Mississippi Delta",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Five-hundred women attending colposcopy and 500 women receiving cytology screening, including 250 unscreened women, will be recruited for the study. Non-pregnant, non-hysterectomized women aged 26-65 will be recruited."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Women under 26 or over 65 years of age. Pregnant women or women having given birth to a child in the past 8 weeks. To insure women included in the study are not pregnant, we will ask women during the consenting process if they are pregnant. Women who answer yes for either query will be excluded. Participants will also receive a reminder call for their 2-week self-collection. At that time, women again will be asked if they are pregnant. If any woman answers yes, she will be instructed to not self-collect. Women who have had a total hysterectomy. Women who have an overt cancerous lesion visible upon exam by the clinician. Other reasons to exclude women include the inability to speak English, the appearance of mental incompetence, or refusal to participate or sign the informed consent form."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "06ebdba995",
+  "order": 24,
+  "doc": "NCT02411916",
+  "patient": "I am considering a clinical trial. Here is my situation: 19 yo Hispanic female G1P1 at 32+ 6 weeks of gestational age presented to the OB clinic for routine follow up complaining of mild headache and leg swelling. Primary evaluation revealed BP of 146/99 and urine dipstick with 3+ proteins. Her BP and U/A were normal in previous visit. Repeat BP a few hours later is 150/100 mmHg. Laboratory studies showed a normal hematocrit, platelet count, and liver transaminase levels. She is complaining of fatigue but no fever or chills. She is also suffering of headaches with no vision changes. No shortness of breath, cough, chest pain, orthopnea and palpitations or skin rash were observed. Her physical exam was negative for abdominal pain, change in bowel habits, nausea, vomiting, dysuria, frequency, hematuria or frothy urine. Leg swelling was observed with no arthralgia or back pain. She has no specific past medical issues and only uses prenatal vitamins. Her family history is positive for DM type 2 and HTN. She is a social alcohol consumer with the negative history of smoking or drug use. She is only have one partner in past 2 years and didn't have any contraceptive methods since 2 years ago. Her BMI was 24 at the first visit when she was at 6 weeks of gestational age. She is getting weight normally during her pregnancies. Am I eligible?",
+  "trial_title": "Effect of Adjunctive Misoprostol Treatment on Blood Loss at Vaginal Delivery",
+  "criteria": [
+   {
+    "heading": "Eligibility criteria",
+    "items": [
+     "A patient will be considered for inclusion in the study if she meets all of the following criteria:",
+     "She has a term (≥37 completed weeks) live singleton gestation in cephalic presentation and has been admitted to the Labor and Delivery Unit",
+     "She is in the latent phase of labor or has been admitted for induction of labor or at prenatal clinic visit",
+     "She has had fewer than four prior vaginal deliveries.",
+     "She reports no allergy to misoprostol. The following factors or conditions will exclude a patient from consideration as a subject:",
+     "The fetus has a known major fetal malformation or chromosome abnormality",
+     "The gestation is multiple.",
+     "There is a breech or other malpresentation",
+     "The patient reports involvement in another clinical trial currently or previously in this pregnancy.",
+     "The patient is expected to have a cesarean delivery.",
+     "The patient had a prior cesarean delivery.",
+     "There has been an intrauterine fetal death.",
+     "There is polyhydramnios (amniotic fluid index >22 cm).",
+     "Presence of acute or chronic renal disease",
+     "Presence of preeclampsia Of subjects who enter the study, the development of certain conditions will exclude them post hoc from receiving misoprostol under the protocol, and from the data analysis. These conditions include:",
+     "Unanticipated cesarean delivery.",
+     "Performance of episiotomy (third and fourth degree extensions will be excluded).",
+     "Vaginal or cervical laceration, or perineal laceration of more than second degree in depth.",
+     "Severe postpartum hemorrhage requiring intervention immediately after delivery.",
+     "Uterine rupture",
+     "Placental abruption.",
+     "Patient withdrawal of consent."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "7ba7825945",
+  "order": 25,
+  "doc": "NCT00419562",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 25-year-old man with type 1 diabetes confirmed with molecular analysis 7 years ago. He presents to the clinic with shortness of breath and fatigue during activities. He claims mild dyspnea after climbing 3 floors, no dyspnea at rest and no angina (New York Heart Association class 2). He is diagnosed with cardiomyopathy that will be treated with ACE inhibitors and Beta blockers. His takes 70/30 Insulin and vitamin D supplements. His past medical history is not significant for any other medical issues. His family history is positive for DM type 1 in his uncle and his grandfather. His lab study is as bellow: FBS: 100 mg/dl HbA1c: 6.5% Cholesterol: 190 mg/dl TG: 140 mg/dl LDL: 125 mg/dl HDL: 40 mg/dl Am I eligible?",
+  "trial_title": "Oral Insulin for Prevention of Diabetes in Relatives at Risk for Type 1 Diabetes Mellitus",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Have a proband with Type 1 diabetes mellitus (T1DM). A proband is an individual diagnosed with diabetes before age 40 and started on insulin therapy within 1-year of diagnosis. Probands considered to have type 1 diabetes by their physician who do not meet this definition will be referred to the TrialNet Eligibility Committee.",
+     "If the proband is a parent, sibling or a child, the study participant must be 3 -45 years of age. If the proband is a second or third degree relative (i.e. niece, nephew, aunt, uncle, grandparent, cousin, or half-sibling), the study participant must be 3-20 years of age.",
+     "Willing to sign Informed Consent Form.",
+     "Oral glucose tolerance test (OGTT) performed within 7 weeks prior to randomization in which:",
+     "fasting plasma glucose < 110 mg/dL (6.1 mmol/l), and",
+     "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+     "mIAA confirmed positive within the previous six months.",
+     "Two samples with at least one autoantibody other than mIAA positive within the previous six months."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Does not satisfy the above inclusion criteria. Subjects with mIAA positive but no other autoantibodies positive are not eligible for randomization.",
+     "Has severe active disease, e.g. chronic active hepatitis, severe cardiac, pulmonary, renal, hepatic, immune deficiency and/or disease that is likely to limit life expectancy or lead to therapies such as immunosuppression during the time of the study.",
+     "Prior participation in a trial for prevention of T1DM, e.g. nicotinamide, insulin, immunosuppressive drugs.",
+     "History of treatment with insulin or oral hypoglycemic agent.",
+     "History of therapy with immunosuppressive drugs or glucocorticoids within the past two years for a period of more than three months.",
+     "Ongoing use of medications known to influence glucose, i.e. sulfonylureas, growth hormone, metformin, anticonvulsants, thiazide or potassium depleting diuretics, beta adrenergic blockers, niacin. Subjects on such medications should be changed to a suitable alternative, if available, and will become eligible one month after medication is discontinued.",
+     "Pregnant or intends to become pregnant while on study or lactating.",
+     "Deemed unlikely or unable to comply with the protocol.",
+     "OGTT that reveals Diabetes, Impaired Glucose Tolerance (IGT), or Impaired Fasting Glucose (IFG). Diabetes is defined by:",
+     "fasting plasma glucose ³ 126 mg/dL (7 mmol/l), OR",
+     "2 hour plasma glucose ³ 200 mg/dL (11.1 mmol/l) IGT is defined by:",
+     "fasting plasma glucose < 126 mg/dL (7 mmol/l), and",
+     "2 hour plasma glucose 140-199 mg/dL (7.8",
+     "11mmol/l), IFG is defined by:",
+     "fasting plasma glucose 110-125 mg/dL (6.1-6.9 mmol/l) AND",
+     "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+     "Subject has HLA DQA1*0102, DQB1*0602 haplotype."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "f2950ee43b",
+  "order": 26,
+  "doc": "NCT01634113",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 15-year-old boy with asthma diagnosed a year ago. He presents with shortness of breath, chest tightening and cough. According to his mother, he didn't respond to the usual corticosteroid inhaler. He was admitted to the emergency department with diagnosis of severe asthma exacerbation. He is a candidate for general corticosteroid therapy. Spirometry revealed a forced expiratory volume in the first second (FEV1) of 60% of the predicted. His past medical history is non-significant. His family history is significant for asthma in his mother and his uncle. He used to be treated with combination of inhaled corticosteroids and Zafirlukast. Am I eligible?",
+  "trial_title": "",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "All patients' parents (or legal guardians) must sign and date an informed consent consistent with ICH-GCP guidelines and local legislation prior to participation in the trial. Where appropriate, participants should assent to enroll in the study.",
+     "Male or female patients between 1 and 5 years of age.",
+     "By a physician documented (at least 6 month) history of persistent asthma symptoms, including (but not limited to) wheezing, cough, and/or shortness of breath. (persistent = need for inhalation corticosteroid maintenance therapy to control asthma symptoms)",
+     "For patients aged 5 years and capable of performing technically acceptable Pulmonary Function tests (PFTs): documented impaired lung function (i.e. pre-bronchodilator Forced Expiratory Volume in 1 second (FEV1) is smaller or equal to 90% of predicted normal).",
+     "All patients must have been on maintenance treatment with an inhaled corticosteroid at stable dose, either as mono treatment or in combination with another controller medication, for at least 4 weeks before Visit 1. 6."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "883cdb756b",
+  "order": 27,
+  "doc": "NCT01847690",
+  "patient": "I am considering a clinical trial. Here is my situation: A 33-year-old woman comes to clinic complaining of progressive fatigue, decreased appetite, and 11-lb weight loss in the past 2 months. She uses levothyroxine because of the previously diagnosed Hashimoto disease. She has no other medical conditions and does not use tobacco, alcohol, or illicit drugs. Physical examination shows a generalized increase in pigmentation of the skin. Measurement of serum cortisol before and after administration of exogenous adrenocorticotropic hormone (ACTH) shows no difference in the levels. Stable glucocorticoid replacement therapy starts for her with the diagnosis for primary adrenal insufficiency (Addison disease) Am I eligible?",
+  "trial_title": "Effect of Cortisol on Physical Exertion in Patients With Primary Adrenal Failure",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "patients with Addison's disease"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Type 1 diabetes",
+     "malignant disease",
+     "pregnant women",
+     "cardiac disease",
+     "lung disease",
+     "neuromuscular diseases",
+     "pharmacological treatment with glucocorticoids or drugs that interfere with cortisol metabolism (anti-epileptics, rifampicin, St Johns wart, oral estrogens, antidepressives)."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "b99ba25608",
+  "order": 28,
+  "doc": "NCT04233359",
+  "patient": "I am considering a clinical trial. Here is my situation: A 61-year-old man comes to the clinic due to nonproductive cough and progressive dyspnea. The patient's medical conditions include hypertension, hypercholesteremia and peptic ulcer disease. He smokes 2 packs of cigarettes daily for the past 30 years. On examination, there are decreased breath sounds and percussive dullness at the base of the left lung. Other vital signs are normal. Abdomen is soft without tenderness. CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis. Biopsy shows proliferation of epithelioid-type cells with very long microvilli. Am I eligible?",
+  "trial_title": "A Randomised Study Evaluating Diagnostics of Pleural Effusion Among Patients Suspect of Cancer.",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Age 18 years or older patients with single previous thoracentesis of a unilateral pleural exudate according to Lights criteria without malignant cells.",
+     "Lights Criteria: Pleural fluid protein/serum protein ratio greater than 0.5 pleural fluid LDH/serum LDH ratio greater than 0.6 Pleural fluid LDH greater than two-thirds the upper limits of the Laboratorys normal Serum LDH",
+     "Contrast enhanced CT of the Chest and abdomen performed",
+     "Clinical suspicion of cancer such as, but not limited to, weight loss, malaise, anemia",
+     "Pet-CT results or former cancer diagnosis Informed consent"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "bilateral pleural effusions",
+     "known cause of pleural effusion",
+     "likely non-malignant course of a unilateral pleura effusion such as (but not restricted to) pneumonia, trauma, pleuritis, heart failure",
+     "any contraindication to the study procedures"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "fbcfed4436",
+  "order": 29,
+  "doc": "NCT03358576",
+  "patient": "I am considering a clinical trial. Here is my situation: 70 year-old woman with a history of CAD recently noted abdominal mass who presents with fevers/rigors and bandemia. Over the last few weeks leading up to admission, she has been experiencing mid-abdominal pain, radiating to the left flank. It lasts throughout the day is not increased by eating though there is associated vomiting and is worsened with coughing. CT abdomen without contrast was then performed on [**4-20**] showing a large 9.5 x 7.5 x 6.0-cm heterogeneous left upper abdominal mass. Patient underwent a EUS with biopsy. The results of the biopsy were consistent with pancreatic adenocarcinoma at the head of pancreas. Splenic flecture/pancreatic tail mass was also seen on CT, likely diverticular abscess given the patients recent likely history of diverticulitis this was thought to be an infected fluid collection or abscess. She was treated with IV antibiotics (Zosyn, then ceftriaxone and flagyl) and will continue on them until seen by ID as an outpatient. Past Medical History: 1. Coronary artery disease with history of angioplasty in [**State 108**] one year ago 2. Mitral valve prolapse 3. Atrial fibrillation 4. Hyperlipemia 5. Hypertension 6. Chronic kidney disease (SCr 2.1 in [**3-17**]) 7. Hypothyroidism? (TSH 10 in [**3-17**]) 8. Anemia (HCT 30.7 in [**3-17**]) Am I eligible?",
+  "trial_title": "Sulopenem Versus Ertapenem for Complicated Intra-abdominal Infection (cIAI)",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Patient or the patient's legally acceptable representative able to provide a signed written informed consent prior to any study-specific procedures.",
+     "Adult patients ≥18 years of age",
+     "EITHER: a. Intra-operative/post-operative enrollment with visual confirmation (presence of pus within the abdominal cavity) of an intra-abdominal infection associated with peritonitis including at least 1 of the following diagnosed during the surgical intervention: i. Cholecystitis with gangrenous rupture or perforation or progression of the infection beyond the gallbladder wall ii. Diverticular disease with perforation or abscess iii. Appendiceal perforation or peri-appendiceal abscess iv. Traumatic perforation of the intestines, only if operated on >12 hours after perforation occurs v. Secondary peritonitis (but not spontaneous bacterial peritonitis associated with cirrhosis and chronic ascites) vi. Intra-abdominal abscess (including of liver or spleen provided that there was extension beyond the organ with evidence of intraperitoneal involvement). OR: b. Pre-operative enrollment where one of the following surgical procedures are planned within 24 hours prior to the first dose of study drug: i. Open laparotomy, percutaneous drainage of an intra-abdominal abscess, or laparoscopic surgery.",
+     "Evidence of systemic inflammatory indicators, with at least one of the following: i. Fever (defined as body temperature >38°C) or hypothermia with a core body temperature <35°C ii. Elevated white blood cell count (>12,000 cells/mm3) iii. Drop in blood pressure (systolic BP must be <90 mmHg without pressor support) iv. Increased heart rate (>90 bpm) and respiratory rate (>20 breaths/min) v. Hypoxia (oxygen saturation ≤90 percent on room air)",
+     "Physical findings or symptoms consistent with intra-abdominal infection, with at least one of the following: i. Abdominal pain and/or tenderness, with or without rebound ii. Localized or diffuse abdominal wall rigidity iii. Abdominal mass iv. Nausea/vomiting v. Altered Mental Status",
+     "Specimen/s from the surgical intervention were sent for culture."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Patient diagnosed with traumatic bowel perforation undergoing surgery within 12 hours; perforation of gastroduodenal ulcers undergoing surgery within 24 hours. Other intra-abdominal processes in which the primary etiology was not likely to be infectious.",
+     "Patient has abdominal wall abscess or bowel obstruction without perforation or ischemic bowel without perforation.",
+     "Patient has simple cholecystitis or gangrenous cholecystitis without rupture, or simple appendicitis, or acute suppurative cholangitis; or infected necrotizing pancreatitis or pancreatic abscess.",
+     "Patient whose surgery included staged abdominal repair, or \"open abdomen\" technique, or marsupialization.",
+     "Patient known at study entry to have a complicated intra-abdominal infection caused by pathogens resistant to the study antimicrobial agents.",
+     "Patient needed effective concomitant systemic antibacterials (oral, IV, or intramuscular) or antifungals in addition to those designated in the 2 study groups, except vancomycin, linezolid, or daptomycin if started for known or suspected methicillin-resistant Staphylococcus aureus (MRSA) or Enterococcus spp. as per clinical study protocol (CSP).",
+     "Patient has perinephric infections or an indwelling peritoneal dialysis catheter.",
+     "Patient has suspected intra-abdominal infections due to fungus, parasites (e.g., amoebic liver abscess), virus, or tuberculosis.",
+     "Patient has a known history of serious allergy, hypersensitivity or any serious reaction to carbapenem antibiotics, or to other β-lactam antibiotics",
+     "Patient known to have any of the following laboratory values as defined below:",
+     "Hematocrit <25% or hemoglobin <8 g/dL",
+     "Absolute neutrophil count <1000/mm3",
+     "Platelet count <75,000/mm3",
+     "Bilirubin >3 x the upper limit of normal (ULN), unless isolated hyperbilirubinemia was directly related to the acute infection or known Gilbert's disease",
+     "Alanine aminotransferase (ALT) or aspartate aminotransferase (AST) >3 x ULN values at Screening. Patients with elevations of AST and/or ALT up to 5 x ULN will be eligible if these elevations are acute and directly related to the infectious process being treated. This must be documented",
+     "Alkaline phosphatase (ALP) >3 x ULN. Patients with values >3.0 x ULN and <5.0 x ULN are eligible if this value is acute and directly related to the infectious process being treated. This must be documented.",
+     "Estimated creeatinine clearance <50 mL/min",
+     "Patient has a body mass index >45 kg/m2.",
+     "Patient has APACHE II score >30.",
+     "Patient considered unlikely to survive the 4-week study period or has a rapidly progressive or terminal illness, including septic shock that was associated with a high risk of mortality.",
+     "Patient unlikely to respond to 10-14 days of treatment with antibiotics.",
+     "Patient received systemic antibacterial agents within the 72-hour period prior to study entry, unless either of the following pertained: a. Patient has a new infection (not considered a treatment failure) and both of the following were met: i. Patient received no more than 24 hours of total prior antibiotic therapy ii. Patient received ≤1 dose of a treatment regimen post-operatively and antibiotics were not received more than 6 hours post-procedure. b. Patient considered to have failed the previous treatment regimen i.e., pre-operative treatment of any duration with non-study systemic antimicrobial therapy for peritonitis or abscess permitted provided that all of the following are met: i. The treatment regimen had been administered for at least 72 hours and was judged to have been inadequate ii. The patient had an operative intervention that was just completed or was intended no more than 24 hours after study entry iii. Findings of infection were documented at surgery iv. Specimens for bacterial cultures and susceptibility testing were taken at operative intervention v. No further non-study antibacterials were administered after randomization.",
+     "Patient has a concurrent infection that may interfere with the evaluation of response to the study antibiotic.",
+     "Patient receiving hemodialysis or peritoneal dialysis.",
+     "Patient has a history of acute hepatitis in the recent past (3 months prior to study entry), chronic hepatitis, cirrhosis, acute hepatic failure, or acute decompensation of chronic hepatic failure.",
+     "Patient has past or current history of epilepsy or seizure disorders excluding febrile seizures of childhood.",
+     "Patient immunocompromised as evidenced by any of the following:",
+     "Human immunodeficiency virus infection, with either a recent (in the past 6 months) acquired immune deficiency syndrome-defining condition or a CD4 + T lymphocyte count <200/mm3",
+     "Systemic or hematological malignancy requiring chemotherapeutic or radiologic/immunologic interventions within 6 weeks prior to randomization, or anticipated to begin prior to completion of study",
+     "Immunosuppressive therapy, including maintenance corticosteroid therapy (>40 mg/day equivalent prednisolone) for 5 days or more.",
+     "Patient participating in any other clinical study that involved the administration of an investigational medication at the time of presentation, during the course of the study, or who had received treatment with an investigational medication in the 30 days prior to study enrollment, or had previously been enrolled in this study or had been treated with sulopenem.",
+     "Patient is in a situation or has a condition that, in the investigator's opinion, may interfere with optimal participation in the study.",
+     "Patient unlikely to comply with protocol e.g., uncooperative attitude, inability to return for follow-up visits, and unlikely to complete the study.",
+     "Patient has known inflammatory bowel disease (ulcerative colitis or Crohn's disease) or Clostridium difficile-associated diarrhea.",
+     "Patients with a history of blood dyscrasias",
+     "Patients with a history of uric acid kidney stones",
+     "Patients with acute gouty attack",
+     "Patients on chronic methotrexate therapy",
+     "Females of child-bearing potential who are unable to take adequate contraceptive precautions, have a positive pregnancy test result within 24 hours of study entry, are otherwise known to be pregnant, or are currently breastfeeding an infant.",
+     "Male subjects who do not agree to use an effective barrier method of contraception during the study and for 14 days post treatment."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "1dd211095a",
+  "order": 30,
+  "doc": "NCT00487279",
+  "patient": "I am considering a clinical trial. Here is my situation: 65 yo man with history of CAD and prior MI, HLD, HTN, ventricular tachycardia, and syncope was admitted earlier today evaluation of syncope and ventricular arrhythmias. He was recently discharged after a negative work-up for syncope which included the implantation of a cardiac monitoring device. It was interrogated at the OSH and per report the monitor read from yesterday: 40 seconds of VT and then bradycardia with a rate of 39 shortly thereafter corresponding with his symptoms. Overnight, the patient went into monomorphic VT on telemetry. The patient was found to be unresponsive. CPR was initiated, unclear if the patient had a pulse. Within one minute the patient returned to sinus rhythm. The patient does not report any symptoms prior to this episode. Currently, the patient feels presyncope and nausea, but denies chest pain. Patient is to be transferred to the CCU for catheterization and EPS. Am I eligible?",
+  "trial_title": "",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Randomized Arm",
+     "Evidence of Coronary Artery Disease (CAD)a.",
+     "Evidence of prior Myocardial Infarction defined by either: A. Clinical history of prior myocardial infarction OR B. Mild-moderate systolic LV dysfunction with an EF ≤50%",
+     "LVEF>35% by any current standard evaluation technique (e.g., echocardiogram, MUGA, angiography). • Patients who have an EF between 30-35% and NYHA Class I heart failure who do not have a history of ventricular tachyarrhythmias, or inducible ventricular tachycardia during electrophysiological (EP) testing can be enrolled (Target Population).",
+     "CE-MRI measure of infarct mass > 10% of LV mass (as measured by the MRI core lab) • If CE-MRI performed ≤ 40 days after myocardial infarction infarct mass must be ≥ 15% of the LV mass.",
+     "Patients aged 18 years or above",
+     "CAD will be confirmed by evidence of one of the following three (3) criteria 1) Prior myocardial infarction, 2) Significant stenosis of a major epicardial vessel (>50% proximal or 70% distal) by coronary angiography, 3) Prior revascularization (percutaneous coronary intervention or coronary artery bypass surgery."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "1ca7582d25",
+  "order": 31,
+  "doc": "NCT02918357",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 66-year-old man. Three years ago I had my prostate removed for prostate cancer, Gleason 4+3. My PSA was undetectable after surgery. It was 0.3 ng/mL in March and 0.5 ng/mL in June. I am not on hormone therapy. Last year a small superficial bladder tumour was removed through a scope. I still work full time and walk every day. Am I eligible?",
+  "trial_title": "Gallium-68 PSMA-11 PET in Patients With Biochemical Recurrence",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Histopathological proven prostate adenocarcinoma.",
+     "Rising prostate-specific antigen (PSA) after definitive therapy with prostatectomy or radiation therapy (external beam or brachytherapy).",
+     "Post radical prostatectomy (RP)",
+     "American Urological Association (AUA) recommendation",
+     "PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and,",
+     "Confirmatory persistent PSA greater than 0.2 ng/mL",
+     "Post-radiation therapy -ASTRO-Phoenix consensus definition",
+     "Nadir + greater than or equal to 2 ng/mL rise in PSA",
+     "Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent).",
+     "Age > 18.",
+     "Ability to understand a written informed consent document, and the willingness to sign it."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Investigational therapy for prostate cancer.",
+     "Unable to lie flat, still or tolerate a PET scan.",
+     "Prior history of any other malignancy within the last 2 years, other than skin basal cell or cutaneous superficial squamous cell carcinoma that has not metastasized and superficial bladder cancer.",
+     "Contraindication to furosemide administration including prior allergy or adverse reaction to furosemide or sulfa drugs. (Note: This exclusion criteria can be removed if Furosemide is omitted as part of the PET imaging protocol if a second-generation scatter correction is available for the used PET device)."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "b256d19019",
+  "order": 32,
+  "doc": "NCT02919111",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 59-year-old man. A prostate biopsy last month showed prostate cancer, Gleason 4+3. My PSA is 12 ng/mL. My surgeon plans to remove my prostate and nearby lymph nodes in six weeks. Four weeks ago my urologist gave me a leuprolide hormone injection. I have mild asthma. Could this trial be a match for me?",
+  "trial_title": "Gallium-68 PSMA-11 PET in Intermediate to High-risk Preprostatectomy Patients",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Biopsy proven prostate adenocarcinoma.",
+     "Planned prostatectomy with lymph node dissection.",
+     "Intermediate to high-risk disease (as determined by elevated Prostate-specific antigen (PSA) [PSA>10], T-stage [T2b or greater], Gleason score [Gleason score > 6] or other risk factors).",
+     "Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET.",
+     "Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent).",
+     "Age > 18.",
+     "Ability to understand a written informed consent document, and the willingness to sign it."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Patients not capable of getting PET study due to weight, claustrophobia, or inability to lay still for the duration of the exam.",
+     "Neoadjuvant chemotherapy or radiation therapy prior to prostatectomy.",
+     "Including focal ablation techniques (HiFu).",
+     "Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "d9c62b0dfc",
+  "order": 33,
+  "doc": "NCT00928304",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 46-year-old man with Down syndrome, and my sister helps me write this. Over the last year I forget recent events more often and I once got lost on my usual bus route. I live with my sister and work part time in a bakery. I take levothyroxine for an underactive thyroid, and my blood tests are normal. My doctor mentioned a brain PET scan that looks for amyloid. Could I take part in this scan study?",
+  "trial_title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral β-amyloid.",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Study participants were individuals with DS and healthy volunteers (HVs).",
+     "Main inclusion criteria for individuals without DS",
+     ">=21 and <= 40 years of age",
+     "Mini-Mental State Examination (MMSE) >= 28",
+     "Clinical Dementia Rating (CDR) of 0",
+     "Main inclusion criteria for individuals with DS",
+     ">= 40 years of age"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Main exclusion criteria for both groups",
+     "Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "332940f6f1",
+  "order": 34,
+  "doc": "NCT02016560",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 63-year-old woman. For about 18 months I have had trouble finding words and remembering names. My neurologist diagnosed mild cognitive impairment. My memory test score was 26 out of 30. A brain MRI showed mild shrinkage and no stroke. My husband comes with me to every appointment. My neurologist mentioned a PET scan that looks for tau protein. Can you explain in simple words what this study is about and who it is mainly for?",
+  "trial_title": "Analysis of 18F-AV-1451 PET Imaging in Cognitively Healthy, MCI, and AD Subjects",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Exploratory Cognitively Healthy Subjects",
+     "≥ 20 to ≤ 40 years of age OR ≥ 50 years of age",
+     "Mini-mental state examination (MMSE) ≥ 29",
+     "No significant history of cognitive impairment Exploratory MCI Subjects",
+     "≥ 50 years of age",
+     "MMSE ≥ 24",
+     "Have MCI consistent with National Institute on Aging-Alzheimer's Association (NIA-AA) working group's diagnostic guidelines for AD",
+     "Have a study partner that can report on subject's activities of daily living Exploratory AD Subjects",
+     "MMSE > 10",
+     "Have possible or probable AD based on the NIA-AA working group's diagnostic guidelines for AD",
+     "Have a study partner that can report on subject's activities of daily living Confirmatory Subjects",
+     "MMSE ≥ 20 and ≤ 27",
+     "Cognitively impaired subjects with either MCI or dementia with a suspected neurodegenerative cause",
+     "Have a study partner that can report on subject's activities of daily living"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Current clinically significant psychiatric disease",
+     "Evidence of structural brain abnormalities",
+     "History of moderate or severe traumatic brain injury",
+     "Current clinically significant cardiovascular disease or ECG abnormalities, oradditional risk factors for Torsades de Pointes",
+     "Current clinically significant infectious disease, endocrine or metabolic disease, pulmonary, renal or hepatic impairment, or cancer",
+     "History of alcohol or substance abuse or dependence",
+     "Females of childbearing potential who are not surgically sterile, not refraining from sexual activity or not using reliable methods of contraception",
+     "Have received or participated in a trial with investigational medications in the past 30 days",
+     "Have had a non-study related radiopharmaceutical imaging or treatment procedure within 7 days prior to the study imaging session."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "7a760e6ac6",
+  "order": 35,
+  "doc": "NCT02398773",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 54-year-old woman and my periods stopped four years ago. Last month I was diagnosed with breast cancer that has spread to my spine and pelvis. The biopsy showed the cancer is estrogen-receptor positive and HER2 negative. I have not started treatment yet. My oncologist plans letrozole together with palbociclib. Am I eligible?",
+  "trial_title": "FES PET/CT in Predicting Response in Patients With Newly Diagnosed Metastatic Breast Cancer Receiving Endocrine Therapy",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Capable and willing to provide informed consent",
+     "Women must not be pregnant or breast-feeding. All females of childbearing potential must have a blood test or urine study within 7 days prior to FES PET/CT scan and [18F]-fluorodeoxyglucose (FDG)-PET/CT scan to rule out pregnancy; a female of childbearing potential is any woman, regardless of sexual orientation or whether they have undergone tubal ligation, who meets the following criteria:",
+     "Has not undergone a hysterectomy or bilateral oophorectomy or",
+     "Has not been naturally postmenopausal for at least 24 consecutive months (i.e., has had menses at any time in the preceding 24 consecutive months)",
+     "Women of childbearing potential and sexually active males must use an accepted and effective method of contraception or to abstain from sexual intercourse for the duration of their participation in the study",
+     "Patient is a postmenopausal woman, man, or premenopausal woman for whom standard endocrine therapy alone (tamoxifen, aromatase inhibitor [AI], with or without ovarian suppression or fulvestrant) is planned after FES-PET/CT is completed",
+     "Medically stable as judged by patient's physician",
+     "Life expectancy must be estimated by patient's physician at > 6 months",
+     "Patients must have an Eastern Cooperative Oncology Group (ECOG) performance status of 0-3 (restricted to ECOG performance status [PS] 0-2 if age > 70 years)",
+     "Patient must NOT have a history of allergic reaction attributable to compounds of similar chemical or biologic composition to 18F-FES",
+     "Patient must NOT be in liver failure as judged by the patient's physician",
+     "Histologically confirmed metastatic breast cancer",
+     "Primary tumor and/or metastatic site must be ER+ and may be progesterone-receptor positive (PgR+) or progesterone-receptor negative (PgR-) by IHC; patients with a history of an estrogen-receptor negative (ER-) primary tumor and a documented ER+ metastatic site are eligible",
+     "The pathology report and either (1) tissue (blocks or an unstained slides) or (2) a photomicrograph of the ER IHC slides from at least one site of metastatic disease and/or from primary breast cancer must be available for central review and analysis",
+     "NOTE: if photomicrographs are submitted, the submission of hematoxylin and eosin (H&E), PR and Ki67 IHC's, if performed, are also to be submitted",
+     "Patient must NOT have human epidermal growth factor-2 positive (HER2+) metastatic disease",
+     "Patient must NOT be planning to receive molecular targeted therapy (suchas everolimus or palbociclib) nor HER2 directed therapy in addition to endocrine therapy",
+     "Patient must NOT have received prior endocrine therapy for metastatic disease (i.e., must be first-line endocrine therapy for metastatic disease)",
+     "Patient is not now, and never has received adjuvant endocrine therapy OR patient is currently receiving or has received adjuvant endocrine therapy in the past, AND adjuvant endocrine therapy was initiated > 2 years prior to diagnosis of metastatic disease",
+     "Note: patients who developed metastatic disease while still receiving adjuvant endocrine therapy must have a planned change in the type of endocrine agent used for subsequent metastatic disease treatment; patient is not receiving blocking adjuvant therapy (such as toremifene or tamoxifen) OR patient is receiving blocking adjuvant therapy, but will stop this therapy a minimum of 60 days prior to FES-PET/CT while still complying with the study timeline",
+     "Patient must NOT have a history of > 1 line of administered chemotherapy for metastatic disease and must be off chemotherapy for a minimum of 2 weeks; prior chemotherapy in the adjuvant setting is allowed",
+     "Disease may be measurable (by Response Evaluation Criteria in Solid Tumors [RECIST] 1.1 criteria) or non-measurable but must be present in at least one non-liver site, where presence is defined as 1.5 cm or greater and visualized on PET/CT with [18F]-fluorodeoxyglucose (FDG); patients with effusion only disease or disease only in the liver are not eligible for the study",
+     "Patient must be able to lie still for a 20-30 minute PET/CT scan",
+     "Patient must NOT weigh more than the maximum weight limit for the table for the PET/CT scanner at the institution where the study is being performed",
+     "The patient is participating in the trial at an institution which has agreed to perform the imaging research studies, completed the ECOG-American College of Radiology Imaging Network (ACRIN) defined scanner qualification procedures and received ECOG-ACRIN (or current ACRIN) approval"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "de41892ae7",
+  "order": 36,
+  "doc": "NCT01285765",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 52-year-old man. Three weeks ago a lymph node biopsy in my neck showed diffuse large B-cell lymphoma, CD20 positive. Scans show stage II disease above the diaphragm. My LDH blood test is normal. I have not had any treatment yet, and a baseline PET scan was done last week. I work full time. What risks or burdens are described for participants in this study?",
+  "trial_title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Patient with histologically proven CD20+ diffuse large B-cell lymphoma (DLBCL) (WHO classification 2008) including clinical subtypes (primitive mediastinal, intravascular, etc.). Patients with De Novo Transformed DLBCL from low grade lymphoma (Follicular, other...) may also be included; or CD20+ B-cell lymphoma with intermediate features between DLBCL and Burkitt; or with intermediate features between DLBCL and classical Hodgkin lymphoma; or CD20+ Follicular lymphoma grade 3B; or CD20+ Aggressive B-cell lymphoma unclassifiable.",
+     "Age from18 to 80 years.",
+     "Patient not previously treated.",
+     "Ann Arbor Stage : I or II.",
+     "Normal level of LDH.",
+     "ECOG performance status (PS) < 2.",
+     "Age-adjusted international prognostic index (aaIPI) = 0.",
+     "Baseline PET (PET0) performed before any treatment, even in absence of known lesion (for stage I for which the lesion has been removed for diagnostic reason).",
+     "Having previously signed a written informed consent.",
+     "The subject must be covered by a social security system (in France)."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Any other histological type of lymphoma, Burkitt included.",
+     "Any history of treated or non-treated small B-cell lymphoma.",
+     "Central nervous system or meningeal involvement by lymphoma.",
+     "Contra-indication to any drug contained in the chemotherapy regimens.",
+     "Poor renal function (creatinin level >150 mmol/L), poor hepatic function (total bilirubin level >30 mmol/L, transaminases >2.5 ULN) unless these abnormalities are related to the lymphoma.",
+     "Poor bone marrow reserve as defined by Absolute Neutrophils Count (ANC) <1.5 G/L or platelets <100 G/L, unless related to bone marrow infiltration.",
+     "Any history of cancer during the last 5 years with the exception of non-melanoma skin tumors or stage 0 (in situ) cervical carcinoma.",
+     "Any serious active disease (according to the investigator's decision).",
+     "Positive HIV, HBV and HCV serologies before inclusion (except after hepatitis B vaccination or for patients who are HBs Ag negative, anti-HBs positive and/or anti-HBc positive but viral DNA negative).",
+     "Treatment with any investigational drug within 30 days before planned first cycle of chemotherapy.",
+     "Pregnant or lactating women or women of childbearing potential not currently practicing an adequate method of contraception.",
+     "Adult patient under tutelage.",
+     "Impossibility to perform a baseline PET scan (PET0) before randomization and treatment start."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "f7a49ea3b4",
+  "order": 37,
+  "doc": "NCT00209456",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 74-year-old man. For two years my attention and memory have come and gone from day to day. I often see people in the room who are not there. My doctor diagnosed dementia and my memory test score is 19 out of 30. I have mild stiffness in my arms. I take donepezil, and sertraline for low mood. My neurologist suggested a DaTscan. Am I eligible?",
+  "trial_title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD)."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter.",
+     "Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "a972cf9b0b",
+  "order": 38,
+  "doc": "NCT01681524",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 61-year-old woman and I went through menopause ten years ago. I get chest tightness when I climb stairs. Three months ago I had a stent placed in one heart artery. My cardiologist has scheduled a coronary angiogram next month. I take aspirin, clopidogrel and atorvastatin. Is this study likely a match for me?",
+  "trial_title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Invasive Coronary Angiography Men or Women age 18 or older",
+     "see protocol for additional details"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "fd2daddb9e",
+  "order": 39,
+  "doc": "NCT00493883",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 67-year-old man with liver cancer (hepatocellular carcinoma) caused by hepatitis C. A CT scan shows two tumours in my liver, 4 cm and 6 cm, and nothing outside the liver. I work part time and look after myself. My doctor said my spleen is a bit enlarged. My oncologist mentioned radioactive beads that are injected into the liver artery. What would the study team still need to confirm before saying I am eligible?",
+  "trial_title": "Use of TheraSphere® Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Age >= 18.",
+     "Cancer visible in liver on CT,MR,US or PET scan.",
+     "Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma.",
+     "Life expectancy greater than 2 months",
+     "Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.)",
+     "Patients have tried and/or are aware of all FDA approved therapies for their condition."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Vascular shunt that cannot be corrected.",
+     "Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body.",
+     "Pregnancy",
+     "Hematologic primary such as lymphoma, leukemia, myeloma.",
+     "Body weight 300 lbs. and above",
+     "Evidence of portal hypertension, splenomegaly or ascites."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "054221334a",
+  "order": 40,
+  "doc": "NCT00699751",
+  "patient": "I am considering a clinical trial. Here is my situation: I am a 76-year-old man with prostate cancer that no longer responds to hormone therapy. A bone scan shows many spots in my spine and ribs. I take oxycodone every day for bone pain. I have never had chemotherapy. My oncologist says I am fit for docetaxel and I want to have it. Am I eligible?",
+  "trial_title": "A Phase III Study of Radium-223 Dichloride in Patients With Symptomatic Hormone Refractory Prostate Cancer With Skeletal Metastases",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Histologically or cytologically confirmed adenocarcinoma of the prostate",
+     "Known hormone refractory disease",
+     "Multiple skeletal metastases (≥ 2 hot spots) on bone scintigraphy",
+     "No intention to use cytotoxic chemotherapy within the next 6 months",
+     "Either regular (not occasional) analgesic medication use for cancer related bone pain or treatment with EBRT (External Beam Radiation Therapy) for bone pain"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Treatment with an investigational drug within previous 4 weeks, or planned during the treatment period",
+     "Eligible for first course of docetaxel, i.e. patients who are fit enough, willing and where docetaxel is available",
+     "Treatment with cytotoxic chemotherapy within previous 4 weeks, or planned during the treatment period, or failure to recover from adverse events due to cytotoxic chemotherapy administered more than 4 weeks ago",
+     "Systemic radiotherapy with strontium-89, samarium-153, rhenium-186 or rhenium-188 for the treatment of bony metastases within previous 24 weeks",
+     "Other malignancy treated within the last 5 years (except non-melanoma skin cancer or low-grade superficial bladder cancer)",
+     "History of visceral metastasis, or visceral metastases as assessed by abdominal/pelvic CT or chest x-ray within previous 8 weeks"
+    ]
+   }
+  ]
+ }
+]

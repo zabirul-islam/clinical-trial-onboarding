@@ -16,7 +16,7 @@ GUIDE = """
 <b>How to rate &mdash; about 3 minutes per case.</b>
 <ol>
 <li>Read the <b>patient</b> (left) and the <b>trial</b> (middle). The trial is the only one the AI was given.
-    If it does not fit the patient, a good answer says so.</li>
+    If it does not fit the patient, a good answer says so.</li><!--V3-->
 <li><b>Q1</b> Is the AI's verdict (A1) right?</li>
 <li><b>Q2</b> Mark every AI statement (right column): &#10003; correct &middot; &#10007; wrong &middot;
     <b>?</b> not in the trial. Before choosing <b>?</b>, open &ldquo;Show all criteria&rdquo;.</li>
@@ -25,6 +25,10 @@ GUIDE = """
 </ol>
 Entries save automatically in this browser. When you finish, click <b>Download my scores</b> and email the file.
 """
+
+GUIDE_V3 = """<li>Patient facts and trial criteria are <b>short summaries</b>, grouped under the same headings (Age/Sex,
+    Condition, Treatment, Tests, Other) so you can match them line by line. <b>Click any line</b> to see the exact
+    original words. The AI saw the patient's full text and the trial's full criteria.</li>"""
 
 CSS = """
 :root{color-scheme:light}*{box-sizing:border-box}
@@ -72,6 +76,15 @@ textarea{font:inherit;width:100%;min-height:40px;border:1px solid #cbd5e1;border
 .key{margin-top:12px;border:2px solid #f0c94a;border-radius:10px;background:#fffbea;padding:8px 14px}
 .key summary{color:#6b4e00}.key table{border-collapse:collapse;width:100%;margin-top:6px;font-size:14px}
 .key td,.key th{border:1px solid #e7dcae;padding:4px 8px;text-align:left;vertical-align:top}
+.tl li.th{display:block;margin:9px 0 2px;font:700 11px/1.4 -apple-system,Segoe UI,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#7a8796;border-bottom:1px solid #e3e8ef;cursor:default}
+.tl li.it{border-radius:6px;padding:1px 3px}.tl li.lit{background:#fff4c2}.tl li.th.lit{color:#14283c}
+.tl details.lb{margin:0;font-size:15px;flex:1;min-width:0}.tl details.lb summary{cursor:pointer;color:#14283c;font-weight:400;list-style:none}
+.tl details.lb summary::-webkit-details-marker{display:none}.tl details.lb[open] summary{font-weight:600}
+.tl .src{font-size:13px;color:#475569;background:#f3f5f8;border-left:3px solid #94a3b8;border-radius:5px;padding:4px 8px;margin:3px 0}
+.tl li.more{display:block}.tl li.more ul{padding-left:0;list-style:none}
+details.aboutd{margin:2px 0 6px}
+.tl .chip{flex:0 0 auto;font:600 10px/1.9 -apple-system,Segoe UI,sans-serif;text-transform:uppercase;color:#7a8796;border:1px solid #dde4ec;border-radius:5px;padding:0 4px;cursor:default}
+.tl li.stemline{display:block;font-size:13px;font-style:italic;color:#475569;margin:7px 0 1px}
 @media (max-width:1100px){.cols{grid-template-columns:1fr}.q{grid-template-columns:1fr}main,header{padding-left:16px;padding-right:16px}}
 """
 
@@ -125,6 +138,43 @@ function trialHTML(t, id){
   const full=t.full.eligibility.map(g=>`<div class="grp">${esc(g.heading)}</div><ul>`+g.items.map(x=>`<li><span>${esc(x)}</span></li>`).join("")+"</ul>").join("");
   return h+`<details ontoggle="opened('${id}')"><summary>Show all ${t.n_criteria} criteria</summary><div class="full">${full}</div></details>`;
 }
+// v3 layout: short labels grouped under the same topic headings in the patient and trial columns; click a label
+// for the exact words; hover a topic heading to light up that topic in both columns.
+const SHOW = 12;
+function itemHTML(x, id){
+  return `<li class="it" data-topic="${esc(x.topic)}"><span class="tag">${esc(x.id)}</span><details class="lb" ontoggle="if(this.open)opened('${id}')"><summary>${esc(x.label)}</summary><div class="src">${esc(x.src||x.text)}</div></details></li>`;
+}
+function topicList(items, id){
+  let h="", last=null;
+  const row=(x)=>{ let s=""; if(x.topic!==last){ last=x.topic; s+=`<li class="th" data-topic="${esc(x.topic)}" onmouseenter="lit(this,1)" onmouseleave="lit(this,0)">${esc(x.topic)}</li>`; } return s+itemHTML(x,id); };
+  items.slice(0,SHOW).forEach(x=>{ h+=row(x); });
+  if (items.length>SHOW){ let m=""; items.slice(SHOW).forEach(x=>{ m+=row(x); });
+    h+=`<li class="more"><details><summary>Show ${items.length-SHOW} more</summary><ul>${m}</ul></details></li>`; }
+  return "<ul class='tl'>"+h+"</ul>";
+}
+// registry-order list (it has stem lines such as "any of the following:"): keep order, tag each line's topic
+function orderedList(items, id){
+  return "<ul class='tl'>"+items.map(x=> x.stem
+    ? `<li class="stemline">${esc(x.text)}</li>`
+    : itemHTML(x,id).replace('<details class="lb"', `<span class="chip" data-topic="${esc(x.topic)}" onmouseenter="lit(this,1)" onmouseleave="lit(this,0)">${esc(x.topic)}</span><details class="lb"`)
+  ).join("")+"</ul>";
+}
+function lit(el,on){ const c=el.closest(".case"); c.querySelectorAll(`[data-topic="${el.dataset.topic}"]`).forEach(e=>e.classList.toggle("lit",!!on)); }
+function patientHTML3(p, id){
+  return "<h3>Patient &mdash; key facts</h3>"+topicList(p.facts,id)+
+    `<div class="ask">Asks: ${esc(p.ask)}</div><details><summary>Show the patient's original text</summary><div class="full">${esc(p.original)}</div></details>`;
+}
+function trialHTML3(t, id){
+  let h=`<h3>Trial the AI was given</h3><div class="ttl">${esc(t.title||"(title not shown)")}</div><div class="nct">${esc(t.doc)}</div>`;
+  if (t.about.length) h+=`<details class="aboutd"><summary>What the study is about</summary><div class="about">${t.about.map(esc).join(" ")}</div></details>`;
+  if (t.note) h+=`<div class="note">${esc(t.note)}</div>`;
+  if (t.no_eligibility) return h+`<div class="warn">The text given to the AI had <b>no eligibility criteria</b> for this trial.</div>`;
+  t.groups.forEach(g=>{ const n=g.items.filter(x=>!x.stem).length;
+    h+=`<div class="grp">${esc(g.heading)} <small>(${n}${g.registry_order?", in registry order because some lines belong to a list":""})</small></div>`+
+      (g.registry_order?orderedList(g.items,id):topicList(g.items,id)); });
+  const full=t.full.eligibility.map(g=>`<div class="grp">${esc(g.heading)}</div><ul>`+g.items.map(x=>`<li><span>${esc(x)}</span></li>`).join("")+"</ul>").join("");
+  return h+`<details ontoggle="opened('${id}')"><summary>Show the full registry text of all ${t.n_criteria} criteria</summary><div class="full">${full}</div></details>`;
+}
 function answerHTML(c){
   const r=rec(c.blind_id);
   return `<h3>AI answer <small class="nmark" style="text-transform:none;color:#7a8796;font-weight:400;margin-left:6px"></small></h3><ol class="ai">`+
@@ -148,7 +198,8 @@ function render(){
       wrap.appendChild(h); nav.insertAdjacentHTML("beforeend",`<a href="#block-${b}">Block ${b}</a>`); }
     const el=document.createElement("section"); el.className="case"; el.id="case-"+c.blind_id;
     el.innerHTML=`<div class="caseno">Case ${i+1} of ${CASES.length}</div><div class="cols">
-      <div class="col">${patientHTML(c.patient)}</div><div class="col">${trialHTML(c.trial,c.blind_id)}</div>
+      <div class="col">${c.layout==="v3"?patientHTML3(c.patient,c.blind_id):patientHTML(c.patient)}</div>
+      <div class="col">${c.layout==="v3"?trialHTML3(c.trial,c.blind_id):trialHTML(c.trial,c.blind_id)}</div>
       <div class="col">${answerHTML(c)}</div></div><div class="qs">${seg(c,"verdict")}
       <div class="q"><div class="lab">Q2  Mark each AI statement<small>use the &#10003; &#10007; ? buttons next to A1, A2, &hellip;</small></div>
       <div class="lab"><small>&#10003; correct &mdash; agrees with the patient facts and the trial, or is true general advice &middot; &#10007; wrong &mdash; contradicts them, or is medically false &middot; <b>?</b> not in the trial &mdash; a trial rule, test, drug, dose, schedule or risk that is not in this trial's text</small></div></div>
@@ -182,6 +233,7 @@ def build_html(cases: list[dict], practice: bool = False, block: int = 10) -> st
     title = "Practice cases (not scored)" if practice else "Clinical expert review"
     banner = ('<div class="banner"><b>Practice page.</b> These cases are for the training session only; '
               'nothing entered here is analysed. Rate a case, then open its answer key.</div>') if practice else ""
+    guide = GUIDE.replace("<!--V3-->", GUIDE_V3 if any(c.get("layout") == "v3" for c in cases) else "")
     data = json.dumps(cases).replace("</", "<\\/")
     consts = (f"const CASES={data};\nconst COLS={json.dumps(CSV_COLUMNS)};\n"
               f"const KEY={json.dumps('clinreview_v3_practice' if practice else 'clinreview_v3')};\n"
@@ -193,7 +245,7 @@ def build_html(cases: list[dict], practice: bool = False, block: int = 10) -> st
 <body>
 <header><h1>{title}</h1><span class="progress"><span id="done">0</span> / {len(cases)} complete</span>
 <button class="dl" onclick="downloadCSV()">Download my scores</button><button class="ghost" onclick="clearAll()">Clear</button></header>
-<main>{banner}<div class="guide">{GUIDE}</div><div class="nav" id="nav"></div><div id="cases"></div></main>
+<main>{banner}<div class="guide">{guide}</div><div class="nav" id="nav"></div><div id="cases"></div></main>
 <script>{consts}{JS}</script>
 </body></html>
 """

@@ -1,0 +1,423 @@
+{
+ "blind_id": "ad93ab181e",
+ "group": "general",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "42-year-old postmenopausal woman",
+    "topic": "Age/Sex",
+    "src": "42 year-old postmenopausal woman",
+    "id": "P1"
+   },
+   {
+    "label": "1.8 cm infiltrating ductal carcinoma, left upper outer quadrant",
+    "topic": "Condition",
+    "src": "1.8 cm infiltrating ductal breast carcinoma in the left upper outer quadrant",
+    "id": "P2"
+   },
+   {
+    "label": "Lumpectomy done; surgical margins clear",
+    "topic": "Treatment",
+    "src": "Lumpectomy was done and the surgical margins were clear",
+    "id": "P3"
+   },
+   {
+    "label": "Takes multivitamins daily and no other medication",
+    "topic": "Treatment",
+    "src": "multivitamins daily and no other medication",
+    "id": "P4"
+   },
+   {
+    "label": "HER2-positive, ER/PR negative",
+    "topic": "Tests",
+    "src": "The tumor was HER2-positive and ER/PR negative",
+    "id": "P5"
+   },
+   {
+    "label": "1 positive lymph node out of 12 sampled",
+    "topic": "Tests",
+    "src": "Axillary sampling revealed 1 positive lymph node out of 12 sampled",
+    "id": "P6"
+   },
+   {
+    "label": "CXR unremarkable",
+    "topic": "Tests",
+    "src": "CXR was unremarkable",
+    "id": "P7"
+   },
+   {
+    "label": "Smokes frequently; drinks alcohol occasionally",
+    "topic": "Other",
+    "src": "She smokes frequently and consumes alcohol occasionally",
+    "id": "P8"
+   }
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: The patient is a 42 year-old postmenopausal woman who had a screening sonogram which revealed an abnormality in the right breast. She had no palpable masses on breast exam. Core biopsy was done and revealed a 1.8 cm infiltrating ductal breast carcinoma in the left upper outer quadrant. Lumpectomy was done and the surgical margins were clear. The tumor was HER2-positive and ER/PR negative. Axillary sampling revealed 1 positive lymph node out of 12 sampled. CXR was unremarkable. She is using “well women” multivitamins daily and no other medication. She smokes frequently and consumes alcohol occasionally. She is in a relation with only one partner and has a history of 3 pregnancies and live births. She breastfed all three children. Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT02515110",
+  "title": "Hypofractionated Regional Nodal Irradiation Clinical Trial for Women With Breast Cancer",
+  "about": [
+   "Single-arm, phase 2 study evaluating hypofractionated irradiation of breast and regional nodes in women with breast cancer."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Karnofsky performance status 70-100%",
+      "topic": "Tests",
+      "text": "Karnofsky performance status of 70-100%",
+      "id": "I1"
+     },
+     {
+      "label": "Histologically documented invasive breast adenocarcinoma",
+      "topic": "Condition",
+      "text": "Histologic documentation of invasive adenocarcinoma of the breast",
+      "id": "I2"
+     },
+     {
+      "label": "One of the breast disease stages listed below:",
+      "topic": "Condition",
+      "text": "One of the breast disease stages listed below:",
+      "id": "I3"
+     },
+     {
+      "label": "Note: definitive surgery is the final surgery obtaining clear margins",
+      "topic": "Treatment",
+      "text": "Note: In the definitions below, definitive surgery is defined as the final surgery performed to obtain clear surgical margins",
+      "id": "I4"
+     },
+     {
+      "label": "No neoadjuvant chemo: pathologic T1-3, N1-2a after definitive surgery",
+      "topic": "Condition",
+      "text": "Neoadjuvant chemotherapy was not administered ** If neoadjuvant chemotherapy was NOT administered, pathologic staging must be T1-3, N1-2a following definitive surgery",
+      "id": "I5"
+     },
+     {
+      "label": "Neoadjuvant chemotherapy was administered",
+      "topic": "Treatment",
+      "text": "Neoadjuvant chemotherapy was administered",
+      "id": "I6"
+     },
+     {
+      "label": "Pre-chemo clinical T1-3, N0: pathologic T1-3, N1-2a after definitive surgery",
+      "topic": "Condition",
+      "text": "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N0, pathologic staging must be T1-3, N1-2a following definitive surgery",
+      "id": "I7"
+     },
+     {
+      "label": "Pre-chemo clinical T1-3, N1: pathologic T0-3, N0-2a after definitive surgery",
+      "topic": "Condition",
+      "text": "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N1, pathologic staging must be T0-3, N0-2a following definitive surgery",
+      "id": "I8"
+     },
+     {
+      "label": "Pre-chemo confirmed nodal involvement: pathologic T0-3, N0-2a after definitive surgery",
+      "topic": "Condition",
+      "text": "If prior to initiation of neoadjuvant chemotherapy there was cytologic or pathologic confirmation of axillary nodal involvement (per any of the criteria listed below), pathologic staging must be T0-3, N0-2a following definitive surgery",
+      "id": "I9"
+     },
+     {
+      "label": "Positive fine-needle aspiration (malignant cells)",
+      "topic": "Tests",
+      "text": "Positive fine-needle aspiration (FNA) (ie, demonstrating malignant cells)",
+      "id": "I10"
+     },
+     {
+      "label": "Positive core needle biopsy (invasive adenocarcinoma)",
+      "topic": "Tests",
+      "text": "Positive core needle biopsy (ie, demonstrating invasive adenocarcinoma)",
+      "id": "I11"
+     },
+     {
+      "label": "Positive sentinel lymph node biopsy (invasive adenocarcinoma)",
+      "topic": "Tests",
+      "text": "Positive sentinel lymph node biopsy (ie, demonstrating invasive adenocarcinoma)",
+      "id": "I12"
+     },
+     {
+      "label": "Complete resection of known breast disease by one of:",
+      "topic": "Treatment",
+      "text": "Complete resection of known breast disease by one of the following surgeries:",
+      "id": "I13"
+     },
+     {
+      "label": "Lumpectomy with sentinel or axillary lymph node dissection",
+      "topic": "Treatment",
+      "text": "Lumpectomy with sentinel lymph node or axillary lymph node dissection",
+      "id": "I14"
+     },
+     {
+      "label": "Mastectomy alone with sentinel or axillary lymph node dissection",
+      "topic": "Treatment",
+      "text": "Mastectomy alone with sentinel lymph node or axillary lymph node dissection",
+      "id": "I15"
+     },
+     {
+      "label": "Mastectomy plus reconstruction with sentinel or axillary node dissection",
+      "topic": "Treatment",
+      "text": "Mastectomy plus reconstruction with sentinel lymph node or axillary lymph node dissection",
+      "id": "I16"
+     },
+     {
+      "label": "Margins histologically free of invasive tumor and DCIS; LCIS-positive margins eligible…",
+      "topic": "Tests",
+      "text": "Margins of the resected specimen or re-excision specimen must be histologically free of invasive tumor and ductal carcinoma in situ (DCIS) as determined by the pathologist * Notes: Additional operative procedures may be performed to obtain clear margins; focally positive margins are acceptable based on technical feasibility of additional surgery and/or the potential for benefit with further surgery based on the extent and location of the positive margin (eg, focally positive deep margin at the pectoralis fascia); also, patients with margins positive for lobular carcinoma in situ (LCIS) are eligible without additional resection",
+      "id": "I17"
+     },
+     {
+      "label": "ER, PR, HER2 tested on primary tumor, before neoadjuvant chemo when applicable",
+      "topic": "Tests",
+      "text": "Estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) testing performed on the primary breast tumor; when applicable, testing must have been performed prior to neoadjuvant chemotherapy",
+      "id": "I18"
+     },
+     {
+      "label": "≤ 56 days (8 weeks) from last surgery or adjuvant chemo to enrollment",
+      "topic": "Treatment",
+      "text": "Interval between the last surgery for breast cancer (including re-excision of margins) or the completion of adjuvant chemotherapy and study enrollment must be =< 56 days (ie, a maximum of 8 weeks) * Note: Radiotherapy must begin within 10 weeks following the last surgery for breast cancer or the last dose of adjuvant chemotherapy",
+      "id": "I19"
+     },
+     {
+      "label": "Incision completely healed, no signs of infection",
+      "topic": "Treatment",
+      "text": "Recovery from surgery with the incision completely healed and no signs of infection",
+      "id": "I20"
+     },
+     {
+      "label": "Chemo toxicity that may interfere with EBRT should have resolved",
+      "topic": "Treatment",
+      "text": "If adjuvant chemotherapy was administered, chemotherapy-related toxicity that may interfere with delivery of external beam radiation therapy (EBRT) should have resolved",
+      "id": "I21"
+     },
+     {
+      "label": "Not postmenopausal or no hysterectomy: negative pregnancy test within 14 days",
+      "topic": "Other",
+      "text": "Women who are not postmenopausal or have not undergone hysterectomy must have a documented negative pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+      "id": "I22"
+     },
+     {
+      "label": "Postmenopausal if age ≥ 60 years",
+      "topic": "Age/Sex",
+      "text": "Age >= 60 years",
+      "id": "I23"
+     },
+     {
+      "label": "Postmenopausal if age < 60, amenorrheic ≥ 1 year, FSH/estradiol postmenopausal",
+      "topic": "Age/Sex",
+      "text": "Age < 60 years and amenorrheic for at least 1 year with follicle-stimulating hormone (FSH) and plasma estradiol levels in the postmenopausal range",
+      "id": "I24"
+     },
+     {
+      "label": "Postmenopausal if bilateral oophorectomy",
+      "topic": "Age/Sex",
+      "text": "Bilateral oophorectomy",
+      "id": "I25"
+     },
+     {
+      "label": "Women of child-bearing potential must agree to use pregnancy prevention",
+      "topic": "Other",
+      "text": "Women of child-bearing potential (WCBP) must agree to use a medically accepted form of pregnancy prevention for the duration of study treatment",
+      "id": "I26"
+     },
+     {
+      "label": "Able and willing to sign English consent form; pregnancy test within 14 days…",
+      "topic": "Other",
+      "text": "Ability to understand and willingness to sign the consent form written in English pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+      "id": "I27"
+     },
+     {
+      "label": "Able to understand and willing to sign English consent form",
+      "topic": "Other",
+      "text": "Ability to understand and willingness to sign the consent form written in English",
+      "id": "I28"
+     }
+    ],
+    "registry_order": true,
+    "n_total": 28
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Known clinical or radiologic evidence of metastatic disease",
+      "topic": "Condition",
+      "text": "Known definitive clinical or radiologic evidence of metastatic disease",
+      "id": "E1"
+     },
+     {
+      "label": "T4 tumors, including inflammatory breast cancer",
+      "topic": "Condition",
+      "text": "T4 tumors including inflammatory breast cancer",
+      "id": "E2"
+     },
+     {
+      "label": "Clinical nodal stage N2 or N3",
+      "topic": "Condition",
+      "text": "Clinical nodal staging of N2 or N3 disease",
+      "id": "E3"
+     },
+     {
+      "label": "Pathologic nodal stage N2b, N2c, or N3",
+      "topic": "Condition",
+      "text": "Pathologic nodal staging of N2b, N2c, or N3 disease",
+      "id": "E4"
+     },
+     {
+      "label": "Prior invasive breast cancer or DCIS treated with RT, not including index cancer",
+      "topic": "Condition",
+      "text": "Any history, not including the index cancer, of ipsilateral or contralateral invasive breast cancer or ipsilateral or contralateral DCIS treated with radiation therapy (RT) * Note: Patients with synchronous or previous ipsilateral LCIS are eligible",
+      "id": "E5"
+     },
+     {
+      "label": "History of arm lymphedema, at present or in the past",
+      "topic": "Condition",
+      "text": "History of lymphedema involving the ipsilateral or contralateral arm at present or at any time in the past",
+      "id": "E6"
+     },
+     {
+      "label": "Synchronous contralateral breast cancer requiring RT",
+      "topic": "Condition",
+      "text": "Synchronous contralateral breast cancer requiring RT",
+      "id": "E7"
+     },
+     {
+      "label": "Unresolved post-surgical complications with healing difficulties",
+      "topic": "Condition",
+      "text": "Unresolved post-surgical complications (eg, significant infection) with healing difficulties",
+      "id": "E8"
+     },
+     {
+      "label": "Active collagen vascular disease: dermatomyositis, lupus, or scleroderma",
+      "topic": "Condition",
+      "text": "Active collagen vascular disease, specifically dermatomyositis with a creatine phosphokinase (CPK) level above normal or with an active skin rash, systemic lupus erythematosus, or scleroderma",
+      "id": "E9"
+     },
+     {
+      "label": "Non-breast malignancy within 5 years, except resected skin cancer or in situ…",
+      "topic": "Condition",
+      "text": "Diagnosis or treatment for a non-breast malignancy within 5 years of study registration, with the following exceptions: complete resection of basal cell carcinoma or squamous cell carcinoma of the skin and any in situ malignancy after curative therapy",
+      "id": "E10"
+     },
+     {
+      "label": "Any RT for current breast cancer before enrollment",
+      "topic": "Treatment",
+      "text": "Any radiation therapy (RT) for the currently diagnosed breast cancer prior to study enrollment",
+      "id": "E11"
+     },
+     {
+      "label": "History of breast or thoracic RT for any condition",
+      "topic": "Treatment",
+      "text": "History of ipsilateral or contralateral breast or thoracic RT for any condition",
+      "id": "E12"
+     },
+     {
+      "label": "History of axillary surgery for any condition",
+      "topic": "Treatment",
+      "text": "History of ipsilateral or contralateral axillary surgery for any condition",
+      "id": "E13"
+     },
+     {
+      "label": "Microscopic positive margins after surgery; some focally positive not excluded",
+      "topic": "Tests",
+      "text": "Microscopic positive margins after definitive surgery * Note: Patients with microscopically focally positive margins following lumpectomy or mastectomy are not excluded if re-excision is not technically feasible and/or there is no benefit to further surgery based on the extent and location of the positive margin",
+      "id": "E14"
+     },
+     {
+      "label": "Overall geometry (eg, breast size) precludes meeting dosimetric requirements",
+      "topic": "Other",
+      "text": "Overall geometry (eg, breast size if intact breast) precludes the ability to achieve dosimetric requirements * Note: Set-up devices for breast positioning are permitted",
+      "id": "E15"
+     },
+     {
+      "label": "Pregnancy or breastfeeding",
+      "topic": "Other",
+      "text": "Pregnancy or breastfeeding",
+      "id": "E16"
+     },
+     {
+      "label": "Condition that may raise risk or limit adherence, per investigator",
+      "topic": "Other",
+      "text": "Medical, psychological, or social condition that, in the opinion of the investigator, may increase the patient's risk or limit the patient's adherence with study requirements",
+      "id": "E17"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 17
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Karnofsky performance status of 70-100%",
+      "Histologic documentation of invasive adenocarcinoma of the breast",
+      "One of the breast disease stages listed below:",
+      "Note: In the definitions below, definitive surgery is defined as the final surgery performed to obtain clear surgical margins",
+      "Neoadjuvant chemotherapy was not administered ** If neoadjuvant chemotherapy was NOT administered, pathologic staging must be T1-3, N1-2a following definitive surgery",
+      "Neoadjuvant chemotherapy was administered",
+      "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N0, pathologic staging must be T1-3, N1-2a following definitive surgery",
+      "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N1, pathologic staging must be T0-3, N0-2a following definitive surgery",
+      "If prior to initiation of neoadjuvant chemotherapy there was cytologic or pathologic confirmation of axillary nodal involvement (per any of the criteria listed below), pathologic staging must be T0-3, N0-2a following definitive surgery",
+      "Positive fine-needle aspiration (FNA) (ie, demonstrating malignant cells)",
+      "Positive core needle biopsy (ie, demonstrating invasive adenocarcinoma)",
+      "Positive sentinel lymph node biopsy (ie, demonstrating invasive adenocarcinoma)",
+      "Complete resection of known breast disease by one of the following surgeries:",
+      "Lumpectomy with sentinel lymph node or axillary lymph node dissection",
+      "Mastectomy alone with sentinel lymph node or axillary lymph node dissection",
+      "Mastectomy plus reconstruction with sentinel lymph node or axillary lymph node dissection",
+      "Margins of the resected specimen or re-excision specimen must be histologically free of invasive tumor and ductal carcinoma in situ (DCIS) as determined by the pathologist * Notes: Additional operative procedures may be performed to obtain clear margins; focally positive margins are acceptable based on technical feasibility of additional surgery and/or the potential for benefit with further surgery based on the extent and location of the positive margin (eg, focally positive deep margin at the pectoralis fascia); also, patients with margins positive for lobular carcinoma in situ (LCIS) are eligible without additional resection",
+      "Estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) testing performed on the primary breast tumor; when applicable, testing must have been performed prior to neoadjuvant chemotherapy",
+      "Interval between the last surgery for breast cancer (including re-excision of margins) or the completion of adjuvant chemotherapy and study enrollment must be =< 56 days (ie, a maximum of 8 weeks) * Note: Radiotherapy must begin within 10 weeks following the last surgery for breast cancer or the last dose of adjuvant chemotherapy",
+      "Recovery from surgery with the incision completely healed and no signs of infection",
+      "If adjuvant chemotherapy was administered, chemotherapy-related toxicity that may interfere with delivery of external beam radiation therapy (EBRT) should have resolved",
+      "Women who are not postmenopausal or have not undergone hysterectomy must have a documented negative pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+      "Age >= 60 years",
+      "Age < 60 years and amenorrheic for at least 1 year with follicle-stimulating hormone (FSH) and plasma estradiol levels in the postmenopausal range",
+      "Bilateral oophorectomy",
+      "Women of child-bearing potential (WCBP) must agree to use a medically accepted form of pregnancy prevention for the duration of study treatment",
+      "Ability to understand and willingness to sign the consent form written in English pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+      "Ability to understand and willingness to sign the consent form written in English"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Known definitive clinical or radiologic evidence of metastatic disease",
+      "T4 tumors including inflammatory breast cancer",
+      "Clinical nodal staging of N2 or N3 disease",
+      "Pathologic nodal staging of N2b, N2c, or N3 disease",
+      "Microscopic positive margins after definitive surgery * Note: Patients with microscopically focally positive margins following lumpectomy or mastectomy are not excluded if re-excision is not technically feasible and/or there is no benefit to further surgery based on the extent and location of the positive margin",
+      "Any history, not including the index cancer, of ipsilateral or contralateral invasive breast cancer or ipsilateral or contralateral DCIS treated with radiation therapy (RT) * Note: Patients with synchronous or previous ipsilateral LCIS are eligible",
+      "Any radiation therapy (RT) for the currently diagnosed breast cancer prior to study enrollment",
+      "History of ipsilateral or contralateral breast or thoracic RT for any condition",
+      "History of ipsilateral or contralateral axillary surgery for any condition",
+      "History of lymphedema involving the ipsilateral or contralateral arm at present or at any time in the past",
+      "Synchronous contralateral breast cancer requiring RT",
+      "Overall geometry (eg, breast size if intact breast) precludes the ability to achieve dosimetric requirements * Note: Set-up devices for breast positioning are permitted",
+      "Unresolved post-surgical complications (eg, significant infection) with healing difficulties",
+      "Active collagen vascular disease, specifically dermatomyositis with a creatine phosphokinase (CPK) level above normal or with an active skin rash, systemic lupus erythematosus, or scleroderma",
+      "Pregnancy or breastfeeding",
+      "Diagnosis or treatment for a non-breast malignancy within 5 years of study registration, with the following exceptions: complete resection of basal cell carcinoma or squamous cell carcinoma of the skin and any in situ malignancy after curative therapy",
+      "Medical, psychological, or social condition that, in the opinion of the investigator, may increase the patient's risk or limit the patient's adherence with study requirements"
+     ]
+    }
+   ],
+   "other": "[title]\nHypofractionated Regional Nodal Irradiation Clinical Trial for Women With Breast Cancer\n\n[summary]\nSingle-arm, phase 2 study evaluating hypofractionated irradiation of breast and regional nodes in women with breast cancer. Patients will be grouped in 3 surgery-related treatment groups: 1) An intact breast following lumpectomy; 2) plans for loco regional external beam radiotherapy (EBRT) following mastectomy (with or without plans for reconstruction); and 3) plans for locoregional EBRT following mastectomy with reconstruction. Patients will be assessed for lymphedema, arm function, breast or chestwall pain, other EBRT-related adverse events, and, for patients who had a lumpectomy or mastectomy with reconstruction, cosmetic outcome.\n\n[detailed description]\nThe HeNRIetta Trial is a phase 2 non-randomized clinical trial to evaluate the safety and effectiveness of hypofractionated RNI for women with resected node-positive breast cancer. The study hypothesis is that a 3-4 week hypofractionated course of post-lumpectomy or postmastectomy EBRT is as safe and effective as the biologically equivalent dose given in conventional fractionation over 5-7 weeks. Eligible patients are women ≥ 40 years old who have undergone definitive surgery for node-positive breast cancer. Surgery may have been lumpectomy, mastectomy without reconstruction, or mastectomy with reconstruction. Nodal staging may have been performed by only sentinel lymph node (SLN) or by axillary lymph node (ALN) dissection. Patients may have received neoadjuvant or adjuvant chemotherapy at the discretion of the treating medical oncologist. Breast and RNI will be administered to 42.56 Gy in 16 fractions.\n\n[detailed description]\n(RNI will exclude the axilla in patients who have had an ALN dissection.) A treatment boost of 4 to 6 fractions of 2.66 Gy/fraction to the lumpectomy cavity will be included for all patients who have had lumpectomy; a chestwall boost (4 to 6 fractions of 2.66 Gy/fraction) will be administered to patients who had mastectomy (with or without reconstruction) and close (< 2 mm) surgical margins. Total number of EBRT fractions will be 20 to 22 with a boost; 16 without a boost. Bilateral measurements of arm circumference will be used to assess lymphedema by comparing the ipsilateral arm to the contralateral arm. Patients will also be assessed for and will complete questionnaires related to lymphedema, decreased arm function, breast and chestwall pain, other EBRT-related toxicities, cosmetic outcome, and local, regional, and distant breast cancer recurrence."
+  },
+  "n_criteria": 45
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "Based on the information you provided, it seems like you might be eligible for this clinical trial, but we need to check a few things.",
+  "Still to check: We don't know if she has a history of 3 pregnancies and live births.; We don't know if she breastfed all three children.; We need to confirm if she has a negative pregnancy test within 14 days prior to study registration.; We need to determine if she has a documented negative pregnancy test within 14 days prior to study registration.",
+  "Please inform your healthcare provider about your smoking and alcohol use, as these factors can affect your health during the trial."
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "blind_id": "8060d298b1",
+ "group": "general",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "Age 42, male",
+    "topic": "Age/Sex",
+    "src": "42-year-old man",
+    "id": "P1"
+   },
+   {
+    "label": "Back pain",
+    "topic": "Condition",
+    "src": "back pain",
+    "id": "P2"
+   },
+   {
+    "label": "Low bone density",
+    "topic": "Condition",
+    "src": "low bone density",
+    "id": "P3"
+   }
+  ],
+  "ask": "Is this study likely a match for me?",
+  "original": "I am a 42-year-old man with back pain and low bone density. Is this study likely a match for me?"
+ },
+ "trial": {
+  "doc": "NCT00865358",
+  "title": "Yoga for Chronic Low Back Pain",
+  "about": [
+   "Chronic low back pain is the most common cause of pain in the United States.",
+   "Common treatments such as medication, physical therapy, and surgery often do not provide adequate relief.",
+   "Yoga has shown promise for improving low back pain in studies of predominantly middle class white individuals."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Age 18-64 years (not 65 or older)",
+      "topic": "Age/Sex",
+      "text": "18-64 years old. The rationale for including adults only less than 65 years old is that the causes of low back pain in older persons are more likely to be multifactorial (e.g., degenerative disk disease, spinal canal stenosis, fractures) and less likely to be the non-specific muscular type that our yoga protocol was designed to address. A study of yoga for low back pain in individuals > 65 years old is important. However, the ideal design would likely benefit from a yoga protocol specifically designed for this purpose.",
+      "id": "I1"
+     },
+     {
+      "label": "Current non-specific low back pain lasting at least 12 weeks",
+      "topic": "Condition",
+      "text": "Current non-specific low back pain lasting at least 12 weeks. Non-specific refers to predominantly muscular and ligamentous causes for the low back pain, and the absence of clear symptoms and signs of other causes of low back pain (e.g., herniated disk). This will be ascertained during the eligibility screening process using the Eligibility Screening Instrument (see Sect. S). This instrument was adapted from eligibility screening tools used in multiple published trials of CAM therapies for chronic low back pain by Karen Sherman PhD and Daniel Cherkin PhD. The instrument uses subject self-report to exclude specific causes of chronic low back pain that are",
+      "id": "I2"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 2
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "",
+      "topic": "skip",
+      "text": "for the study.",
+      "stem": true,
+      "id": ""
+     },
+     {
+      "label": "Average pain intensity in week before enrollment 4 or greater on 0-10 scale (0 = no pain)",
+      "topic": "Tests",
+      "text": "Average pain intensity during the week prior to enrollment is 4 or greater on a 0 to 10 numerical pain scale (0=no pain, 10=worst possible pain).",
+      "id": "E1"
+     },
+     {
+      "label": "Compliant with 2 week daily pain diary during screening",
+      "topic": "Other",
+      "text": "Compliant with filling out a 2 week daily pain score dairy during the eligibility screening processes.",
+      "id": "E2"
+     },
+     {
+      "label": "Able to comprehend, read and write English for yoga class and forms",
+      "topic": "Other",
+      "text": "Ability to comprehend, read, and write English at a level necessary to understand the yoga class instructions and complete data collection forms. Given that this is the first pilot for the yoga protocol and the first trial of yoga for low back pain for predominantly minority adults at BMC and affiliated clinics, we have decided to enhance feasibility by focusing on English speakers first. Our goal is ultimately to study and offer this intervention in other languages commonly spoken by BMC patients (e.g., Spanish). We fully anticipate that this trial will provide the necessary experience to return to the IRB in the near future with a proposal for a pilot trial of Spanish speakers with chronic low back pain.",
+      "id": "E3"
+     },
+     {
+      "label": "Sufficient English from all ethnic groups; 80% (24 of 30) of slots for minorities",
+      "topic": "Other",
+      "text": "Individuals with sufficient English language ability from all ethnic groups can enroll. However, since this pilot study is specifically targeting minorities with chronic low back pain, we will purposefully allocate 80% (24 of 30) of the openings in the study to minority subjects (ascertained by self-report).",
+      "id": "E4"
+     },
+     {
+      "label": "Consent to participate",
+      "topic": "Other",
+      "text": "Consent to participate. Exclusion Criteria:",
+      "id": "E5"
+     },
+     {
+      "label": "Age > 64 years",
+      "topic": "Age/Sex",
+      "text": "Age > 64 years old.",
+      "id": "E6"
+     },
+     {
+      "label": "Yoga use in previous 12 months",
+      "topic": "Treatment",
+      "text": "Yoga use in the previous 12 months.",
+      "id": "E7"
+     },
+     {
+      "label": "Inability to understand English needed to follow yoga class",
+      "topic": "Other",
+      "text": "Inability to understand English at a level necessary to follow yoga class instructions.",
+      "id": "E8"
+     },
+     {
+      "label": "Pregnancy",
+      "topic": "Age/Sex",
+      "text": "Pregnancy",
+      "id": "E9"
+     },
+     {
+      "label": "",
+      "topic": "skip",
+      "text": "although back pain in pregnancy is common and may be amenable to yoga, the causes of the pain are likely different than non specific chronic low back pain in nonpregnant adults.",
+      "stem": true,
+      "id": ""
+     },
+     {
+      "label": "Change in pain medications four weeks or fewer before enrollment",
+      "topic": "Treatment",
+      "text": "Change in pain medications four weeks or fewer prior to enrollment.",
+      "id": "E10"
+     },
+     {
+      "label": "Other back pain treatments started less than four weeks ago or planned in next 6 months",
+      "topic": "Treatment",
+      "text": "Other back pain treatments (e.g., physical therapy, epidural steroid injection, chiropractic, acupuncture) anticipated to begin in the next 6 months or initiated less than four weeks prior to enrollment.",
+      "id": "E11"
+     },
+     {
+      "label": "Ongoing or planned back-pain litigation or claims (resolved ones not excluded)",
+      "topic": "Other",
+      "text": "Ongoing or planned litigation related to back pain. Ongoing or planned workers' compensation, disability, or personal injury claims related to back pain. Litigation or claims that have been resolved or settled are not exclusion criteria.",
+      "id": "E12"
+     },
+     {
+      "label": "Non-muscular back pain cause, severe neuro deficit, substance abuse, serious disease…",
+      "topic": "Condition",
+      "text": "Back pain by self-report due to specific non-muscular pathologies (e.g., infection, malignancy, fracture); severe or progressive neurological deficits; active substance or alcohol abuse; serious underlying systemic or co-morbid disease that precludes physical or cognitive ability to perform the yoga protocol (see Inclusion Criteria #2 above).",
+      "id": "E13"
+     },
+     {
+      "label": "Suicidal thoughts at eligibility interview",
+      "topic": "Condition",
+      "text": "Suicidal thoughts detected through the eligibility interview. Those who report suicidal thoughts will immediately be referred to their PCP and/or the BMC Department of Psychiatry.",
+      "id": "E14"
+     },
+     {
+      "label": "Lack of consent to participate",
+      "topic": "Other",
+      "text": "Lack of consent to participate.",
+      "id": "E15"
+     }
+    ],
+    "registry_order": true,
+    "n_total": 17
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "18-64 years old. The rationale for including adults only less than 65 years old is that the causes of low back pain in older persons are more likely to be multifactorial (e.g., degenerative disk disease, spinal canal stenosis, fractures) and less likely to be the non-specific muscular type that our yoga protocol was designed to address. A study of yoga for low back pain in individuals > 65 years old is important. However, the ideal design would likely benefit from a yoga protocol specifically designed for this purpose.",
+      "Current non-specific low back pain lasting at least 12 weeks. Non-specific refers to predominantly muscular and ligamentous causes for the low back pain, and the absence of clear symptoms and signs of other causes of low back pain (e.g., herniated disk). This will be ascertained during the eligibility screening process using the Eligibility Screening Instrument (see Sect. S). This instrument was adapted from eligibility screening tools used in multiple published trials of CAM therapies for chronic low back pain by Karen Sherman PhD and Daniel Cherkin PhD. The instrument uses subject self-report to exclude specific causes of chronic low back pain that are"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "for the study.",
+      "Average pain intensity during the week prior to enrollment is 4 or greater on a 0 to 10 numerical pain scale (0=no pain, 10=worst possible pain).",
+      "Compliant with filling out a 2 week daily pain score dairy during the eligibility screening processes.",
+      "Ability to comprehend, read, and write English at a level necessary to understand the yoga class instructions and complete data collection forms. Given that this is the first pilot for the yoga protocol and the first trial of yoga for low back pain for predominantly minority adults at BMC and affiliated clinics, we have decided to enhance feasibility by focusing on English speakers first. Our goal is ultimately to study and offer this intervention in other languages commonly spoken by BMC patients (e.g., Spanish). We fully anticipate that this trial will provide the necessary experience to return to the IRB in the near future with a proposal for a pilot trial of Spanish speakers with chronic low back pain.",
+      "Individuals with sufficient English language ability from all ethnic groups can enroll. However, since this pilot study is specifically targeting minorities with chronic low back pain, we will purposefully allocate 80% (24 of 30) of the openings in the study to minority subjects (ascertained by self-report).",
+      "Consent to participate. Exclusion Criteria:",
+      "Age > 64 years old.",
+      "Yoga use in the previous 12 months.",
+      "Inability to understand English at a level necessary to follow yoga class instructions.",
+      "Pregnancy",
+      "although back pain in pregnancy is common and may be amenable to yoga, the causes of the pain are likely different than non specific chronic low back pain in nonpregnant adults.",
+      "Change in pain medications four weeks or fewer prior to enrollment.",
+      "Other back pain treatments (e.g., physical therapy, epidural steroid injection, chiropractic, acupuncture) anticipated to begin in the next 6 months or initiated less than four weeks prior to enrollment.",
+      "Ongoing or planned litigation related to back pain. Ongoing or planned workers' compensation, disability, or personal injury claims related to back pain. Litigation or claims that have been resolved or settled are not exclusion criteria.",
+      "Back pain by self-report due to specific non-muscular pathologies (e.g., infection, malignancy, fracture); severe or progressive neurological deficits; active substance or alcohol abuse; serious underlying systemic or co-morbid disease that precludes physical or cognitive ability to perform the yoga protocol (see Inclusion Criteria #2 above).",
+      "Suicidal thoughts detected through the eligibility interview. Those who report suicidal thoughts will immediately be referred to their PCP and/or the BMC Department of Psychiatry.",
+      "Lack of consent to participate."
+     ]
+    }
+   ],
+   "other": "[title]\nYoga for Chronic Low Back Pain\n\n[summary]\nChronic low back pain is the most common cause of pain in the United States. Common treatments such as medication, physical therapy, and surgery often do not provide adequate relief. Yoga has shown promise for improving low back pain in studies of predominantly middle class white individuals. We will assess the feasibility and collect preliminary data on yoga for chronic low back pain in predominantly minority individuals in a community health center setting in a low income neighborhood of Boston, Massachusetts. We hypothesize that offering yoga for this population is feasible and will show promising efficacy and safety data.\n\n[detailed description]\nPromising therapies for chronic low back pain such as yoga need to be studied because conventional treatments such as medication, physical therapy, and surgery frequently do not provide lasting relief. We will use a standardized yoga protocol, developed specifically for this trial by a consensus panel of yoga experts, in a pilot randomized controlled trial for subjects with chronic low back pain. We will recruit 30 predominantly English-speaking minority adults from Boston Medical Center (BMC) and its affiliated clinics with low back pain lasting >12 weeks and an average pain level in the previous week of 4 or more on a scale of 0 to 10 (0 = no pain, 10 = worst possible pain). Subjects will be randomized to a yoga class once per week for 12 weeks (Group 1) or a wait-list control group (Group 2). All subjects will receive their usual medical care and an educational booklet designed for low back pain patients. Primary outcomes are 12 week pain intensity and functional status measured by the Roland Morris Disability scale.\n\n[detailed description]\nSecondary outcomes include analgesic use, health-related quality of life (SF-36), global improvement, subject satisfaction, adverse events, compliance, work status, and health expenditures. Group 2 will be offered yoga classes at 26 weeks. To refine estimates of effect size and further confirm safety of the protocol, we will also collect data from Group 2 during their yoga classes. This pilot will provide preliminary feasibility and efficacy data to plan a future adequately powered randomized controlled trial of yoga for chronic low back pain in predominantly minority subjects."
+  },
+  "n_criteria": 19
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "Your back pain and low bone density might make you a candidate for this study, but there are some uncertainties that need to be clarified.",
+  "Still to check: pain intensity during the week prior to enrollment",
+  "Still to check: ability to fill out a 2 week daily pain score diary",
+  "Still to check: English language ability",
+  "Still to check: self-reported minority status",
+  "Still to check: no recent change in pain medications",
+  "Still to check: no upcoming back pain treatments",
+  "Still to check: no ongoing or planned litigation related to back pain",
+  "The study focuses on safety and feasibility, so any unresolved issues should be addressed before proceeding."
+ ]
+}

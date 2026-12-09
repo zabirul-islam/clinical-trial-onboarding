@@ -1,0 +1,103 @@
+{
+ "fd2daddb9e": {
+  "patient": [
+   {
+    "label": "67-year-old man",
+    "topic": "Age/Sex",
+    "src": "67-year-old man"
+   },
+   {
+    "label": "Hepatocellular carcinoma caused by hepatitis C",
+    "topic": "Condition",
+    "src": "liver cancer (hepatocellular carcinoma) caused by hepatitis C"
+   },
+   {
+    "label": "Two liver tumours, 4 cm and 6 cm",
+    "topic": "Tests",
+    "src": "two tumours in my liver, 4 cm and 6 cm"
+   },
+   {
+    "label": "Nothing outside the liver on CT",
+    "topic": "Tests",
+    "src": "nothing outside the liver"
+   },
+   {
+    "label": "Works part time and looks after himself",
+    "topic": "Tests",
+    "src": "I work part time and look after myself"
+   },
+   {
+    "label": "Spleen a bit enlarged",
+    "topic": "Condition",
+    "src": "my spleen is a bit enlarged"
+   },
+   {
+    "label": "Radioactive liver-artery beads suggested",
+    "topic": "Treatment",
+    "src": "radioactive beads that are injected into the liver artery"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Age >= 18.",
+    "label": "Age ≥ 18",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Cancer visible in liver on CT,MR,US or PET scan.",
+    "label": "Cancer visible in liver on CT, MR, US or PET",
+    "topic": "Tests"
+   },
+   {
+    "text": "Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma.",
+    "label": "Primary liver cancer (HCC) or liver metastases from e.g. lung, breast (not limited to)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Life expectancy greater than 2 months",
+    "label": "Life expectancy greater than 2 months",
+    "topic": "Other"
+   },
+   {
+    "text": "Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.)",
+    "label": "ECOG 2 or better (ECOG 2 = self-care, up >50% of day, unable to work)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patients have tried and/or are aware of all FDA approved therapies for their condition.",
+    "label": "Has tried and/or is aware of all FDA approved therapies",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Vascular shunt that cannot be corrected.",
+    "label": "Vascular shunt that cannot be corrected",
+    "topic": "Condition"
+   },
+   {
+    "text": "Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body.",
+    "label": "Bulky cancer outside liver; liver cancer volume must exceed outside volume",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pregnancy",
+    "label": "Pregnancy",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Hematologic primary such as lymphoma, leukemia, myeloma.",
+    "label": "Hematologic primary cancer (lymphoma, leukemia, myeloma)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Body weight 300 lbs. and above",
+    "label": "Body weight 300 lbs. and above",
+    "topic": "Other"
+   },
+   {
+    "text": "Evidence of portal hypertension, splenomegaly or ascites.",
+    "label": "Evidence of portal hypertension, splenomegaly or ascites",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

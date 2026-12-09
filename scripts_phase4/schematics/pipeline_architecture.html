@@ -1,0 +1,112 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Fig. "Grounded clinical trial onboarding pipeline" (main.tex / main_npj.tex fig:pipeline).
+     Build: python3 ~/.claude/skills/paper-schematic/scripts/build.py scripts_phase4/schematics/pipeline_architecture.html --out outputs/paper_v2/figures/pipeline_architecture
+     2026-11-18 sketch theme (code-drawn vector; no generative image model). Content unchanged from the flat version:
+     same components, gate thresholds and labels. 183 mm = Nature double column (~692 px). -->
+<meta name="figure-size" content="183x107">
+<meta name="figure-theme" content="sketch">
+<!--PS:HEAD-->
+<style>
+  .a { position:absolute; display:flex; }
+  .stack { display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+  .lst { display:grid; grid-template-columns:auto 1fr; gap:3px 5px; align-items:center; font-size:var(--fs-s); }
+  .lst .icon svg { width:1.35em; height:1.35em; }
+  .ttl, .nw { white-space:nowrap; }
+</style>
+</head><body>
+<div class="fig">
+
+  <!-- LEFT: inputs -->
+  <div id="inputs" class="a panel p-orange col" style="left:6px;top:6px;width:150px;height:288px;gap:8px;justify-content:space-around">
+    <div class="ttl">Inputs</div>
+    <div id="q" class="card col" style="align-items:center;text-align:center;gap:2px">
+      <i data-icon="fluent-emoji-flat:person-raising-hand" class="icon xl"></i>
+      <div class="hand ink" style="font-weight:700">Patient question</div>
+      <div class="note">lay language</div>
+    </div>
+    <div id="corp" class="card col" style="align-items:center;text-align:center;gap:2px">
+      <i data-icon="fluent-emoji-flat:books" class="icon xl"></i>
+      <div class="hand ink" style="font-weight:700">Trial corpus</div>
+      <div class="note">ClinicalTrials.gov; TREC CT</div>
+    </div>
+  </div>
+
+  <!-- 1 Retrieve -->
+  <div id="ret" class="a panel p-blue row" style="left:166px;top:6px;width:520px;height:56px;gap:18px">
+    <div class="ttl" style="width:78px">1 · Retrieve</div>
+    <div id="bm" class="card row"><i data-icon="fluent-emoji-flat:magnifying-glass-tilted-left" class="icon lg"></i><span class="nw">BM25 full-text</span></div>
+    <div id="ce" class="card row"><i data-icon="fluent-emoji-flat:bar-chart" class="icon lg"></i><span class="nw">Cross-encoder rerank</span></div>
+  </div>
+
+  <!-- 2 Select -->
+  <div id="sel" class="a panel p-purple col" style="left:166px;top:72px;width:354px;height:98px;gap:5px">
+    <div class="row" style="gap:6px;align-items:center">
+      <div class="ttl">2 · Select</div>
+      <i data-icon="fluent-emoji-flat:balance-scale" class="icon lg"></i>
+      <span class="hand ink" style="font-weight:700">Trial-first single-context selector</span>
+      <span class="note">five-gate ensemble</span>
+    </div>
+    <div class="row" style="gap:5px;justify-content:center">
+      <span class="chip"><i>ρ</i> ≥ 1.35</span><span class="chip"><i>τ</i> ≥ 0.28</span>
+      <span class="chip"><i>μ</i> ≥ −4.5</span><span class="chip"><i>κ</i> ≤ 2</span>
+      <span class="chip">generic-flag off</span>
+    </div>
+    <div class="note" style="text-align:center">all gates pass: accept one dominant trial; otherwise abstain</div>
+  </div>
+
+  <!-- Abstain -->
+  <div id="abst" class="a panel p-grey col" style="left:532px;top:72px;width:154px;height:98px;gap:3px">
+    <div class="ttl">Abstain</div>
+    <div class="note">when no trial dominates</div>
+    <div class="row" style="gap:6px;align-items:center">
+      <i data-icon="fluent-emoji-flat:red-question-mark" class="icon xl"></i>
+      <span>clarification prompt: study title or NCT number</span>
+    </div>
+  </div>
+
+  <!-- 3 Ground -->
+  <div id="gnd" class="a panel p-teal col" style="left:166px;top:180px;width:354px;height:114px;gap:6px">
+    <div class="ttl">3 · Ground</div>
+    <div id="ev" class="card tint row" style="gap:8px;align-items:center;justify-content:center">
+      <i data-icon="fluent-emoji-flat:page-with-curl" class="icon xl"></i>
+      <div><span class="hand ink" style="font-weight:700">Single-trial evidence <i>E</i><sup>*</sup></span><br><span class="note">selected trial only</span></div>
+    </div>
+    <div class="row" style="gap:5px;justify-content:center;flex-wrap:wrap;margin-top:auto">
+      <span class="pill">each field cites a passage of <i>E</i><sup>*</sup></span>
+      <span class="pill">or an explicit fallback</span>
+    </div>
+  </div>
+
+  <!-- Audit -->
+  <div id="audit" class="a panel p-yellow col" style="left:532px;top:180px;width:154px;height:114px;gap:4px">
+    <div class="ttl">Audit trail</div>
+    <div class="lst">
+      <i data-icon="fluent-emoji-flat:card-file-box" class="icon"></i><span>evidence set</span>
+      <i data-icon="fluent-emoji-flat:check-mark-button" class="icon"></i><span>selector decision</span>
+      <i data-icon="fluent-emoji-flat:memo" class="icon"></i><span>raw and parsed output</span>
+      <i data-icon="fluent-emoji-flat:bar-chart" class="icon"></i><span>judge scores</span>
+      <i data-icon="fluent-emoji-flat:file-folder" class="icon"></i><span>per-query JSON record</span>
+    </div>
+  </div>
+
+  <!-- 4 Generate -->
+  <div id="gen" class="a panel p-green row" style="left:6px;top:304px;width:680px;height:96px;gap:12px;align-items:center">
+    <div class="ttl" style="width:70px">4 · Generate</div>
+    <div id="o1" class="card stack" style="width:118px;height:62px"><i data-icon="fluent-emoji-flat:clipboard" class="icon lg"></i>Guarded eligibility triage</div>
+    <div id="o2" class="card stack" style="width:118px;height:62px"><i data-icon="fluent-emoji-flat:page-facing-up" class="icon lg"></i>Consent-style explanation</div>
+    <div id="o3" class="card stack" style="width:118px;height:62px"><i data-icon="fluent-emoji-flat:speech-balloon" class="icon lg"></i>Uncertainty-aware teach-back</div>
+    <div id="bundle" class="card tint stack" style="width:150px;height:62px;margin-left:auto"><i data-icon="fluent-emoji-flat:package" class="icon lg"></i><span class="hand ink" style="font-weight:700">Coordinator-reviewable pre-screening bundle</span></div>
+  </div>
+</div>
+<script>
+  link('#inputs', '#ret', {from:'r', to:'l', dx1:-110, color:'var(--flow)'});
+  link('#bm', '#ce', {from:'r', to:'l', color:'var(--flow)'});
+  link('#ret', '#sel', {color:'var(--flow)'});
+  link('#sel', '#abst', {from:'r', to:'l', color:'var(--adv)'});
+  link('#sel', '#gnd', {color:'var(--flow)', label:'accept t*', lcolor:'var(--flow)', lx:6, ly:4});
+  link('#gnd', '#audit', {from:'r', to:'l', color:'var(--adv)', dashed:true});
+  link('#gnd', '#gen', {color:'var(--flow)'});
+  link('#o3', '#bundle', {from:'r', to:'l', color:'var(--flow)'});
+</script>
+</body></html>

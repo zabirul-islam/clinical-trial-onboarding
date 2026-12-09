@@ -1,0 +1,132 @@
+{
+ "blind_id": "1dd211095a",
+ "group": "general",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "65-year-old man",
+    "topic": "Age/Sex",
+    "src": "65 yo man",
+    "id": "P1"
+   },
+   {
+    "label": "History of CAD and prior MI",
+    "topic": "Condition",
+    "src": "history of CAD and prior MI",
+    "id": "P2"
+   },
+   {
+    "label": "History of ventricular tachycardia",
+    "topic": "Condition",
+    "src": "ventricular tachycardia",
+    "id": "P3"
+   },
+   {
+    "label": "Syncope with cardiac monitoring device implanted",
+    "topic": "Condition",
+    "src": "He was recently discharged after a negative work-up for syncope which included the implantation of a cardiac monitoring device.",
+    "id": "P4"
+   },
+   {
+    "label": "Monomorphic VT on telemetry, CPR, back to sinus rhythm",
+    "topic": "Condition",
+    "src": "Overnight, the patient went into monomorphic VT on telemetry. The patient was found to be unresponsive. CPR was initiated, unclear if the patient had a pulse. Within one minute the patient returned to sinus rhythm.",
+    "id": "P5"
+   },
+   {
+    "label": "Hyperlipidemia and hypertension",
+    "topic": "Condition",
+    "src": "HLD, HTN",
+    "id": "P6"
+   },
+   {
+    "label": "Planned catheterization and EPS",
+    "topic": "Treatment",
+    "src": "catheterization and EPS",
+    "id": "P7"
+   }
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: 65 yo man with history of CAD and prior MI, HLD, HTN, ventricular tachycardia, and syncope was admitted earlier today evaluation of syncope and ventricular arrhythmias. He was recently discharged after a negative work-up for syncope which included the implantation of a cardiac monitoring device. It was interrogated at the OSH and per report the monitor read from yesterday: 40 seconds of VT and then bradycardia with a rate of 39 shortly thereafter corresponding with his symptoms. Overnight, the patient went into monomorphic VT on telemetry. The patient was found to be unresponsive. CPR was initiated, unclear if the patient had a pulse. Within one minute the patient returned to sinus rhythm. The patient does not report any symptoms prior to this episode. Currently, the patient feels presyncope and nausea, but denies chest pain. Patient is to be transferred to the CCU for catheterization and EPS. Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT00487279",
+  "title": "DEfibrillators To REduce Risk by MagnetIc ResoNance Imaging Evaluation",
+  "about": [
+   "The secondary objective is to test the hypothesis that therapy with an ICD combined with medical therapy improves arrhythmic survival compared to medical therapy alone in patients with CAD, infarct mass greater than or equal to 10% and left ventricular dysfunction who do not have an indication for ICD based on the Target Population described above."
+  ],
+  "note": "The AI saw only part of this trial's criteria; no exclusion criteria were shown to it. Judge the answer against what is shown here.",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Age 18 years or above",
+      "topic": "Age/Sex",
+      "text": "Patients aged 18 years or above",
+      "id": "I1"
+     },
+     {
+      "label": "Evidence of coronary artery disease (CAD)",
+      "topic": "Condition",
+      "text": "Evidence of Coronary Artery Disease (CAD)a.",
+      "id": "I2"
+     },
+     {
+      "label": "Prior MI by history, or mild-moderate systolic LV dysfunction with EF ≤50%",
+      "topic": "Condition",
+      "text": "Evidence of prior Myocardial Infarction defined by either: A. Clinical history of prior myocardial infarction OR B. Mild-moderate systolic LV dysfunction with an EF ≤50%",
+      "id": "I3"
+     },
+     {
+      "label": "LVEF >35%; EF 30-35% with NYHA I allowed if no ventricular tachyarrhythmia history…",
+      "topic": "Tests",
+      "text": "LVEF>35% by any current standard evaluation technique (e.g., echocardiogram, MUGA, angiography). • Patients who have an EF between 30-35% and NYHA Class I heart failure who do not have a history of ventricular tachyarrhythmias, or inducible ventricular tachycardia during electrophysiological (EP) testing can be enrolled (Target Population).",
+      "id": "I4"
+     },
+     {
+      "label": "CE-MRI infarct mass >10% of LV mass (≥15% if MRI ≤40 days after MI)",
+      "topic": "Tests",
+      "text": "CE-MRI measure of infarct mass > 10% of LV mass (as measured by the MRI core lab) • If CE-MRI performed ≤ 40 days after myocardial infarction infarct mass must be ≥ 15% of the LV mass.",
+      "id": "I5"
+     },
+     {
+      "label": "CAD confirmed by prior MI, stenosis >50% proximal or 70% distal, or revascularization",
+      "topic": "Tests",
+      "text": "CAD will be confirmed by evidence of one of the following three (3) criteria 1) Prior myocardial infarction, 2) Significant stenosis of a major epicardial vessel (>50% proximal or 70% distal) by coronary angiography, 3) Prior revascularization (percutaneous coronary intervention or coronary artery bypass surgery.",
+      "id": "I6"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 7
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Randomized Arm",
+      "Evidence of Coronary Artery Disease (CAD)a.",
+      "Evidence of prior Myocardial Infarction defined by either: A. Clinical history of prior myocardial infarction OR B. Mild-moderate systolic LV dysfunction with an EF ≤50%",
+      "LVEF>35% by any current standard evaluation technique (e.g., echocardiogram, MUGA, angiography). • Patients who have an EF between 30-35% and NYHA Class I heart failure who do not have a history of ventricular tachyarrhythmias, or inducible ventricular tachycardia during electrophysiological (EP) testing can be enrolled (Target Population).",
+      "CE-MRI measure of infarct mass > 10% of LV mass (as measured by the MRI core lab) • If CE-MRI performed ≤ 40 days after myocardial infarction infarct mass must be ≥ 15% of the LV mass.",
+      "Patients aged 18 years or above",
+      "CAD will be confirmed by evidence of one of the following three (3) criteria 1) Prior myocardial infarction, 2) Significant stenosis of a major epicardial vessel (>50% proximal or 70% distal) by coronary angiography, 3) Prior revascularization (percutaneous coronary intervention or coronary artery bypass surgery."
+     ]
+    }
+   ],
+   "other": "[detailed description]\nThe secondary objective is to test the hypothesis that therapy with an ICD combined with medical therapy improves arrhythmic survival compared to medical therapy alone in patients with CAD, infarct mass greater than or equal to 10% and left ventricular dysfunction who do not have an indication for ICD based on the Target Population described above. Recruitment: All patients who have a history of coronary heart disease (CAD) with documentation of either myocardial infarction (MI) or left ventricular dysfunction (LVD), a preliminary ejection fraction (EF) > 35% and have previously undergone a contrast-enhanced MRI (CE-MRI) study for clinical diagnostic reasons or as part of the study entry screening procedure may be further evaluated for eligibility for this trial. In addition, patients with an ejection fraction of 30-35% may be eligible for the study if they do not currently have an indication for an ICD based on Target Population criteria described above. These patients may have NYHA Class I heart failure, no non-sustained VT on holter monitor, or if non-sustained VT is present, there is the absence of inducible VT at EP study.\n\n[detailed description]\nThe Center for Medicare Services (CMS) has recently decided in a coverage decision that patients with left ventricular dysfunction, heart failure, and an ejection fraction of <35% would be eligible to receive an ICD as long as they are enrolled in a prospective registry. Patients with LV ejection fractions greater than 35% or those without heart failure and ejection fractions over 30%, represent a more difficult management dilemma. However, since the majority of out of hospital cardiac arrests occur in patients with EF >35%, managing these patients is crucial in addressing the epidemiologic problem of sudden cardiac death. The primary objective of this trial is to test the hypothesis that therapy with an ICD combined with medical therapy improves long-term survival compared to medical therapy alone in patients with CAD, infarct mass greater than or equal to 10% of the left ventricle and left ventricular dysfunction who do not have an indication for ICD by either of the following criteria. Patients must have an EF of >35% or have an EF of 30-35% and must not have inducible ventricular tachycardia or have NYHA Class II or greater heart failure (Target Population)."
+  },
+  "n_criteria": 7
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "Based on the information provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility.",
+  "Still to check: Ejection fraction (EF) measurement; Infarct mass measurement via CE-MRI; Confirmation of EF > 35% or between 30-35% with no inducible ventricular tachycardia; Documentation of left ventricular dysfunction; Confirmation of infarct mass > 10% of LV mass via CE-MRI",
+  "Please ensure all necessary tests are completed before proceeding with the enrollment process."
+ ]
+}

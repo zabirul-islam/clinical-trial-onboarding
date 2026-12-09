@@ -1,0 +1,117 @@
+{
+ "blind_id": "a972cf9b0b",
+ "group": "nucmed",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "61-year-old woman",
+    "topic": "Age/Sex",
+    "src": "61-year-old woman",
+    "id": "P1"
+   },
+   {
+    "label": "Postmenopausal, menopause ten years ago",
+    "topic": "Age/Sex",
+    "src": "I went through menopause ten years ago",
+    "id": "P2"
+   },
+   {
+    "label": "Chest tightness on climbing stairs",
+    "topic": "Condition",
+    "src": "I get chest tightness when I climb stairs",
+    "id": "P3"
+   },
+   {
+    "label": "Stent placed in one heart artery three months ago",
+    "topic": "Treatment",
+    "src": "Three months ago I had a stent placed in one heart artery",
+    "id": "P4"
+   },
+   {
+    "label": "Takes aspirin, clopidogrel and atorvastatin",
+    "topic": "Treatment",
+    "src": "I take aspirin, clopidogrel and atorvastatin",
+    "id": "P5"
+   },
+   {
+    "label": "Coronary angiogram scheduled next month",
+    "topic": "Tests",
+    "src": "scheduled a coronary angiogram next month",
+    "id": "P6"
+   }
+  ],
+  "ask": "Is this study likely a match for me?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 61-year-old woman and I went through menopause ten years ago. I get chest tightness when I climb stairs. Three months ago I had a stent placed in one heart artery. My cardiologist has scheduled a coronary angiogram next month. I take aspirin, clopidogrel and atorvastatin. Is this study likely a match for me?"
+ },
+ "trial": {
+  "doc": "NCT01681524",
+  "title": "Open Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI",
+  "about": [
+   "The study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Invasive coronary angiography; men or women age 18 or older",
+      "topic": "Age/Sex",
+      "text": "Invasive Coronary Angiography Men or Women age 18 or older",
+      "id": "I1"
+     },
+     {
+      "label": "See protocol for additional details",
+      "topic": "Other",
+      "text": "see protocol for additional details",
+      "id": "I2"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 2
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Pregnant/lactating/fertile without birth control; unstable heart; CABG; PCI in six months",
+      "topic": "Condition",
+      "text": "Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details",
+      "id": "E1"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 1
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Invasive Coronary Angiography Men or Women age 18 or older",
+      "see protocol for additional details"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Women who are pregnant, lactating, or of child bearing potential who are not practicing birth control Unstable cardiac status History of coronary artery bypass graft History of PCI within the past six months See protocol for additional details"
+     ]
+    }
+   ],
+   "other": "[title]\nOpen Label Study to Access Flurpiridaz F18 in PET MPI Verses SPECT MPI\n\n[summary]\nThe study will evaluate the use of Flurpiridaz F18 injection in patients with CAD to determine if the study drug in PET imaging is better than SPECT imaging currently used for this purpose.\n\n[detailed description]\nThe study will assess the diagnostic efficacy (sensitivity and specificity) of Flurpiridaz F18 Injection MPI in comparison with SPECT MPI in patients with known or suspected CAD. Six hundred and seventy-two evaluable patients will be enrolled and will undergo SPECT MPI and Flurpiridaz F18 PET MPI. Patients will be considered for enrollment if they are scheduled to undergo or have undergone prior ICA without intervention (being either positive or negative for CAD)."
+  },
+  "n_criteria": 3
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "Your situation may be a match for the study, but there are some unresolved requirements that need to be confirmed.",
+  "Still to check: Exact timing of the last PCI procedure; Current stable cardiac status; No exclusion based on menopause status; No exclusion based on current medications",
+  "The patient should ensure her cardiac status is stable before proceeding with the study."
+ ]
+}

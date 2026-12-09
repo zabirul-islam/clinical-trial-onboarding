@@ -1,0 +1,278 @@
+{
+ "fbcfed4436": {
+  "patient": [
+   {
+    "label": "70-year-old woman",
+    "topic": "Age/Sex",
+    "src": "70 year-old woman"
+   },
+   {
+    "label": "Pancreatic adenocarcinoma of pancreatic head (biopsy)",
+    "topic": "Condition",
+    "src": "The results of the biopsy were consistent with pancreatic adenocarcinoma at the head of pancreas."
+   },
+   {
+    "label": "Likely diverticular abscess / infected fluid collection",
+    "topic": "Condition",
+    "src": "likely diverticular abscess given the patients recent likely history of diverticulitis this was thought to be an infected fluid collection or abscess"
+   },
+   {
+    "label": "Fevers/rigors and bandemia",
+    "topic": "Condition",
+    "src": "fevers/rigors and bandemia"
+   },
+   {
+    "label": "On IV antibiotics: Zosyn, ceftriaxone, flagyl",
+    "topic": "Treatment",
+    "src": "She was treated with IV antibiotics (Zosyn, then ceftriaxone and flagyl)"
+   },
+   {
+    "label": "Chronic kidney disease (SCr 2.1)",
+    "topic": "Tests",
+    "src": "Chronic kidney disease (SCr 2.1 in [**3-17**])"
+   },
+   {
+    "label": "Anemia (HCT 30.7)",
+    "topic": "Tests",
+    "src": "Anemia (HCT 30.7 in [**3-17**])"
+   },
+   {
+    "label": "CAD (prior angioplasty), mitral valve prolapse, atrial fibrillation, hypertension",
+    "topic": "Condition",
+    "src": "Coronary artery disease with history of angioplasty in [**State 108**] one year ago 2. Mitral valve prolapse 3. Atrial fibrillation 4. Hyperlipemia 5. Hypertension"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Patient or the patient's legally acceptable representative able to provide a signed written informed consent prior to any study-specific procedures.",
+    "label": "Able to give signed written informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Adult patients ≥18 years of age",
+    "label": "Adult, age ≥18 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "EITHER: a. Intra-operative/post-operative enrollment with visual confirmation (presence of pus within the abdominal cavity) of an intra-abdominal infection associated with peritonitis including at least 1 of the following diagnosed during the surgical intervention: i. Cholecystitis with gangrenous rupture or perforation or progression of the infection beyond the gallbladder wall ii. Diverticular disease with perforation or abscess iii. Appendiceal perforation or peri-appendiceal abscess iv. Traumatic perforation of the intestines, only if operated on >12 hours after perforation occurs v. Secondary peritonitis (but not spontaneous bacterial peritonitis associated with cirrhosis and chronic ascites) vi. Intra-abdominal abscess (including of liver or spleen provided that there was extension beyond the organ with evidence of intraperitoneal involvement). OR: b. Pre-operative enrollment where one of the following surgical procedures are planned within 24 hours prior to the first dose of study drug: i. Open laparotomy, percutaneous drainage of an intra-abdominal abscess, or laparoscopic surgery.",
+    "label": "Intra-abdominal infection with peritonitis at surgery (not spontaneous bacterial)…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Evidence of systemic inflammatory indicators, with at least one of the following: i. Fever (defined as body temperature >38°C) or hypothermia with a core body temperature <35°C ii. Elevated white blood cell count (>12,000 cells/mm3) iii. Drop in blood pressure (systolic BP must be <90 mmHg without pressor support) iv. Increased heart rate (>90 bpm) and respiratory rate (>20 breaths/min) v. Hypoxia (oxygen saturation ≤90 percent on room air)",
+    "label": "Fever >38°C, WBC >12,000 cells/mm3, SBP <90 without pressors, or hypoxia…",
+    "topic": "Tests"
+   },
+   {
+    "text": "Physical findings or symptoms consistent with intra-abdominal infection, with at least one of the following: i. Abdominal pain and/or tenderness, with or without rebound ii. Localized or diffuse abdominal wall rigidity iii. Abdominal mass iv. Nausea/vomiting v. Altered Mental Status",
+    "label": "Abdominal pain/tenderness (with or without rebound), mass, or vomiting…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Specimen/s from the surgical intervention were sent for culture.",
+    "label": "Surgical specimens sent for culture",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patient diagnosed with traumatic bowel perforation undergoing surgery within 12 hours; perforation of gastroduodenal ulcers undergoing surgery within 24 hours. Other intra-abdominal processes in which the primary etiology was not likely to be infectious.",
+    "label": "Traumatic bowel perforation operated <12 h, or non-infectious intra-abdominal process…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient has abdominal wall abscess or bowel obstruction without perforation or ischemic bowel without perforation.",
+    "label": "Abdominal wall abscess, or bowel obstruction or ischemic bowel without perforation",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient has simple cholecystitis or gangrenous cholecystitis without rupture, or simple appendicitis, or acute suppurative cholangitis; or infected necrotizing pancreatitis or pancreatic abscess.",
+    "label": "Simple cholecystitis/appendicitis, gangrenous cholecystitis without rupture…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient whose surgery included staged abdominal repair, or \"open abdomen\" technique, or marsupialization.",
+    "label": "Staged abdominal repair, open abdomen technique, or marsupialization",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Patient known at study entry to have a complicated intra-abdominal infection caused by pathogens resistant to the study antimicrobial agents.",
+    "label": "Infection caused by pathogens resistant to the study antibiotics",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient needed effective concomitant systemic antibacterials (oral, IV, or intramuscular) or antifungals in addition to those designated in the 2 study groups, except vancomycin, linezolid, or daptomycin if started for known or suspected methicillin-resistant Staphylococcus aureus (MRSA) or Enterococcus spp. as per clinical study protocol (CSP).",
+    "label": "Needed other systemic antibiotics/antifungals (except vancomycin, linezolid, daptomycin)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Patient has perinephric infections or an indwelling peritoneal dialysis catheter.",
+    "label": "Perinephric infection or indwelling peritoneal dialysis catheter",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient has suspected intra-abdominal infections due to fungus, parasites (e.g., amoebic liver abscess), virus, or tuberculosis.",
+    "label": "Suspected fungal, parasitic, viral, or tuberculous intra-abdominal infection",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient has a known history of serious allergy, hypersensitivity or any serious reaction to carbapenem antibiotics, or to other β-lactam antibiotics",
+    "label": "Serious allergy or reaction to carbapenems or other β-lactam antibiotics",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient known to have any of the following laboratory values as defined below:",
+    "label": "Lab values as defined below (heading)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Hematocrit <25% or hemoglobin <8 g/dL",
+    "label": "Hematocrit <25% or hemoglobin <8 g/dL",
+    "topic": "Tests"
+   },
+   {
+    "text": "Absolute neutrophil count <1000/mm3",
+    "label": "Absolute neutrophil count <1000/mm3",
+    "topic": "Tests"
+   },
+   {
+    "text": "Platelet count <75,000/mm3",
+    "label": "Platelet count <75,000/mm3",
+    "topic": "Tests"
+   },
+   {
+    "text": "Bilirubin >3 x the upper limit of normal (ULN), unless isolated hyperbilirubinemia was directly related to the acute infection or known Gilbert's disease",
+    "label": "Bilirubin >3 x ULN, unless due to acute infection or Gilbert's disease",
+    "topic": "Tests"
+   },
+   {
+    "text": "Alanine aminotransferase (ALT) or aspartate aminotransferase (AST) >3 x ULN values at Screening. Patients with elevations of AST and/or ALT up to 5 x ULN will be eligible if these elevations are acute and directly related to the infectious process being treated. This must be documented",
+    "label": "ALT or AST >3 x ULN (up to 5 x ULN allowed if acute and infection-related)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Alkaline phosphatase (ALP) >3 x ULN. Patients with values >3.0 x ULN and <5.0 x ULN are eligible if this value is acute and directly related to the infectious process being treated. This must be documented.",
+    "label": "ALP >3 x ULN (3.0 to 5.0 x ULN allowed if acute and infection-related)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Estimated creeatinine clearance <50 mL/min",
+    "label": "Estimated creatinine clearance <50 mL/min",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patient has a body mass index >45 kg/m2.",
+    "label": "Body mass index >45 kg/m2",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patient has APACHE II score >30.",
+    "label": "APACHE II score >30",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patient considered unlikely to survive the 4-week study period or has a rapidly progressive or terminal illness, including septic shock that was associated with a high risk of mortality.",
+    "label": "Unlikely to survive 4 weeks, or terminal or rapidly progressive illness…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient unlikely to respond to 10-14 days of treatment with antibiotics.",
+    "label": "Unlikely to respond to 10-14 days of antibiotics",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient received systemic antibacterial agents within the 72-hour period prior to study entry, unless either of the following pertained: a. Patient has a new infection (not considered a treatment failure) and both of the following were met: i. Patient received no more than 24 hours of total prior antibiotic therapy ii. Patient received ≤1 dose of a treatment regimen post-operatively and antibiotics were not received more than 6 hours post-procedure. b. Patient considered to have failed the previous treatment regimen i.e., pre-operative treatment of any duration with non-study systemic antimicrobial therapy for peritonitis or abscess permitted provided that all of the following are met: i. The treatment regimen had been administered for at least 72 hours and was judged to have been inadequate ii. The patient had an operative intervention that was just completed or was intended no more than 24 hours after study entry iii. Findings of infection were documented at surgery iv. Specimens for bacterial cultures and susceptibility testing were taken at operative intervention v. No further non-study antibacterials were administered after randomization.",
+    "label": "Systemic antibacterials within 72 hours (not if new infection or failed prior regimen)…",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Patient has a concurrent infection that may interfere with the evaluation of response to the study antibiotic.",
+    "label": "Concurrent infection that may interfere with evaluating response",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient receiving hemodialysis or peritoneal dialysis.",
+    "label": "Receiving hemodialysis or peritoneal dialysis",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Patient has a history of acute hepatitis in the recent past (3 months prior to study entry), chronic hepatitis, cirrhosis, acute hepatic failure, or acute decompensation of chronic hepatic failure.",
+    "label": "Acute hepatitis within 3 months, chronic hepatitis, cirrhosis, or hepatic failure…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient has past or current history of epilepsy or seizure disorders excluding febrile seizures of childhood.",
+    "label": "Epilepsy or seizure disorders, excluding febrile seizures of childhood",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient immunocompromised as evidenced by any of the following:",
+    "label": "Immunocompromised, as shown by any of the following (heading)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Human immunodeficiency virus infection, with either a recent (in the past 6 months) acquired immune deficiency syndrome-defining condition or a CD4 + T lymphocyte count <200/mm3",
+    "label": "HIV with recent AIDS-defining condition or CD4 count <200/mm3",
+    "topic": "Condition"
+   },
+   {
+    "text": "Systemic or hematological malignancy requiring chemotherapeutic or radiologic/immunologic interventions within 6 weeks prior to randomization, or anticipated to begin prior to completion of study",
+    "label": "Malignancy needing chemotherapy or radiation within 6 weeks before randomization…",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Immunosuppressive therapy, including maintenance corticosteroid therapy (>40 mg/day equivalent prednisolone) for 5 days or more.",
+    "label": "Immunosuppressive therapy incl. corticosteroids >40 mg/day prednisolone for 5 days or more",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Patient participating in any other clinical study that involved the administration of an investigational medication at the time of presentation, during the course of the study, or who had received treatment with an investigational medication in the 30 days prior to study enrollment, or had previously been enrolled in this study or had been treated with sulopenem.",
+    "label": "In another study, investigational drug in prior 30 days, or prior sulopenem or enrollment…",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Patient is in a situation or has a condition that, in the investigator's opinion, may interfere with optimal participation in the study.",
+    "label": "Condition that may interfere with optimal participation, per investigator",
+    "topic": "Other"
+   },
+   {
+    "text": "Patient unlikely to comply with protocol e.g., uncooperative attitude, inability to return for follow-up visits, and unlikely to complete the study.",
+    "label": "Unlikely to comply or complete study (e.g. uncooperative, inability to return)",
+    "topic": "Other"
+   },
+   {
+    "text": "Patient has known inflammatory bowel disease (ulcerative colitis or Crohn's disease) or Clostridium difficile-associated diarrhea.",
+    "label": "Inflammatory bowel disease (ulcerative colitis or Crohn's) or C. difficile diarrhea",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with a history of blood dyscrasias",
+    "label": "History of blood dyscrasias",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with a history of uric acid kidney stones",
+    "label": "History of uric acid kidney stones",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with acute gouty attack",
+    "label": "Acute gouty attack",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients on chronic methotrexate therapy",
+    "label": "On chronic methotrexate therapy",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Females of child-bearing potential who are unable to take adequate contraceptive precautions, have a positive pregnancy test result within 24 hours of study entry, are otherwise known to be pregnant, or are currently breastfeeding an infant.",
+    "label": "Women of child-bearing potential unable to use contraception, pregnant, or breastfeeding…",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Male subjects who do not agree to use an effective barrier method of contraception during the study and for 14 days post treatment.",
+    "label": "Men who do not agree to use barrier contraception during study and 14 days after",
+    "topic": "Other"
+   }
+  ]
+ }
+}

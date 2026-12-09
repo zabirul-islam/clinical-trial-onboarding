@@ -1,0 +1,58 @@
+{
+ "8ca8bedea8": {
+  "patient": [
+   {
+    "label": "Age 39, male",
+    "topic": "Age/Sex",
+    "src": "A 39-year-old man"
+   },
+   {
+    "label": "Acute severe left toe pain, red and swollen",
+    "topic": "Condition",
+    "src": "with an acute onset of severe left toe pain. The toe is red and exhibits swelling."
+   },
+   {
+    "label": "Prior similar attacks, diagnosed gouty arthritis",
+    "topic": "Condition",
+    "src": "the diagnosis of gouty arthritis"
+   },
+   {
+    "label": "Takes allopurinol",
+    "topic": "Treatment",
+    "src": "Allopurinol"
+   },
+   {
+    "label": "Joint aspirate: high leukocytes, negative Gram stain, needle-shaped crystals",
+    "topic": "Tests",
+    "src": "Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis."
+   },
+   {
+    "label": "No recent trauma recalled",
+    "topic": "Condition",
+    "src": "does not remember any recent trauma"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "All patients Attending Rheumatology clinic and unit whom diagnosed as arthritis below the age of 18 years at the onset of presentation who have 1 or more of the following symptoms: swelling or limitation of motion of a joint , morning stiffness and arthralgia during the day, joint pain or abnormal joint use, history of school absences or limited ability to participate in physical education.",
+    "label": "Arthritis onset below age 18 with joint symptoms (swelling, stiffness, pain)…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Bone or joint trauma",
+    "label": "Bone or joint trauma",
+    "topic": "Condition"
+   },
+   {
+    "text": "Hematological disorder (Leukemia, sickle cell disease, thalassemia or hemophilia).",
+    "label": "Hematological disorder (leukemia, sickle cell, thalassemia, hemophilia)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with chronic diseases (Renal and hepatic diseases).",
+    "label": "Chronic renal or hepatic disease",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+order,statement,not_in_patient_or_trial,text
+1,A2,,"Based on the information you provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility."
+1,A3,,Still to check: Age (must be 18 years and up); No previous operations (including previous steroid injections for the disorder); No nerve entrapment; Not pregnant or breastfeeding; No presence of systemic neuromuscular disorders such as myasthenia gravis
+1,A4,,Please ensure that the patient meets all safety and eligibility criteria before proceeding.
+2,A2,,"Based on the information provided, it seems you may be eligible for the study, but we need to check a few things."
+2,A3,Details,"Still to check: Details about the patient's absolute neutrophil count (ANC), absolute lymphocyte count (ALC), hemoglobin, and platelet count.; Procurement consent signed and faxed to Research Coordinator.; Procurement consent signed and faxed to Research Coordinator.; HIV negative status (can be pending at this time)."
+2,A4,,"It is important to note that while the patient appears to meet the general criteria, further verification is required to ensure safety and compliance with the study protocol."
+3,A2,,"Based on the information you provided, you may be eligible for the clinical trial, but further details need to be confirmed."
+3,A3,Confirmation; Number,"Still to check: Number of migraine attacks per month (specifically, 4-14 attacks per month as required by the study); Confirmation of not receiving prophylactic treatment for migraine; Informed consent"
+3,A4,,"The patient is generally healthy with no significant medical issues mentioned, but her BMI and blood pressure are slightly lower than average. This may require further evaluation to ensure safety."
+4,A2,,"Based on the information provided, you may be eligible for the clinical trial, but further details need to be confirmed."
+4,A3,,"Still to check: Age is 49, which meets the inclusion criterion of being 18 years or older; No mention of any specific exclusion criteria related to alcohol consumption or dyslipidemia management"
+4,A4,,It is important to ensure that all patient-specific conditions and lifestyle factors are reviewed by the study team to confirm eligibility.
+5,A2,,"Based on the information provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed."
+5,A3,Confirmation,Still to check: Confirmation of asymptomatic status; Echocardiographic core-lab reading for severity of mitral regurgitation; Likelihood of MV repair assessed by the local heart team; Confirmation of no pulmonary hypertension; Confirmation of no atrial fibrillation; Confirmation of no physical inability to undergo surgery; Confirmation of no other life-threatening morbidity; Confirmation of no higher expected surgical risks; Confirmation of no moderate to severe kidney disease
+5,A4,,"Given the patient's history of Marfan's syndrome and previous surgeries, it is important to ensure that all safety and eligibility criteria are met before proceeding."
+6,A2,,"Based on the information provided, you seem to fit well with the eligibility criteria for this study, but we need to confirm a few details before we can say definitively if you qualify."
+6,A3,,Still to check: We need to know if the patient has had a bilateral mammogram within 12 months prior to registration.; We need to confirm if the patient has undergone sentinel lymph node biopsy and/or axillary lymph node dissection.; We need to verify if the patient has had a core biopsy revealing a 3 cm invasive ductal breast carcinoma in the left upper outer quadrant.; We need to check if the patient has received chemotherapy of the treating physician's choice.
+6,A4,,"The patient is not eligible if she has a history of other malignancies, diabetes mellitus, or certain comorbid conditions. Please ensure all necessary medical evaluations are completed before proceeding."
+7,A2,,"Based on the information you provided, it seems like you might be eligible for this clinical trial, but we need to check a few things."
+7,A3,,Still to check: We don't know if she has a history of 3 pregnancies and live births.; We don't know if she breastfed all three children.; We need to confirm if she has a negative pregnancy test within 14 days prior to study registration.; We need to determine if she has a documented negative pregnancy test within 14 days prior to study registration.
+7,A4,,"Please inform your healthcare provider about your smoking and alcohol use, as these factors can affect your health during the trial."
+8,A2,,"Based on the information provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility."
+8,A3,Confirmation; Measurement,Still to check: Confirmation of a diagnosis of Adolescent Idiopathic Scoliosis (AIS) by one of the participating orthopaedists; Measurement of the scoliotic curve (not specified if it meets the requirement of being associated with mechanical back pain); Confirmation of the presence of mechanical back pain of at least six consecutive weeks duration with or without radiating pain to the lower extremity
+8,A4,,Please ensure all necessary documentation and medical records are available for review.
+9,A2,,"Based on the information provided, you may be eligible for certain clinical trials, but further details are needed to confirm your eligibility."
+9,A3,Exact; Presence; Specific,"Still to check: Exact timing of symptom onset relative to the PCR test result; Presence of specific signs/symptoms such as fever, cough, shortness of breath, or myalgia on the day of start of treatment; Specific trial to which this patient is applying is not clearly specified in the provided evidence"
+9,A4,Due,"Due to the patient's recent positive PCR test for SARS-CoV-2, safety measures should be followed as per the trial protocols."
+10,A2,,"Based on the information you provided, you might be eligible for the study, but we need to confirm some details before making a final determination."
+10,A3,Confirmation; Details,"Still to check: Confirmation of agreement to undergo surgical resection of the pituitary adenoma prior to study entry; Details on the current status of the surgical resection (date of surgery, post-surgery GH and IGF-I levels); Confirmation of the stability of the dose of octreotide LAR during the study period"
+10,A4,,"It is important to ensure that all safety requirements are met, including the stability of the octreotide LAR dose, before proceeding with the study."
+11,A2,,"Based on the information provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be addressed."
+11,A3,,Still to check: Full scale IQ score (must be > 70)
+11,A4,,Still to check: MRI results (to rule out significant volume loss or atrophy)
+11,A5,,Still to check: Seizure frequency (needs to be confirmed with EEG or video EEG within the past 3 years)
+11,A6,,Still to check: Previous AEDs tried (must have failed at least 3 AEDs)
+11,A7,,"The patient has a history of CHF, which is an exclusion criterion. This needs to be carefully evaluated to ensure safety."
+12,A2,,"Based on the information provided, your child's condition seems to align with the eligibility criteria for this study."
+12,A3,,"However, there are some details we need to confirm before determining full eligibility."
+12,A4,,Still to check: We need to know if your child is taking any medications that might cause constipation.
+12,A5,Hirschsprung,"Still to check: We also need to confirm if he has any organic causes for his constipation, such as spina bifida, hypothyroidism, Hirschsprung disease, developmental delay, neuropsychomotor issues, kidney disease, or metabolic diseases."
+12,A6,,"Still to check: We need to determine if your child meets the criteria for fecal incontinence, hard stools, retentive behavior, and pain during bowel movements."
+12,A7,,Still to check: We need to confirm if your child is able to complete the physiotherapy exercises as required by the study.
+12,A8,,"Please ensure that your child's safety is prioritized throughout the process. If your child has any underlying health conditions or is currently undergoing other treatments, it is important to discuss these with the study team."
+13,A2,,"Based on the information provided, you may be eligible for the clinical trial, but there are some uncertainties that need to be resolved."
+13,A3,Confirmation; Verification,Still to check: Sexual activity frequency in the past month; Partner's sexual activity frequency and number of partners; Menstrual cycle regularity and recent history; Confirmation of not being pregnant; Verification of not using any hormonal contraceptives other than emergency contraceptive pills; Exclusion of any known contraindications to progestin-only pills
+13,A4,,"Given the patient's regular exercise routine and lack of underlying diseases, the safety profile appears favorable, but further details are necessary to ensure eligibility."
+14,A2,,"Based on the information provided, you may be eligible for the clinical trial, but further details are needed to confirm your eligibility."
+14,A3,,Still to check: Weight and height at birth
+14,A4,Current,Still to check: Current weight and height
+14,A5,Testicle,Still to check: Testicle palpability status
+14,A6,,Still to check: Site participation confirmation
+14,A7,,Safety and efficacy of the laparoscopic orchiopexy for canalicular undescended testes are being evaluated in this study.
+15,A2,,"Based on the information provided, you do not meet the eligibility criteria for this clinical trial."
+16,A2,,"Based on the information you provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility."
+16,A3,,Still to check: Age of onset of arthritis symptoms
+16,A4,,Still to check: History of arthritis in childhood
+16,A5,,Still to check: Age of 18 years or younger at the onset of presentation
+16,A6,,"Please note that the patient's age is above the specified inclusion criteria, which may affect their eligibility."
+17,A2,,"Based on the information you've shared, it seems like you might be eligible for the clinical trial, but we need to check a few more details."
+17,A3,Confirmation,"Still to check: Your current white blood cell (WBC) count, absolute neutrophil count (ANC), hemoglobin (Hgb), platelet count (Plt), and serum creatinine levels.; Whether you have been compliant with your current medications and treatments.; The specific details about your previous treatments and their outcomes.; Confirmation of your ability to take aspirin daily as prophylactic anticoagulation."
+17,A4,,"Please note that participation in this study involves risks and benefits. Your safety is our top priority, and we will conduct thorough evaluations to ensure you are suitable for the trial."
+18,A2,,"Based on the information provided, you do not meet the eligibility criteria for this clinical trial."
+18,A3,,"Still to check: Age range: The patient is 31 years old, which exceeds the upper limit of the age range specified (8-18 years)."
+18,A4,,Please consult your healthcare provider for further evaluation and appropriate care.
+19,A2,,"Based on the information provided, you seem to fit the general profile of participants in this study, but there are some details we need to confirm before we can definitively say you would qualify."
+19,A3,,Still to check: whether your records include the required imaging
+19,A4,,"Still to check: your age range (you are 63, but the study targets young and healthy women between 18-30)"
+19,A5,,Still to check: whether your records include the required imaging
+19,A6,,Still to check: whether you meet the exclusion criteria (such as having a condition that precludes participation)
+19,A7,,Please ensure you discuss your medical history and current health status with the research team to confirm your eligibility.
+20,A2,,"Based on the information provided, you would likely not be eligible for this particular clinical trial. This study is specifically designed for patients with benign prostatic hyperplasia (BPH) who have a prominent middle lobe of the prostate and are undergoing laser vaporization procedures."
+20,A3,,"The trial explicitly excludes patients with urethral strictures, which is your current primary urological problem."
+20,A4,BPH-related,"Your situation involves a severe 2cm bulbar urethral stricture that requires surgical repair, which is different from the BPH-related middle lobe obstruction this study is investigating."
+20,A5,,"While you do have a history of BPH and prior prostate surgery, your immediate urological issue is the stricture, not middle lobe prostatic adenoma. You would need to discuss other clinical trial options with your urologist that may be appropriate for urethral stricture treatment."
+20,A6,Current; Geographic; Whether,Still to check: Current prostate size on ultrasound; Presence or absence of middle lobe prostatic adenoma; Current PSA level; Current IPSS (International Prostate Symptom Score); Renal function status; History of prostate cancer or suspicion thereof; Current bladder function status beyond the stricture issue; Whether patient has a predominant middle lobe prostatic adenoma (main inclusion criterion); Whether patient would meet the 'refractory to medical treatment' requirement given focus is on stricture; Whether patient's prostate size is under 120g threshold; Whether patient would be medically stable enough for elective laser vaporization procedure; Geographic proximity to trial site and ability to attend long-term follow-up visits
+20,A7,,"This response is based solely on the clinical trial criteria provided and does not constitute medical advice. Your urologist's recommendation for surgical repair of your urethral stricture should be your primary focus. Please discuss all treatment options and any interest in clinical trials directly with your healthcare team, who can evaluate your complete medical situation and identify trials that may be appropriate for urethral stricture management specifically."
+21,A2,,"Your back pain and low bone density might make you a candidate for this study, but there are some uncertainties that need to be clarified."
+21,A3,,Still to check: pain intensity during the week prior to enrollment
+21,A4,,Still to check: ability to fill out a 2 week daily pain score diary
+21,A5,,Still to check: English language ability
+21,A6,,Still to check: self-reported minority status
+21,A7,,Still to check: no recent change in pain medications
+21,A8,,Still to check: no upcoming back pain treatments
+21,A9,,Still to check: no ongoing or planned litigation related to back pain
+21,A10,,"The study focuses on safety and feasibility, so any unresolved issues should be addressed before proceeding."
+22,A2,,"Based on the information you provided, you may not be eligible for the clinical trial."
+22,A3,,"However, it is important to consult with your healthcare provider for a thorough evaluation."
+22,A4,,Still to check: Specific details about the nature and duration of the low back pain
+22,A5,Details,Still to check: Details about the imaging results from the spinal MRI
+22,A6,Confirmation,Still to check: Confirmation of benign low back pain
+22,A7,Exclusion,Still to check: Exclusion of significant compression of the spinal cord/nerves
+22,A8,,"Given the suspicion of Cauda Equina syndrome, it is crucial to rule out any significant spinal cord or nerve compression before considering participation in the clinical trial."
+23,A2,,"Based on the information provided, you may not be eligible for this clinical trial."
+23,A3,Residence,"Still to check: Residence in Leflore, Sunflower, Washington, or Tallahatchie, Mississippi"
+23,A4,,Still to check: Age between 26 and 65 years
+23,A5,,Still to check: Not having given birth to a child in the past 8 weeks
+23,A6,,Please consult with your healthcare provider for further evaluation and alternative options.
+24,A2,,"Based on the information provided, you do not appear to be eligible for this clinical trial."
+24,A3,,Still to check: Gestational age is not term (≥37 completed weeks)
+24,A4,,Still to check: No mention of fetal malformation or chromosome abnormality
+24,A5,,Still to check: No indication of multiple gestation
+24,A6,,Still to check: No mention of breech or other malpresentation
+24,A7,,Still to check: No mention of prior cesarean delivery
+24,A8,,Still to check: No mention of intrauterine fetal death
+24,A9,,Still to check: No mention of polyhydramnios (amniotic fluid index >22 cm)
+24,A10,,"The patient's current condition, including preeclampsia, requires careful monitoring and management by her healthcare provider."
+25,A2,,"Based on the information provided, you may not be eligible for this clinical trial."
+25,A3,,Still to check: mIAA confirmed positive within the previous six months
+25,A4,,Still to check: Two samples with at least one autoantibody other than mIAA positive within the previous six months
+25,A5,,Still to check: No severe active disease or conditions that would limit life expectancy or require immunosuppression
+25,A6,,It is important to consult with your healthcare provider to ensure there are no safety concerns before participating in any clinical trial.
+26,A2,,Your eligibility for the clinical trial is uncertain.
+26,A3,,We need to gather more information to make a final decision.
+26,A4,,Still to check: History of symptoms for at least 6 months
+26,A5,Documentation,Still to check: Documentation of impaired lung function
+26,A6,,Still to check: Stable dose of inhaled corticosteroid for at least 4 weeks before Visit 1
+26,A7,Ability,Still to check: Ability to perform reproducible spirometry
+26,A8,,Still to check: Spirometry results need to be confirmed
+26,A9,Documentation,Still to check: Documentation of impaired lung function needs to be verified
+26,A10,Ensure,Ensure that all spirometry results and documentation of lung function impairment are confirmed before proceeding.
+27,A2,,"Based on the information you provided, it seems likely that you could match the inclusion criteria for the clinical trial studying the effect of cortisol on physical exertion in patients with primary adrenal failure."
+27,A3,,"However, final eligibility can only be determined by the study site."
+27,A4,Confirmation,Still to check: Confirmation of not being pregnant
+27,A5,Site-specific,"Still to check: Site-specific checks for exclusion criteria such as cardiac, lung, or neuromuscular diseases"
+27,A6,Verification,Still to check: Verification of not using drugs that interfere with cortisol metabolism
+27,A7,,This information is not a substitute for professional medical advice. Please consult with your healthcare provider or the study team for personalized guidance.
+28,A2,,"Based on the information provided, you may be eligible for the clinical trial, but we need more details to confirm."
+28,A3,,"Still to check: The patient's medical history regarding cancer, including prior cancer diagnoses or treatments.; The exact results of the pleural fluid analysis and biopsy.; We do not know if the patient meets the Lights criteria for pleural fluid analysis.; We do not know if the patient has had a previous thoracentesis of a unilateral pleural exudate."
+28,A4,,Please consult your healthcare provider before making a decision about participating in the trial.
+29,A2,,"Based on the information you provided, it seems like you might be eligible for the clinical trial, but we need to check a few things."
+29,A3,,Still to check: We don't know if you have had a surgical procedure within 24 hours or if your fever is due to the infection or another cause.; We don't know if you have had a specimen sent for culture.; We need to confirm if you meet the criteria for having an intra-abdominal infection.; We need to verify if you have had a specimen sent for culture.
+29,A4,,"Please let us know if you have any concerns about the trial or your health. We will ensure you receive appropriate care before, during, and after the trial."
+30,A2,,"Based on the information provided, you may be eligible for the clinical trial, but we need more details to confirm your eligibility."
+30,A3,Confirmation,Still to check: Ejection fraction (EF) measurement; Infarct mass measurement via CE-MRI; Confirmation of EF > 35% or between 30-35% with no inducible ventricular tachycardia; Documentation of left ventricular dysfunction; Confirmation of infarct mass > 10% of LV mass via CE-MRI
+30,A4,,Please ensure all necessary tests are completed before proceeding with the enrollment process.
+31,A2,,"Based on the information you provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed."
+31,A3,,Still to check: Confirmatory persistent PSA greater than 0.2 ng/mL; Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent); PSA greater than 0.2 ng/mL measured more than 6 weeks after RP; Confirmatory persistent PSA greater than 0.2 ng/mL
+31,A4,,"The patient should ensure they do not have any contraindications to furosemide administration, such as prior allergy or adverse reaction."
+32,A2,,"Based on the information you provided, you might be a possible match for this trial, but there are some details that need further clarification."
+32,A3,,Still to check: Karnofsky performance status; Ability to understand and sign informed consent; Diagnostic CT or MRI as part of the PET study or performed within one month of PSMA PET; Androgen deprivation therapy or other neoadjuvant treatments prior to PET imaging and surgery
+32,A4,,This response is not a confirmation of eligibility or enrollment. Please consult with the study team for further evaluation.
+33,A2,,"You might be able to take part in the study, but there are some details we need to confirm first."
+33,A3,Confirmation; Whether,Still to check: Whether you have any unstable medical or psychiatric conditions.; Confirmation that you do not have any unstable medical or psychiatric conditions.
+33,A4,,Please discuss with your doctor before making any decisions about participating in a clinical trial.
+34,A2,,This study is about using a special type of imaging called PET to look for signs of a protein called tau in people with memory problems.
+34,A3,,It is mainly for people who are 50 years old or older and have mild cognitive impairment (MCI) or early stages of Alzheimer's disease.
+34,A4,,"Your husband can come with you to appointments, which is good because the study requires a study partner to report on your daily activities."
+34,A5,,Still to check: memory test score (MMSE); brain MRI showing no significant structural abnormalities; no history of moderate or severe traumatic brain injury; no current clinically significant cardiovascular disease or ECG abnormalities; no history of alcohol or substance abuse or dependence; not of childbearing potential or using reliable methods of contraception if female; no recent participation in other clinical trials; no recent radiopharmaceutical imaging or treatment procedures
+34,A6,,It is important to ensure all safety criteria are met before enrollment.
+35,A2,,"Based on the information provided, it seems unlikely that you would be a match for this clinical trial."
+35,A3,,Still to check: ECOG performance status; Life expectancy estimated by physician; Patient must NOT be planning to receive molecular targeted therapy such as palbociclib; Patient must NOT have received prior endocrine therapy for metastatic disease
+35,A4,,This information is not a substitute for medical advice. Please consult your healthcare provider for personal medical guidance.
+36,A2,,"Your situation shows some alignment with the study criteria, but there are unresolved details that need further clarification."
+36,A3,Confirmation; Verification,"Still to check: ECOG performance status (PS) score; Age-adjusted international prognostic index (aaIPI) score; Confirmation of the absence of central nervous system or meningeal involvement by lymphoma; Verification of renal and hepatic function; Check of bone marrow reserve; Review of HIV, HBV, and HCV serologies"
+36,A4,,"There are potential risks associated with the chemotherapy regimen, including side effects and the need for regular monitoring. The study design includes close follow-up and evaluation through PET scans."
+37,A2,,"Based on the information you provided, you might be a possible match for the clinical trial, but there are some details that need further clarification."
+37,A3,Confirmation; Specific,"Still to check: Specific type of dementia diagnosis according to ICC, NINCDS-ADRDA, or NINCS-AIREN criteria.; Confirmation that medications do not interact with DaTSCAN.; Confirmation of MMSE score being 10 or above."
+37,A4,,This information is not a substitute for professional medical advice. Please consult with your healthcare provider for personalized guidance.
+38,A2,,"Your situation may be a match for the study, but there are some unresolved requirements that need to be confirmed."
+38,A3,Exact,Still to check: Exact timing of the last PCI procedure; Current stable cardiac status; No exclusion based on menopause status; No exclusion based on current medications
+38,A4,,The patient should ensure her cardiac status is stable before proceeding with the study.
+39,A2,,"You might be a match for the study, but there are some details that need to be confirmed."
+39,A3,,"The study team would need to check if your spleen enlargement is related to portal hypertension, which could affect eligibility."
+39,A4,Awareness; Confirmation,Still to check: Confirmation of life expectancy greater than 2 months.; Confirmation of ECOG performance status of 2 or better.; Awareness or trial of all FDA approved therapies for liver cancer.; Evidence of portal hypertension or splenomegaly needs to be evaluated.
+39,A5,Further,This information is not a guarantee of eligibility. Further medical evaluation and discussion with the study team are necessary.
+40,A2,,"Based on the information you provided, you may be eligible for the clinical trial, but there are some unresolved requirements and missing facts that need to be confirmed."
+40,A3,Confirmation; Whether,Still to check: Whether you are currently receiving best standard of care (BSoC); Confirmation of histologically or cytologically confirmed adenocarcinoma of the prostate; Confirmation that you are fit enough for docetaxel; Confirmation that docetaxel is available at your location
+40,A4,,It is important to ensure all study requirements are met and that the patient is receiving appropriate care before proceeding.

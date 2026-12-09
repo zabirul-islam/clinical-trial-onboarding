@@ -1,0 +1,83 @@
+{
+ "ed9434aee0": {
+  "patient": [
+   {
+    "label": "35-year-old woman",
+    "topic": "Age/Sex",
+    "src": "35-year-old woman"
+   },
+   {
+    "label": "Acromegaly signs: enlarging hands/feet, prognathism",
+    "topic": "Condition",
+    "src": "She recently noticed gradual enlargement of her hands and feet and recognized that her ring is getting small for her finger. There is some irregularity in her menstrual cycle as well as some nipple discharge. She also has positive history for snoring and headache. The physical examination revealed subtle facial features of acromegaly and prognathism."
+   },
+   {
+    "label": "Macroadenoma on MRI, no invasion",
+    "topic": "Tests",
+    "src": "MRI reveals a macroadenoma with no invasion"
+   },
+   {
+    "label": "IGF-1 968 ng/mL, random GH 19.7 ng/mL",
+    "topic": "Tests",
+    "src": "IGF-1 of 968 ng/mL and random GH of 19.7 ng/mL"
+   },
+   {
+    "label": "Stable doses of octreotide LAR since diagnosis",
+    "topic": "Treatment",
+    "src": "She is on stable doses of octreotide LAR since her diagnosis was confirmed."
+   },
+   {
+    "label": "Elevated testosterone, irregular menses, nipple discharge",
+    "topic": "Tests",
+    "src": "The primary evaluation revealed elevated testosterone levels. She recently noticed gradual enlargement of her hands and feet and recognized that her ring is getting small for her finger. There is some irregularity in her menstrual cycle as well as some nipple discharge."
+   },
+   {
+    "label": "Uses IUD for contraception",
+    "topic": "Other",
+    "src": "She is using IUD as her contraceptive method"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Male or Female age 18-90",
+    "label": "Age 18-90, either sex",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Diagnosed with acromegaly from a pituitary adenoma visualized by MRI, and with elevated IGF-1 levels compared to age and gender matched control values and nadir GH response to OGTT>1mg/L",
+    "label": "Acromegaly from pituitary adenoma on MRI, elevated IGF-1, nadir GH >1mg/L on OGTT",
+    "topic": "Condition"
+   },
+   {
+    "text": "Having already agreed to undergo surgical resection of their pituitary adenoma prior to study entry",
+    "label": "Already agreed to pituitary adenoma surgery before study entry",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Must provide informed consent",
+    "label": "Must provide informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Inability to complete the protocol due to intercurrent medical or psychiatric illness",
+    "label": "Inability to complete protocol due to intercurrent medical or psychiatric illness",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pregnant or breastfeeding",
+    "label": "Pregnant or breastfeeding",
+    "topic": "Other"
+   },
+   {
+    "text": "Use of insulin",
+    "label": "Use of insulin",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Use of estrogen, progesterone, testosterone or thyroid hormone will be allowed as long as the dose is stable during the study",
+    "label": "Estrogen, progesterone, testosterone or thyroid hormone allowed if dose stable",
+    "topic": "Treatment"
+   }
+  ]
+ }
+}

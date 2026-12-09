@@ -1,0 +1,354 @@
+[
+ {
+  "blind_id": "9c6607103d",
+  "order": 11,
+  "doc": "NCT02899611",
+  "patient": "I am considering a clinical trial. Here is my situation: 41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity. Per outside medical patient was felt to have focal epilepsy with secondary generalization, likely due to anoxic brain injury at birth, and probably related to the atrophic changes seen on MRI, particularly in the left temporal lobe. The patient first developed seizures at age 13 found by family to have a generalized convulsion. He had a second seizure two years after his first episode. He was maintained on Dilantin and phenobarbital. The patient went 20 years without another seizure. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free. The patient had no further events during the hospital course and was back at his baseline at the time of discharge. Full EEG reports are pending at the time of dictation. Past Medical History: Epilepsy as above, CHF, depression Am I eligible?",
+  "trial_title": "A Dose Ranging Pilot Study for Intracerebroventricular (ICV) Delivery of Valproate in Subjects With Temporal Seizures",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Subject is 18 to 65 years old.",
+     "Subject does not have coagulopathy, ventricular anatomic distortion or abnormally low brain weight or significant volume loss etc. and is approved to have surgery.",
+     "Subject had onset of epilepsy after age 5, had normal brain development up to age 5, and has full scale IQ > 70 by testing or functional assessment.",
+     "Subject has brain volume which is not noted to be abnormally small due to atrophy by either the radiologist reading on MRI scan or the treating clinicians (the neurosurgeon) review of the MRI scan.",
+     "Subject has had confirmed epilepsy for a minimum of 1 year, with diagnosis of focal seizures with temporal lobe onset, with or without secondarily generalized seizures, as defined by the International League Against Epilepsy (ILAE) Classification of Epileptic Seizures (1981).",
+     "In the opinion of the investigator, subject has disabling seizures. Disabling refers to seizures that are severe enough to cause injuries, or significantly impair functional ability in domains including employment, psychosocial education and mobility.",
+     "Subject has had a CT or MRI of the brain to rule out progressive structural lesions.",
+     "Subject has had an EEG or video EEG or invasive monitoring within the past 3 yrs consistent with partial seizures (a normal interictal EEG is consistent with partial seizures)",
+     "Subject has previously failed at least 3 AEDs in single or combination use.",
+     "Subject is taking currently approved AED medication(s) (but is not on valproate or divalproex sodium) and has been on a stable dosing regimen for 1 month prior to Screening.",
+     "Subject has completed all investigations necessary to satisfy the PI that noninvasive therapies are not likely to be satisfactorily successful.",
+     "For the 3 months before informed consent an average of four or more clinically significant focal seizures of temporal lobe onset, with or without secondary generalization, per month. Only seizures with objectively visible manifestations should be counted. The subject should have no period longer than 30 days in the 3 months prior to enrollment with less than 2 seizures. Seizures of hippocampal origin are preferred if the seizure origin is known or determined from imaging and seizure localization.",
+     "Subject has seizures that are distinct, stereotypical events that can be reliably counted, in the opinion of the Investigator, by the subject or caregiver.",
+     "Subject has hearing, vision, and physical abilities adequate to perform assessments, with or without corrective aids, including keeping a seizure and medication diary during study follow-up.",
+     "Subject understands study procedures and has voluntarily provided signed, informed consent in accordance with institutional and local regulatory requirements.",
+     "Medically refractory for more than one year.",
+     "Needs be literate in English or native language of the country of the study enrollment to complete neuropsychological testing.",
+     "Subject can be reasonably expected to maintain a seizure diary alone or with the assistance of a competent individual.",
+     "Women of childbearing potential must be using a medically accepted method of contraception and have a negative qualitative β-human chorionic growth hormone (β-HCG) pregnancy test result from a urine or blood sample collected at Screening. Non-childbearing potential is defined as any female who is post menopausal since the last 1 year or has had hysterectomy or bilateral oophorectomy or is surgically sterilized. Medically accepted forms of birth control include:",
+     "Intrauterine device in place for at least 3 months",
+     "Adequate barrier methods (e.g., diaphragm and foam), or an oral contraceptive in combination with another method (e.g., spermicidal cream). An oral contraceptive alone is not considered adequate for this study. If on hepatic inducing AEDs which could lower serum hormone levels (phenytoin, phenobarbital, primidone, carbamazepine, oxcarbazepine, topiramate, zonisamide, rufinamide, lacosamide) then an oral contraceptive must have minimum dosage equivalent to 50 µg daily of ethinyl estradiol."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Subject has any significant neurologic disease other than epilepsy.",
+     "Subject has history, within 12 months prior to Screening, of repetitive seizures that cannot be counted.",
+     "Subject has pseudoseizures or seizures secondary to illicit drug or alcohol use, neoplasia, active CNS infection, demyelinating disease, degenerative neurological disease, progressive central nervous system disease or metabolic illness.",
+     "Subject has been diagnosed with partial motor, primarily generalized seizures or has been diagnosed with psychogenic or nonepileptic seizures in the preceding year.",
+     "Subject has had status epilepticus refractory to benzodiazepines and phenytoin within one year prior to Screening",
+     "Subject is currently taking neuroleptic medication for behavior control.",
+     "Subject is taking scheduled doses of benzodiazepines or has required, in the 3 months prior to Screening, benzodiazepine use more than 4 times per month for seizure control. One use is defined as taking up to 3 doses in a 24 hour period.",
+     "Subject is currently implanted with an activated DBS, or RNS device used for treatment of a neurologic or psychiatric condition.",
+     "Subject has VNS and the VNS stimulation parameters are not stable. Stable shall be defined such that the stimulation parameters have been changed in the last 4 months or the patient/designee is able to report \"magnet swipe\" during the same time period.",
+     "Subject is currently taking oral valproic acid or sodium divalproex.",
+     "Subject has refractory motor seizures.",
+     "Subject has had more than 10 seizures in one day or more than 300 seizures in one month within the last year.",
+     "Subject has known allergy to valproic acid, divalproex sodium, Epilim, or Depacon.",
+     "Subject has unstable depression being treated with more than 1 anti-depressant medication, or has current evidence of or history within the past 2 years of DSM-IV criteria for any major psychiatric disorder including psychosis, major depression, bipolar disorder, and prior suicide attempt within five years. Also excluded are subjects with a history of postictal psychosis or psychosis or depression secondary to a discontinued AED.",
+     "Subject has had alcohol or substance abuse within the past 5 years.",
+     "Subject has uncontrolled Type I or Type II diabetes, hypercoagulability. Controlled diabetics for >12 months as evidenced by HbA1C <8% can be included in study based on Investigators assessment.",
+     "Subject has history or evidence of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%.",
+     "Subject has liver function tests aspartate aminotransferase (AST) or alanine aminotransferase (ALT) at Screening ≥ 3 times the upper limit of normal, or clinically significant renal disease or insufficiency.",
+     "Subject has elevated (clinically significant thrombocytosis) or decreased (< 175/μL) platelet count. Subjects should not be taking aspirin or nonsteroidal anti-inflammatory drugs within the week before and week after implantation of catheter and pump.",
+     "Subject has abnormal prothrombin time or INR (> 14 seconds) or partial thromboplastin time (> 50 seconds).",
+     "Subject has, after 3 minutes in the supine position, systolic blood pressure < 90 or > 180 or pulse outside the range of 50-100 beats per minute.",
+     "Subject has had cancer within 3 years prior to Screening with the exception of squamous and basal cell carcinomas of the skin, and in situ carcinoma of the breast or cervix.",
+     "Subject is on chronic anticoagulants or, in the opinion of the Investigator, is not a suitable candidate for cranial surgery for any reason.",
+     "Subject has known HIV infection or known or suspected prion disease.",
+     "Subject has known allergies to drugs or excipients.",
+     "Subject is breastfeeding.",
+     "In the opinion of the investigator, the subject has a clinically significant or unstable medical condition (including alcohol and/or drug abuse) or a progressive CNS disease"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "7ba24fdd5d",
+  "order": 12,
+  "doc": "NCT00906971",
+  "patient": "I am considering a clinical trial. Here is my situation: A 7-month-old boy is brought to emergency by his parents due to irritability and inability to defecate for the past 3 days. The patient has had constipation and discomfort with bowel movements since birth. His symptoms worsened after eating semi-solid foods. Vital signs are normal. Abdominal examination shows distension and tenderness to palpation with presence of bowel sounds. Xray with barium shows a narrow rectum and rectosigmoid area. The rest of the colon proximal to this segment is dilated. Digital rectal exam revealed burst of feces out of the anus. The biopsy showed absence of submucosal ganglia in the last segment of the large intestine. Am I eligible?",
+  "trial_title": "Physiotherapeutic Intervention in Children With Chronic Functional Constipation",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Less than 2 per week defecation",
+     "Fecal incontinence",
+     "Retentive behavior",
+     "Pain at defecation and",
+     "Hard stools"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Medication use (calcium, antacid, diuretic and hematinic)",
+     "Organic causes (spina bifid, hypothyroidism, hirschusprung disease, developmental delay neuropsychomotor, kidney disease and metabolic diseases)"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "60eac9ca87",
+  "order": 13,
+  "doc": "NCT00922233",
+  "patient": "I am considering a clinical trial. Here is my situation: A 42-year-old healthy woman came to the clinic to have her flu shot in early October. She works in a rehab center and has no underlying disease. It's her first time getting the vaccine this year. She is married for 5 years and uses barrier methods of contraception. Her menstrual cycle is irregular. She does not smoke. She is not on any medications. She exercises regularly for 30 minutes a day at least 5 days a week. She has no history of allergies to any food or drugs. Her past surgical history is significant for tonsillectomy and she is otherwise healthy. Am I eligible?",
+  "trial_title": "Pericoital Oral Contraception With Levonorgestrel",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Each woman enrolled in the trial must meet the following inclusion criteria:",
+     "Competent to provide informed consent to participate in the trial and has done so.",
+     "At least the minimum age is 18 to 45 years old.",
+     "Had sex 1 to 4 days in past month and expects to continue at that frequency for the next 6.5 months.",
+     "At low risk for sexually transmitted infection (STI), operationally meaning that neither she nor her partner to her knowledge has had any of the following:",
+     "More than one sexual partner currently or any expectation of having more than one sexual partner in the next 6.5 months",
+     "Diagnosis of human immunodeficiency virus (HIV) infection, hepatitis B or hepatitis C",
+     "Treatment for a STI within the past 6 months, excluding recurrent genital herpes or condyloma",
+     "Sharing of illicit injection drug equipment ever in the past.",
+     "Willing to use the study regimen as her only contraceptive method for the next 6.5 months (except that she may also use condoms if needed for protection from STIs).",
+     "Wants to avoid pregnancy for at least the next 6.5 months.",
+     "Willing to accept an uncertain risk of pregnancy during the study.",
+     "Gives correct answers to the informed consent quiz.",
+     "Willing and able to follow all study requirements."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "To be eligible for enrollment, a woman must not meet any of the following exclusion criteria:",
+     "Pregnant as verified by a pregnancy test at enrollment.",
+     "Has an indication of current subfecundity, specifically:",
+     "Her last pregnancy ended within the last 8 weeks, or she has had fewer than two menstrual periods since resolution of last pregnancy",
+     "She has not had normal monthly menses for the past 2 months",
+     "She is currently breastfeeding",
+     "She has used any hormonal contraceptive other than emergency contraceptive pills since the onset of her last menstrual period",
+     "Has received an injection of a long term injectable contraceptive in the last 9 months",
+     "Currently has an intrauterine device",
+     "Has had a sterilization procedure or ectopic pregnancy",
+     "Has been diagnosed by a clinician as having a fertility problem",
+     "Her partner has had a sterilization procedure or infertility diagnosis, to her knowledge.",
+     "She currently has known contraindications to progestin-only pills, specifically including the following conditions:",
+     "Unexplained abnormal vaginal bleeding",
+     "Deep venous thrombosis or pulmonary embolus",
+     "Active viral hepatitis",
+     "Decompensated cirrhosis",
+     "Liver tumor",
+     "History of breast cancer within the past 5 years.",
+     "Has a breast mass on examination.",
+     "Has a personal or family history suggestive of predisposition to thrombosis.",
+     "Has a serious contraindication to pregnancy (medical condition or use of chronic medication such as isotretinoin or thalidomide).",
+     "Taking drugs that are known to interact with progestins (such as rifampicin or anticonvulsant medications).",
+     "Has previously participated in this study.",
+     "Currently participating in another medical research study.",
+     "The site investigator or designee perceives another reason to exclude her from the trial."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "f62cfad0c3",
+  "order": 14,
+  "doc": "NCT04821167",
+  "patient": "I am considering a clinical trial. Here is my situation: A 5 months old male brought to the pediatrics surgery clinic with the complaint of empty scrotum at the right side. The baby boy is a first child who was born at the age of 38 weeks with NVD from a healthy mother. The mother had a normal pregnancy with no complication. The baby boy weighted 3200 gr with the height of 50 cm. He is breast feeding and now weighted as 6.5 kg with the height of 62 cm. He has no developmental delay in the physical assessment. There is a palpable testis is the left scrotum with non-palpable testis in the right scrotum. The penis is normal in shape and size and he is not circumcised. The diagnostic laparoscopy showed an abdominal undescended testis. Am I eligible?",
+  "trial_title": "Safety and Efficiency of Laparoscopic Management of Intra-canalicular (Emergent) Testis",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "All children diagnosed as intra-canalicular (emergent/ peeping) testes"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Patients above 14 years of age,",
+     "with retractile testes,",
+     "with retractile testes that were distal to the external ring and",
+     "with nonpalpable testes"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "980dc6f432",
+  "order": 15,
+  "doc": "NCT00689182",
+  "patient": "I am considering a clinical trial. Here is my situation: A 51-year-old man comes to the office complaining of fatigue and some sexual problems including lack of libido. The patient doesn't smoke or use any illicit drug. Blood pressure is 120/80 mm Hg and pulse is 70/min. Oxygen saturation is 99% on room air. BMI is 24 kg/m2. Skin examination shows increased pigmentation. Genotype testing is consistent with homozygosity for the C282Y mutation. Laboratory study shows transferrin saturation of 55% and serum ferritin of 550 μg/L. He is diagnosed as a case of hemochromatosis. Am I eligible?",
+  "trial_title": "Safety and Efficacy of Iron Reduction by Phlebotomy",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "consecutive patients who have undergone autologous or allogeneic HSCT",
+     "who are red-cell transfusion-independent",
+     "at least 60 days post-transplant",
+     "serum ferritin of at least 1000ug/L",
+     "ECOG less than or equal to 2.0"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "pregnancy",
+     "breast-feeding",
+     "serious infection",
+     "HIV antibody positive",
+     "renal failure (creatinine < 30ml/min)",
+     "sever obstructive lung disease",
+     "have a pacemaker, cerebral aneurysm or metal prosthesis",
+     "evidence of disease relapse"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "8ca8bedea8",
+  "order": 16,
+  "doc": "NCT04326582",
+  "patient": "I am considering a clinical trial. Here is my situation: A 39-year-old man comes to the emergency department with an acute onset of severe left toe pain. The toe is red and exhibits swelling. The patient is not febrile, and does not remember any recent trauma. Medical history is not significant except for the similar attacks and the diagnosis of gouty arthritis. His medication history includes Allopurinol to prevent gouty attacks. His father has the same medical condition. However, his older brother who is 41 years old is healthy with no history of gouty arthritis. Physical examination shows a swollen, tender first metatarsophalangeal joint. Aspiration of the joint showed high leukocyte count, negative Gram stain, and numerous needle-shaped crystals, which is compatible with gouty arthritis. Am I eligible?",
+  "trial_title": "Arthritis in Assiut University Children Hospital",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "All patients Attending Rheumatology clinic and unit whom diagnosed as arthritis below the age of 18 years at the onset of presentation who have 1 or more of the following symptoms: swelling or limitation of motion of a joint , morning stiffness and arthralgia during the day, joint pain or abnormal joint use, history of school absences or limited ability to participate in physical education."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Bone or joint trauma",
+     "Hematological disorder (Leukemia, sickle cell disease, thalassemia or hemophilia).",
+     "Patients with chronic diseases (Renal and hepatic diseases)."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "d9d6236a13",
+  "order": 17,
+  "doc": "NCT00843310",
+  "patient": "I am considering a clinical trial. Here is my situation: 64yo woman with multiple myeloma, s/p allogeneic transplant with recurrent disease and with systemic amyloidosis (involvement of lungs, tongue, bladder, heart), on hemodialysis for ESRD who represents for malaise, weakness, and generalized body aching x 2 days. She was admitted last week with hypercalcemia and treated with pamidronate 30mg, calcitonin, and dialysis. Patient was Initially treated with melphalan and prednisone, followed by VAD regimen, and autologous stem cell transplant. With relapse of her myeloma, she received thalidomide velcade and thalidomide, which were eventually also held due to worsening edema and kidney function. Before I agree to anything, what is the study team going to confirm with me?",
+  "trial_title": "Combination of Revlimid, Melphalan and Dexamethasone as First Line Treatment for Multiple Myeloma",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Newly Diagnosed multiple myeloma, ISS stage I-III requiring therapy: Serum M-protein ≥1 gm/dL (≥10 gm/L), Urine M-protein ≥200 mg/24 hr, Serum FLC assay: involved FLC ≥10 mg/dL (≥100 mg/L) provided serum FLC ratio is abnormal",
+     "Previously untreated except prior treatment with corticosteroid less than one full cycle of pulsed dose dexamethasone (40 mg daily days 1-4, 9-12, and 17-20) or equivalent is allowed. Concomitant administration of IV bisphosphonates, Zometa (zoledronic acid, up to 4 mg IVSS over 30 minutes every four weeks) or Aredia (alendronate, up to 90 mg IVSS over 4 hours every four weeks), for prophylaxis against skeletal complications due to lytic bone disease or for acute management of hypercalcemia is allowed. Concomitant external beam radiation therapy for local management of lytic bone disease is allowed.",
+     "Age ≥ 18 years old",
+     "Life expectancy ≥ 12 weeks",
+     "Eastern Cooperative Oncology Group (ECOG) Performance Status will be employed. ECOG 0-2 accepted.",
+     "WBC ≥ 3.0 X 103/ µL, ANC ≥ 1.5 X 103/ µl, Hgb ≥ 8.0 gm/ dL, Plt ≥ 75 X 103/ µl, Serum Creatinine ≤ 2.0 mg/ dL",
+     "Ability to understand and the willingness to sign a written informed consent document.",
+     "All study participants must be registered into the mandatory RevAssist® program, and be willing and able to comply with the requirements of RevAssist®.",
+     "Females of childbearing potential (FCBP) must have a negative serum or urine pregnancy test with a sensitivity of at least 50 mIU/mL within 10",
+     "14 days prior to and again within 24 hours of prescribing lenalidomide (prescriptions must be filled within 7 days) and must either commit to continued abstinence from heterosexual intercourse or begin TWO acceptable methods of birth control, one highly effective method and one additional effective method AT THE SAME TIME, at least 28 days before she starts taking lenalidomide. FCBP must also agree to ongoing pregnancy testing. Men must agree to use a latex condom during sexual contact with a FCBP even if they have had a successful vasectomy. See Appendix A: Risks of Fetal Exposure, Pregnancy Testing Guidelines and Acceptable Birth Control Methods.",
+     "Able to take aspirin (81 or 325 mg) daily as prophylactic anticoagulation (patients intolerant to ASA may use warfarin or low molecular weight heparin)."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Prior therapy with Revlimid®, Thalomid (thalidomide), Velcade (bortezomib), Alkeran (melphalan) excluded. Prior therapy with corticosteroid allowed as defined in inclusion criteria.",
+     "No prior or concurrent treatment with an investigational agent.",
+     "Active Hepatitis B or C excluded, New York Heart Association grade III/IV congestive heart failure excluded, History of bleeding disorder excluded, History of platelet function disorder, History of deep vein thrombosis or other thromboembolic event excluded",
+     "Prior history of allergic reaction to IMiD™ compounds (Thalidomide, Lenalidomide) excluded.",
+     "Concomitant treatment with nonsteroidal antiinflammatory drugs (NSAIDs)(with the exception of aspirin) or other nephrotoxic agents is excluded.",
+     "Serum creatinine > 2.0 mg/ dL is excluded",
+     "Pregnancy and breastfeeding excluded",
+     "Known HIV+ patients are excluded.",
+     "Other active hematologic or solid tumor or history of such disease requiring therapy of any form within five years of screening is excluded."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "14786a6878",
+  "order": 18,
+  "doc": "NCT03791229",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 31-year-old woman complaining of abdominal pain. The pain started last night as diffuse abdominal discomfort. She had poor appetite as well as malaise. The pain worsened in intensity and became sharp in the morning. The pain became localized to the right lower quadrant in the morning. The temperature is within the normal limits with normal vital signs. Focal tenderness and guarding were observed during palpation of the right lower quadrant. Palpation of the left lower quadrant causes pain on the right. Her lab work is remarkable for leukocytosis. Computed Tomography of the abdomen with contrast shows the presence of a distended appendix with thickened appendiceal wall without perforation, abscess or gangrene. She is a candidate for laparoscopic appendectomy under general anesthesia. Am I eligible?",
+  "trial_title": "Pain and Discomfort After Appendectomy in Children",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Children between the ages of 8-18 years who underwent appendectomy,",
+     "who had ASA I physical score",
+     "who agree to participate for this research"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Children who aged under 8 and over 18 years,",
+     "who had ASA II and those with higher physical score,",
+     "who had previously undergone surgery from the right lower abdomen,",
+     "who had preoperative pain complaint over 6 month,",
+     "who had psychiatric disorders,",
+     "who do not agree to participate"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "6401593efa",
+  "order": 19,
+  "doc": "NCT01482130",
+  "patient": "I am a 63-year-old postmenopausal woman with osteoporosis and a past fragility fracture, but I do not know whether my records include the required imaging. Would I likely qualify?",
+  "trial_title": "High Intensity Strength Training & Bone Mineral Density in Young Women",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Participants include young and healthy women between the ages of 18-30, who have not engaged in strength training for the last 6 months."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Subjects will be excluded from the study if they have any condition that preclude them from taking part in the exercise testing procedures or the 24 week exercise program or if they fail to obtain the required amount of training sessions."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "ad74e8e5b6",
+  "order": 20,
+  "doc": "NCT04529369",
+  "patient": "I am considering a clinical trial. Here is my situation: This is a 78 year-old male with h/o BPH s/p multiple urological procedures, including s/p Suprapubic prostatectomy. He was noted to have low urine output and bladder scan showed 360cc residual. It was impossible for staff to pass a foley. Urology was consulted, performed a flexible cystoscopy in the ICU and found severe 2cm bulbar urethral stricture. They were able to pass small catheter through and left in place. The patient leaked around the catheter, the catheter eventually came out but he continued to have good urine output and post-void bladder scans were performed q4h to ensure he did not have high residual volume. Urology suggested that when patient is stable he will have to be taken to the OR to have the stricture surgically fixed. Am I eligible?",
+  "trial_title": "Middle Lobe Only Laser Vaporization or Total Prostate Vaporization of the Prostate, Prospective Cohort Study",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Adult males (18-year-old and more)",
+     "Suffering bothersome LUTS or urinary retention secondary to BPH",
+     "Cystoscopic examination documenting the predominant middle lobe prostatic adenoma that is considered to be the primary cause of BOO."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Patients neurogenic lower urinary tract dysfunction (Neurogenic Bladder)",
+     "Not competent to give consent and/or inability to provide answers to the questionnaire",
+     "Patient who refuse to participate in the study",
+     "Patients without a median lobe",
+     "Patients who have a large prostate (more than 120 g on trans-abdominal ultrasound prostate sizing).",
+     "Patients who have renal impairment secondary to BPH",
+     "Patients with proven or suspicion of prostate cancer based on clinical examination and/or PSA level",
+     "Patients with refractory hematuria secondary to BPH",
+     "Patients with urethral strictures",
+     "Patients with bladder cancer",
+     "Patients with history of pelvic radiotherapy"
+    ]
+   }
+  ]
+ }
+]

@@ -3,7 +3,7 @@
 # 1) rsync new generations back  2) API generators  3) rubric + semantic judges, two parallel streams.
 set -euo pipefail
 cd /Users/zabir/Desktop/Clinical-Trial
-S=islamm11@zabi-nvidia-gpu.bme.rpi.edu:Desktop/islamm11/avatar_trial_onboarding
+S=user@gpu-server:Desktop/islamm11/avatar_trial_onboarding
 L=outputs/_rerun_v2_api; mkdir -p "$L"
 
 echo "[sync] $(date)"

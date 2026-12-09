@@ -27,13 +27,13 @@ Server has more than local. As of 2026-04-29 server has:
 **Action item before impl plan:** `rsync` server `outputs/phase3/` and full `outputs/backbone_gens/` to local. Without these I can't inspect actual judge results to validate the impl plan.
 
 ```bash
-rsync -avz islamm11@zabi-nvidia-gpu.bme.rpi.edu:~/Desktop/islamm11/avatar_trial_onboarding/outputs/phase3/ \
+rsync -avz user@gpu-server:~/Desktop/islamm11/avatar_trial_onboarding/outputs/phase3/ \
   ~/Desktop/Clinical-Trial/outputs/phase3/
-rsync -avz islamm11@zabi-nvidia-gpu.bme.rpi.edu:~/Desktop/islamm11/avatar_trial_onboarding/outputs/backbone_gens/ \
+rsync -avz user@gpu-server:~/Desktop/islamm11/avatar_trial_onboarding/outputs/backbone_gens/ \
   ~/Desktop/Clinical-Trial/outputs/backbone_gens/
-rsync -avz islamm11@zabi-nvidia-gpu.bme.rpi.edu:~/Desktop/islamm11/avatar_trial_onboarding/logs/ \
+rsync -avz user@gpu-server:~/Desktop/islamm11/avatar_trial_onboarding/logs/ \
   ~/Desktop/Clinical-Trial/logs/
-rsync -avz islamm11@zabi-nvidia-gpu.bme.rpi.edu:~/Desktop/islamm11/avatar_trial_onboarding/docs_phase2_README.md \
+rsync -avz user@gpu-server:~/Desktop/islamm11/avatar_trial_onboarding/docs_phase2_README.md \
   ~/Desktop/Clinical-Trial/
 ```
 

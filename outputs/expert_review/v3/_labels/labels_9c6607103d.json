@@ -1,0 +1,293 @@
+{
+ "9c6607103d": {
+  "patient": [
+   {
+    "label": "41-year-old man",
+    "topic": "Age/Sex",
+    "src": "41 year old man"
+   },
+   {
+    "label": "Severe intellectual disability",
+    "topic": "Condition",
+    "src": "severe intellectual disability"
+   },
+   {
+    "label": "Focal epilepsy with secondary generalization",
+    "topic": "Condition",
+    "src": "focal epilepsy with secondary generalization"
+   },
+   {
+    "label": "First seizure at age 13",
+    "topic": "Condition",
+    "src": "The patient first developed seizures at age 13"
+   },
+   {
+    "label": "Atrophic changes on MRI, particularly left temporal lobe",
+    "topic": "Tests",
+    "src": "atrophic changes seen on MRI, particularly in the left temporal lobe"
+   },
+   {
+    "label": "Likely anoxic brain injury at birth",
+    "topic": "Condition",
+    "src": "likely due to anoxic brain injury at birth"
+   },
+   {
+    "label": "Dilantin and phenobarbital; recently tapered off Dilantin",
+    "topic": "Treatment",
+    "src": "He was maintained on Dilantin and phenobarbital. The patient went 20 years without another seizure. He was recently tapered off Dilantin, and it was felt that perhaps this medication was necessary to maintain him seizure free."
+   },
+   {
+    "label": "CHF and depression history",
+    "topic": "Condition",
+    "src": "CHF, depression"
+   },
+   {
+    "label": "Presenting seizure needed 20 mg valium to stop",
+    "topic": "Treatment",
+    "src": "41 year old man with history of severe intellectual disability, CHF, epilepsy presenting with facial twitching on the right and generalized shaking in at his NH which required 20 mg valium to cease seizure activity."
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Subject is 18 to 65 years old.",
+    "label": "Age 18 to 65",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Subject does not have coagulopathy, ventricular anatomic distortion or abnormally low brain weight or significant volume loss etc. and is approved to have surgery.",
+    "label": "No coagulopathy, ventricular distortion, low brain weight; approved for surgery",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject had onset of epilepsy after age 5, had normal brain development up to age 5, and has full scale IQ > 70 by testing or functional assessment.",
+    "label": "Epilepsy onset after age 5, normal development to age 5, full scale IQ > 70",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has brain volume which is not noted to be abnormally small due to atrophy by either the radiologist reading on MRI scan or the treating clinicians (the neurosurgeon) review of the MRI scan.",
+    "label": "Brain volume not abnormally small from atrophy on MRI review",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has had confirmed epilepsy for a minimum of 1 year, with diagnosis of focal seizures with temporal lobe onset, with or without secondarily generalized seizures, as defined by the International League Against Epilepsy (ILAE) Classification of Epileptic Seizures (1981).",
+    "label": "Epilepsy ≥ 1 year, temporal onset focal seizures, with or without secondary generalization",
+    "topic": "Condition"
+   },
+   {
+    "text": "In the opinion of the investigator, subject has disabling seizures. Disabling refers to seizures that are severe enough to cause injuries, or significantly impair functional ability in domains including employment, psychosocial education and mobility.",
+    "label": "Disabling seizures (cause injury or significantly impair function), per investigator",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has had a CT or MRI of the brain to rule out progressive structural lesions.",
+    "label": "CT or MRI of brain to rule out progressive structural lesions",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has had an EEG or video EEG or invasive monitoring within the past 3 yrs consistent with partial seizures (a normal interictal EEG is consistent with partial seizures)",
+    "label": "EEG, video EEG or invasive monitoring within past 3 yrs consistent with partial seizures",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has previously failed at least 3 AEDs in single or combination use.",
+    "label": "Previously failed at least 3 AEDs",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject is taking currently approved AED medication(s) (but is not on valproate or divalproex sodium) and has been on a stable dosing regimen for 1 month prior to Screening.",
+    "label": "On approved AED(s), not valproate or divalproex, stable dose for 1 month before Screening",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject has completed all investigations necessary to satisfy the PI that noninvasive therapies are not likely to be satisfactorily successful.",
+    "label": "Investigations completed showing noninvasive therapies are not likely to succeed",
+    "topic": "Treatment"
+   },
+   {
+    "text": "For the 3 months before informed consent an average of four or more clinically significant focal seizures of temporal lobe onset, with or without secondary generalization, per month. Only seizures with objectively visible manifestations should be counted. The subject should have no period longer than 30 days in the 3 months prior to enrollment with less than 2 seizures. Seizures of hippocampal origin are preferred if the seizure origin is known or determined from imaging and seizure localization.",
+    "label": "Four or more temporal focal seizures per month, with or without generalization…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has seizures that are distinct, stereotypical events that can be reliably counted, in the opinion of the Investigator, by the subject or caregiver.",
+    "label": "Seizures distinct, stereotypical, reliably countable by subject or caregiver",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has hearing, vision, and physical abilities adequate to perform assessments, with or without corrective aids, including keeping a seizure and medication diary during study follow-up.",
+    "label": "Hearing, vision, physical ability adequate for assessments, with or without aids",
+    "topic": "Other"
+   },
+   {
+    "text": "Subject understands study procedures and has voluntarily provided signed, informed consent in accordance with institutional and local regulatory requirements.",
+    "label": "Understands study procedures; voluntary signed informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Medically refractory for more than one year.",
+    "label": "Medically refractory for more than one year",
+    "topic": "Condition"
+   },
+   {
+    "text": "Needs be literate in English or native language of the country of the study enrollment to complete neuropsychological testing.",
+    "label": "Literate in English or local language for neuropsychological testing",
+    "topic": "Other"
+   },
+   {
+    "text": "Subject can be reasonably expected to maintain a seizure diary alone or with the assistance of a competent individual.",
+    "label": "Can be expected to keep a seizure diary, alone or with a competent helper",
+    "topic": "Other"
+   },
+   {
+    "text": "Women of childbearing potential must be using a medically accepted method of contraception and have a negative qualitative β-human chorionic growth hormone (β-HCG) pregnancy test result from a urine or blood sample collected at Screening. Non-childbearing potential is defined as any female who is post menopausal since the last 1 year or has had hysterectomy or bilateral oophorectomy or is surgically sterilized. Medically accepted forms of birth control include:",
+    "label": "Women of childbearing potential: contraception and negative pregnancy test at Screening…",
+    "topic": "Other"
+   },
+   {
+    "text": "Intrauterine device in place for at least 3 months",
+    "label": "Intrauterine device in place for at least 3 months",
+    "topic": "Other"
+   },
+   {
+    "text": "Adequate barrier methods (e.g., diaphragm and foam), or an oral contraceptive in combination with another method (e.g., spermicidal cream). An oral contraceptive alone is not considered adequate for this study. If on hepatic inducing AEDs which could lower serum hormone levels (phenytoin, phenobarbital, primidone, carbamazepine, oxcarbazepine, topiramate, zonisamide, rufinamide, lacosamide) then an oral contraceptive must have minimum dosage equivalent to 50 µg daily of ethinyl estradiol.",
+    "label": "Barrier method, or oral contraceptive plus another method; pill alone not adequate…",
+    "topic": "Other"
+   },
+   {
+    "text": "Subject has any significant neurologic disease other than epilepsy.",
+    "label": "Any significant neurologic disease other than epilepsy",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has history, within 12 months prior to Screening, of repetitive seizures that cannot be counted.",
+    "label": "Repetitive seizures that cannot be counted, within 12 months before Screening",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has pseudoseizures or seizures secondary to illicit drug or alcohol use, neoplasia, active CNS infection, demyelinating disease, degenerative neurological disease, progressive central nervous system disease or metabolic illness.",
+    "label": "Pseudoseizures, or seizures secondary to drugs, alcohol, neoplasia, infection…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has been diagnosed with partial motor, primarily generalized seizures or has been diagnosed with psychogenic or nonepileptic seizures in the preceding year.",
+    "label": "Partial motor, primarily generalized, or psychogenic/nonepileptic seizures in past year",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has had status epilepticus refractory to benzodiazepines and phenytoin within one year prior to Screening",
+    "label": "Status epilepticus refractory to benzodiazepines and phenytoin within one year",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject is currently taking neuroleptic medication for behavior control.",
+    "label": "Currently taking neuroleptic medication for behavior control",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject is taking scheduled doses of benzodiazepines or has required, in the 3 months prior to Screening, benzodiazepine use more than 4 times per month for seizure control. One use is defined as taking up to 3 doses in a 24 hour period.",
+    "label": "Scheduled benzodiazepines, or use more than 4 times per month in prior 3 months",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject is currently implanted with an activated DBS, or RNS device used for treatment of a neurologic or psychiatric condition.",
+    "label": "Currently implanted with an activated DBS or RNS device",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject has VNS and the VNS stimulation parameters are not stable. Stable shall be defined such that the stimulation parameters have been changed in the last 4 months or the patient/designee is able to report \"magnet swipe\" during the same time period.",
+    "label": "VNS with stimulation parameters not stable",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject is currently taking oral valproic acid or sodium divalproex.",
+    "label": "Currently taking oral valproic acid or sodium divalproex",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject has refractory motor seizures.",
+    "label": "Refractory motor seizures",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has had more than 10 seizures in one day or more than 300 seizures in one month within the last year.",
+    "label": "More than 10 seizures in one day or more than 300 in one month within last year",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has known allergy to valproic acid, divalproex sodium, Epilim, or Depacon.",
+    "label": "Known allergy to valproic acid, divalproex sodium, Epilim or Depacon",
+    "topic": "Other"
+   },
+   {
+    "text": "Subject has unstable depression being treated with more than 1 anti-depressant medication, or has current evidence of or history within the past 2 years of DSM-IV criteria for any major psychiatric disorder including psychosis, major depression, bipolar disorder, and prior suicide attempt within five years. Also excluded are subjects with a history of postictal psychosis or psychosis or depression secondary to a discontinued AED.",
+    "label": "Unstable depression on more than 1 antidepressant, or major psychiatric disorder history…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has had alcohol or substance abuse within the past 5 years.",
+    "label": "Alcohol or substance abuse within past 5 years",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has uncontrolled Type I or Type II diabetes, hypercoagulability. Controlled diabetics for >12 months as evidenced by HbA1C <8% can be included in study based on Investigators assessment.",
+    "label": "Uncontrolled Type I or II diabetes, or hypercoagulability (HbA1C <8% controlled allowed)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has history or evidence of congestive heart failure, clinically significant peripheral edema, or anemia with a hematocrit <30%.",
+    "label": "Congestive heart failure, significant peripheral edema, or anemia with hematocrit <30%",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has liver function tests aspartate aminotransferase (AST) or alanine aminotransferase (ALT) at Screening ≥ 3 times the upper limit of normal, or clinically significant renal disease or insufficiency.",
+    "label": "AST or ALT ≥ 3 times upper limit of normal, or significant renal disease",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has elevated (clinically significant thrombocytosis) or decreased (< 175/μL) platelet count. Subjects should not be taking aspirin or nonsteroidal anti-inflammatory drugs within the week before and week after implantation of catheter and pump.",
+    "label": "Elevated or < 175/μL platelets; must not take aspirin or NSAIDs around implantation",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has abnormal prothrombin time or INR (> 14 seconds) or partial thromboplastin time (> 50 seconds).",
+    "label": "Abnormal prothrombin time or INR (> 14 seconds) or PTT (> 50 seconds)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has, after 3 minutes in the supine position, systolic blood pressure < 90 or > 180 or pulse outside the range of 50-100 beats per minute.",
+    "label": "Supine systolic BP < 90 or > 180, or pulse outside 50-100 beats per minute",
+    "topic": "Tests"
+   },
+   {
+    "text": "Subject has had cancer within 3 years prior to Screening with the exception of squamous and basal cell carcinomas of the skin, and in situ carcinoma of the breast or cervix.",
+    "label": "Cancer within 3 years before Screening (except some skin, in situ breast or cervix)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject is on chronic anticoagulants or, in the opinion of the Investigator, is not a suitable candidate for cranial surgery for any reason.",
+    "label": "On chronic anticoagulants, or not a suitable candidate for cranial surgery",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Subject has known HIV infection or known or suspected prion disease.",
+    "label": "Known HIV infection or known or suspected prion disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subject has known allergies to drugs or excipients.",
+    "label": "Known allergies to drugs or excipients",
+    "topic": "Other"
+   },
+   {
+    "text": "Subject is breastfeeding.",
+    "label": "Breastfeeding",
+    "topic": "Other"
+   },
+   {
+    "text": "In the opinion of the investigator, the subject has a clinically significant or unstable medical condition (including alcohol and/or drug abuse) or a progressive CNS disease",
+    "label": "Significant or unstable medical condition, alcohol/drug abuse, progressive CNS disease",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

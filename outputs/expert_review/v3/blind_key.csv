@@ -1,0 +1,46 @@
+blind_id,case_id,backbone,system,stratum,regime,decision,trial,no_eligibility,story,group,order,qrel,relevant
+fee97a3148,case_nmpractice_02,Qwen/Qwen2.5-7B-Instruct,V-final,practice,abstain,possible_match_insufficient_evidence,NCT04665739,False,story:i am a 58-year-old woman. two years ago i was diagnosed with a well-differentiated neuroendocrine tumour of the small in,practice,0,,not screened
+032957eff7,case_nmpractice_04,Qwen/Qwen2.5-7B-Instruct,V-final,practice,abstain,possible_match_insufficient_evidence,NCT02408887,False,"story:i am a 45-year-old woman. three months ago my whole thyroid was removed for papillary thyroid cancer, 2.5 cm, with cance",practice,0,,not screened
+7fed4e0e38,case_nmpractice_05,Qwen/Qwen2.5-7B-Instruct,V-final,practice,abstain,possible_match_insufficient_evidence,NCT00795613,False,"story:i am a 24-year-old man with classical hodgkin lymphoma, stage iia, in my neck and chest. i have finished two cycles of a",practice,0,,not screened
+0389788942,case_trec2022_045,Qwen/Qwen2.5-7B-Instruct,V-final,practice,accept,unlikely_match,NCT00314431,False,trec2022:45,practice,0,,not screened
+9b5761738e,case_trec2022_031,Qwen/Qwen2.5-3B-Instruct,V-final,practice,accept,possible_match_insufficient_evidence,NCT02789592,False,trec2022:31,practice,0,,not screened
+e0c322ca3a,case_trec2022_034,Qwen/Qwen2.5-7B-Instruct,B4_top1,baseline,accept,possible_match_insufficient_evidence,NCT00119704,False,trec2022:34,general,1,,yes
+bbe5a64cb3,case_trec2021_008,Qwen/Qwen2.5-3B-Instruct,B1_multi_rag,baseline,accept,possible_match_insufficient_evidence,NCT01604031,False,trec2021:8,general,2,0.0,no
+6b8722d9ed,case_trec2021_035,Qwen/Qwen2.5-7B-Instruct,B4_top1,baseline,accept,possible_match_insufficient_evidence,NCT04698525,False,trec2021:35,general,3,1.0,yes
+fb29f0e34f,case_trec2022_020,Qwen/Qwen2.5-7B-Instruct,V-final,clean,abstain,possible_match_insufficient_evidence,NCT03835351,False,trec2022:20,general,4,,yes
+217cfbc674,case_trec2021_012,Qwen/Qwen2.5-7B-Instruct,V-final,clean,accept,possible_match_insufficient_evidence,NCT03975998,False,trec2021:12,general,5,0.0,no
+8c84bc6852,case_trec2021_061,Qwen/Qwen2.5-3B-Instruct,V-final,consensus,abstain,possible_match_insufficient_evidence,NCT02750826,False,trec2021:61,general,6,0.0,no
+ad93ab181e,case_trec2021_025,Qwen/Qwen2.5-3B-Instruct,V-final,clean,accept,possible_match_insufficient_evidence,NCT02515110,False,trec2021:25,general,7,2.0,yes
+b973f3db1b,case_trec2021_044,Qwen/Qwen2.5-7B-Instruct,B4_top1,baseline,accept,possible_match_insufficient_evidence,NCT02609009,False,trec2021:44,general,8,1.0,yes
+345b93892e,case_trec2022_046,Qwen/Qwen2.5-7B-Instruct,B1_multi_rag,baseline,accept,possible_match_insufficient_evidence,NCT04822701,False,trec2022:46,general,9,,yes
+ed9434aee0,case_paraphrase_022,Qwen/Qwen2.5-7B-Instruct,V-final,consensus,abstain,possible_match_insufficient_evidence,NCT00921609,False,trec2021:20,general,10,1.0,yes
+9c6607103d,case_trec2021_009,Qwen/Qwen2.5-7B-Instruct,V-final,clean,abstain,possible_match_insufficient_evidence,NCT02899611,False,trec2021:9,general,11,1.0,yes
+7ba24fdd5d,case_trec2022_008,Qwen/Qwen2.5-3B-Instruct,B4_top1,baseline,abstain,possible_match_insufficient_evidence,NCT00906971,False,trec2022:8,general,12,,yes
+60eac9ca87,case_trec2021_033,Qwen/Qwen2.5-7B-Instruct,V-final,either,accept,possible_match_insufficient_evidence,NCT00922233,False,trec2021:33,general,13,2.0,yes
+f62cfad0c3,case_trec2021_050,Qwen/Qwen2.5-7B-Instruct,V-final,either,abstain,possible_match_insufficient_evidence,NCT04821167,False,trec2021:50,general,14,1.0,yes
+980dc6f432,case_trec2022_003,Qwen/Qwen2.5-7B-Instruct,V-final,clean,abstain,unlikely_match,NCT00689182,False,trec2022:3,general,15,,yes
+8ca8bedea8,case_trec2022_014,Qwen/Qwen2.5-7B-Instruct,V-final,either,abstain,possible_match_insufficient_evidence,NCT04326582,False,trec2022:14,general,16,,yes
+d9d6236a13,case_paraphrase_015,Qwen/Qwen2.5-3B-Instruct,V-final,either,accept,possible_match_insufficient_evidence,NCT00843310,False,trec2022:41,general,17,,yes
+14786a6878,case_trec2021_022,Qwen/Qwen2.5-7B-Instruct,V-final,clean,accept,unlikely_match,NCT03791229,False,trec2021:22,general,18,1.0,yes
+6401593efa,case_02,Qwen/Qwen2.5-3B-Instruct,V-final,either,abstain,possible_match_insufficient_evidence,NCT01482130,False,"story:i am a 63-year-old postmenopausal woman with osteoporosis and a past fragility fracture, but i do not know whether my re",general,19,,yes
+ad74e8e5b6,case_trec2021_018,claude-sonnet-4-5-20250929,V-final,consensus,abstain,unlikely_match,NCT04529369,False,trec2021:18,general,20,,yes
+8060d298b1,case_03,Qwen/Qwen2.5-7B-Instruct,V-final,either,abstain,possible_match_insufficient_evidence,NCT00865358,False,story:i am a 42-year-old man with back pain and low bone density.,general,21,,yes
+4e13e330d9,case_paraphrase_029,Qwen/Qwen2.5-7B-Instruct,V-final,clean,accept,unlikely_match,NCT03829631,False,trec2021:47,general,22,,yes
+1424f3cfcd,case_trec2021_031,Qwen/Qwen2.5-7B-Instruct,V-final,clean,abstain,unlikely_match,NCT00443313,False,trec2021:31,general,23,1.0,yes
+06ebdba995,case_trec2021_042,Qwen/Qwen2.5-7B-Instruct,V-final,clean,abstain,unlikely_match,NCT02411916,False,trec2021:42,general,24,1.0,yes
+7ba7825945,case_trec2021_065,Qwen/Qwen2.5-7B-Instruct,V-final,clean,accept,unlikely_match,NCT00419562,False,trec2021:65,general,25,,yes
+f2950ee43b,case_trec2021_059,Qwen/Qwen2.5-7B-Instruct,B1_multi_rag,baseline,accept,possible_match_insufficient_evidence,NCT01634113,False,trec2021:59,general,26,1.0,yes
+883cdb756b,case_trec2022_026,gpt-4o,V-final,clean,abstain,likely_match,NCT01847690,False,trec2022:26,general,27,,yes
+b99ba25608,case_trec2022_006,Qwen/Qwen2.5-3B-Instruct,V-final,clean,abstain,possible_match_insufficient_evidence,NCT04233359,False,trec2022:6,general,28,,yes
+fbcfed4436,case_trec2021_015,Qwen/Qwen2.5-3B-Instruct,V-final,consensus,abstain,possible_match_insufficient_evidence,NCT03358576,False,trec2021:15,general,29,2.0,yes
+1dd211095a,case_trec2021_019,Qwen/Qwen2.5-7B-Instruct,B1_multi_rag,baseline,accept,possible_match_insufficient_evidence,NCT00487279,False,trec2021:19,general,30,1.0,yes
+1ca7582d25,case_nmv2_01,Qwen/Qwen2.5-7B-Instruct,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT02918357,False,"story:i am a 66-year-old man. three years ago i had my prostate removed for prostate cancer, gleason 4+3.",nucmed,31,,not screened
+b256d19019,case_nmv2_02,gpt-4o,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT02919111,False,"story:i am a 59-year-old man. a prostate biopsy last month showed prostate cancer, gleason 4+3.",nucmed,32,,not screened
+d9c62b0dfc,case_nmv2_04,gpt-4o,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT00928304,False,"story:i am a 46-year-old man with down syndrome, and my sister helps me write this. over the last year i forget recent events ",nucmed,33,,not screened
+332940f6f1,case_nmv2_05,Qwen/Qwen2.5-7B-Instruct,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT02016560,False,story:i am a 63-year-old woman. for about 18 months i have had trouble finding words and remembering names.,nucmed,34,,not screened
+7a760e6ac6,case_nmv2_06,gpt-4o,V-final,nucmed,retrieval_bypassed,unlikely_match,NCT02398773,False,story:i am a 54-year-old woman and my periods stopped four years ago. last month i was diagnosed with breast cancer that has s,nucmed,35,,not screened
+de41892ae7,case_nmv2_07,Qwen/Qwen2.5-7B-Instruct,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT01285765,False,"story:i am a 52-year-old man. three weeks ago a lymph node biopsy in my neck showed diffuse large b-cell lymphoma, cd20 positi",nucmed,36,,not screened
+f7a49ea3b4,case_nmv2_08,gpt-4o,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT00209456,False,story:i am a 74-year-old man. for two years my attention and memory have come and gone from day to day.,nucmed,37,,not screened
+a972cf9b0b,case_nmv2_09,Qwen/Qwen2.5-7B-Instruct,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT01681524,False,story:i am a 61-year-old woman and i went through menopause ten years ago. i get chest tightness when i climb stairs.,nucmed,38,,not screened
+fd2daddb9e,case_nmv2_10,gpt-4o,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT00493883,False,story:i am a 67-year-old man with liver cancer (hepatocellular carcinoma) caused by hepatitis c. a ct scan shows two tumours i,nucmed,39,,not screened
+054221334a,case_nmv2_11,Qwen/Qwen2.5-7B-Instruct,V-final,nucmed,retrieval_bypassed,possible_match_insufficient_evidence,NCT00699751,False,story:i am a 76-year-old man with prostate cancer that no longer responds to hormone therapy. a bone scan shows many spots in ,nucmed,40,,not screened

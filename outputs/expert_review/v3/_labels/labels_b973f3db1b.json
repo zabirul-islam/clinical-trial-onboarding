@@ -1,0 +1,93 @@
+{
+ "b973f3db1b": {
+  "patient": [
+   {
+    "label": "14-year-old boy",
+    "topic": "Age/Sex",
+    "src": "14-year-old boy"
+   },
+   {
+    "label": "Scoliosis with back pain",
+    "topic": "Condition",
+    "src": "scoliosis and back pain"
+   },
+   {
+    "label": "No other medical condition",
+    "topic": "Condition",
+    "src": "He has no other medical condition"
+   },
+   {
+    "label": "Pain in leg and back, worse with physical activity",
+    "topic": "Condition",
+    "src": "The pain is in his leg and back and aggravated by physical activities"
+   },
+   {
+    "label": "Scoliotic curve measured as 45 degree",
+    "topic": "Tests",
+    "src": "The scoliotic curve is measured as 45 degree"
+   },
+   {
+    "label": "Candidate for scoliosis surgery per perioperative MEP monitoring",
+    "topic": "Treatment",
+    "src": "candidate for scoliosis surgery according to perioperative MEP monitoring"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Adolescents 10 to 17-year-old of either gender",
+    "label": "Adolescents aged 10 to 17, either gender",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Both, parents and adolescents speak either English or French",
+    "label": "Parents and adolescents speak English or French",
+    "topic": "Other"
+   },
+   {
+    "text": "Adolescents with a diagnosis of AIS established by one of the participating orthopaedists.",
+    "label": "AIS diagnosed by a participating orthopaedist",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pain score over 3 on scale of 0-10",
+    "label": "Pain score over 3 on 0-10 scale",
+    "topic": "Tests"
+   },
+   {
+    "text": "AIS associated with mechanical back pain of at least six consecutive weeks duration with or without radiating pain to the lower extremity. Mechanical back pain is defined as pain not associated with specific identifiable aetiologies",
+    "label": "AIS with mechanical back pain (not from identifiable cause), at least six weeks",
+    "topic": "Condition"
+   },
+   {
+    "text": "suffering from any metabolic, malignant or any serious organic or progressive neurological deficit.",
+    "label": "Metabolic, malignant, serious organic or progressive neurological deficit",
+    "topic": "Condition"
+   },
+   {
+    "text": "any structural disturbances of the spine is present (e.g.: osteoporosis, disc herniation, spondylolisthesis, hip dysplasia and others),",
+    "label": "Any structural spine disturbance (e.g. osteoporosis, disc herniation…)",
+    "topic": "Condition"
+   },
+   {
+    "text": "previous back surgery for AIS",
+    "label": "Previous back surgery for AIS",
+    "topic": "Treatment"
+   },
+   {
+    "text": "ongoing treatment for back pain by other health care providers",
+    "label": "Ongoing back pain treatment by other health care providers",
+    "topic": "Treatment"
+   },
+   {
+    "text": "pregnancy",
+    "label": "Pregnancy",
+    "topic": "Other"
+   },
+   {
+    "text": "contraindications to SMT, other than previously mentioned, such as inflammatory or infectious conditions, blood clotting and connective tissue disorders",
+    "label": "Contraindications to SMT (e.g. inflammatory or infectious conditions…)",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

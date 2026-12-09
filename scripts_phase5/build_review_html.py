@@ -12,6 +12,7 @@ review_page.py. The evidence parsers below are shared with review_cards.py.
 Run:
   python scripts_phase5/build_review_html.py             # Review.html
   python scripts_phase5/build_review_html.py --practice  # Practice.html
+  python scripts_phase5/build_review_html.py --v3        # v3/Review.html (cards from build_v3_packet.py)
   python scripts_phase5/build_review_html.py --selftest
 """
 from __future__ import annotations
@@ -113,9 +114,9 @@ def parse_evidence(ev: str) -> dict:
     return {"trials": trials, "raw": ev.strip()}
 
 
-def load_cases(practice: bool) -> list[dict]:
+def load_cases(practice: bool, base: Path = V2) -> list[dict]:
     """Cards in presentation order. Practice cards carry their answer key (practice_answers.py)."""
-    with (V2 / "blind_key.csv").open() as f:
+    with (base / "blind_key.csv").open() as f:
         key = [r for r in csv.DictReader(f) if (r["group"] == "practice") == practice]
     key.sort(key=lambda r: int(r["order"]))
     keys = {}
@@ -124,7 +125,7 @@ def load_cases(practice: bool) -> list[dict]:
         keys = ANSWERS
     cases = []
     for r in key:
-        card = json.loads((V2 / "cards" / f"{r['blind_id']}.json").read_text())
+        card = json.loads((base / "cards" / f"{r['blind_id']}.json").read_text())
         if practice:
             card["key"] = keys.get(r["case_id"])
         cases.append(card)
@@ -161,8 +162,9 @@ def main() -> int:
         return 0
     from review_page import build_html
     practice = "--practice" in sys.argv
-    cases = load_cases(practice)
-    out = V2 / ("Practice.html" if practice else "Review.html")
+    base = V2.parent / "v3" if "--v3" in sys.argv and not practice else V2   # v3: scored page only
+    cases = load_cases(practice, base)
+    out = base / ("Practice.html" if practice else "Review.html")
     out.write_text(build_html(cases, practice), encoding="utf-8")
     print(f"[wrote] {out}  ({len(cases)} cases, {out.stat().st_size // 1024} KB, self-contained)")
     return 0

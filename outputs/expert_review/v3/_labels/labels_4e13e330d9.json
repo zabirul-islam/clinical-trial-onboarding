@@ -1,0 +1,98 @@
+{
+ "4e13e330d9": {
+  "patient": [
+   {
+    "label": "Age 57, male",
+    "topic": "Age/Sex",
+    "src": "57-year-old man"
+   },
+   {
+    "label": "In the emergency department with constipation",
+    "topic": "Condition",
+    "src": "A 57-year-old man comes to the emergency department due to constipation."
+   },
+   {
+    "label": "Last bowel movement 2 days ago",
+    "topic": "Condition",
+    "src": "last bowel movement was 2 days ago"
+   },
+   {
+    "label": "Low back pain radiating to left leg",
+    "topic": "Condition",
+    "src": "low back pain that is worse with back flexion and raising of the legs; it radiates into his left leg"
+   },
+   {
+    "label": "No history of trauma",
+    "topic": "Condition",
+    "src": "no history of trauma"
+   },
+   {
+    "label": "Pain not relieved by over-the-counter pain medications",
+    "topic": "Treatment",
+    "src": "not relieved with over-the-counter pain medications"
+   },
+   {
+    "label": "No rapid anal sphincter contraction on perianal pinprick",
+    "topic": "Tests",
+    "src": "does not cause rapid contraction of the anal sphincter"
+   },
+   {
+    "label": "Suspected Cauda Equina syndrome, referred for spinal MRI",
+    "topic": "Tests",
+    "src": "suspected of Cauda Equina syndrome and referred to a spinal MRI"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Aged between 18 and 65 years",
+    "label": "Age 18-65 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Ambulatory",
+    "label": "Ambulatory",
+    "topic": "Other"
+   },
+   {
+    "text": "Able to read and understand English",
+    "label": "Able to read and understand English",
+    "topic": "Other"
+   },
+   {
+    "text": "Living in Edmonton",
+    "label": "Living in Edmonton",
+    "topic": "Other"
+   },
+   {
+    "text": "Presenting to an emergency department",
+    "label": "Presenting to an emergency department",
+    "topic": "Other"
+   },
+   {
+    "text": "Back pain due to systemic or specific disease such as known cancer, spinal infection, fracture, or ankylosing spondylitis",
+    "label": "Back pain due to systemic or specific disease (cancer, infection, fracture, ankylosing…)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pregnancy",
+    "label": "Pregnancy",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Significant compression of the spinal cord/nerves",
+    "label": "Significant compression of spinal cord/nerves",
+    "topic": "Condition"
+   },
+   {
+    "text": "Previous back surgery",
+    "label": "Previous back surgery",
+    "topic": "Treatment"
+   },
+   {
+    "text": "On-going workers' compensation or litigation cases",
+    "label": "Ongoing workers' compensation or litigation cases",
+    "topic": "Other"
+   }
+  ]
+ }
+}

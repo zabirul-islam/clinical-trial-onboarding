@@ -1,0 +1,38 @@
+{
+ "6401593efa": {
+  "patient": [
+   {
+    "label": "Age 63, postmenopausal woman",
+    "topic": "Age/Sex",
+    "src": "63-year-old postmenopausal woman"
+   },
+   {
+    "label": "Osteoporosis",
+    "topic": "Condition",
+    "src": "osteoporosis"
+   },
+   {
+    "label": "Past fragility fracture",
+    "topic": "Condition",
+    "src": "past fragility fracture"
+   },
+   {
+    "label": "Does not know if records include required imaging",
+    "topic": "Tests",
+    "src": "I do not know whether my records include the required imaging"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Participants include young and healthy women between the ages of 18-30, who have not engaged in strength training for the last 6 months.",
+    "label": "Healthy women aged 18-30, no strength training in last 6 months",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Subjects will be excluded from the study if they have any condition that preclude them from taking part in the exercise testing procedures or the 24 week exercise program or if they fail to obtain the required amount of training sessions.",
+    "label": "Excluded if unable to do exercise testing or 24-week program, or fails required sessions",
+    "topic": "Other"
+   }
+  ]
+ }
+}

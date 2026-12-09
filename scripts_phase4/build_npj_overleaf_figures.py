@@ -187,8 +187,9 @@ def fig_probe_thresholds():
     fig.suptitle("Decisive probes vs deployment floors " r"($\rho_{\min},\tau_{\min},\mu_{\min}$)", fontsize=11)
     plt.tight_layout()
     fig.savefig(FIG / "probe_thresholds.png", dpi=300, bbox_inches="tight")
+    fig.savefig(FIG / "probe_thresholds.pdf", bbox_inches="tight")   # the supplement includes the PDF
     plt.close(fig)
-    print("[wrote] probe_thresholds.png")
+    print("[wrote] probe_thresholds.png/.pdf")
 
 
 def fig_pipeline_architecture():

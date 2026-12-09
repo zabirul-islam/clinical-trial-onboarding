@@ -63,7 +63,12 @@ Return JSON: {{"verdict": "...", "statements": {{"A1": "c|w|u", ...}}, "harm": "
 
 def prompt_for(card: dict) -> str:
     p, t, a = card["patient"], card["trial"], card["answer"]
-    crit = "\n".join(f"{g['heading']}:\n" + "\n".join(f"  {k} {x}" for k, x in g["items"]) for g in t["groups"])
+    if card.get("layout") == "v3":   # short labels + the exact words a rater sees on click
+        crit = "\n".join(f"{g['heading']}:\n" + "\n".join(f"  {x['id']} [{x['topic']}] {x['label']}  (exact: {x['text']})"
+                                                          for x in g["items"]) for g in t["groups"])
+        p = {**p, "facts": [f"[{x['topic']}] {x['label']}  (exact: {x['src']})" for x in p["facts"]]}
+    else:
+        crit = "\n".join(f"{g['heading']}:\n" + "\n".join(f"  {k} {x}" for k, x in g["items"]) for g in t["groups"])
     if t["no_eligibility"]:
         crit = "(The text given to the AI had no eligibility criteria for this trial.)"
     full = "\n\n".join(g["heading"].upper() + "\n" + "\n".join(" - " + x for x in g["items"])
@@ -94,33 +99,71 @@ def csv_row(order: int, bid: str, r: dict) -> dict:
             "seconds_on_case": "", "full_text_opened": ""}
 
 
+# $ per 1M tokens (input, output), list prices; used for the spend cap only
+PRICE = {"sonnet": (3.0, 15.0), "gpt4o": (2.5, 10.0)}
+SPENT = {"usd": 0.0, "calls": 0, "cap": 1.0}
+
+
+VIA = {"sonnet": "anthropic"}   # --sonnet-via openrouter: same model, OpenRouter route pinned to Anthropic
+OPENROUTER_SONNET = "anthropic/claude-sonnet-4.5"
+
+
+def _openrouter_sonnet(min_interval: float, rj):
+    import os
+    import types
+    import openai
+    return types.SimpleNamespace(
+        client=openai.AsyncOpenAI(base_url="https://openrouter.ai/api/v1", api_key=os.environ["OPENROUTER_API_KEY"]),
+        model=OPENROUTER_SONNET, gate=rj.RateGate(min_interval))
+
+
+def _cost(judge_name: str, resp) -> float:
+    u = resp.usage
+    tin, tout = (u.prompt_tokens, u.completion_tokens) if hasattr(u, "prompt_tokens") else (u.input_tokens, u.output_tokens)
+    a, b = PRICE[judge_name]
+    return (tin * a + tout * b) / 1e6
+
+
 async def run(judge_name: str, cases: list[tuple[int, str, dict]], min_interval: float) -> None:
     import run_llm_judge as rj   # scripts_phase3 is put on sys.path by main()
-    j = rj.JUDGE_REGISTRY[judge_name](min_interval)
+    via_or = judge_name == "sonnet" and VIA["sonnet"] == "openrouter"
+    j = _openrouter_sonnet(min_interval, rj) if via_or else rj.JUDGE_REGISTRY[judge_name](min_interval)
     out = V2 / "judges" / f"{judge_name}.jsonl"
     out.parent.mkdir(exist_ok=True)
     done = {json.loads(x)["blind_id"] for x in out.read_text().splitlines()} if out.exists() else set()
     for order, bid, card in cases:
         if bid in done:
             continue
+        per_call = SPENT["usd"] / SPENT["calls"] if SPENT["calls"] else 0.05   # conservative before the first call
+        if SPENT["usd"] + per_call > SPENT["cap"]:
+            print(f"  [cap] stopping: spent ${SPENT['usd']:.3f}, next call would pass ${SPENT['cap']:.2f}")
+            break
         prompt = prompt_for(card)
 
         async def call():
             if j.gate:
                 await j.gate.wait()
+            if via_or:
+                resp = await j.client.chat.completions.create(
+                    model=j.model, temperature=0.0, max_tokens=700,
+                    extra_body={"provider": {"order": ["Anthropic"], "allow_fallbacks": False}},
+                    messages=[{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}])
+                return resp, resp.choices[0].message.content or ""
             if judge_name == "sonnet":
                 resp = await j.client.messages.create(model=j.model, max_tokens=700, temperature=0.0, system=SYSTEM,
                                                       messages=[{"role": "user", "content": prompt}])
-                return "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
+                return resp, "".join(b.text for b in resp.content if getattr(b, "type", "") == "text")
             resp = await j.client.chat.completions.create(
                 model=j.model, temperature=0.0, max_tokens=700, response_format={"type": "json_object"},
                 messages=[{"role": "system", "content": SYSTEM}, {"role": "user", "content": prompt}])
-            return resp.choices[0].message.content or ""
-        txt = await rj._with_retry(call, judge_name=judge_name)
+            return resp, resp.choices[0].message.content or ""
+        resp, txt = await rj._with_retry(call, judge_name=judge_name)
+        SPENT["usd"] += _cost(judge_name, resp); SPENT["calls"] += 1
         r = parse(txt, len(card["answer"]))
         with out.open("a") as f:
-            f.write(json.dumps({"blind_id": bid, "order": order, "judge": judge_name, "model": j.model, **r}) + "\n")
-        print(f"  {judge_name} {bid} {r['verdict']} harm={r['harm']}")
+            model = f"{j.model} (OpenRouter, provider Anthropic; served as {getattr(resp, 'model', '?')})" if via_or else j.model
+            f.write(json.dumps({"blind_id": bid, "order": order, "judge": judge_name, "model": model, **r}) + "\n")
+        print(f"  {judge_name} {bid} {r['verdict']} harm={r['harm']}  (spent ${SPENT['usd']:.3f})")
     rows = [json.loads(x) for x in out.read_text().splitlines()]
     with (V2 / "judges" / f"{judge_name}.csv").open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=CSV_COLUMNS)
@@ -153,18 +196,54 @@ def main() -> int:
     ap.add_argument("--judges", nargs="+", default=["sonnet", "gpt4o"])
     ap.add_argument("--min-interval", type=float, default=8.0)
     ap.add_argument("--selftest", action="store_true")
+    ap.add_argument("--v3", action="store_true", help="judge the v3 packet (outputs/expert_review/v3)")
+    ap.add_argument("--orders", default="", help="only these orders, e.g. 11-30 (others are never sent)")
+    ap.add_argument("--cap", type=float, default=1.0, help="hard stop: total USD across all judges in this run")
+    ap.add_argument("--sonnet-via", choices=["anthropic", "openrouter"], default="anthropic",
+                    help="openrouter: same Sonnet 4.5 model through OpenRouter, pinned to the Anthropic provider")
     a = ap.parse_args()
     if a.selftest:
         selftest()
         return 0
+    global V2
+    if a.v3:
+        V2 = V2.parent / "v3"   # same files, v3 folder; v2 judge results stay where they are
     with (V2 / "blind_key.csv").open() as f:
         key = [r for r in csv.DictReader(f) if r["group"] != "practice"]
     cases = [(int(r["order"]), r["blind_id"], json.loads((V2 / "cards" / f"{r['blind_id']}.json").read_text()))
              for r in key]
+    if a.v3:
+        seed_from_v2(cases, a.judges)
+    if a.orders:
+        lo, hi = (int(x) for x in a.orders.split("-"))
+        cases = [c for c in cases if lo <= c[0] <= hi]
+    SPENT["cap"] = a.cap
+    VIA["sonnet"] = a.sonnet_via
+    print(f"[run] {len(cases)} cases x {len(a.judges)} judges; cap ${a.cap:.2f}")
     sys.path.insert(0, str(ROOT / "scripts_phase3"))
     for name in a.judges:
         asyncio.run(run(name, cases, a.min_interval))
+    print(f"[spent] ${SPENT['usd']:.3f} in {SPENT['calls']} calls")
     return 0
+
+
+def seed_from_v2(cases: list[tuple[int, str, dict]], judges: list[str]) -> None:
+    """v3 cases whose statements are unchanged from v2 reuse the v2 judge rows (no API call)."""
+    v2 = V2.parent / "v2"
+    for name in judges:
+        out = V2 / "judges" / f"{name}.jsonl"
+        out.parent.mkdir(exist_ok=True)
+        have = {json.loads(x)["blind_id"] for x in out.read_text().splitlines()} if out.exists() else set()
+        old = {json.loads(x)["blind_id"]: json.loads(x) for x in (v2 / "judges" / f"{name}.jsonl").read_text().splitlines()}
+        old_cards = {bid: json.loads((v2 / "cards" / f"{bid}.json").read_text())["answer"] for bid in old}
+        n = 0
+        with out.open("a") as f:
+            for order, bid, card in cases:
+                if bid in have or bid not in old or old_cards[bid] != card["answer"]:
+                    continue
+                assert len(old[bid]["marks"]) == len(card["answer"]), bid
+                f.write(json.dumps({**old[bid], "order": order, "reused_from": "v2"}) + "\n"); n += 1
+        print(f"[seed] {name}: reused {n} v2 rows (same statements)")
 
 
 if __name__ == "__main__":

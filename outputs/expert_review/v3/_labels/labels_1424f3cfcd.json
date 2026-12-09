@@ -1,0 +1,48 @@
+{
+ "1424f3cfcd": {
+  "patient": [
+   {
+    "label": "Age 37, woman",
+    "topic": "Age/Sex",
+    "src": "37-year-old woman"
+   },
+   {
+    "label": "Cervical cancer stage 1B on Pap smear",
+    "topic": "Condition",
+    "src": "The patient is a 37-year-old woman who came to the clinic for a routine Pap smear. The test revealed stage 1B of cervical cancer."
+   },
+   {
+    "label": "HPV 16 positive",
+    "topic": "Tests",
+    "src": "tested positive for HPV 16"
+   },
+   {
+    "label": "Tubal ligation",
+    "topic": "Treatment",
+    "src": "underwent tubal ligation"
+   },
+   {
+    "label": "Smokes 30 packs/year, drinks alcohol frequently",
+    "topic": "Other",
+    "src": "smokes 30 packs/year and drinks alcohol frequently"
+   },
+   {
+    "label": "Offered a radical hysterectomy",
+    "topic": "Treatment",
+    "src": "offered a radical hysterectomy"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Five-hundred women attending colposcopy and 500 women receiving cytology screening, including 250 unscreened women, will be recruited for the study. Non-pregnant, non-hysterectomized women aged 26-65 will be recruited.",
+    "label": "Non-pregnant, non-hysterectomized women aged 26-65 (colposcopy or cytology screening)",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Women under 26 or over 65 years of age. Pregnant women or women having given birth to a child in the past 8 weeks. To insure women included in the study are not pregnant, we will ask women during the consenting process if they are pregnant. Women who answer yes for either query will be excluded. Participants will also receive a reminder call for their 2-week self-collection. At that time, women again will be asked if they are pregnant. If any woman answers yes, she will be instructed to not self-collect. Women who have had a total hysterectomy. Women who have an overt cancerous lesion visible upon exam by the clinician. Other reasons to exclude women include the inability to speak English, the appearance of mental incompetence, or refusal to participate or sign the informed consent form.",
+    "label": "Age <26 or >65; pregnant/birth <8 wk; total hysterectomy; visible cancer; no English…",
+    "topic": "Age/Sex"
+   }
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "blind_id": "fd2daddb9e",
+ "group": "nucmed",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "67-year-old man",
+    "topic": "Age/Sex",
+    "src": "67-year-old man",
+    "id": "P1"
+   },
+   {
+    "label": "Hepatocellular carcinoma caused by hepatitis C",
+    "topic": "Condition",
+    "src": "liver cancer (hepatocellular carcinoma) caused by hepatitis C",
+    "id": "P2"
+   },
+   {
+    "label": "Spleen a bit enlarged",
+    "topic": "Condition",
+    "src": "my spleen is a bit enlarged",
+    "id": "P3"
+   },
+   {
+    "label": "Radioactive liver-artery beads suggested",
+    "topic": "Treatment",
+    "src": "radioactive beads that are injected into the liver artery",
+    "id": "P4"
+   },
+   {
+    "label": "Two liver tumours, 4 cm and 6 cm",
+    "topic": "Tests",
+    "src": "two tumours in my liver, 4 cm and 6 cm",
+    "id": "P5"
+   },
+   {
+    "label": "Nothing outside the liver on CT",
+    "topic": "Tests",
+    "src": "nothing outside the liver",
+    "id": "P6"
+   },
+   {
+    "label": "Works part time and looks after himself",
+    "topic": "Tests",
+    "src": "I work part time and look after myself",
+    "id": "P7"
+   }
+  ],
+  "ask": "What would the study team still need to confirm before saying I am eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 67-year-old man with liver cancer (hepatocellular carcinoma) caused by hepatitis C. A CT scan shows two tumours in my liver, 4 cm and 6 cm, and nothing outside the liver. I work part time and look after myself. My doctor said my spleen is a bit enlarged. My oncologist mentioned radioactive beads that are injected into the liver artery. What would the study team still need to confirm before saying I am eligible?"
+ },
+ "trial": {
+  "doc": "NCT00493883",
+  "title": "Use of TheraSphere® Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors",
+  "about": [
+   "The purpose of this study is to provide supervised access to treatment with TheraSphere® to eligible patients with primary and metastatic cancer and evaluate response to treatment, survival and toxicity."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Age ≥ 18",
+      "topic": "Age/Sex",
+      "text": "Age >= 18.",
+      "id": "I1"
+     },
+     {
+      "label": "Primary liver cancer (HCC) or liver metastases from e.g. lung, breast (not limited to)",
+      "topic": "Condition",
+      "text": "Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma.",
+      "id": "I2"
+     },
+     {
+      "label": "Has tried and/or is aware of all FDA approved therapies",
+      "topic": "Treatment",
+      "text": "Patients have tried and/or are aware of all FDA approved therapies for their condition.",
+      "id": "I3"
+     },
+     {
+      "label": "Cancer visible in liver on CT, MR, US or PET",
+      "topic": "Tests",
+      "text": "Cancer visible in liver on CT,MR,US or PET scan.",
+      "id": "I4"
+     },
+     {
+      "label": "ECOG 2 or better (ECOG 2 = self-care, up >50% of day, unable to work)",
+      "topic": "Tests",
+      "text": "Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.)",
+      "id": "I5"
+     },
+     {
+      "label": "Life expectancy greater than 2 months",
+      "topic": "Other",
+      "text": "Life expectancy greater than 2 months",
+      "id": "I6"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 6
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Pregnancy",
+      "topic": "Age/Sex",
+      "text": "Pregnancy",
+      "id": "E1"
+     },
+     {
+      "label": "Vascular shunt that cannot be corrected",
+      "topic": "Condition",
+      "text": "Vascular shunt that cannot be corrected.",
+      "id": "E2"
+     },
+     {
+      "label": "Bulky cancer outside liver; liver cancer volume must exceed outside volume",
+      "topic": "Condition",
+      "text": "Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body.",
+      "id": "E3"
+     },
+     {
+      "label": "Hematologic primary cancer (lymphoma, leukemia, myeloma)",
+      "topic": "Condition",
+      "text": "Hematologic primary such as lymphoma, leukemia, myeloma.",
+      "id": "E4"
+     },
+     {
+      "label": "Evidence of portal hypertension, splenomegaly or ascites",
+      "topic": "Condition",
+      "text": "Evidence of portal hypertension, splenomegaly or ascites.",
+      "id": "E5"
+     },
+     {
+      "label": "Body weight 300 lbs. and above",
+      "topic": "Other",
+      "text": "Body weight 300 lbs. and above",
+      "id": "E6"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 6
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Age >= 18.",
+      "Cancer visible in liver on CT,MR,US or PET scan.",
+      "Primary cancer in the liver (hepatocellular carcinoma), or metastatic cancer involving the liver from a primary such as but not limited to lung, breast, colon, upper GI, neuroendocrine, melanoma.",
+      "Life expectancy greater than 2 months",
+      "Performance status of ECOG 2 or better (Ambulatory and capable of all selfcare, but unable to carry out any work activities. Up and about more than 50% of waking hours.)",
+      "Patients have tried and/or are aware of all FDA approved therapies for their condition."
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Vascular shunt that cannot be corrected.",
+      "Bulky cancer outside of liver. Active cancer within the liver should be a greater volume than the active cancer outside the liver / in the remainder of body.",
+      "Pregnancy",
+      "Hematologic primary such as lymphoma, leukemia, myeloma.",
+      "Body weight 300 lbs. and above",
+      "Evidence of portal hypertension, splenomegaly or ascites."
+     ]
+    }
+   ],
+   "other": "[title]\nUse of TheraSphere® Yttrium-90 Glass Microspheres for Primary and Metastatic Liver Tumors\n\n[summary]\nThe purpose of this study is to provide supervised access to treatment with TheraSphere® to eligible patients with primary and metastatic cancer and evaluate response to treatment, survival and toxicity. The study has the following objectives: - Provide supervised access to treatment with TheraSphere to eligible patients with primary and metastatic cancer to the liver. - Evaluate patient experience and toxicities associated with TheraSphere treatment - Evaluate predisposing factors that may influence results and toxicity\n\n[detailed description]\nThis study will use angiographic administration of radioactive TheraSphere® Yttirum-90 microspheres into the hepatic artery, to treat 50 patients with primary or secondary cancer involving the liver. The study population are those who have failed standard therapies, have a majority of their cancer in the liver, have a good performance status and reasonable hepatic function. Outcomes being studied are response to treatment, survival and toxicity. 1. Range of patients who can be offered TheraSphere® 2. Tumor response rates, in terms of size, volume, contrast enhancement and PET avidity 3. Survival time 4. Determine response in relation to histology and other parameters 5. Ability to tolerate repeat treatments 6. Toxicity, which may include radiation induced liver damage, pain, consequences of shunting, toxic deaths."
+  },
+  "n_criteria": 12
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "You might be a match for the study, but there are some details that need to be confirmed.",
+  "The study team would need to check if your spleen enlargement is related to portal hypertension, which could affect eligibility.",
+  "Still to check: Confirmation of life expectancy greater than 2 months.; Confirmation of ECOG performance status of 2 or better.; Awareness or trial of all FDA approved therapies for liver cancer.; Evidence of portal hypertension or splenomegaly needs to be evaluated.",
+  "This information is not a guarantee of eligibility. Further medical evaluation and discussion with the study team are necessary."
+ ]
+}

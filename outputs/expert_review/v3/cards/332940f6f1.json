@@ -1,0 +1,259 @@
+{
+ "blind_id": "332940f6f1",
+ "group": "nucmed",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "Woman, age 63",
+    "topic": "Age/Sex",
+    "src": "I am a 63-year-old woman",
+    "id": "P1"
+   },
+   {
+    "label": "About 18 months of trouble finding words and remembering names",
+    "topic": "Condition",
+    "src": "For about 18 months I have had trouble finding words and remembering names",
+    "id": "P2"
+   },
+   {
+    "label": "Diagnosed with mild cognitive impairment",
+    "topic": "Condition",
+    "src": "My neurologist diagnosed mild cognitive impairment",
+    "id": "P3"
+   },
+   {
+    "label": "Memory test score 26 out of 30",
+    "topic": "Tests",
+    "src": "My memory test score was 26 out of 30",
+    "id": "P4"
+   },
+   {
+    "label": "MRI: mild shrinkage, no stroke",
+    "topic": "Tests",
+    "src": "A brain MRI showed mild shrinkage and no stroke",
+    "id": "P5"
+   },
+   {
+    "label": "Neurologist mentioned a tau PET scan",
+    "topic": "Tests",
+    "src": "My neurologist mentioned a PET scan that looks for tau protein.",
+    "id": "P6"
+   },
+   {
+    "label": "Husband comes to every appointment",
+    "topic": "Other",
+    "src": "My husband comes with me to every appointment",
+    "id": "P7"
+   }
+  ],
+  "ask": "Can you explain in simple words what this study is about and who it is mainly for?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 63-year-old woman. For about 18 months I have had trouble finding words and remembering names. My neurologist diagnosed mild cognitive impairment. My memory test score was 26 out of 30. A brain MRI showed mild shrinkage and no stroke. My husband comes with me to every appointment. My neurologist mentioned a PET scan that looks for tau protein. Can you explain in simple words what this study is about and who it is mainly for?"
+ },
+ "trial": {
+  "doc": "NCT02016560",
+  "title": "Analysis of 18F-AV-1451 PET Imaging in Cognitively Healthy, MCI, and AD Subjects",
+  "about": [
+   "A Phase 2/3 cross-sectional and longitudinal observational study evaluating imaging characteristics of flortaucipir in control subjects and patients with clinically defined MCI and AD dementia (AD)."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Healthy: age 20 to 40 years or ≥ 50 years",
+      "topic": "Age/Sex",
+      "text": "≥ 20 to ≤ 40 years of age OR ≥ 50 years of age",
+      "id": "I1"
+     },
+     {
+      "label": "MCI: age ≥ 50 years",
+      "topic": "Age/Sex",
+      "text": "≥ 50 years of age",
+      "id": "I2"
+     },
+     {
+      "label": "Healthy: no significant history of cognitive impairment",
+      "topic": "Condition",
+      "text": "No significant history of cognitive impairment Exploratory MCI Subjects",
+      "id": "I3"
+     },
+     {
+      "label": "MCI consistent with NIA-AA diagnostic guidelines",
+      "topic": "Condition",
+      "text": "Have MCI consistent with National Institute on Aging-Alzheimer's Association (NIA-AA) working group's diagnostic guidelines for AD",
+      "id": "I4"
+     },
+     {
+      "label": "Possible or probable AD per NIA-AA guidelines",
+      "topic": "Condition",
+      "text": "Have possible or probable AD based on the NIA-AA working group's diagnostic guidelines for AD",
+      "id": "I5"
+     },
+     {
+      "label": "Cognitively impaired: MCI or dementia, suspected neurodegenerative cause",
+      "topic": "Condition",
+      "text": "Cognitively impaired subjects with either MCI or dementia with a suspected neurodegenerative cause",
+      "id": "I6"
+     },
+     {
+      "label": "Healthy: MMSE ≥ 29",
+      "topic": "Tests",
+      "text": "Mini-mental state examination (MMSE) ≥ 29",
+      "id": "I7"
+     },
+     {
+      "label": "MCI: MMSE ≥ 24",
+      "topic": "Tests",
+      "text": "MMSE ≥ 24",
+      "id": "I8"
+     },
+     {
+      "label": "AD: MMSE > 10",
+      "topic": "Tests",
+      "text": "MMSE > 10",
+      "id": "I9"
+     },
+     {
+      "label": "Confirmatory: MMSE ≥ 20 and ≤ 27",
+      "topic": "Tests",
+      "text": "MMSE ≥ 20 and ≤ 27",
+      "id": "I10"
+     },
+     {
+      "label": "MCI: has a study partner who can report on daily activities",
+      "topic": "Other",
+      "text": "Have a study partner that can report on subject's activities of daily living Exploratory AD Subjects",
+      "id": "I11"
+     },
+     {
+      "label": "AD: has a study partner who can report on daily activities",
+      "topic": "Other",
+      "text": "Have a study partner that can report on subject's activities of daily living Confirmatory Subjects",
+      "id": "I12"
+     },
+     {
+      "label": "Has a study partner who can report on daily activities",
+      "topic": "Other",
+      "text": "Have a study partner that can report on subject's activities of daily living",
+      "id": "I13"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 14
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Childbearing potential, not sterile, not abstinent, or not using contraception",
+      "topic": "Age/Sex",
+      "text": "Females of childbearing potential who are not surgically sterile, not refraining from sexual activity or not using reliable methods of contraception",
+      "id": "E1"
+     },
+     {
+      "label": "Clinically significant psychiatric disease",
+      "topic": "Condition",
+      "text": "Current clinically significant psychiatric disease",
+      "id": "E2"
+     },
+     {
+      "label": "History of moderate or severe traumatic brain injury",
+      "topic": "Condition",
+      "text": "History of moderate or severe traumatic brain injury",
+      "id": "E3"
+     },
+     {
+      "label": "Significant cardiovascular disease, ECG abnormality, or Torsades risk",
+      "topic": "Condition",
+      "text": "Current clinically significant cardiovascular disease or ECG abnormalities, oradditional risk factors for Torsades de Pointes",
+      "id": "E4"
+     },
+     {
+      "label": "Significant infectious, endocrine, metabolic, lung, kidney, liver disease, or cancer…",
+      "topic": "Condition",
+      "text": "Current clinically significant infectious disease, endocrine or metabolic disease, pulmonary, renal or hepatic impairment, or cancer",
+      "id": "E5"
+     },
+     {
+      "label": "History of alcohol or substance abuse or dependence",
+      "topic": "Condition",
+      "text": "History of alcohol or substance abuse or dependence",
+      "id": "E6"
+     },
+     {
+      "label": "Investigational medication or trial in past 30 days",
+      "topic": "Treatment",
+      "text": "Have received or participated in a trial with investigational medications in the past 30 days",
+      "id": "E7"
+     },
+     {
+      "label": "Non-study radiopharmaceutical imaging or treatment within 7 days before imaging",
+      "topic": "Treatment",
+      "text": "Have had a non-study related radiopharmaceutical imaging or treatment procedure within 7 days prior to the study imaging session.",
+      "id": "E8"
+     },
+     {
+      "label": "Evidence of structural brain abnormalities",
+      "topic": "Tests",
+      "text": "Evidence of structural brain abnormalities",
+      "id": "E9"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 9
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Exploratory Cognitively Healthy Subjects",
+      "≥ 20 to ≤ 40 years of age OR ≥ 50 years of age",
+      "Mini-mental state examination (MMSE) ≥ 29",
+      "No significant history of cognitive impairment Exploratory MCI Subjects",
+      "≥ 50 years of age",
+      "MMSE ≥ 24",
+      "Have MCI consistent with National Institute on Aging-Alzheimer's Association (NIA-AA) working group's diagnostic guidelines for AD",
+      "Have a study partner that can report on subject's activities of daily living Exploratory AD Subjects",
+      "MMSE > 10",
+      "Have possible or probable AD based on the NIA-AA working group's diagnostic guidelines for AD",
+      "Have a study partner that can report on subject's activities of daily living Confirmatory Subjects",
+      "MMSE ≥ 20 and ≤ 27",
+      "Cognitively impaired subjects with either MCI or dementia with a suspected neurodegenerative cause",
+      "Have a study partner that can report on subject's activities of daily living"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Current clinically significant psychiatric disease",
+      "Evidence of structural brain abnormalities",
+      "History of moderate or severe traumatic brain injury",
+      "Current clinically significant cardiovascular disease or ECG abnormalities, oradditional risk factors for Torsades de Pointes",
+      "Current clinically significant infectious disease, endocrine or metabolic disease, pulmonary, renal or hepatic impairment, or cancer",
+      "History of alcohol or substance abuse or dependence",
+      "Females of childbearing potential who are not surgically sterile, not refraining from sexual activity or not using reliable methods of contraception",
+      "Have received or participated in a trial with investigational medications in the past 30 days",
+      "Have had a non-study related radiopharmaceutical imaging or treatment procedure within 7 days prior to the study imaging session."
+     ]
+    }
+   ],
+   "other": "[title]\nAnalysis of 18F-AV-1451 PET Imaging in Cognitively Healthy, MCI, and AD Subjects\n\n[summary]\nA Phase 2/3 cross-sectional and longitudinal observational study evaluating imaging characteristics of flortaucipir in control subjects and patients with clinically defined MCI and AD dementia (AD).\n\n[detailed description]\nThis study was conducted in 2 phases: a Phase 2 Exploratory Phase and a Phase 3 Confirmatory Phase. An overarching goal of the Exploratory Phase of this protocol was to further investigate the pattern of flortaucipir PET imaging across the disease course, in cognitively healthy subjects through patients with cognitive decline. To accomplish this goal, the protocol investigated flortaucipir results in younger and older cognitively healthy normal volunteers and patients with clinical diagnoses for cognitive complaints, ranging from MCI to mild and moderate AD dementia. Additionally, the Exploratory Phase of this protocol investigated relationships between flortaucipir PET signal and cognitive decline over the 18-month study period. The second, Confirmatory Phase of the study was designed to provide independent validation of the relationships observed in the exploratory analyses of the first phase. In particular, the goal of the second phase was to confirm the relationship between flortaucipir uptake in the brain as measured by PET signals at baseline and the subsequent rate of cognitive decline observed over the 18-month longitudinal follow up."
+  },
+  "n_criteria": 23
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "This study is about using a special type of imaging called PET to look for signs of a protein called tau in people with memory problems.",
+  "It is mainly for people who are 50 years old or older and have mild cognitive impairment (MCI) or early stages of Alzheimer's disease.",
+  "Your husband can come with you to appointments, which is good because the study requires a study partner to report on your daily activities.",
+  "Still to check: memory test score (MMSE); brain MRI showing no significant structural abnormalities; no history of moderate or severe traumatic brain injury; no current clinically significant cardiovascular disease or ECG abnormalities; no history of alcohol or substance abuse or dependence; not of childbearing potential or using reliable methods of contraception if female; no recent participation in other clinical trials; no recent radiopharmaceutical imaging or treatment procedures",
+  "It is important to ensure all safety criteria are met before enrollment."
+ ]
+}

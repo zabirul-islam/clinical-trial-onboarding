@@ -1,0 +1,123 @@
+{
+ "1ca7582d25": {
+  "patient": [
+   {
+    "label": "66-year-old man",
+    "topic": "Age/Sex",
+    "src": "66-year-old man"
+   },
+   {
+    "label": "Prostate cancer, Gleason 4+3",
+    "topic": "Condition",
+    "src": "prostate cancer, Gleason 4+3"
+   },
+   {
+    "label": "Prostate removed (prostatectomy) three years ago",
+    "topic": "Treatment",
+    "src": "Three years ago I had my prostate removed"
+   },
+   {
+    "label": "PSA undetectable after surgery",
+    "topic": "Tests",
+    "src": "My PSA was undetectable after surgery"
+   },
+   {
+    "label": "PSA 0.3 ng/mL in March, 0.5 ng/mL in June",
+    "topic": "Tests",
+    "src": "It was 0.3 ng/mL in March and 0.5 ng/mL in June"
+   },
+   {
+    "label": "Not on hormone therapy",
+    "topic": "Treatment",
+    "src": "I am not on hormone therapy"
+   },
+   {
+    "label": "Small superficial bladder tumour removed last year",
+    "topic": "Condition",
+    "src": "Last year a small superficial bladder tumour was removed"
+   },
+   {
+    "label": "Works full time and walks daily",
+    "topic": "Tests",
+    "src": "I still work full time and walk every day"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Histopathological proven prostate adenocarcinoma.",
+    "label": "Histologically proven prostate adenocarcinoma",
+    "topic": "Condition"
+   },
+   {
+    "text": "Rising prostate-specific antigen (PSA) after definitive therapy with prostatectomy or radiation therapy (external beam or brachytherapy).",
+    "label": "Rising PSA after prostatectomy or radiation therapy",
+    "topic": "Tests"
+   },
+   {
+    "text": "Post radical prostatectomy (RP)",
+    "label": "Post radical prostatectomy (RP)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "American Urological Association (AUA) recommendation",
+    "label": "AUA recommendation",
+    "topic": "Other"
+   },
+   {
+    "text": "PSA greater than 0.2 ng/mL measured more than 6 weeks after RP and,",
+    "label": "PSA >0.2 ng/mL measured more than 6 weeks after RP",
+    "topic": "Tests"
+   },
+   {
+    "text": "Confirmatory persistent PSA greater than 0.2 ng/mL",
+    "label": "Confirmed persistent PSA >0.2 ng/mL",
+    "topic": "Tests"
+   },
+   {
+    "text": "Post-radiation therapy -ASTRO-Phoenix consensus definition",
+    "label": "Post-radiation therapy: ASTRO-Phoenix consensus definition",
+    "topic": "Tests"
+   },
+   {
+    "text": "Nadir + greater than or equal to 2 ng/mL rise in PSA",
+    "label": "PSA rise of ≥2 ng/mL above nadir",
+    "topic": "Tests"
+   },
+   {
+    "text": "Karnofsky performance status of greater than 50 (or Eastern Cooperative Oncology Group (ECOG) /World Health Organization (WHO) equivalent).",
+    "label": "Karnofsky performance status >50 (or ECOG/WHO equivalent)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Age > 18.",
+    "label": "Age >18",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Ability to understand a written informed consent document, and the willingness to sign it.",
+    "label": "Able to understand and willing to sign written informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Investigational therapy for prostate cancer.",
+    "label": "Investigational therapy for prostate cancer",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Unable to lie flat, still or tolerate a PET scan.",
+    "label": "Unable to lie flat, lie still, or tolerate a PET scan",
+    "topic": "Other"
+   },
+   {
+    "text": "Prior history of any other malignancy within the last 2 years, other than skin basal cell or cutaneous superficial squamous cell carcinoma that has not metastasized and superficial bladder cancer.",
+    "label": "Other malignancy in last 2 years, except non-metastasized skin or superficial bladder",
+    "topic": "Condition"
+   },
+   {
+    "text": "Contraindication to furosemide administration including prior allergy or adverse reaction to furosemide or sulfa drugs. (Note: This exclusion criteria can be removed if Furosemide is omitted as part of the PET imaging protocol if a second-generation scatter correction is available for the used PET device).",
+    "label": "Contraindication to furosemide, incl. allergy or reaction to furosemide or sulfa drugs…",
+    "topic": "Treatment"
+   }
+  ]
+ }
+}

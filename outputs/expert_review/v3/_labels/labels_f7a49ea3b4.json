@@ -1,0 +1,58 @@
+{
+ "f7a49ea3b4": {
+  "patient": [
+   {
+    "label": "74-year-old man",
+    "topic": "Age/Sex",
+    "src": "74-year-old man"
+   },
+   {
+    "label": "Fluctuating attention and memory for two years",
+    "topic": "Condition",
+    "src": "For two years my attention and memory have come and gone from day to day"
+   },
+   {
+    "label": "Sees people who are not there",
+    "topic": "Condition",
+    "src": "I often see people in the room who are not there"
+   },
+   {
+    "label": "Doctor diagnosed dementia",
+    "topic": "Condition",
+    "src": "My doctor diagnosed dementia"
+   },
+   {
+    "label": "Memory test score 19 out of 30",
+    "topic": "Tests",
+    "src": "my memory test score is 19 out of 30"
+   },
+   {
+    "label": "Mild stiffness in arms",
+    "topic": "Condition",
+    "src": "mild stiffness in my arms"
+   },
+   {
+    "label": "Takes donepezil and sertraline (for low mood)",
+    "topic": "Treatment",
+    "src": "I take donepezil, and sertraline for low mood"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD).",
+    "label": "Age 55 to 90 with DSM-IV dementia meeting DLB, AD or VaD criteria",
+    "topic": "Condition"
+   },
+   {
+    "text": "Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter.",
+    "label": "Not eligible: MMSE < 10 and uses meds that interact with DaTSCAN striatal uptake",
+    "topic": "Tests"
+   },
+   {
+    "text": "Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease.",
+    "label": "Not eligible: idiopathic PD, persistent severe depression, NPH, MSA…",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

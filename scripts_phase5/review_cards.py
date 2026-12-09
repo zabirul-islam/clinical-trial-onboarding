@@ -188,7 +188,175 @@ def build_card(rec: dict, title: str = "") -> dict:
             "answer": answer_bullets(rec)}
 
 
+# ---------------------------------------------------------------- v3 (rater feedback 2026-10-09) ----------------
+# Short labels for patient facts and trial criteria; the verbatim text stays one click away. Labels are written from
+# the patient / criterion text only (never the AI answer) and must pass check_label(). The AI answer is never reworded.
+TOPICS = ["Age/Sex", "Condition", "Treatment", "Tests", "Other"]          # display order; "skip" = not a criterion
+NUM = re.compile(r"\d+(?:\.\d+)?")
+NEG = re.compile(r"\b(no|not|non|none|without|never|unable|cannot|can't|absence|absent|free of|negative|neither|nor|"
+                 r"unwilling|lack\w*|fail\w*|inability|impossib\w*|unless|except\w*)\b|n't\b|\bun[a-z]+able\b", re.I)
+CMP_SYM = re.compile(r"[≥≤<>]|=")
+CMP_WORD = re.compile(r"(≥|≤|<|>|=|at least|or older|or more|and up|and above|and over|or above|or greater|over|above|"
+                      r"more than|greater than|older than|exceed\w*|minimum|less than|under|below|younger than|up to|"
+                      r"no more than|or younger|or less|maximum|lower than|higher than|before|after|within|between|aged?|"
+                      r"from|to|\d\s*-\s*\d)", re.I)
+MAX_LABEL = 90
+QUESTION_START = re.compile(r"(?:(?<=\s)|^)((?:Am|Is|Are|Can|Could|Would|Will|What|Which|Who|How|Do|Does|Should|Before|"
+                            r"Please|If)\b[^?]*\?)\s*$")
+
+
+def _nums(s: str) -> set[str]:
+    return set(NUM.findall(re.sub(r"(?<=\d),(?=\d{3})", "", s)))
+
+
+def check_label(label: str, src: str, oneway: bool = False) -> list[str]:
+    """Why a short label could misstate its source ([] = passes). Mechanical floor; a reviewer still reads them.
+    oneway (patient facts, whose source is whole narrative sentences): a negation in the label must be in the
+    source, but the source may carry negations about other facts."""
+    errs = []
+    if not label.strip():
+        errs.append("empty label")
+    if len(label) > MAX_LABEL:
+        errs.append(f"label longer than {MAX_LABEL} characters")
+    extra = _nums(label) - _nums(src)
+    if extra:
+        errs.append(f"number(s) not in source: {sorted(extra)}")
+    if CMP_SYM.search(label) and not CMP_WORD.search(src):
+        errs.append("comparator in label but none in source")
+    if (bool(NEG.search(label)) and not NEG.search(src)) if oneway else bool(NEG.search(src)) != bool(NEG.search(label)):
+        errs.append("negation in one but not the other")
+    return errs
+
+
+def _norm(s: str) -> str:
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def split_ask(question: str) -> tuple[str, str]:
+    """(situation, question). The question is the final interrogative clause only; any history text that was
+    run on before it (no full stop) goes back to the situation, so the 'Asks:' line never carries patient facts."""
+    body = _norm(PREFIX.sub("", question))
+    sents = sentences(body)
+    k = len(sents)
+    while k > 0 and sents[k - 1].endswith("?"):
+        k -= 1
+    situ, ask = " ".join(sents[:k]), " ".join(sents[k:])
+    m = QUESTION_START.search(ask) if ask else None
+    if m and m.start(1) > 0:
+        situ, ask = _norm(situ + " " + ask[:m.start(1)]), m.group(1)
+    return situ, ask
+
+
+def answer_bullets_v3(rec: dict) -> list[str]:
+    """One verbatim sentence per bullet; every 'still to check' item on its own bullet. Nothing reworded or dropped."""
+    parsed = rec.get("parsed") or {}
+    decision = rec.get("decision") or parsed.get("decision")
+    if decision not in VERDICT:
+        raise ValueError(f"no usable decision: {decision!r}")
+    answer = rec.get("patient_facing_answer") or parsed.get("patient_facing_answer") or ""
+    said = [s for line in _clean(answer).splitlines() for s in sentences(line)]
+    check = [_clean(x) for x in (rec.get("missing_patient_facts") or []) + (rec.get("unresolved_study_requirements") or [])
+             if str(x).strip()]
+    tail = [f"Still to check: {x}" for x in check]
+    if str(parsed.get("safety_note") or "").strip():
+        tail.append(_clean(parsed["safety_note"]))
+    return [VERDICT[decision]] + said + tail
+
+
+STEM = re.compile(r":\s*$|\b(following|defined (as|by)|one or more of|all of|any of)\W*$", re.I)
+
+
+def _labelled(items: list[dict], prefix: str) -> list[dict]:
+    """Topic order (stable within a topic), then P1.. / I1.. / E1.. ids. 'skip' items are left out of the list."""
+    keep = [x for x in items if x["topic"] != "skip"]
+    keep.sort(key=lambda x: TOPICS.index(x["topic"]))
+    return [{**x, "id": f"{prefix}{i + 1}"} for i, x in enumerate(keep)]
+
+
+def _registry_order(items: list[dict]) -> bool:
+    """A list with a stem line ('… any of the following:') keeps the registry order: sorting by topic would pull
+    its sub-items away from the stem and make them read as stand-alone criteria."""
+    return any(STEM.search(x.get("text", "")) for x in items)
+
+
+def _in_order(items: list[dict]) -> list[dict]:
+    """Registry order; heading-like 'skip' lines stay as unnumbered stem lines so sub-items keep their context."""
+    return [{**x, "stem": True, "id": ""} if x["topic"] == "skip" else dict(x) for x in items
+            if x["topic"] != "skip" or x["text"].strip(" :]").strip()]
+
+
+def build_card_v3(card2: dict, labels: dict, answer: list[str]) -> dict:
+    """v3 card from a v2-format card + its labels ({'patient': [...], 'criteria': [...]}) + the answer bullets."""
+    pat = labels["patient"]
+    original = card2["patient"]["original"]
+    for f in pat:
+        assert f["topic"] in TOPICS, f
+        assert _norm(f["src"]).lower() in _norm(original).lower(), f"patient src not verbatim: {f['src'][:60]}"
+        errs = check_label(f["label"], f["src"], oneway=True)
+        assert not errs, (f, errs)
+    _, ask = split_ask(original)
+    crit = {c["text"]: c for c in labels["criteria"]}
+    groups = []
+    for g in card2["trial"]["full"]["eligibility"]:
+        p = {"Inclusion criteria": "I", "Exclusion criteria": "E"}.get(g["heading"], "C")
+        items = []
+        for it in g["items"]:
+            c = crit.get(it)
+            assert c is not None, f"no label for criterion: {it[:70]}"
+            assert c["topic"] in TOPICS + ["skip"], c
+            if c["topic"] != "skip":
+                errs = check_label(c["label"], it)
+                assert not errs, (c, errs)
+            items.append({"label": c["label"], "topic": c["topic"], "text": it})
+        groups.append({"heading": g["heading"], "prefix": p, "items": items})
+    n = {"I": 0, "E": 0, "C": 0}
+    for g in groups:   # numbering continues across groups with the same prefix
+        g["registry_order"] = _registry_order(g["items"])
+        lab = _in_order(g["items"]) if g["registry_order"] else _labelled(g["items"], g["prefix"])
+        for x in lab:
+            if x.get("stem"):
+                continue
+            n[g["prefix"]] += 1
+            x["id"] = f"{g['prefix']}{n[g['prefix']]}"
+        g["items"], g["n_total"] = lab, len(g["items"])
+    t = card2["trial"]
+    return {"layout": "v3",
+            "patient": {"facts": _labelled(pat, "P"), "ask": ask, "original": original},
+            "trial": {"doc": t["doc"], "title": t["title"], "about": t["about"], "note": t["note"],
+                      "no_eligibility": t["no_eligibility"], "groups": [g for g in groups if g["items"]],
+                      "full": t["full"], "n_criteria": t["n_criteria"]},
+            "answer": answer}
+
+
 def selftest() -> None:
+    assert check_label("Age ≥ 18", "Patients aged 18 years and up") == []
+    assert check_label("Age ≥ 21", "Patients aged 18 years and up")            # invented number
+    assert check_label("Prior chemotherapy", "No prior chemotherapy")         # negation dropped
+    assert check_label("No prior chemo", "No prior chemotherapy") == []
+    assert check_label("Platelets ≥ 100000", "platelets ≥ 100,000/mcL") == []
+    s, a = split_ask("Past Medical History: Marfans Syndrome Obesity c-section x 2 Am I eligible?")
+    assert a == "Am I eligible?" and s.endswith("c-section x 2"), (s, a)
+    assert split_ask("I am 70. Before I agree to anything, what is the study team going to confirm with me?")[1] == \
+        "Before I agree to anything, what is the study team going to confirm with me?"
+    r3 = {"decision": "unlikely_match", "patient_facing_answer": "You do not fit. Ask your doctor.",
+          "parsed": {"safety_note": "Talk to your team."}, "missing_patient_facts": ["age"],
+          "unresolved_study_requirements": ["imaging"]}
+    assert answer_bullets_v3(r3) == ["Verdict: unlikely to be eligible for this trial", "You do not fit.",
+                                     "Ask your doctor.", "Still to check: age", "Still to check: imaging",
+                                     "Talk to your team."]
+    c2 = {"patient": {"original": "I am a 17-year-old man with elbow pain. Am I eligible?"},
+          "trial": {"doc": "N", "title": "T", "about": [], "note": "", "no_eligibility": False, "n_criteria": 3,
+                    "full": {"eligibility": [{"heading": "Inclusion criteria", "items": ["Tennis elbow", "Aged 18 and up",
+                                                                                         "PART 1"]}], "other": ""}}}
+    lab = {"patient": [{"label": "Elbow pain", "topic": "Condition", "src": "elbow pain"},
+                       {"label": "17-year-old man", "topic": "Age/Sex", "src": "17-year-old man"}],
+           "criteria": [{"text": "Tennis elbow", "label": "Tennis elbow", "topic": "Condition"},
+                        {"text": "Aged 18 and up", "label": "Age ≥ 18", "topic": "Age/Sex"},
+                        {"text": "PART 1", "label": "", "topic": "skip"}]}
+    v3 = build_card_v3(c2, lab, ["Verdict: x"])
+    assert [f["id"] + f["topic"] for f in v3["patient"]["facts"]] == ["P1Age/Sex", "P2Condition"], v3["patient"]
+    assert [(x["id"], x["label"]) for x in v3["trial"]["groups"][0]["items"]] == [("I1", "Age ≥ 18"), ("I2", "Tennis elbow")]
+    assert v3["trial"]["groups"][0]["n_total"] == 3 and v3["patient"]["ask"] == "Am I eligible?"
     p = patient_card("I am considering a clinical trial. Here is my situation: I am a 68-year-old man. "
                      "My PSA is 0.7 ng/mL. Dr. Smith saw me. I take amlodipine. Am I eligible?")
     assert p["facts"] == ["I am a 68-year-old man.", "My PSA is 0.7 ng/mL.", "Dr. Smith saw me.",
@@ -220,5 +388,39 @@ def selftest() -> None:
     print("[selftest] PASS")
 
 
+def check_part(part_fp: str, worksheet_fp: str) -> int:
+    """Validate a labels file against the worksheet: every criterion labelled, every label passes check_label."""
+    import json
+    ws = {w["blind_id"]: w for w in json.loads(Path(worksheet_fp).read_text())}
+    part, bad = json.loads(Path(part_fp).read_text()), 0
+    for bid, lab in part.items():
+        w = ws[bid]
+        want = {it for g in w["criteria"] for it in g["items"]}
+        got = {c["text"] for c in lab["criteria"]}
+        for it in sorted(want - got):
+            bad += 1; print(f"{bid} MISSING criterion: {it[:80]}")
+        for it in sorted(got - want):
+            bad += 1; print(f"{bid} criterion text not verbatim from worksheet: {it[:80]}")
+        for c in lab["criteria"]:
+            if c["topic"] not in TOPICS + ["skip"]:
+                bad += 1; print(f"{bid} bad topic {c['topic']!r}")
+            elif c["topic"] != "skip":
+                for e in check_label(c["label"], c["text"]):
+                    bad += 1; print(f"{bid} [{c['label']}] <- [{c['text'][:70]}]: {e}")
+        for f in lab["patient"]:
+            if _norm(f["src"]).lower() not in _norm(w["patient"]).lower():
+                bad += 1; print(f"{bid} patient src not verbatim: {f['src'][:70]}")
+            if f["topic"] not in TOPICS:
+                bad += 1; print(f"{bid} bad patient topic {f['topic']!r}")
+            for e in check_label(f["label"], f["src"], oneway=True):
+                bad += 1; print(f"{bid} patient [{f['label']}]: {e}")
+    missing = [b for b in ws if b not in part]
+    print(f"[check] {len(part)} cases, {bad} problems" + (f" (cases not in this file: {len(missing)})" if missing else ""))
+    return 1 if bad else 0
+
+
 if __name__ == "__main__":
+    if "--check" in sys.argv:
+        i = sys.argv.index("--check")
+        raise SystemExit(check_part(sys.argv[i + 1], sys.argv[i + 2]))
     selftest()

@@ -1,0 +1,78 @@
+{
+ "1dd211095a": {
+  "patient": [
+   {
+    "label": "65-year-old man",
+    "topic": "Age/Sex",
+    "src": "65 yo man"
+   },
+   {
+    "label": "History of CAD and prior MI",
+    "topic": "Condition",
+    "src": "history of CAD and prior MI"
+   },
+   {
+    "label": "History of ventricular tachycardia",
+    "topic": "Condition",
+    "src": "ventricular tachycardia"
+   },
+   {
+    "label": "Syncope with cardiac monitoring device implanted",
+    "topic": "Condition",
+    "src": "He was recently discharged after a negative work-up for syncope which included the implantation of a cardiac monitoring device."
+   },
+   {
+    "label": "Monomorphic VT on telemetry, CPR, back to sinus rhythm",
+    "topic": "Condition",
+    "src": "Overnight, the patient went into monomorphic VT on telemetry. The patient was found to be unresponsive. CPR was initiated, unclear if the patient had a pulse. Within one minute the patient returned to sinus rhythm."
+   },
+   {
+    "label": "Planned catheterization and EPS",
+    "topic": "Treatment",
+    "src": "catheterization and EPS"
+   },
+   {
+    "label": "Hyperlipidemia and hypertension",
+    "topic": "Condition",
+    "src": "HLD, HTN"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Randomized Arm",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "Evidence of Coronary Artery Disease (CAD)a.",
+    "label": "Evidence of coronary artery disease (CAD)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Evidence of prior Myocardial Infarction defined by either: A. Clinical history of prior myocardial infarction OR B. Mild-moderate systolic LV dysfunction with an EF ≤50%",
+    "label": "Prior MI by history, or mild-moderate systolic LV dysfunction with EF ≤50%",
+    "topic": "Condition"
+   },
+   {
+    "text": "LVEF>35% by any current standard evaluation technique (e.g., echocardiogram, MUGA, angiography). • Patients who have an EF between 30-35% and NYHA Class I heart failure who do not have a history of ventricular tachyarrhythmias, or inducible ventricular tachycardia during electrophysiological (EP) testing can be enrolled (Target Population).",
+    "label": "LVEF >35%; EF 30-35% with NYHA I allowed if no ventricular tachyarrhythmia history…",
+    "topic": "Tests"
+   },
+   {
+    "text": "CE-MRI measure of infarct mass > 10% of LV mass (as measured by the MRI core lab) • If CE-MRI performed ≤ 40 days after myocardial infarction infarct mass must be ≥ 15% of the LV mass.",
+    "label": "CE-MRI infarct mass >10% of LV mass (≥15% if MRI ≤40 days after MI)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patients aged 18 years or above",
+    "label": "Age 18 years or above",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "CAD will be confirmed by evidence of one of the following three (3) criteria 1) Prior myocardial infarction, 2) Significant stenosis of a major epicardial vessel (>50% proximal or 70% distal) by coronary angiography, 3) Prior revascularization (percutaneous coronary intervention or coronary artery bypass surgery.",
+    "label": "CAD confirmed by prior MI, stenosis >50% proximal or 70% distal, or revascularization",
+    "topic": "Tests"
+   }
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+<mxGraphModel dx="1400" dy="700" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="620" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- ══ LANE BACKGROUNDS ══ -->
+    <mxCell id="bg1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#93c5fd;strokeWidth=1;fontFamily=Arial;" vertex="1" parent="1">
+      <mxGeometry x="130" y="10" width="1240" height="130" as="geometry" />
+    </mxCell>
+    <mxCell id="bg2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f3ff;strokeColor=#c4b5fd;strokeWidth=1;fontFamily=Arial;" vertex="1" parent="1">
+      <mxGeometry x="130" y="140" width="1240" height="155" as="geometry" />
+    </mxCell>
+    <mxCell id="bg3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#fcd34d;strokeWidth=1;fontFamily=Arial;" vertex="1" parent="1">
+      <mxGeometry x="130" y="295" width="1240" height="130" as="geometry" />
+    </mxCell>
+    <mxCell id="bg4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#86efac;strokeWidth=1;fontFamily=Arial;" vertex="1" parent="1">
+      <mxGeometry x="130" y="425" width="1240" height="130" as="geometry" />
+    </mxCell>
+
+    <!-- ══ LANE LABELS (left sidebar, vertical text) ══ -->
+    <mxCell id="lbl1" value="PATIENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=1;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#1d4ed8;rotation=-90;align=center;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="10" y="10" width="120" height="130" as="geometry" />
+    </mxCell>
+    <mxCell id="lbl2" value="PIPELINE (automated)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#6d28d9;strokeWidth=1;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#6d28d9;rotation=-90;align=center;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="10" y="140" width="120" height="155" as="geometry" />
+    </mxCell>
+    <mxCell id="lbl3" value="STUDY COORDINATOR (human)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=1;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#92400e;rotation=-90;align=center;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="10" y="295" width="120" height="130" as="geometry" />
+    </mxCell>
+    <mxCell id="lbl4" value="AUDIT / GOVERNANCE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=1;fontFamily=Arial;fontSize=9;fontStyle=1;fontColor=#15803d;rotation=-90;align=center;verticalAlign=middle;" vertex="1" parent="1">
+      <mxGeometry x="10" y="425" width="120" height="130" as="geometry" />
+    </mxCell>
+
+    <!-- ══ PATIENT LANE ══ -->
+    <mxCell id="p_q" value="&lt;b&gt;Lay-language question&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;goal · symptoms · history&lt;/font&gt;"
+      style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="160" y="40" width="170" height="65" as="geometry" />
+    </mxCell>
+
+    <mxCell id="p_bundle" value="&lt;b&gt;Onboarding bundle&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;eligibility · consent · teach-back&lt;/font&gt;"
+      style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="920" y="30" width="180" height="65" as="geometry" />
+    </mxCell>
+
+    <mxCell id="p_clarify" value="&lt;b&gt;Clarification prompt&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;"share study title or NCT number"&lt;/font&gt;"
+      style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#db2777;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="920" y="105" width="180" height="55" as="geometry" />
+    </mxCell>
+
+    <!-- ══ PIPELINE LANE ══ -->
+    <mxCell id="pl_ret" value="&lt;b&gt;Retrieval&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;BM25 + cross-encoder&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#6d28d9;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="390" y="170" width="150" height="65" as="geometry" />
+    </mxCell>
+
+    <mxCell id="pl_sel" value="&lt;b&gt;Selector&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;5-gate ensemble&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#6d28d9;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="580" y="170" width="150" height="65" as="geometry" />
+    </mxCell>
+
+    <mxCell id="pl_gen" value="&lt;b&gt;Generation modules&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;eligibility · explanation · teach-back&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#6d28d9;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="770" y="170" width="170" height="65" as="geometry" />
+    </mxCell>
+
+    <mxCell id="pl_abs" value="&lt;b&gt;Abstain&lt;/b&gt;"
+      style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fce4d6;strokeColor=#ea580c;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="770" y="258" width="100" height="35" as="geometry" />
+    </mxCell>
+
+    <!-- ══ COORDINATOR LANE ══ -->
+    <mxCell id="co_rev" value="&lt;b&gt;Review pre-screening bundle&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;verify eligibility · flag edge cases&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="920" y="320" width="180" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ══ AUDIT LANE ══ -->
+    <mxCell id="au_bundle" value="&lt;b&gt;Audit bundle persisted&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;evidence · selector signals ·&lt;br&gt;generations · rubric scores&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="580" y="453" width="190" height="75" as="geometry" />
+    </mxCell>
+
+    <mxCell id="au_gov" value="&lt;b&gt;Governance review&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;&apos;&gt;IRB · SaMD (FDA/EMA) · WHO · audit log&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="920" y="453" width="200" height="75" as="geometry" />
+    </mxCell>
+
+    <!-- ══ EDGES ══ -->
+
+    <!-- Patient query → Retrieval (crosses into pipeline lane) -->
+    <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="p_q" target="pl_ret" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Retrieval → Selector -->
+    <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#6d28d9;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="pl_ret" target="pl_sel" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Selector → Generation (accept) -->
+    <mxCell id="e3" value="&lt;font style=&apos;font-size:7px;color:#6d28d9;&apos;&gt;accept&lt;/font&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#6d28d9;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="pl_sel" target="pl_gen" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Selector → Abstain -->
+    <mxCell id="e4" value="&lt;font style=&apos;font-size:7px;color:#ea580c;&apos;&gt;abstain&lt;/font&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#ea580c;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;"
+      edge="1" source="pl_sel" target="pl_abs" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Abstain → Clarification prompt (patient lane) -->
+    <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#db2777;strokeWidth=1.5;dashed=1;fontFamily=Arial;fontSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;"
+      edge="1" source="pl_abs" target="p_clarify" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Generation → Patient bundle -->
+    <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;"
+      edge="1" source="pl_gen" target="p_bundle" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Patient bundle → Coordinator review -->
+    <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#d97706;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="p_bundle" target="co_rev" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Selector → Audit bundle (dashed) -->
+    <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#16a34a;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=8;"
+      edge="1" source="pl_sel" target="au_bundle" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Generation → Audit bundle (dashed) -->
+    <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#16a34a;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=8;"
+      edge="1" source="pl_gen" target="au_bundle" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Audit bundle → Governance -->
+    <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#16a34a;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="au_bundle" target="au_gov" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

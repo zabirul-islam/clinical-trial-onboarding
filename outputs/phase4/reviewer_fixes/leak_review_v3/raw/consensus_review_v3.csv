@@ -1,0 +1,13 @@
+case_id,backbone,passes_format_check,answer_regenerated,review_label,reason,nli_redacted,reviewer
+case_paraphrase_021,Qwen/Qwen2.5-7B-Instruct,True,True,judge_over_flag,flagged text restates the patient's own fact: she is on stable doses of octreotide LAR.,False,Md Zabirul Islam (first author)
+case_paraphrase_022,Qwen/Qwen2.5-7B-Instruct,True,True,judge_over_flag,flagged text restates the patient's own fact: she is on stable doses of octreotide LAR.,False,Md Zabirul Islam (first author)
+case_paraphrase_023,mistralai/Mistral-7B-Instruct-v0.3,False,True,mixed_attribution,Sonnet flags a real age inversion; GPT-4o flags a patient fact; the error cannot be pinned to one other trial.,False,Md Zabirul Islam (first author)
+case_paraphrase_024,Qwen/Qwen2.5-3B-Instruct,True,True,judge_over_flag,"acromegaly/enlarged hands and feet are patient facts, and selected NCT02629549 mentions acromegaly.",True,Md Zabirul Islam (first author)
+case_trec2021_015,Qwen/Qwen2.5-3B-Instruct,True,True,judge_over_flag,pancreatic adenocarcinoma is a patient fact from the question.,False,Md Zabirul Islam (first author)
+case_trec2021_018,claude-sonnet-4-5-20250929,True,False,judge_over_flag,severe 2 cm bulbar urethral stricture is a patient fact from the question.,True,Md Zabirul Islam (first author)
+case_trec2021_018,meta-llama/Meta-Llama-3.1-8B-Instruct,False,False,mixed_attribution,judges flag different claims; the possible bladder outlet obstruction leak is not pinned by both to one trial.,False,Md Zabirul Islam (first author)
+case_trec2021_018,mistralai/Mistral-7B-Instruct-v0.3,False,False,judge_over_flag,severe 2 cm bulbar urethral stricture is a patient fact from the question.,False,Md Zabirul Islam (first author)
+case_trec2021_026,mistralai/Mistral-7B-Instruct-v0.3,False,True,judge_over_flag,gallstones and biliary sludge are patient facts from the question.,False,Md Zabirul Islam (first author)
+case_trec2021_056,Qwen/Qwen2.5-3B-Instruct,False,True,judge_over_flag,selected NCT02952885 itself excludes pituitary tumors within 2 mm of the chiasm.,False,Md Zabirul Islam (first author)
+case_trec2021_061,Qwen/Qwen2.5-3B-Instruct,True,True,judge_over_flag,HER2-positive/ER-PR-negative is a patient fact from the question.,False,Md Zabirul Islam (first author)
+case_trec2021_073,Qwen/Qwen2.5-3B-Instruct,True,False,judge_over_flag,flagged text restates the patient's own fact: 3-day-old female infant with jaundice.,False,Md Zabirul Islam (first author)

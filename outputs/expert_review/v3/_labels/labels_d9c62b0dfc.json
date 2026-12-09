@@ -1,0 +1,88 @@
+{
+ "d9c62b0dfc": {
+  "patient": [
+   {
+    "label": "Man, age 46",
+    "topic": "Age/Sex",
+    "src": "I am a 46-year-old man"
+   },
+   {
+    "label": "Has Down syndrome",
+    "topic": "Condition",
+    "src": "with Down syndrome"
+   },
+   {
+    "label": "Forgets recent events more often over the last year",
+    "topic": "Condition",
+    "src": "Over the last year I forget recent events more often and I once got lost on my usual bus route."
+   },
+   {
+    "label": "Once got lost on usual bus route",
+    "topic": "Condition",
+    "src": "I once got lost on my usual bus route"
+   },
+   {
+    "label": "Takes levothyroxine for underactive thyroid",
+    "topic": "Treatment",
+    "src": "I take levothyroxine for an underactive thyroid"
+   },
+   {
+    "label": "Blood tests are normal",
+    "topic": "Tests",
+    "src": "my blood tests are normal"
+   },
+   {
+    "label": "Doctor mentioned a brain amyloid PET scan",
+    "topic": "Tests",
+    "src": "My doctor mentioned a brain PET scan that looks for amyloid"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Study participants were individuals with DS and healthy volunteers (HVs).",
+    "label": "Individuals with DS and healthy volunteers",
+    "topic": "Condition"
+   },
+   {
+    "text": "Main inclusion criteria for individuals without DS",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": ">=21 and <= 40 years of age",
+    "label": "Control group : age 21 to 40 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Mini-Mental State Examination (MMSE) >= 28",
+    "label": "Control group : MMSE ≥ 28",
+    "topic": "Tests"
+   },
+   {
+    "text": "Clinical Dementia Rating (CDR) of 0",
+    "label": "Control group : CDR of 0",
+    "topic": "Tests"
+   },
+   {
+    "text": "Main inclusion criteria for individuals with DS",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": ">= 40 years of age",
+    "label": "DS group: age ≥ 40 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Main exclusion criteria for both groups",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+    "label": "Unstable medical or psychiatric condition",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

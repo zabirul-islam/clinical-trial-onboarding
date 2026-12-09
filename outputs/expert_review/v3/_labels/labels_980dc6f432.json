@@ -1,0 +1,103 @@
+{
+ "980dc6f432": {
+  "patient": [
+   {
+    "label": "Age 51, male",
+    "topic": "Age/Sex",
+    "src": "A 51-year-old man"
+   },
+   {
+    "label": "Fatigue and lack of libido",
+    "topic": "Condition",
+    "src": "fatigue and some sexual problems including lack of libido"
+   },
+   {
+    "label": "Does not smoke or use illicit drugs",
+    "topic": "Other",
+    "src": "doesn't smoke or use any illicit drug"
+   },
+   {
+    "label": "Genotype: homozygous C282Y mutation",
+    "topic": "Tests",
+    "src": "Genotype testing is consistent with homozygosity for the C282Y mutation."
+   },
+   {
+    "label": "Transferrin saturation 55%, serum ferritin 550 μg/L",
+    "topic": "Tests",
+    "src": "transferrin saturation of 55% and serum ferritin of 550 μg/L"
+   },
+   {
+    "label": "Diagnosed with hemochromatosis",
+    "topic": "Condition",
+    "src": "diagnosed as a case of hemochromatosis"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "consecutive patients who have undergone autologous or allogeneic HSCT",
+    "label": "Consecutive patients after autologous or allogeneic HSCT",
+    "topic": "Treatment"
+   },
+   {
+    "text": "who are red-cell transfusion-independent",
+    "label": "Red-cell transfusion-independent",
+    "topic": "Treatment"
+   },
+   {
+    "text": "at least 60 days post-transplant",
+    "label": "At least 60 days post-transplant",
+    "topic": "Treatment"
+   },
+   {
+    "text": "serum ferritin of at least 1000ug/L",
+    "label": "Serum ferritin at least 1000ug/L",
+    "topic": "Tests"
+   },
+   {
+    "text": "ECOG less than or equal to 2.0",
+    "label": "ECOG ≤ 2.0",
+    "topic": "Tests"
+   },
+   {
+    "text": "pregnancy",
+    "label": "Pregnancy",
+    "topic": "Condition"
+   },
+   {
+    "text": "breast-feeding",
+    "label": "Breast-feeding",
+    "topic": "Condition"
+   },
+   {
+    "text": "serious infection",
+    "label": "Serious infection",
+    "topic": "Condition"
+   },
+   {
+    "text": "HIV antibody positive",
+    "label": "HIV antibody positive",
+    "topic": "Tests"
+   },
+   {
+    "text": "renal failure (creatinine < 30ml/min)",
+    "label": "Renal failure (creatinine < 30ml/min)",
+    "topic": "Tests"
+   },
+   {
+    "text": "sever obstructive lung disease",
+    "label": "Severe obstructive lung disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "have a pacemaker, cerebral aneurysm or metal prosthesis",
+    "label": "Has pacemaker, cerebral aneurysm or metal prosthesis",
+    "topic": "Condition"
+   },
+   {
+    "text": "evidence of disease relapse",
+    "label": "Evidence of disease relapse",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "blind_id": "f7a49ea3b4",
+ "group": "nucmed",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "74-year-old man",
+    "topic": "Age/Sex",
+    "src": "74-year-old man",
+    "id": "P1"
+   },
+   {
+    "label": "Fluctuating attention and memory for two years",
+    "topic": "Condition",
+    "src": "For two years my attention and memory have come and gone from day to day",
+    "id": "P2"
+   },
+   {
+    "label": "Sees people who are not there",
+    "topic": "Condition",
+    "src": "I often see people in the room who are not there",
+    "id": "P3"
+   },
+   {
+    "label": "Doctor diagnosed dementia",
+    "topic": "Condition",
+    "src": "My doctor diagnosed dementia",
+    "id": "P4"
+   },
+   {
+    "label": "Mild stiffness in arms",
+    "topic": "Condition",
+    "src": "mild stiffness in my arms",
+    "id": "P5"
+   },
+   {
+    "label": "Takes donepezil and sertraline (for low mood)",
+    "topic": "Treatment",
+    "src": "I take donepezil, and sertraline for low mood",
+    "id": "P6"
+   },
+   {
+    "label": "Memory test score 19 out of 30",
+    "topic": "Tests",
+    "src": "my memory test score is 19 out of 30",
+    "id": "P7"
+   }
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 74-year-old man. For two years my attention and memory have come and gone from day to day. I often see people in the room who are not there. My doctor diagnosed dementia and my memory test score is 19 out of 30. I have mild stiffness in my arms. I take donepezil, and sertraline for low mood. My neurologist suggested a DaTscan. Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT00209456",
+  "title": "Dopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia",
+  "about": [
+   "The study is designed to determine the diagnostic efficacy of the visual assessment of SPECT scans in differentiating between probable dementia with Lewy Bodies (DLB) and non-DLB dementia subjects determined by the clinical diagnosis of an independent expert consensus panel used as the standard of truth."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Age 55 to 90 with DSM-IV dementia meeting DLB, AD or VaD criteria",
+      "topic": "Condition",
+      "text": "Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD).",
+      "id": "I1"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 1
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Not eligible: idiopathic PD, persistent severe depression, NPH, MSA…",
+      "topic": "Condition",
+      "text": "Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease.",
+      "id": "E1"
+     },
+     {
+      "label": "Not eligible: MMSE < 10 and uses meds that interact with DaTSCAN striatal uptake",
+      "topic": "Tests",
+      "text": "Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter.",
+      "id": "E2"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 2
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Subjects must be adults between 55 to 90 years of age with an established diagnosis for dementia in accordance with DSM-IV criteria and have to fulfil at least one of the following: The ICC criteria for probable and possible DLB, the National Institute of Neurological and Communicative Disorders and Stroke and Alzheimer Disease and Related Disorders Association (NINCDS-ADRDA) for Alzheimer's Disease (AD), or the National Institute of Neurological and Communicative Disorders and Association Internationale Pour la Recherche et l'Enseignement en Neurosciences (NINCS-AIREN) for Vascular Dementia (VaD)."
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Subjects are not eligible if they have a Mini Mental State Examination (MMSE) score of <10 and use medication known or suspected to interact with the striatal uptake DaTSCAN to the dopamine transporter.",
+      "Furthermore subjects are not eligible if they were diagnosed with idiopathic Parkinson's Disease (PD), with persistent severe depression, normal pressure hydrocephalus, multiple system atrophy, cortico-basal degeneration or Huntington's Chorea Disease."
+     ]
+    }
+   ],
+   "other": "[title]\nDopamine Transporter Scintigraphy Imaging (DAT-Imaging) in Patients With Lewy Body Dementia\n\n[summary]\nThe study is designed to determine the diagnostic efficacy of the visual assessment of SPECT scans in differentiating between probable dementia with Lewy Bodies (DLB) and non-DLB dementia subjects determined by the clinical diagnosis of an independent expert consensus panel used as the standard of truth."
+  },
+  "n_criteria": 3
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "Based on the information you provided, you might be a possible match for the clinical trial, but there are some details that need further clarification.",
+  "Still to check: Specific type of dementia diagnosis according to ICC, NINCDS-ADRDA, or NINCS-AIREN criteria.; Confirmation that medications do not interact with DaTSCAN.; Confirmation of MMSE score being 10 or above.",
+  "This information is not a substitute for professional medical advice. Please consult with your healthcare provider for personalized guidance."
+ ]
+}

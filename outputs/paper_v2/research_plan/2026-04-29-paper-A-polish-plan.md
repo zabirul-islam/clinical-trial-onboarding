@@ -2,7 +2,7 @@
 
 **Goal:** Land Paper A at npj Digital Medicine bar in 4 weeks. Close 7 reviewer-attack surfaces (single-rater, no SOTA, no calibration, no per-gate ablation, small-N, no per-area breakdown, single reranker) without a clinician.
 
-**Architecture:** Reuse existing `scripts_phase3/` dual-judge harness for everything that involves judge scoring. Add adapter scripts and analysis scripts. Run on DGX `zabi-nvidia-gpu.bme.rpi.edu` under existing `avatar_trial` conda env.
+**Architecture:** Reuse existing `scripts_phase3/` dual-judge harness for everything that involves judge scoring. Add adapter scripts and analysis scripts. Run on DGX `gpu-server` under existing `avatar_trial` conda env.
 
 **Tech Stack:** Python 3.11, PyTorch + vllm, anthropic + openai SDKs, pandas, scikit-learn, scipy, matplotlib. All on existing server; no new env.
 
@@ -690,9 +690,9 @@ After every task completes on server:
 
 ```bash
 # user runs from Mac
-rsync -avz islamm11@zabi-nvidia-gpu.bme.rpi.edu:~/Desktop/islamm11/avatar_trial_onboarding/outputs/phase4/ \
+rsync -avz user@gpu-server:~/Desktop/islamm11/avatar_trial_onboarding/outputs/phase4/ \
   ~/Desktop/Clinical-Trial/outputs/phase4/
-rsync -avz islamm11@zabi-nvidia-gpu.bme.rpi.edu:~/Desktop/islamm11/avatar_trial_onboarding/scripts_phase4/ \
+rsync -avz user@gpu-server:~/Desktop/islamm11/avatar_trial_onboarding/scripts_phase4/ \
   ~/Desktop/Clinical-Trial/scripts_phase4/
 ```
 

@@ -1,0 +1,118 @@
+{
+ "8060d298b1": {
+  "patient": [
+   {
+    "label": "Age 42, male",
+    "topic": "Age/Sex",
+    "src": "42-year-old man"
+   },
+   {
+    "label": "Back pain",
+    "topic": "Condition",
+    "src": "back pain"
+   },
+   {
+    "label": "Low bone density",
+    "topic": "Condition",
+    "src": "low bone density"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "18-64 years old. The rationale for including adults only less than 65 years old is that the causes of low back pain in older persons are more likely to be multifactorial (e.g., degenerative disk disease, spinal canal stenosis, fractures) and less likely to be the non-specific muscular type that our yoga protocol was designed to address. A study of yoga for low back pain in individuals > 65 years old is important. However, the ideal design would likely benefit from a yoga protocol specifically designed for this purpose.",
+    "label": "Age 18-64 years (not 65 or older)",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Current non-specific low back pain lasting at least 12 weeks. Non-specific refers to predominantly muscular and ligamentous causes for the low back pain, and the absence of clear symptoms and signs of other causes of low back pain (e.g., herniated disk). This will be ascertained during the eligibility screening process using the Eligibility Screening Instrument (see Sect. S). This instrument was adapted from eligibility screening tools used in multiple published trials of CAM therapies for chronic low back pain by Karen Sherman PhD and Daniel Cherkin PhD. The instrument uses subject self-report to exclude specific causes of chronic low back pain that are",
+    "label": "Current non-specific low back pain lasting at least 12 weeks",
+    "topic": "Condition"
+   },
+   {
+    "text": "for the study.",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "Average pain intensity during the week prior to enrollment is 4 or greater on a 0 to 10 numerical pain scale (0=no pain, 10=worst possible pain).",
+    "label": "Average pain intensity in week before enrollment 4 or greater on 0-10 scale (0 = no pain)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Compliant with filling out a 2 week daily pain score dairy during the eligibility screening processes.",
+    "label": "Compliant with 2 week daily pain diary during screening",
+    "topic": "Other"
+   },
+   {
+    "text": "Ability to comprehend, read, and write English at a level necessary to understand the yoga class instructions and complete data collection forms. Given that this is the first pilot for the yoga protocol and the first trial of yoga for low back pain for predominantly minority adults at BMC and affiliated clinics, we have decided to enhance feasibility by focusing on English speakers first. Our goal is ultimately to study and offer this intervention in other languages commonly spoken by BMC patients (e.g., Spanish). We fully anticipate that this trial will provide the necessary experience to return to the IRB in the near future with a proposal for a pilot trial of Spanish speakers with chronic low back pain.",
+    "label": "Able to comprehend, read and write English for yoga class and forms",
+    "topic": "Other"
+   },
+   {
+    "text": "Individuals with sufficient English language ability from all ethnic groups can enroll. However, since this pilot study is specifically targeting minorities with chronic low back pain, we will purposefully allocate 80% (24 of 30) of the openings in the study to minority subjects (ascertained by self-report).",
+    "label": "Sufficient English from all ethnic groups; 80% (24 of 30) of slots for minorities",
+    "topic": "Other"
+   },
+   {
+    "text": "Consent to participate. Exclusion Criteria:",
+    "label": "Consent to participate",
+    "topic": "Other"
+   },
+   {
+    "text": "Age > 64 years old.",
+    "label": "Age > 64 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Yoga use in the previous 12 months.",
+    "label": "Yoga use in previous 12 months",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Inability to understand English at a level necessary to follow yoga class instructions.",
+    "label": "Inability to understand English needed to follow yoga class",
+    "topic": "Other"
+   },
+   {
+    "text": "Pregnancy",
+    "label": "Pregnancy",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "although back pain in pregnancy is common and may be amenable to yoga, the causes of the pain are likely different than non specific chronic low back pain in nonpregnant adults.",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "Change in pain medications four weeks or fewer prior to enrollment.",
+    "label": "Change in pain medications four weeks or fewer before enrollment",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Other back pain treatments (e.g., physical therapy, epidural steroid injection, chiropractic, acupuncture) anticipated to begin in the next 6 months or initiated less than four weeks prior to enrollment.",
+    "label": "Other back pain treatments started less than four weeks ago or planned in next 6 months",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Ongoing or planned litigation related to back pain. Ongoing or planned workers' compensation, disability, or personal injury claims related to back pain. Litigation or claims that have been resolved or settled are not exclusion criteria.",
+    "label": "Ongoing or planned back-pain litigation or claims (resolved ones not excluded)",
+    "topic": "Other"
+   },
+   {
+    "text": "Back pain by self-report due to specific non-muscular pathologies (e.g., infection, malignancy, fracture); severe or progressive neurological deficits; active substance or alcohol abuse; serious underlying systemic or co-morbid disease that precludes physical or cognitive ability to perform the yoga protocol (see Inclusion Criteria #2 above).",
+    "label": "Non-muscular back pain cause, severe neuro deficit, substance abuse, serious disease…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Suicidal thoughts detected through the eligibility interview. Those who report suicidal thoughts will immediately be referred to their PCP and/or the BMC Department of Psychiatry.",
+    "label": "Suicidal thoughts at eligibility interview",
+    "topic": "Condition"
+   },
+   {
+    "text": "Lack of consent to participate.",
+    "label": "Lack of consent to participate",
+    "topic": "Other"
+   }
+  ]
+ }
+}

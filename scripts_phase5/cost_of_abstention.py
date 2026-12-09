@@ -86,6 +86,21 @@ def main() -> int:
     print(f"  abstain cases with NO relevant trial available "
           f"(correct abstention): {n_ab - k_missed}/{n_ab} = {(n_ab-k_missed)/n_ab:.3f}")
     print(f"pools found for {df['pool_size'].gt(0).sum()}/{len(df)} cases")
+
+    # Relevance can only be judged where qrels apply to the retrieval corpus (TREC CT 2021 topics and their
+    # paraphrases). TREC 2022 qrels refer to another corpus and handcrafted cases have none, so "not relevant"
+    # there means "unknown"; the counts above treat unknown as not relevant and must not be read as correct abstention.
+    src = cache.set_index("case_id")["source"]
+    j = df[df["case_id"].map(src).isin(["trec2021", "paraphrase_trec2021"])]
+    print(f"judgeable cases (TREC 2021 qrels): {len(j)}; unjudgeable: {len(df) - len(j)}")
+    for regime in ["accept", "abstain"]:
+        s = j[j["regime_gate"] == regime]
+        k, n = int(s["selected_in_qrels_any"].sum()), len(s)
+        lo, hi = clopper_pearson(k, n)
+        print(f"  {regime}: top-1 trial qrels-relevant {k}/{n} = {k / n:.3f}  CI95 ({lo:.3f}, {hi:.3f})")
+    from scipy.stats import fisher_exact
+    tab = pd.crosstab(j["regime_gate"], j["selected_in_qrels_any"]).values
+    print(f"  accept vs abstain, Fisher's exact two-sided p = {fisher_exact(tab)[1]:.3f}")
     return 0
 
 

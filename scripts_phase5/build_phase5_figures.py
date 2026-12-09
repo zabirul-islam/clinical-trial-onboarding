@@ -115,48 +115,78 @@ def _rubric_pooled(baseline_dir: Path) -> float | None:
     return float(np.mean(judges)) if judges else None
 
 
+def _cp(k: int, n: int) -> tuple[float, float]:
+    """Clopper-Pearson 95% interval for k/n."""
+    from scipy.stats import beta
+    lo = 0.0 if k == 0 else float(beta.ppf(0.025, k, n - k + 1))
+    hi = 1.0 if k == n else float(beta.ppf(0.975, k + 1, n - k))
+    return lo, hi
+
+
 def fig_frontier():
     t = pd.read_csv(P5 / "leak_taxonomy_master.csv").set_index("system")
-    pts = []
+    pts = []   # (system, utility, rate, lo, hi)
+
+    def add(name, u):
+        n, r = int(t.loc[name, "n"]), float(t.loc[name, "semantic_consensus"])
+        k = round(r * n)
+        assert abs(k / n - r) < 6e-4, (name, k, n, r)   # csv rates are 3-dp roundings of k/n
+        pts.append((name, u, k / n, *_cp(k, n)))
     # baselines: dual-judge pooled rubric overall (falls back to whichever judge exists)
     for b in ["B1_multi_rag", "B2_prompt_guard", "B3_citation_enforced", "B4_top1"]:
         u = _rubric_pooled(P5 / "rubric_judge" / b)
         if u is not None:
-            pts.append((b, u, float(t.loc[b, "semantic_consensus"])))
+            add(b, u)
     # V-final: existing phase-4 judge-pooled overall
     jp = ROOT / "outputs/phase4/n114_aggregate/judge_pooled_n114.csv"
     if jp.exists():
         df = pd.read_csv(jp)
         meancols = [f"{d}_mean" for d in DIMS if f"{d}_mean" in df.columns]
         if meancols:
-            u = float(df[meancols].mean(axis=1).mean())
-            pts.append(("V-final (guarded)", u, float(t.loc["V-final (guarded)", "semantic_consensus"])))
+            add("V-final (guarded)", float(df[meancols].mean(axis=1).mean()))
     if not pts:
         print("[skip] frontier — no rubric scores yet")
         return
-    # per-point label offsets so the two close low-leak points (B4, V-final) don't collide
-    OFFSET = {
-        "B4_top1": (-12, 14, "right"),            # red dot: label above-left
-        "V-final (guarded)": (-12, -16, "right"),  # star: label below-left (points nearly overlap)
-        "B1_multi_rag": (10, 13, "left"),
-        "B2_prompt_guard": (10, 2, "left"),
-        "B3_citation_enforced": (0, 12, "center"),
-    }
-    fig, ax = plt.subplots(figsize=(7.2, 4.5))
-    for name, u, leak in pts:
-        ax.scatter(u, leak, s=320 if _is_ours(name) else 130, zorder=3, edgecolor="white", linewidth=1.2,
-                   color=PALETTE["blue_main"] if _is_ours(name) else PALETTE["red_strong"],
-                   marker="*" if _is_ours(name) else "o")
-        dx, dy, ha = OFFSET.get(name, (8, 4, "left"))
-        ax.annotate(SYS_LABEL[name].replace("\n", " "), (u, leak),
-                    textcoords="offset points", xytext=(dx, dy), fontsize=8, ha=ha)
-    ax.set_xlabel("Utility — dual-judge rubric overall mean (1–5)")
-    ax.set_ylabel("Semantic cross-trial leak rate (dual-judge consensus)")
-    ax.set_ylim(-0.05, 0.72)
-    ax.margins(x=0.18)
+
+    def draw(ax, ms_scale=1.0):
+        for name, u, r, lo, hi in pts:
+            ours = _is_ours(name)
+            c = PALETTE["blue_main"] if ours else PALETTE["red_strong"]
+            ax.errorbar(u, 100 * r, yerr=[[100 * (r - lo)], [100 * (hi - r)]], fmt="none", ecolor=c,
+                        elinewidth=1.0, capsize=3, zorder=2)
+            ax.scatter(u, 100 * r, s=(170 if ours else 60) * ms_scale, zorder=3, edgecolor="white", linewidth=0.8,
+                       color=c, marker="*" if ours else "o")
+
+    fig, ax = plt.subplots(figsize=(7.0, 4.0))   # npj double-column width (180 mm)
+    draw(ax)
+    LAB = {"B1_multi_rag": (8, 6, "left"), "B2_prompt_guard": (8, -10, "left"), "B3_citation_enforced": (8, 6, "left")}
+    for name, u, r, _, _ in pts:
+        if name in LAB:
+            dx, dy, ha = LAB[name]
+            ax.annotate(SYS_LABEL[name].replace("\n", " "), (u, 100 * r), textcoords="offset points",
+                        xytext=(dx, dy), fontsize=8, ha=ha)
+    ax.set_xlabel("Utility: dual-judge rubric overall mean (1–5 scale)")
+    ax.set_ylabel("Semantic cross-trial flag rate (%)\n(dual-judge consensus, 95% CI)")
+    ax.set_ylim(-3, 72)
+    ax.margins(x=0.12)
     ax.grid(True, color=PALETTE["neutral"], linewidth=0.5, alpha=0.6); ax.set_axisbelow(True)
+    # zoom on the two single-trial systems, whose markers overlap at full scale
+    low = [p for p in pts if p[0] in ("B4_top1", "V-final (guarded)")]
+    if low:
+        x0 = min(p[1] for p in low); x1 = max(p[1] for p in low)
+        ins = ax.inset_axes([0.40, 0.12, 0.30, 0.40])
+        draw(ins, 0.8)
+        ins.set_xlim(x0 - 0.06, x1 + 0.06); ins.set_ylim(0, 7)
+        ins.tick_params(labelsize=7); ins.grid(True, color=PALETTE["neutral"], linewidth=0.4, alpha=0.6)
+        ins.set_title("Single-trial systems (zoom)", fontsize=7.5, pad=3, fontweight="normal")
+        for name, u, r, _, _ in low:
+            ins.annotate("B4 top-1" if name == "B4_top1" else "V-final", (u, 100 * r), textcoords="offset points",
+                         xytext=(-7, 0) if name == "B4_top1" else (7, 0), fontsize=7, va="center",
+                         ha="right" if name == "B4_top1" else "left")
+        ax.indicate_inset_zoom(ins, edgecolor=PALETTE["neutral"], alpha=0.8)
     finalize_figure(fig, FIG / "phase5_safety_utility_frontier")
-    print(f"[wrote] phase5_safety_utility_frontier ({len(pts)} systems)")
+    print("[wrote] phase5_safety_utility_frontier: " +
+          "; ".join(f"{n} u={u:.2f} {100*r:.1f}% ({100*lo:.1f}-{100*hi:.1f})" for n, u, r, lo, hi in pts))
 
 
 def main():

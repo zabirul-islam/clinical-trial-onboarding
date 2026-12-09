@@ -1,0 +1,148 @@
+{
+ "blind_id": "d9c62b0dfc",
+ "group": "nucmed",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "Man, age 46",
+    "topic": "Age/Sex",
+    "src": "I am a 46-year-old man",
+    "id": "P1"
+   },
+   {
+    "label": "Has Down syndrome",
+    "topic": "Condition",
+    "src": "with Down syndrome",
+    "id": "P2"
+   },
+   {
+    "label": "Forgets recent events more often over the last year",
+    "topic": "Condition",
+    "src": "Over the last year I forget recent events more often and I once got lost on my usual bus route.",
+    "id": "P3"
+   },
+   {
+    "label": "Once got lost on usual bus route",
+    "topic": "Condition",
+    "src": "I once got lost on my usual bus route",
+    "id": "P4"
+   },
+   {
+    "label": "Takes levothyroxine for underactive thyroid",
+    "topic": "Treatment",
+    "src": "I take levothyroxine for an underactive thyroid",
+    "id": "P5"
+   },
+   {
+    "label": "Blood tests are normal",
+    "topic": "Tests",
+    "src": "my blood tests are normal",
+    "id": "P6"
+   },
+   {
+    "label": "Doctor mentioned a brain amyloid PET scan",
+    "topic": "Tests",
+    "src": "My doctor mentioned a brain PET scan that looks for amyloid",
+    "id": "P7"
+   }
+  ],
+  "ask": "Could I take part in this scan study?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 46-year-old man with Down syndrome, and my sister helps me write this. Over the last year I forget recent events more often and I once got lost on my usual bus route. I live with my sister and work part time in a bakery. I take levothyroxine for an underactive thyroid, and my blood tests are normal. My doctor mentioned a brain PET scan that looks for amyloid. Could I take part in this scan study?"
+ },
+ "trial": {
+  "doc": "NCT00928304",
+  "title": "Phase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral β-amyloid.",
+  "about": [
+   "To determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral β-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS.",
+   "Given that individuals with Down Syndrome develop β-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Control group : age 21 to 40 years",
+      "topic": "Age/Sex",
+      "text": ">=21 and <= 40 years of age",
+      "id": "I1"
+     },
+     {
+      "label": "DS group: age ≥ 40 years",
+      "topic": "Age/Sex",
+      "text": ">= 40 years of age",
+      "id": "I2"
+     },
+     {
+      "label": "Individuals with DS and healthy volunteers",
+      "topic": "Condition",
+      "text": "Study participants were individuals with DS and healthy volunteers (HVs).",
+      "id": "I3"
+     },
+     {
+      "label": "Control group : MMSE ≥ 28",
+      "topic": "Tests",
+      "text": "Mini-Mental State Examination (MMSE) >= 28",
+      "id": "I4"
+     },
+     {
+      "label": "Control group : CDR of 0",
+      "topic": "Tests",
+      "text": "Clinical Dementia Rating (CDR) of 0",
+      "id": "I5"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 7
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Unstable medical or psychiatric condition",
+      "topic": "Condition",
+      "text": "Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time",
+      "id": "E1"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 2
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Study participants were individuals with DS and healthy volunteers (HVs).",
+      "Main inclusion criteria for individuals without DS",
+      ">=21 and <= 40 years of age",
+      "Mini-Mental State Examination (MMSE) >= 28",
+      "Clinical Dementia Rating (CDR) of 0",
+      "Main inclusion criteria for individuals with DS",
+      ">= 40 years of age"
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Main exclusion criteria for both groups",
+      "Unstable medical or psychiatric condition, study specific screening procedures with the understanding that the patient has the right to withdraw from the study at any time"
+     ]
+    }
+   ],
+   "other": "[title]\nPhase II Study of Florbetaben (BAY94-9172) PET Imaging for Detection/Exclusion of Cerebral β-amyloid.\n\n[summary]\nTo determine the sensitivity of the visual assessment of BAY94-9172 PET images in detecting cerebral β-amyloid in individuals with Down Syndrome (DS) and specificity in individuals without DS. Given that individuals with Down Syndrome develop β-amyloid pathology over the age of 40, the clinical diagnosis of Down Syndrome will serve as the standard of truth."
+  },
+  "n_criteria": 9
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "You might be able to take part in the study, but there are some details we need to confirm first.",
+  "Still to check: Whether you have any unstable medical or psychiatric conditions.; Confirmation that you do not have any unstable medical or psychiatric conditions.",
+  "Please discuss with your doctor before making any decisions about participating in a clinical trial."
+ ]
+}

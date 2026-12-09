@@ -1,0 +1,63 @@
+{
+ "f62cfad0c3": {
+  "patient": [
+   {
+    "label": "Age 5 months, male",
+    "topic": "Age/Sex",
+    "src": "A 5 months old male"
+   },
+   {
+    "label": "Empty right scrotum",
+    "topic": "Condition",
+    "src": "empty scrotum at the right side"
+   },
+   {
+    "label": "Non-palpable right testis, palpable left testis",
+    "topic": "Tests",
+    "src": "There is a palpable testis is the left scrotum with non-palpable testis in the right scrotum."
+   },
+   {
+    "label": "Laparoscopy: abdominal undescended testis",
+    "topic": "Tests",
+    "src": "diagnostic laparoscopy showed an abdominal undescended testis"
+   },
+   {
+    "label": "No developmental delay",
+    "topic": "Condition",
+    "src": "no developmental delay"
+   },
+   {
+    "label": "Not circumcised",
+    "topic": "Treatment",
+    "src": "he is not circumcised"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "All children diagnosed as intra-canalicular (emergent/ peeping) testes",
+    "label": "Intra-canalicular (emergent/peeping) testes",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients above 14 years of age,",
+    "label": "Age above 14 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "with retractile testes,",
+    "label": "Retractile testes",
+    "topic": "Condition"
+   },
+   {
+    "text": "with retractile testes that were distal to the external ring and",
+    "label": "Retractile testes distal to the external ring",
+    "topic": "Condition"
+   },
+   {
+    "text": "with nonpalpable testes",
+    "label": "Nonpalpable testes",
+    "topic": "Tests"
+   }
+  ]
+ }
+}

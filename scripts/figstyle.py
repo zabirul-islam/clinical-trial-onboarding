@@ -36,7 +36,7 @@ BACKBONE_COLORS = {
 def apply_publication_style(font_size: float = 9, axes_linewidth: float = 1.0) -> None:
     plt.rcParams.update({
         "font.family": "sans-serif",
-        "font.sans-serif": ["DejaVu Sans", "Helvetica", "Arial", "sans-serif"],
+        "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans", "sans-serif"],  # npj: Arial/Helvetica in all figures
         "font.size": font_size,
         "axes.labelsize": font_size,
         "axes.titlesize": font_size + 1,

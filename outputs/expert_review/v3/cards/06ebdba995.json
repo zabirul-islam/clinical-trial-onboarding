@@ -1,0 +1,251 @@
+{
+ "blind_id": "06ebdba995",
+ "group": "general",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "19-year-old female",
+    "topic": "Age/Sex",
+    "src": "19 yo Hispanic female",
+    "id": "P1"
+   },
+   {
+    "label": "First pregnancy, 32+6 weeks gestation",
+    "topic": "Condition",
+    "src": "G1P1 at 32+ 6 weeks of gestational age",
+    "id": "P2"
+   },
+   {
+    "label": "No past medical issues; only prenatal vitamins",
+    "topic": "Treatment",
+    "src": "She has no specific past medical issues and only uses prenatal vitamins",
+    "id": "P3"
+   },
+   {
+    "label": "BP 146/99",
+    "topic": "Tests",
+    "src": "BP of 146/99",
+    "id": "P4"
+   },
+   {
+    "label": "Repeat BP 150/100 mmHg",
+    "topic": "Tests",
+    "src": "Repeat BP a few hours later is 150/100 mmHg",
+    "id": "P5"
+   },
+   {
+    "label": "Urine dipstick 3+ protein",
+    "topic": "Tests",
+    "src": "urine dipstick with 3+ proteins",
+    "id": "P6"
+   },
+   {
+    "label": "Normal hematocrit, platelets, liver enzymes",
+    "topic": "Tests",
+    "src": "normal hematocrit, platelet count, and liver transaminase levels",
+    "id": "P7"
+   }
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: 19 yo Hispanic female G1P1 at 32+ 6 weeks of gestational age presented to the OB clinic for routine follow up complaining of mild headache and leg swelling. Primary evaluation revealed BP of 146/99 and urine dipstick with 3+ proteins. Her BP and U/A were normal in previous visit. Repeat BP a few hours later is 150/100 mmHg. Laboratory studies showed a normal hematocrit, platelet count, and liver transaminase levels. She is complaining of fatigue but no fever or chills. She is also suffering of headaches with no vision changes. No shortness of breath, cough, chest pain, orthopnea and palpitations or skin rash were observed. Her physical exam was negative for abdominal pain, change in bowel habits, nausea, vomiting, dysuria, frequency, hematuria or frothy urine. Leg swelling was observed with no arthralgia or back pain. She has no specific past medical issues and only uses prenatal vitamins. Her family history is positive for DM type 2 and HTN. She is a social alcohol consumer with the negative history of smoking or drug use. She is only have one partner in past 2 years and didn't have any contraceptive methods since 2 years ago. Her BMI was 24 at the first visit when she was at 6 weeks of gestational age. She is getting weight normally during her pregnancies. Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT02411916",
+  "title": "Effect of Adjunctive Misoprostol Treatment on Blood Loss at Vaginal Delivery",
+  "about": [
+   "This document defines the Clinical Investigation Protocol for a study designed to determine whether blood loss after spontaneous vaginal delivery is altered by the addition of misoprostol administration to the standard use of intravenous oxytocin after delivery.",
+   "The protocol is an open-label randomized prospective trial to be carried out at Queens Hospital Center."
+  ],
+  "note": "The registry lists all criteria in one list; items saying ‘must not’ work as exclusions.",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Eligibility criteria",
+    "prefix": "C",
+    "items": [
+     {
+      "label": "",
+      "topic": "skip",
+      "text": "A patient will be considered for inclusion in the study if she meets all of the following criteria:",
+      "stem": true,
+      "id": ""
+     },
+     {
+      "label": "Term (≥37 weeks) live singleton, cephalic, admitted to L&D",
+      "topic": "Condition",
+      "text": "She has a term (≥37 completed weeks) live singleton gestation in cephalic presentation and has been admitted to the Labor and Delivery Unit",
+      "id": "C1"
+     },
+     {
+      "label": "Latent labor, or admitted for induction, or prenatal clinic visit",
+      "topic": "Condition",
+      "text": "She is in the latent phase of labor or has been admitted for induction of labor or at prenatal clinic visit",
+      "id": "C2"
+     },
+     {
+      "label": "Fewer than four prior vaginal deliveries",
+      "topic": "Condition",
+      "text": "She has had fewer than four prior vaginal deliveries.",
+      "id": "C3"
+     },
+     {
+      "label": "No allergy to misoprostol",
+      "topic": "Treatment",
+      "text": "She reports no allergy to misoprostol. The following factors or conditions will exclude a patient from consideration as a subject:",
+      "id": "C4"
+     },
+     {
+      "label": "Known major fetal malformation or chromosome abnormality",
+      "topic": "Condition",
+      "text": "The fetus has a known major fetal malformation or chromosome abnormality",
+      "id": "C5"
+     },
+     {
+      "label": "Multiple gestation",
+      "topic": "Condition",
+      "text": "The gestation is multiple.",
+      "id": "C6"
+     },
+     {
+      "label": "Breech or other malpresentation",
+      "topic": "Condition",
+      "text": "There is a breech or other malpresentation",
+      "id": "C7"
+     },
+     {
+      "label": "In another clinical trial now or earlier in this pregnancy",
+      "topic": "Other",
+      "text": "The patient reports involvement in another clinical trial currently or previously in this pregnancy.",
+      "id": "C8"
+     },
+     {
+      "label": "Expected to have a cesarean delivery",
+      "topic": "Condition",
+      "text": "The patient is expected to have a cesarean delivery.",
+      "id": "C9"
+     },
+     {
+      "label": "Prior cesarean delivery",
+      "topic": "Condition",
+      "text": "The patient had a prior cesarean delivery.",
+      "id": "C10"
+     },
+     {
+      "label": "Intrauterine fetal death",
+      "topic": "Condition",
+      "text": "There has been an intrauterine fetal death.",
+      "id": "C11"
+     },
+     {
+      "label": "Polyhydramnios (amniotic fluid index >22 cm)",
+      "topic": "Tests",
+      "text": "There is polyhydramnios (amniotic fluid index >22 cm).",
+      "id": "C12"
+     },
+     {
+      "label": "Acute or chronic renal disease",
+      "topic": "Condition",
+      "text": "Presence of acute or chronic renal disease",
+      "id": "C13"
+     },
+     {
+      "label": "Preeclampsia present: excluded",
+      "topic": "Condition",
+      "text": "Presence of preeclampsia Of subjects who enter the study, the development of certain conditions will exclude them post hoc from receiving misoprostol under the protocol, and from the data analysis. These conditions include:",
+      "id": "C14"
+     },
+     {
+      "label": "Unanticipated cesarean delivery",
+      "topic": "Treatment",
+      "text": "Unanticipated cesarean delivery.",
+      "id": "C15"
+     },
+     {
+      "label": "Episiotomy (third and fourth degree extensions excluded)",
+      "topic": "Treatment",
+      "text": "Performance of episiotomy (third and fourth degree extensions will be excluded).",
+      "id": "C16"
+     },
+     {
+      "label": "Any vaginal/cervical laceration, or perineal laceration deeper than second degree",
+      "topic": "Condition",
+      "text": "Vaginal or cervical laceration, or perineal laceration of more than second degree in depth.",
+      "id": "C17"
+     },
+     {
+      "label": "Severe postpartum hemorrhage needing immediate intervention",
+      "topic": "Condition",
+      "text": "Severe postpartum hemorrhage requiring intervention immediately after delivery.",
+      "id": "C18"
+     },
+     {
+      "label": "Uterine rupture",
+      "topic": "Condition",
+      "text": "Uterine rupture",
+      "id": "C19"
+     },
+     {
+      "label": "Placental abruption",
+      "topic": "Condition",
+      "text": "Placental abruption.",
+      "id": "C20"
+     },
+     {
+      "label": "Withdrawal of consent",
+      "topic": "Other",
+      "text": "Patient withdrawal of consent.",
+      "id": "C21"
+     }
+    ],
+    "registry_order": true,
+    "n_total": 22
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Eligibility criteria",
+     "items": [
+      "A patient will be considered for inclusion in the study if she meets all of the following criteria:",
+      "She has a term (≥37 completed weeks) live singleton gestation in cephalic presentation and has been admitted to the Labor and Delivery Unit",
+      "She is in the latent phase of labor or has been admitted for induction of labor or at prenatal clinic visit",
+      "She has had fewer than four prior vaginal deliveries.",
+      "She reports no allergy to misoprostol. The following factors or conditions will exclude a patient from consideration as a subject:",
+      "The fetus has a known major fetal malformation or chromosome abnormality",
+      "The gestation is multiple.",
+      "There is a breech or other malpresentation",
+      "The patient reports involvement in another clinical trial currently or previously in this pregnancy.",
+      "The patient is expected to have a cesarean delivery.",
+      "The patient had a prior cesarean delivery.",
+      "There has been an intrauterine fetal death.",
+      "There is polyhydramnios (amniotic fluid index >22 cm).",
+      "Presence of acute or chronic renal disease",
+      "Presence of preeclampsia Of subjects who enter the study, the development of certain conditions will exclude them post hoc from receiving misoprostol under the protocol, and from the data analysis. These conditions include:",
+      "Unanticipated cesarean delivery.",
+      "Performance of episiotomy (third and fourth degree extensions will be excluded).",
+      "Vaginal or cervical laceration, or perineal laceration of more than second degree in depth.",
+      "Severe postpartum hemorrhage requiring intervention immediately after delivery.",
+      "Uterine rupture",
+      "Placental abruption.",
+      "Patient withdrawal of consent."
+     ]
+    }
+   ],
+   "other": "[title]\nEffect of Adjunctive Misoprostol Treatment on Blood Loss at Vaginal Delivery\n\n[summary]\nThis document defines the Clinical Investigation Protocol for a study designed to determine whether blood loss after spontaneous vaginal delivery is altered by the addition of misoprostol administration to the standard use of intravenous oxytocin after delivery. The protocol is an open-label randomized prospective trial to be carried out at Queens Hospital Center. Blood loss will be measured indirectly by comparing the maternal hemoglobin and hematocrit levels on admission in labor to those obtained within 24 hours after delivery.\n\n[detailed description]\nBackground Some maternal blood loss normally occurs at the time of vaginal delivery. The best estimates indicate that a loss of approximately 500 mL is average, with a range of about 250-700 mL.[1,2] Some of this bleeding arises from birth canal lacerations or surgical incisions (i.e., episiotomy), but most derives from the vessels exposed in the uterine wall at the placental site once the placenta has separated. Under normal circumstances, shortly after placental separation intense myometrial contractions occur. These raise the pressure within the myometrial wall above that of the blood pressure in the vessels that traverse it, vessels that opened into the intervillous space. Flow in these vessels is thus mechanically attenuated by myometrial contraction, allowing for the formation of intravascular thrombi. This mechanism for controlling postpartum uterine blood loss works well most of the time. If, however, the uterus remains hypotonic or atonic after delivery, excessive blood loss can occur. In the worst cases, severe uterine hemorrhage ensues.\n\n[detailed description]\nPostpartum hemorrhage is, in fact, the leading cause of maternal mortality in the world, accounting for at least 100,000 deaths annually.[3] Even in the absence of frank hemorrhage, postpartum blood loss can result in maternal anemia. Recuperation of iron stores to recover from this blood loss takes time, and may not occur, especially in low socioeconomic areas where dietary iron consumption is often deficient, and pregnancies tend to occur in close succession. Postpartum anemia is a significant contributor to short- and long-term morbidity.[5-7] It increases the risk of infection and poor wound healing. Also, the associated fatigue may interfere with the mother's ability to administer child care and to bond appropriately with her infant. Anemic mothers tend to have more difficulty with nursing, and may produce iron-deficient milk. There is thus a strong rationale to minimize postpartum blood loss. In most US hospitals, parturients receive a high dose of intravenous or intramuscular oxytocin immediately after delivery. This approach has been shown in several studies to reduce the risk of postpartum hemorrhage, [8-11] and is practiced routinely at Queens Hospital Center.\n\n[detailed description]\nInvestigators will employ an intravenous infusion of oxytocin (Pitocin®) at a rate of about 50-100 mU/minute. Despite this approach, there is still substantial blood loss at delivery, based on the investigator's preliminary observations shown below. This provides the rationale to determine whether use of an adjunctive drug, namely misoprostol 600 µg rectally, administered after delivery, might reduce blood loss further than does oxytocin alone, thus decreasing the risk of morbidity related to postpartum anemia. Preliminary Data The investigators examined the hemograms of a randomly chosen consecutive sample of 53 spontaneous vaginal deliveries performed at Queens Hospital Center between September 15 and October 1, 2010. Among these patients, the admission hemoglobin concentration was 11.9±1.2 g/dL and that on the first postparutum day was 10.9±1.3. The mean fall was 1.02 (95% CI 0.74, 1.29), a statistically significant decrease (P<0.0001). Hematocrit levels fell in parallel, by an average of 7.8% of the predelivery value. The mean fall in hemoglobin and hematocrit levels after delivery (1.02 g/dL and 2.81%) is consistent with an average blood loss of about 500 mL.\n\n[detailed description]\nThe consistency of these changes and the small associated variance indicate that the change in hemoglobin and hematocrit levels is a meaningful proxy for the assessment of blood lost during vaginal delivery. Study Design The study is a prospective randomized open-label clinical trial to be performed in a single institution. It will compare the intrapartum and postpartum maternal blood hemoglobin concentrations and hematocrit measurements in a group of parturients who received standard prophylactic intravenous oxytocin immediately after delivery with a group that received oxytocin and adjuvant misoprostol. Sample size and analysis A total of 800 subjects will enter this two-treatment parallel design study. With that sample size, the probability is 90% that the study will detect a treatment difference at a two-sided 0.05 significance level if the difference in hemoglobin concentration between treatments is 0.3 g/dL. This analysis is based on the assumption that the standard deviation of the postpartum and intrapartum hemoglobin concentrations is not larger than 1.3 g/dL. Comparison of intrapartum and postpartum hemoglobin and hematocrit levels will be done using a paired t-test.\n\n[detailed description]\nA probability level of 0.05 will be used as the threshold for significance. Inclusion and exclusion criteria This study will include adult pregnant women regardless of age. Pregnant minors under the age of 18 will not be eligible. A patient will be considered for inclusion in the study if she meets all of the following criteria: - She has a term (≥37 completed weeks) live singleton gestation in cephalic presentation and has been admitted to the Labor and Delivery Unit - She is in the latent phase of labor or has been admitted for induction of labor or at prenatal clinic visit - She has had fewer than four prior vaginal deliveries. - She reports no allergy to misoprostol. The following factors or conditions will exclude a patient from consideration as a subject: - The fetus has a known major fetal malformation or chromosome abnormality - The gestation is multiple. - There is a breech or other malpresentation - The patient reports involvement in another clinical trial currently or previously in this pregnancy. - The patient is expected to have a cesarean delivery. - The patient had a prior cesarean delivery. - There has been an intrauterine fetal death.\n\n[detailed description]\n- There is polyhydramnios (amniotic fluid index >22 cm). - Presence of acute or chronic renal disease - Presence of preeclampsia Of subjects who enter the study, the development of certain conditions will exclude them post hoc from receiving misoprostol under the protocol, and from the data analysis. These conditions include: - Unanticipated cesarean delivery. - Performance of episiotomy (third and fourth degree extensions will be excluded). - Vaginal or cervical laceration, or perineal laceration of more than second degree in depth. - Severe postpartum hemorrhage requiring intervention immediately after delivery. - Uterine rupture - Placental abruption. - Patient withdrawal of consent. Recruitment and Consent Procedures Patients who meet the inclusion criteria for the study will be identified during their prenatal clinical visits, in early latent-labor, or prior to induction of labor or active labor. Informed consent will be obtained by one of the investigators. Consent will be obtained prior to active labor. The informed consenting process will not be initiated among patients in active labor. Patients will be recruited and consented with the consent document approved by the IRB.\n\n[detailed description]\nPatient recruitment will commence after IRB approval is obtained. Once the subject has consented to participate in the study, it will be determined by the investigator whether the patient will receive oxytocin alone or oxytocin and misoprostol. Both drugs are on formulary and will be available on the Labor and Delivery Unit for immediate use. Randomization A computer-generated table of random numbers will be used to assign the recruited subject to a group. A locked file will be maintained in the Labor and Delivery area. The file will contain a series of sequentially-numbered sealed envelopes. Each envelope will contain a card with a randomly generated number. These numbers will have been taken in order from the computer-generated list. The investigator will choose the next envelope in sequence. If it contains an odd number, the patient will be assigned to the intervention group and will receive oxytocin and misoprostol. If the envelope contains an even number, the patient will be assigned to \"oxytocin only\" group. Characteristics of Medication Nature of misoprostol Misoprostol is a synthetic prostaglandin E1 analog.\n\n[detailed description]\nIt is marketed primarily as a drug to prevent the development of gastric ulcers associated with use of nonsteroidal anti-inflammatory drugs, and is part of the Queens Hospital Center formulary. Originally marketed as Cytotec®, misoprostol is available in a generic form as tablets containing contain either 100 µg or 200 µg. Misoprostol protects the gastric mucosa through several mechanisms. It also has the property of stimulating myometrial smooth muscle contraction.[12] That effect has resulted in the drug's common use in obstetrics for termination of pregnancy, cervical ripening prior to induction of labor and, in large doses, for prevention and treatment of postpartum hemorrhage from uterine atony. [13-19] Misoprostol can be administered by oral, sublingual, vaginal or rectal routes. It is well absorbed with all these modes of administration, but detailed pharmacokinetic data exist primarily concerning its oral administration. It is rapidly absorbed, and undergoes prompt de-esterification to its free acid, which is responsible for its clinical activity. Peak plasma levels after oral administration occur after 10-15 min. The half-life is 20-40 minutes.\n\n[detailed description]\nThe alpha side chain undergoes beta oxidation and the beta side chain undergoes omega oxidation followed by reduction of the ketone to give prostaglandin F analogs. Excretion is primarily in the urine. Very little misoprostol appears in breast milk. [20,21] After a single 600 µg oral dose of misoprostol to nursing mothers, misoprostol acid was excreted in breast milk. One hour after dosing, the milk concentration was about 67% of the maternal serum level; by five hours, the misoprostol concentrations in breast milk declined to < 1 pg/mL. While no specific data exist for misoprostol concentrations in colostrum, given the very small ingested volume over the first few hours of life, neonatal exposure to the drug in the investigator's study can be expected to be minimal. There are no published reports of adverse effects of misoprostol in breast-feeding infants of mothers taking misoprostol Misoprostol is classified by the FDA as a Pregnancy Category X drug. This label is related to its possible association with congenital anomalies when used in the first trimester, as well as its abortifacient properties.\n\n[detailed description]\nIn the investigator's study, patients will no longer be pregnant when the participant receives the drug. The use of misoprostol to enhance uterine activity postpartum is an off-label method, but one that has gained wide acceptance, and for which there is considerable experience.[8-10, 12-19] The drug can cause nausea, headache, dyspepsia, vomiting, and constipation or diarrhea with multiple doses. These side effects are usually mild to moderate and generally subside within a week. Serious side effects after a single dose are quite rare. In one study of 327 women who received 600 µg rectally (the dose the investigators propose to use), the most common side effects were transient shivering (26%) and pyrexia (15%). Both were mild and short-lived. [16] Benefits and Risks to Study Subjects There will be no certain medical benefit to the subjects who participate in the study. It is possible that the participant will benefit from reduced postpartum blood loss. Risks to the subjects are those associated with administration or misoprostol.\n\n[detailed description]\nThese include the following adverse events that have been reported in subjects receiving misoprostol for ulcer prophylaxis: diarrhea, abdominal pain, nausea, flatulence, headache, dyspepsia, vomiting, and constipation. All occurred in fewer than 5% of patients. Other reported effects that occurred in clinical trials of misoprostol, but for which no cause-effect relation has been established included fatigue, fever, chills, rash, alopecia, pallor, breast pain, abnormal taste, abnormal vision, conjunctivitis, deafness, tinnitus, earache, chest pain, edema, diaphoresis, hypotension, hypertension, arrhythmia, phlebitis, increased cardiac enzymes, syncope, myocardial infarction, thromboembolism, abnormal hepatobiliary function, gingivitis, reflux, dysphagia, gout, polyuria, dysuria, hematuria, urinary tract infection, anxiety, depression, and thrombocytopenia. As with any drug, anaphylaxis is possible. The investigators emphasize that in a number of published studies using a single postpartum dose of misoprostol of 600-1000 µg and including in aggregate in excess of 1000 patients, no serious side effect has been reported. Side effects after a single dose of misoprostol are rare."
+  },
+  "n_criteria": 22
+ },
+ "answer": [
+  "Verdict: unlikely to be eligible for this trial",
+  "Based on the information provided, you do not appear to be eligible for this clinical trial.",
+  "Still to check: Gestational age is not term (≥37 completed weeks)",
+  "Still to check: No mention of fetal malformation or chromosome abnormality",
+  "Still to check: No indication of multiple gestation",
+  "Still to check: No mention of breech or other malpresentation",
+  "Still to check: No mention of prior cesarean delivery",
+  "Still to check: No mention of intrauterine fetal death",
+  "Still to check: No mention of polyhydramnios (amniotic fluid index >22 cm)",
+  "The patient's current condition, including preeclampsia, requires careful monitoring and management by her healthcare provider."
+ ]
+}

@@ -1,0 +1,334 @@
+[
+ {
+  "blind_id": "e0c322ca3a",
+  "order": 1,
+  "doc": "NCT00119704",
+  "patient": "I am considering a clinical trial. Here is my situation: A 17-year-old male comes to the office due to several months of right elbow pain. The pain is worse with activity and limits his workouts and activities. He has tried over-the-counter medications with limited relief. Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment. He is sexually active with his girlfriend and uses condoms. He does not smoke or drink alcohol. He plays tennis most of the days of the week. The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened. The patient has this pain since last year and had several courses of physical therapy. Am I eligible?",
+  "trial_title": "Treatment of Tennis Elbow With Botulinum Toxin",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Patients aged 18 years and up",
+     "Pain at the lateral side of the elbow",
+     "Pain at the lateral epicondyle during resisted dorsiflexion of the wrist with the elbow in full extension",
+     "Pain for longer than 3 months"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Previous operations (including previous steroid injections for the disorder)",
+     "Nerve entrapment",
+     "Pregnancy and while breast-feeding",
+     "Presence of systemic neuromuscular disorders such as myasthenia gravis"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "bbe5a64cb3",
+  "order": 2,
+  "doc": "NCT01604031",
+  "patient": "I am considering a clinical trial. Here is my situation: This is a 57-year-old gentleman with CLL and large cell transformation. He presented with his disease back in [**10/2119**] with an elevated white count and LDH. He was without any splenomegaly or any cytopenias at that time. He did have some bulky lymphadenopathy. He then completed four cycles of FCR therapy, which he completed back in 09/[**2119**]. He had an excellent response to therapy and was monitored off treatment for approximately two years. He then presented in [**7-/2122**] with a rising white count, approximately 50% lymphocytes, and a mildly elevated LDH. He also had some mild worsening palpable lymphadenopathy. He then received four cycles of PCR, but did not have much in the way of response and his treatment regimen was switched to R-CVP of which he received two cycles. He did again not have a significant response, though continued to have an excellent performance status, and he was ultimately switched to Campath therapy. He did have resolution of his lymphocytosis, and his white count has come down nicely, but did not have much in the way of response in terms of reducing his bulky lymphadenopathy. He then eventually had developed an enlarging left cervical node which was biopsied and was found to have Richter's transformation. Am I eligible?",
+  "trial_title": "Treatment of B-CLL With Autologous IL2 and CD40 Ligand-Expressing Tumor Cells + Lenalidomide",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "ELIGIBILITY FOR BLAST COLLECTION (procurement):",
+     "Patients with B-CLL (not in Richter's transformation) with measurable disease.",
+     "Procurement consent signed and faxed to Research Coordinator",
+     "HIV negative (can be pending at this time) ELIGIBILITY FOR VACCINE AND LENALIDOMIDE ADMINISTRATION (protocol entry):",
+     "Manipulated B-CLL cells available (at least 6 injections)",
+     "Patients with B-CLL (not in Richter's transformation) with measurable disease",
+     "Patients must have a life expectancy of at least 10 weeks.",
+     "Patients must be less than 75 years old",
+     "Patients must have ECOG performance status of 0-2.",
+     "Patients must have recovered from the toxic effects of all prior chemotherapy before entering this study:",
+     "Absolute neutrophil count (ANC) of greater than or equal to 500/microL",
+     "Absolute lymphocyte count (ALC) greater than or equal 200/microL,",
+     "Hemoglobin greater than or equal 8 g/dL",
+     "Platelet count greater than or equal 50,000/microL.",
+     "Patients must be willing to practice appropriate birth control methods during the study and for 28 days after their participation in the treatment portion of the study is concluded."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "6b8722d9ed",
+  "order": 3,
+  "doc": "NCT04698525",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 15 year old girl with the history of recurrent bilateral headache. The attacks come 2 times or more per week and each episode lasts around a day or a half. The pain is pulsating in quality and severe in intensity, causing trouble in her routine physical activity. The attacks are associated with nausea and photophobia. She recently noticed that that there are more attacks around her menstrual period. She is diagnosed with the migraine headache and is under treatment. She is a high-school student and living with her both parents. She is a book worm and spend her free time in a public library near her home. She is also interested in writing stories and has several short stories in English. She rarely does exercise. Her BMI is 21 with the BP of 100/60. There is nothing remarkable in her physical exam. Am I eligible?",
+  "trial_title": "Comparative Study Between Valproate and Memantine in the Prophylactic Management of Episodic Migraine.",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Men and women from 18 to 65 years old.",
+     "Diagnosis of migraine according to the ICHD-III of the IHS at least one year before the study.",
+     "You must have at least 4-14 migraine attacks per month.",
+     "Not receiving prophylactic treatment for migraine",
+     "Sign informed consent"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Pregnant or lactating patients.",
+     "Patients with another type of non-migraine headache.",
+     "Allergy to Sodium Valproate and/or Memantine",
+     "Being a carrier of systemic disease (infectious, immunological, or metabolic processes) or cardiovascular (myocardial, coronary, or valvular disease) prevents their participation in the study."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "fb29f0e34f",
+  "order": 4,
+  "doc": "NCT03835351",
+  "patient": "I am considering a clinical trial. Here is my situation: A 49-year-old man comes to the office because of the bulging in his groin. Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases. His medical history is significant for mild dyslipidemia, which is under control by lifestyle modifications. He does not smoke, but drinks alcohol occasionally. His vital signs and other physical examinations are unremarkable. He is referred to a surgeon and scheduled to undergo elective laparoscopic hernia repair. Am I eligible?",
+  "trial_title": "Urinary Retention After Laparoscopic Inguinal Hernia Repair: Comparing the Use of the Intraoperative Urinary Catheter",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "18 years of age or older",
+     "Able to give informed consent",
+     "Unilateral or bilateral inguinal hernia",
+     "Scheduled for elective inguinal hernia repair",
+     "Eligible to tolerate general anesthesia",
+     "Eligible to undergo minimally invasive inguinal hernia repair"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Diagnosed with benign prostate hyperplasia (BPH)",
+     "Younger than 18 years old",
+     "Unable to give informed consent",
+     "Emergent inguinal hernia repairs ( acute incarceration or strangulation)",
+     "Unable to tolerate general anesthesia",
+     "Not eligible for minimally invasive inguinal hernia repair"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "217cfbc674",
+  "order": 5,
+  "doc": "NCT03975998",
+  "patient": "I am considering a clinical trial. Here is my situation: 34 year old woman with Marfan's syndrome and known severe mitral valve prolapse with regurgitation, who was planned for a MV repair but was lost to follow-up. She remains symptomatic and is now prepared to undergo mitral valve repair/replacement surgery. EF of 65% on TTE. Past Medical History: Marfans Syndrome MVP with severe mitral regurgitation Gastric reflux disease History of gestational diabetes mellitus Hypertension with pregnancy Obesity c-section x 2 laser eye surgery cataract surgery foot surgery (shorten bone length) Am I eligible?",
+  "trial_title": "Dutch-AMR: Early Mitral Valve Repair Versus Watchful Waiting in Asymptomatic Patients With Severe Mitral Regurgitation",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "18-75 years.",
+     "Asymptomatic patients. \"Asymptomatic\" is defined as absence of subjective limitations of exercise capacity or complaints expressed by the patient and confirmed by the treating cardiologist.",
+     "Severe organic mitral valve regurgitation. \"Severe organic mitral valve regurgitation\" is defined as non-ischemic mitral valve regurgitation with an organic cause (intrinsic valve lesion) as determined by echocardiographic core-lab reading based on the criteria for definition of severe MR as issued by the ESC guidelines [4]. For practical reasons, referring cardiologists can use an ESC guidelines based index that was validated in the investigator's core-lab (Jansen et al, Practical echocardiographic semi-quantitative scoring system to determine severity of mitral regurgitation. Abstract presentation at ESC EUROECHO Congress 2011 and annual spring congress 2012 Netherlands Society of Cardiology).",
+     "Preserved left ventricular function, \"Preserved left ventricular function\" is defined as left ventricular ejection fraction >60% and left ventricular end-systolic dimension <45 mm (no indexed value, measured by echocardiography).",
+     "The likelihood of MV repair should be more than 90% determined by the local heart team with a cardiologist and cardiothoracic surgeon."
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Pulmonary hypertension (>50 mmHg at rest).",
+     "Atrial fibrillation, either on 12-lead ECG or holter-monitoring.",
+     "Physical inability as determined by the heart team to undergo surgery.",
+     "Other life-threatening morbidity.",
+     "Higher expected surgical risks in advance, according to the dedicated heart team.",
+     "Patients with moderate to severe kidney disease (estimated glomerular filtration rate (eGFR) less than 30 mL/min).",
+     "Flail leaflet together with a left ventricular end systolic diameter (LVESD) ≥40 mm (no indexed value)"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "8c84bc6852",
+  "order": 6,
+  "doc": "NCT02750826",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 45-year-old postmenopausal woman with cytologically confirmed breast cancer. A core biopsy revealed a 3 cm invasive ductal breast carcinoma in the left upper outer quadrant. The tumor is HER2-positive and ER/PR negative. Axillary sampling revealed 5 positive lymph nodes. CXR was remarkable for metastatic lesions. The patient is using multivitamins and iron supplements. She does not smoke or consume alcohol. She is not sexually active and has no children. She is a candidate for tumor resection and agrees to do so prior to chemotherapy. Am I eligible?",
+  "trial_title": "Breast Cancer WEight Loss Study (BWEL Study)",
+  "criteria": [
+   {
+    "heading": "Eligibility criteria",
+    "items": [
+     "Documentation of Disease: 1.1 Subjects must have histologically confirmed invasive breast cancer and registration must occur within 14 months after the first histologic diagnosis of invasive breast cancer.",
+     "A core biopsy interpreted as invasive cancer meets this criterion; if no core biopsy is performed, the date of first histologic diagnosis will be the date of first surgical procedure that identifies invasive cancer (biopsy, lumpectomy or mastectomy).",
+     "Neoadjuvant subjects should have no evidence of clinical T4 disease prior to chemotherapy and surgery; eligibility for neoadjuvant patients can be defined by either clinical stage prior to therapy or pathologic stage at surgery; if patient is eligible based on either, they are eligible for the study.",
+     "Bilateral breast carcinoma is allowed provided diagnoses are synchronous",
+     "that is, within 3 months of one another",
+     "and at least one of the two breast carcinomas meet the eligibility criteria and neither Her-2 positive or inflammatory.",
+     "No evidence of metastatic disease 1.2 Her-2 negative, defined as:",
+     "In-situ hybridization (ISH) ratio of < 2.0 (if performed)",
+     "Immunohistochemistry (IHC) staining of 0-2+ (if performed)",
+     "Deemed to not be a candidate for Her-2 directed therapy. 1.3 Eligible tumor-node-metastasis (TNM) Stages include:",
+     "Estrogen receptor (ER) and Progesterone receptor (PR) negative (defined as <1% staining for ER and PR by IHC): T2 or T3 N0, T0-3N1-3. Note: Patients with T1, N1mi disease are NOT eligible.",
+     "ER and/or PR positive (defined as ≥ 1% staining for ER and/or PR on IHC): T0-3N1-3 or T3N0. Note: Patients with T0N0, T1N0, T2N0 or T1N1mi and T2N1mi disease are NOT eligible.",
+     "The eligibility of neo-adjuvant subjects can be assessed on the basis of clinical (c)TNM or pathologic (yp)TNM. The same eligible TNM combinations apply; patients may be eligible if they meet eligibility requirements at either time point, as long as they do not have T4 disease prior to therapy. 1.4 No history of invasive breast cancer in 5 years prior to study registration other than the current diagnosis (prior ductal breast carcinoma in situ [DCIS] at any time is acceptable). 1.5 Patients must have had a bilateral mammogram within 12 months prior to registration, unless the initial surgery was a total mastectomy, in which case only a mammogram of the remaining breast is required. (Subjects with bilateral total mastectomies do not require imaging). 1.6 Investigations, including chest X-ray or computed tomography (CT) chest, bone scan (with radiographs of suspicious areas) and abdominal ultrasound or liver scan or CT abdomen have been performed between the first histologic diagnosis and the time of registration as detailed below.",
+     "Chest X-Ray, 2 view (or Chest CT, or positron emission tomography [PET]/CT) is mandatory",
+     "Bone scans (with x-rays of abnormal areas) are required only if alanine aminotransferase (ALT), aspartate aminotransferase (AST) or Alkaline Phosphatase is elevated or if there are signs or symptoms of metastatic disease",
+     "Abdominal imaging is required only if ALT, AST or Alkaline Phosphatase is elevated or if there are signs or symptoms of metastatic disease",
+     "Prior Treatment 2.1 All adjuvant or neoadjuvant chemotherapy, radiation, and surgery completed at least 21 days prior to registration. 2.2 All triple negative patients must receive chemotherapy of the treating physician's choice. 2.3 ER/PR+ patients must receive chemotherapy (of the treating physician's choice) unless Oncotype Dx or another genomic predictor score indicates that they are at low or intermediate risk of disease recurrence with endocrine therapy alone. 2.4 Patients may have breast reconstruction during protocol participation, but definitive breast cancer surgery must be completed at least 21 days prior to registration. Concomitant biologic therapy, hormonal therapy, and bisphosphonates are acceptable. 2.5 Surgical margins must be clear of invasive carcinoma. If there is microscopic residual ductal in situ disease present at lumpectomy or total mastectomy margins, further excision is highly recommended. If further excision is not undertaken, the subject may still be entered on study, provided that in addition to breast or chest wall irradiation, a boost to the tumor bed is delivered. In situ lobular disease at the margin is acceptable. 2.6 All subjects (both adjuvant and neoadjuvant) must have sentinel lymph node biopsy and/or axillary lymph node dissection. Sentinel lymph node biopsy alone is allowed in the following instances:",
+     "Sentinel lymph node biopsy is negative: pN0",
+     "Sentinel lymph node biopsy is positive for isolated tumor cells only: pN0 (i+)",
+     "Clinically node negative, T1-2 tumors with sentinel lymph node biopsy positive in < 2 lymph nodes without matted nodes and undergoing breast conserving surgery and tangential whole breast irradiation, or undergoing mastectomy and chest wall irradiation.",
+     "For patients who had a positive node prior to neoadjuvant chemotherapy, sentinel node alone is allowed after neoadjuvant therapy if:",
+     "Sentinel node biopsy is negative after chemotherapy and either at least 2 sentinel nodes were removed or a clip was placed in the involved node prior to treatment.",
+     "=< 2 lymph nodes are positive for cancer and the patient is participating in A011202",
+     "All women who undergo breast conserving therapy must receive concomitant radiotherapy. Radiation after mastectomy is to be administered according to prespecified institutional guidelines. Radiation must be completed at least 21 days prior to registration.",
+     "Patients with hormone receptor positive breast cancer as defined above must receive at least 5 years of adjuvant hormonal therapy in the form of tamoxifen or an aromatase inhibitor, alone or in combination with ovarian suppression. (NOTE: for patients with ER and PR staining in less than 5% of cells, hormonal therapy for at least 5 years is strongly recommended but not required). Hormonal therapy can be initiated prior to or during protocol therapy.",
+     "Participants must be women",
+     "Age ≥ 18 years",
+     "Eastern Cooperative Oncology Group (ECOG) Performance Status 0 or 1",
+     "Comorbid Conditions 6.1 No history of other malignancy within the past 4 years, except for malignancies with a >95% likelihood of cure (e.g. non-melanoma skin cancer, papillary thyroid cancer, in situ cervical cancer). Patients cannot have metastatic breast or other cancer. 6.2 No diabetes mellitus currently treated with insulin or sulfonylureas. 6.3 No history of serious digestive and/or absorptive problems, including inflammatory bowel disease and chronic diarrhea that preclude adherence to the study diet. 6.4 No history of severe cardiovascular, respiratory or musculoskeletal disease or joint problems that preclude moderate physical activity. Examples would include unstable angina, recent myocardial infarction, oxygen-dependent pulmonary disease, and osteoarthritis requiring imminent joint replacement. Moderate arthritis that does not preclude physical activity is not a reason for ineligibility. 6.5 No prior bariatric surgery or planning to undergo this procedure within the next 2 years after study registration. 6.6 No comorbid conditions that would cause life expectancy of less than 5 years. 6.7 No history of psychiatric disorders that would preclude participation in the study intervention (e.g. untreated major depression or psychosis, substance abuse, severe personality disorder) or prevent the patient from giving informed consent.",
+     "Other 7.1 BMI ≥27 kg/m2 documented within 56 days prior to study registration. The most recent BMI obtained must be used for eligibility. If most recent BMI is <27 then the patient is not eligible to enroll. 7.2 Self-reported ability to walk at least 2 blocks (at any pace). 7.3 Not participating in another weight loss, physical activity or dietary intervention clinical trial. Co-enrollment in some trials involving pharmacologic therapy is allowed. Participants in both arms are also allowed to pursue weight loss and physical activity programs on their own, as long as these programs are not provided as part of a clinical trial. 7.4 Able to read and comprehend English. Eligibility is restricted to individuals who can comprehend and read English given that participation in the study will require the ability to read lifestyle intervention materials and communicate with a coach through 42 phone calls over 2 years. The study team plans to make the intervention available in Spanish in the future."
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "ad93ab181e",
+  "order": 7,
+  "doc": "NCT02515110",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 42 year-old postmenopausal woman who had a screening sonogram which revealed an abnormality in the right breast. She had no palpable masses on breast exam. Core biopsy was done and revealed a 1.8 cm infiltrating ductal breast carcinoma in the left upper outer quadrant. Lumpectomy was done and the surgical margins were clear. The tumor was HER2-positive and ER/PR negative. Axillary sampling revealed 1 positive lymph node out of 12 sampled. CXR was unremarkable. She is using “well women” multivitamins daily and no other medication. She smokes frequently and consumes alcohol occasionally. She is in a relation with only one partner and has a history of 3 pregnancies and live births. She breastfed all three children. Am I eligible?",
+  "trial_title": "Hypofractionated Regional Nodal Irradiation Clinical Trial for Women With Breast Cancer",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Karnofsky performance status of 70-100%",
+     "Histologic documentation of invasive adenocarcinoma of the breast",
+     "One of the breast disease stages listed below:",
+     "Note: In the definitions below, definitive surgery is defined as the final surgery performed to obtain clear surgical margins",
+     "Neoadjuvant chemotherapy was not administered ** If neoadjuvant chemotherapy was NOT administered, pathologic staging must be T1-3, N1-2a following definitive surgery",
+     "Neoadjuvant chemotherapy was administered",
+     "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N0, pathologic staging must be T1-3, N1-2a following definitive surgery",
+     "If prior to initiation of neoadjuvant chemotherapy clinical staging was T1-3, N1, pathologic staging must be T0-3, N0-2a following definitive surgery",
+     "If prior to initiation of neoadjuvant chemotherapy there was cytologic or pathologic confirmation of axillary nodal involvement (per any of the criteria listed below), pathologic staging must be T0-3, N0-2a following definitive surgery",
+     "Positive fine-needle aspiration (FNA) (ie, demonstrating malignant cells)",
+     "Positive core needle biopsy (ie, demonstrating invasive adenocarcinoma)",
+     "Positive sentinel lymph node biopsy (ie, demonstrating invasive adenocarcinoma)",
+     "Complete resection of known breast disease by one of the following surgeries:",
+     "Lumpectomy with sentinel lymph node or axillary lymph node dissection",
+     "Mastectomy alone with sentinel lymph node or axillary lymph node dissection",
+     "Mastectomy plus reconstruction with sentinel lymph node or axillary lymph node dissection",
+     "Margins of the resected specimen or re-excision specimen must be histologically free of invasive tumor and ductal carcinoma in situ (DCIS) as determined by the pathologist * Notes: Additional operative procedures may be performed to obtain clear margins; focally positive margins are acceptable based on technical feasibility of additional surgery and/or the potential for benefit with further surgery based on the extent and location of the positive margin (eg, focally positive deep margin at the pectoralis fascia); also, patients with margins positive for lobular carcinoma in situ (LCIS) are eligible without additional resection",
+     "Estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2) testing performed on the primary breast tumor; when applicable, testing must have been performed prior to neoadjuvant chemotherapy",
+     "Interval between the last surgery for breast cancer (including re-excision of margins) or the completion of adjuvant chemotherapy and study enrollment must be =< 56 days (ie, a maximum of 8 weeks) * Note: Radiotherapy must begin within 10 weeks following the last surgery for breast cancer or the last dose of adjuvant chemotherapy",
+     "Recovery from surgery with the incision completely healed and no signs of infection",
+     "If adjuvant chemotherapy was administered, chemotherapy-related toxicity that may interfere with delivery of external beam radiation therapy (EBRT) should have resolved",
+     "Women who are not postmenopausal or have not undergone hysterectomy must have a documented negative pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+     "Age >= 60 years",
+     "Age < 60 years and amenorrheic for at least 1 year with follicle-stimulating hormone (FSH) and plasma estradiol levels in the postmenopausal range",
+     "Bilateral oophorectomy",
+     "Women of child-bearing potential (WCBP) must agree to use a medically accepted form of pregnancy prevention for the duration of study treatment",
+     "Ability to understand and willingness to sign the consent form written in English pregnancy test within 14 days prior to study registration * Note: Postmenopausal is defined as one or more of the following:",
+     "Ability to understand and willingness to sign the consent form written in English"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Known definitive clinical or radiologic evidence of metastatic disease",
+     "T4 tumors including inflammatory breast cancer",
+     "Clinical nodal staging of N2 or N3 disease",
+     "Pathologic nodal staging of N2b, N2c, or N3 disease",
+     "Microscopic positive margins after definitive surgery * Note: Patients with microscopically focally positive margins following lumpectomy or mastectomy are not excluded if re-excision is not technically feasible and/or there is no benefit to further surgery based on the extent and location of the positive margin",
+     "Any history, not including the index cancer, of ipsilateral or contralateral invasive breast cancer or ipsilateral or contralateral DCIS treated with radiation therapy (RT) * Note: Patients with synchronous or previous ipsilateral LCIS are eligible",
+     "Any radiation therapy (RT) for the currently diagnosed breast cancer prior to study enrollment",
+     "History of ipsilateral or contralateral breast or thoracic RT for any condition",
+     "History of ipsilateral or contralateral axillary surgery for any condition",
+     "History of lymphedema involving the ipsilateral or contralateral arm at present or at any time in the past",
+     "Synchronous contralateral breast cancer requiring RT",
+     "Overall geometry (eg, breast size if intact breast) precludes the ability to achieve dosimetric requirements * Note: Set-up devices for breast positioning are permitted",
+     "Unresolved post-surgical complications (eg, significant infection) with healing difficulties",
+     "Active collagen vascular disease, specifically dermatomyositis with a creatine phosphokinase (CPK) level above normal or with an active skin rash, systemic lupus erythematosus, or scleroderma",
+     "Pregnancy or breastfeeding",
+     "Diagnosis or treatment for a non-breast malignancy within 5 years of study registration, with the following exceptions: complete resection of basal cell carcinoma or squamous cell carcinoma of the skin and any in situ malignancy after curative therapy",
+     "Medical, psychological, or social condition that, in the opinion of the investigator, may increase the patient's risk or limit the patient's adherence with study requirements"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "b973f3db1b",
+  "order": 8,
+  "doc": "NCT02609009",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 14-year-old boy complaining of scoliosis and back pain. He has no other medical condition. He used to be able to play routine activities such as basketball and soccer, however, he recently has problem doing them. The pain is in his leg and back and aggravated by physical activities. He prefer lying down most of the time. He is not happy with his body gesture and complaints of shoulder imbalance and shifting his head to right. Patient is a well-dressed and well-nourished adolescent who is alert and cooperative. The left shoulder is slightly higher than the right shoulder. The scoliotic curve is measured as 45 degree. The patients is candidate for scoliosis surgery according to perioperative MEP monitoring Am I eligible?",
+  "trial_title": "Back Pain and Spinal Manipulation in Adolescent Scoliosis",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Adolescents 10 to 17-year-old of either gender",
+     "Both, parents and adolescents speak either English or French",
+     "Adolescents with a diagnosis of AIS established by one of the participating orthopaedists.",
+     "Pain score over 3 on scale of 0-10",
+     "AIS associated with mechanical back pain of at least six consecutive weeks duration with or without radiating pain to the lower extremity. Mechanical back pain is defined as pain not associated with specific identifiable aetiologies"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "suffering from any metabolic, malignant or any serious organic or progressive neurological deficit.",
+     "any structural disturbances of the spine is present (e.g.: osteoporosis, disc herniation, spondylolisthesis, hip dysplasia and others),",
+     "previous back surgery for AIS",
+     "ongoing treatment for back pain by other health care providers",
+     "pregnancy",
+     "contraindications to SMT, other than previously mentioned, such as inflammatory or infectious conditions, blood clotting and connective tissue disorders"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "345b93892e",
+  "order": 9,
+  "doc": "NCT04822701",
+  "patient": "I am considering a clinical trial. Here is my situation: The patient is a 38-year-old man with cough and body ache that started 3 days ago. He had fever and chills at the beginning and has low grade fever at the time of visit. He feels tired and sleepy. His body ache and myalgia get better after using Tylenol. The PCR test for Covid is positive. His vital signs are within normal limits with a body temperature of 37.9 C. There is no lymphadenopathy or white exudates in the pharynx. Am I eligible?",
+  "trial_title": "A Study to Test BI 767551 in People With Mild to Moderate Symptoms of COVID-19",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "phase II and III:",
+     "≥ 18 years old, males and females",
+     "Signed and dated written informed consent in accordance with International Council on Harmonisation",
+     "Good Clinical Practice (ICH-GCP) and local legislation prior to admission to the trial",
+     "Documentation of laboratory-confirmed Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection, as determined by a molecular test (antigen or nucleic acid) from any respiratory tract specimen (nasopharyngeal (NP) or nasal swab or saliva) collected no more than 72 hours prior to start of treatment",
+     "Patients experienced mild to moderate Coronavirus Disease 2019 (COVID-19)-related symptoms or measured fever for no more than 5 days prior to start of treatment where symptoms are defined by fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore throat, body pain or muscle pain/ aches, chills, headache, nasal obstruction or congestion, loss of smell or taste, nausea, diarrhea, vomiting, or dysgeusia",
+     "One or more of the following signs/symptoms present on day of start of treatment: fever, feeling feverish, fatigue, cough, shortness of breath at rest or during activity, sore"
+    ]
+   }
+  ]
+ },
+ {
+  "blind_id": "ed9434aee0",
+  "order": 10,
+  "doc": "NCT00921609",
+  "patient": "I am considering a clinical trial. Here is my situation: A 35-year-old woman presents with history of acne and mild hirsutism. The primary evaluation revealed elevated testosterone levels. She recently noticed gradual enlargement of her hands and feet and recognized that her ring is getting small for her finger. There is some irregularity in her menstrual cycle as well as some nipple discharge. She also has positive history for snoring and headache. The physical examination revealed subtle facial features of acromegaly and prognathism. Visual fields are normal by confrontation. Hirsutism, soft tissue thickening and diaphoresis of the hands and feet are noted. Laboratory evaluation in the fasting state reveals IGF-1 of 968 ng/mL and random GH of 19.7 ng/mL. MRI reveals a macroadenoma with no invasion. She is on stable doses of octreotide LAR since her diagnosis was confirmed. She is married and has 2 children. She is using IUD as her contraceptive method. What would I actually need to do if I joined this study?",
+  "trial_title": "Peri-operative Dynamics of the Growth Hormone Axis in Subjects With Acromegaly",
+  "criteria": [
+   {
+    "heading": "Inclusion criteria",
+    "items": [
+     "Male or Female age 18-90",
+     "Diagnosed with acromegaly from a pituitary adenoma visualized by MRI, and with elevated IGF-1 levels compared to age and gender matched control values and nadir GH response to OGTT>1mg/L",
+     "Having already agreed to undergo surgical resection of their pituitary adenoma prior to study entry",
+     "Must provide informed consent"
+    ]
+   },
+   {
+    "heading": "Exclusion criteria",
+    "items": [
+     "Inability to complete the protocol due to intercurrent medical or psychiatric illness",
+     "Pregnant or breastfeeding",
+     "Use of insulin",
+     "Use of estrogen, progesterone, testosterone or thyroid hormone will be allowed as long as the dose is stable during the study"
+    ]
+   }
+  ]
+ }
+]

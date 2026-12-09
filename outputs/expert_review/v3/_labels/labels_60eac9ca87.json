@@ -1,0 +1,248 @@
+{
+ "60eac9ca87": {
+  "patient": [
+   {
+    "label": "Age 42, female",
+    "topic": "Age/Sex",
+    "src": "A 42-year-old healthy woman"
+   },
+   {
+    "label": "Healthy, no underlying disease",
+    "topic": "Condition",
+    "src": "A 42-year-old healthy woman came to the clinic to have her flu shot in early October. She works in a rehab center and has no underlying disease."
+   },
+   {
+    "label": "Uses barrier contraception",
+    "topic": "Other",
+    "src": "uses barrier methods of contraception"
+   },
+   {
+    "label": "Irregular menstrual cycle",
+    "topic": "Condition",
+    "src": "Her menstrual cycle is irregular"
+   },
+   {
+    "label": "Not on any medications",
+    "topic": "Treatment",
+    "src": "She is not on any medications"
+   },
+   {
+    "label": "Does not smoke",
+    "topic": "Other",
+    "src": "She does not smoke"
+   },
+   {
+    "label": "No allergies to food or drugs",
+    "topic": "Condition",
+    "src": "no history of allergies to any food or drugs"
+   },
+   {
+    "label": "Past surgery: tonsillectomy",
+    "topic": "Treatment",
+    "src": "tonsillectomy"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Each woman enrolled in the trial must meet the following inclusion criteria:",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "Competent to provide informed consent to participate in the trial and has done so.",
+    "label": "Can give informed consent, and has",
+    "topic": "Other"
+   },
+   {
+    "text": "At least the minimum age is 18 to 45 years old.",
+    "label": "Age 18 to 45",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Had sex 1 to 4 days in past month and expects to continue at that frequency for the next 6.5 months.",
+    "label": "Sex 1 to 4 days in past month, expected to continue 6.5 months",
+    "topic": "Other"
+   },
+   {
+    "text": "At low risk for sexually transmitted infection (STI), operationally meaning that neither she nor her partner to her knowledge has had any of the following:",
+    "label": "Low STI risk (neither she nor partner has had any of the following)",
+    "topic": "Condition"
+   },
+   {
+    "text": "More than one sexual partner currently or any expectation of having more than one sexual partner in the next 6.5 months",
+    "label": "More than one sexual partner now or expected in next 6.5 months",
+    "topic": "Other"
+   },
+   {
+    "text": "Diagnosis of human immunodeficiency virus (HIV) infection, hepatitis B or hepatitis C",
+    "label": "Diagnosis of HIV, hepatitis B or hepatitis C",
+    "topic": "Condition"
+   },
+   {
+    "text": "Treatment for a STI within the past 6 months, excluding recurrent genital herpes or condyloma",
+    "label": "STI treatment within past 6 months (excluding recurrent herpes, condyloma)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Sharing of illicit injection drug equipment ever in the past.",
+    "label": "Ever shared illicit injection drug equipment",
+    "topic": "Other"
+   },
+   {
+    "text": "Willing to use the study regimen as her only contraceptive method for the next 6.5 months (except that she may also use condoms if needed for protection from STIs).",
+    "label": "Willing to use study regimen as only contraceptive for 6.5 months (except condoms)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Wants to avoid pregnancy for at least the next 6.5 months.",
+    "label": "Wants to avoid pregnancy for at least 6.5 months",
+    "topic": "Other"
+   },
+   {
+    "text": "Willing to accept an uncertain risk of pregnancy during the study.",
+    "label": "Willing to accept an uncertain risk of pregnancy",
+    "topic": "Other"
+   },
+   {
+    "text": "Gives correct answers to the informed consent quiz.",
+    "label": "Correct answers to informed consent quiz",
+    "topic": "Other"
+   },
+   {
+    "text": "Willing and able to follow all study requirements.",
+    "label": "Willing and able to follow all study requirements",
+    "topic": "Other"
+   },
+   {
+    "text": "To be eligible for enrollment, a woman must not meet any of the following exclusion criteria:",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "Pregnant as verified by a pregnancy test at enrollment.",
+    "label": "Pregnant (test at enrollment)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Has an indication of current subfecundity, specifically:",
+    "label": "Current subfecundity indicated, specifically:",
+    "topic": "Condition"
+   },
+   {
+    "text": "Her last pregnancy ended within the last 8 weeks, or she has had fewer than two menstrual periods since resolution of last pregnancy",
+    "label": "Last pregnancy ended within 8 weeks, or fewer than two periods since",
+    "topic": "Condition"
+   },
+   {
+    "text": "She has not had normal monthly menses for the past 2 months",
+    "label": "No normal monthly menses for past 2 months",
+    "topic": "Condition"
+   },
+   {
+    "text": "She is currently breastfeeding",
+    "label": "Currently breastfeeding",
+    "topic": "Condition"
+   },
+   {
+    "text": "She has used any hormonal contraceptive other than emergency contraceptive pills since the onset of her last menstrual period",
+    "label": "Used hormonal contraceptive (other than emergency pills) since last period began",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Has received an injection of a long term injectable contraceptive in the last 9 months",
+    "label": "Long-term injectable contraceptive in last 9 months",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Currently has an intrauterine device",
+    "label": "Currently has an intrauterine device",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Has had a sterilization procedure or ectopic pregnancy",
+    "label": "Prior sterilization procedure or ectopic pregnancy",
+    "topic": "Condition"
+   },
+   {
+    "text": "Has been diagnosed by a clinician as having a fertility problem",
+    "label": "Clinician-diagnosed fertility problem",
+    "topic": "Condition"
+   },
+   {
+    "text": "Her partner has had a sterilization procedure or infertility diagnosis, to her knowledge.",
+    "label": "Partner sterilized or infertile, to her knowledge",
+    "topic": "Condition"
+   },
+   {
+    "text": "She currently has known contraindications to progestin-only pills, specifically including the following conditions:",
+    "label": "Known contraindications to progestin-only pills, including:",
+    "topic": "Condition"
+   },
+   {
+    "text": "Unexplained abnormal vaginal bleeding",
+    "label": "Unexplained abnormal vaginal bleeding",
+    "topic": "Condition"
+   },
+   {
+    "text": "Deep venous thrombosis or pulmonary embolus",
+    "label": "Deep venous thrombosis or pulmonary embolus",
+    "topic": "Condition"
+   },
+   {
+    "text": "Active viral hepatitis",
+    "label": "Active viral hepatitis",
+    "topic": "Condition"
+   },
+   {
+    "text": "Decompensated cirrhosis",
+    "label": "Decompensated cirrhosis",
+    "topic": "Condition"
+   },
+   {
+    "text": "Liver tumor",
+    "label": "Liver tumor",
+    "topic": "Condition"
+   },
+   {
+    "text": "History of breast cancer within the past 5 years.",
+    "label": "Breast cancer history within past 5 years",
+    "topic": "Condition"
+   },
+   {
+    "text": "Has a breast mass on examination.",
+    "label": "Breast mass on examination",
+    "topic": "Tests"
+   },
+   {
+    "text": "Has a personal or family history suggestive of predisposition to thrombosis.",
+    "label": "Personal or family history suggesting predisposition to thrombosis",
+    "topic": "Condition"
+   },
+   {
+    "text": "Has a serious contraindication to pregnancy (medical condition or use of chronic medication such as isotretinoin or thalidomide).",
+    "label": "Serious contraindication to pregnancy (condition or chronic drugs e.g. isotretinoin)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Taking drugs that are known to interact with progestins (such as rifampicin or anticonvulsant medications).",
+    "label": "Taking drugs interacting with progestins (e.g. rifampicin, anticonvulsants)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Has previously participated in this study.",
+    "label": "Previously participated in this study",
+    "topic": "Other"
+   },
+   {
+    "text": "Currently participating in another medical research study.",
+    "label": "Currently in another medical research study",
+    "topic": "Other"
+   },
+   {
+    "text": "The site investigator or designee perceives another reason to exclude her from the trial.",
+    "label": "Investigator perceives another reason to exclude",
+    "topic": "Other"
+   }
+  ]
+ }
+}

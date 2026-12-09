@@ -4,7 +4,7 @@
 # B1-B3 full-view semantic re-judging runs separately (started earlier); the taxonomy stream waits for it.
 set -euo pipefail
 cd /Users/zabir/Desktop/Clinical-Trial
-S=islamm11@zabi-nvidia-gpu.bme.rpi.edu:Desktop/islamm11/avatar_trial_onboarding
+S=user@gpu-server:Desktop/islamm11/avatar_trial_onboarding
 L=outputs/_rerun_v3_api; mkdir -p "$L"
 
 echo "[sync] $(date)"

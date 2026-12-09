@@ -1,0 +1,258 @@
+{
+ "blind_id": "de41892ae7",
+ "group": "nucmed",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "52-year-old man",
+    "topic": "Age/Sex",
+    "src": "52-year-old man",
+    "id": "P1"
+   },
+   {
+    "label": "Diffuse large B-cell lymphoma, CD20 positive",
+    "topic": "Condition",
+    "src": "diffuse large B-cell lymphoma, CD20 positive",
+    "id": "P2"
+   },
+   {
+    "label": "Stage II disease above the diaphragm",
+    "topic": "Condition",
+    "src": "stage II disease above the diaphragm",
+    "id": "P3"
+   },
+   {
+    "label": "No treatment yet",
+    "topic": "Treatment",
+    "src": "I have not had any treatment yet",
+    "id": "P4"
+   },
+   {
+    "label": "LDH normal",
+    "topic": "Tests",
+    "src": "My LDH blood test is normal",
+    "id": "P5"
+   },
+   {
+    "label": "Baseline PET scan done last week",
+    "topic": "Tests",
+    "src": "a baseline PET scan was done last week",
+    "id": "P6"
+   }
+  ],
+  "ask": "What risks or burdens are described for participants in this study?",
+  "original": "I am considering a clinical trial. Here is my situation: I am a 52-year-old man. Three weeks ago a lymph node biopsy in my neck showed diffuse large B-cell lymphoma, CD20 positive. Scans show stage II disease above the diaphragm. My LDH blood test is normal. I have not had any treatment yet, and a baseline PET scan was done last week. I work full time. What risks or burdens are described for participants in this study?"
+ },
+ "trial": {
+  "doc": "NCT01285765",
+  "title": "Evaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients",
+  "about": [
+   "In this study, the investigators purpose is to evaluate the adaptation of treatment with early response based on PET scan results after 2 cycles of chemotherapy, for patient aged from 18 to 80 years, with low IPI DLBCL.",
+   "This is an open randomized study."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Age 18 to 80",
+      "topic": "Age/Sex",
+      "text": "Age from18 to 80 years.",
+      "id": "I1"
+     },
+     {
+      "label": "Confirmed CD20+ DLBCL or related CD20+ lymphomas, incl. unclassifiable aggressive",
+      "topic": "Condition",
+      "text": "Patient with histologically proven CD20+ diffuse large B-cell lymphoma (DLBCL) (WHO classification 2008) including clinical subtypes (primitive mediastinal, intravascular, etc.). Patients with De Novo Transformed DLBCL from low grade lymphoma (Follicular, other...) may also be included; or CD20+ B-cell lymphoma with intermediate features between DLBCL and Burkitt; or with intermediate features between DLBCL and classical Hodgkin lymphoma; or CD20+ Follicular lymphoma grade 3B; or CD20+ Aggressive B-cell lymphoma unclassifiable.",
+      "id": "I2"
+     },
+     {
+      "label": "Ann Arbor stage I or II",
+      "topic": "Condition",
+      "text": "Ann Arbor Stage : I or II.",
+      "id": "I3"
+     },
+     {
+      "label": "Not previously treated",
+      "topic": "Treatment",
+      "text": "Patient not previously treated.",
+      "id": "I4"
+     },
+     {
+      "label": "Normal LDH",
+      "topic": "Tests",
+      "text": "Normal level of LDH.",
+      "id": "I5"
+     },
+     {
+      "label": "ECOG performance status < 2",
+      "topic": "Tests",
+      "text": "ECOG performance status (PS) < 2.",
+      "id": "I6"
+     },
+     {
+      "label": "Age-adjusted IPI = 0",
+      "topic": "Tests",
+      "text": "Age-adjusted international prognostic index (aaIPI) = 0.",
+      "id": "I7"
+     },
+     {
+      "label": "Baseline PET (PET0) before any treatment, even if no known lesion",
+      "topic": "Tests",
+      "text": "Baseline PET (PET0) performed before any treatment, even in absence of known lesion (for stage I for which the lesion has been removed for diagnostic reason).",
+      "id": "I8"
+     },
+     {
+      "label": "Written informed consent signed",
+      "topic": "Other",
+      "text": "Having previously signed a written informed consent.",
+      "id": "I9"
+     },
+     {
+      "label": "Covered by a social security system (France)",
+      "topic": "Other",
+      "text": "The subject must be covered by a social security system (in France).",
+      "id": "I10"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 10
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Any other lymphoma histology, Burkitt included",
+      "topic": "Condition",
+      "text": "Any other histological type of lymphoma, Burkitt included.",
+      "id": "E1"
+     },
+     {
+      "label": "History of small B-cell lymphoma, treated or not",
+      "topic": "Condition",
+      "text": "Any history of treated or non-treated small B-cell lymphoma.",
+      "id": "E2"
+     },
+     {
+      "label": "CNS or meningeal lymphoma involvement",
+      "topic": "Condition",
+      "text": "Central nervous system or meningeal involvement by lymphoma.",
+      "id": "E3"
+     },
+     {
+      "label": "Other cancer in last 5 years (except non-melanoma skin, in situ cervical)",
+      "topic": "Condition",
+      "text": "Any history of cancer during the last 5 years with the exception of non-melanoma skin tumors or stage 0 (in situ) cervical carcinoma.",
+      "id": "E4"
+     },
+     {
+      "label": "Any serious active disease (investigator's decision)",
+      "topic": "Condition",
+      "text": "Any serious active disease (according to the investigator's decision).",
+      "id": "E5"
+     },
+     {
+      "label": "Contra-indication to any chemotherapy regimen drug",
+      "topic": "Treatment",
+      "text": "Contra-indication to any drug contained in the chemotherapy regimens.",
+      "id": "E6"
+     },
+     {
+      "label": "Investigational drug within 30 days before first chemotherapy cycle",
+      "topic": "Treatment",
+      "text": "Treatment with any investigational drug within 30 days before planned first cycle of chemotherapy.",
+      "id": "E7"
+     },
+     {
+      "label": "Creatinine >150, bilirubin >30 mmol/L or transaminases >2.5 ULN, unless from lymphoma",
+      "topic": "Tests",
+      "text": "Poor renal function (creatinin level >150 mmol/L), poor hepatic function (total bilirubin level >30 mmol/L, transaminases >2.5 ULN) unless these abnormalities are related to the lymphoma.",
+      "id": "E8"
+     },
+     {
+      "label": "Poor marrow reserve (ANC <1.5 G/L or platelets <100 G/L), unless marrow infiltration",
+      "topic": "Tests",
+      "text": "Poor bone marrow reserve as defined by Absolute Neutrophils Count (ANC) <1.5 G/L or platelets <100 G/L, unless related to bone marrow infiltration.",
+      "id": "E9"
+     },
+     {
+      "label": "Positive HIV, HBV or HCV serology (except e.g. viral DNA negative)",
+      "topic": "Tests",
+      "text": "Positive HIV, HBV and HCV serologies before inclusion (except after hepatitis B vaccination or for patients who are HBs Ag negative, anti-HBs positive and/or anti-HBc positive but viral DNA negative).",
+      "id": "E10"
+     },
+     {
+      "label": "Impossible to perform baseline PET (PET0) before randomization",
+      "topic": "Tests",
+      "text": "Impossibility to perform a baseline PET scan (PET0) before randomization and treatment start.",
+      "id": "E11"
+     },
+     {
+      "label": "Pregnant, lactating, or childbearing potential without adequate contraception",
+      "topic": "Other",
+      "text": "Pregnant or lactating women or women of childbearing potential not currently practicing an adequate method of contraception.",
+      "id": "E12"
+     },
+     {
+      "label": "Adult under tutelage",
+      "topic": "Other",
+      "text": "Adult patient under tutelage.",
+      "id": "E13"
+     }
+    ],
+    "registry_order": false,
+    "n_total": 13
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Patient with histologically proven CD20+ diffuse large B-cell lymphoma (DLBCL) (WHO classification 2008) including clinical subtypes (primitive mediastinal, intravascular, etc.). Patients with De Novo Transformed DLBCL from low grade lymphoma (Follicular, other...) may also be included; or CD20+ B-cell lymphoma with intermediate features between DLBCL and Burkitt; or with intermediate features between DLBCL and classical Hodgkin lymphoma; or CD20+ Follicular lymphoma grade 3B; or CD20+ Aggressive B-cell lymphoma unclassifiable.",
+      "Age from18 to 80 years.",
+      "Patient not previously treated.",
+      "Ann Arbor Stage : I or II.",
+      "Normal level of LDH.",
+      "ECOG performance status (PS) < 2.",
+      "Age-adjusted international prognostic index (aaIPI) = 0.",
+      "Baseline PET (PET0) performed before any treatment, even in absence of known lesion (for stage I for which the lesion has been removed for diagnostic reason).",
+      "Having previously signed a written informed consent.",
+      "The subject must be covered by a social security system (in France)."
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Any other histological type of lymphoma, Burkitt included.",
+      "Any history of treated or non-treated small B-cell lymphoma.",
+      "Central nervous system or meningeal involvement by lymphoma.",
+      "Contra-indication to any drug contained in the chemotherapy regimens.",
+      "Poor renal function (creatinin level >150 mmol/L), poor hepatic function (total bilirubin level >30 mmol/L, transaminases >2.5 ULN) unless these abnormalities are related to the lymphoma.",
+      "Poor bone marrow reserve as defined by Absolute Neutrophils Count (ANC) <1.5 G/L or platelets <100 G/L, unless related to bone marrow infiltration.",
+      "Any history of cancer during the last 5 years with the exception of non-melanoma skin tumors or stage 0 (in situ) cervical carcinoma.",
+      "Any serious active disease (according to the investigator's decision).",
+      "Positive HIV, HBV and HCV serologies before inclusion (except after hepatitis B vaccination or for patients who are HBs Ag negative, anti-HBs positive and/or anti-HBc positive but viral DNA negative).",
+      "Treatment with any investigational drug within 30 days before planned first cycle of chemotherapy.",
+      "Pregnant or lactating women or women of childbearing potential not currently practicing an adequate method of contraception.",
+      "Adult patient under tutelage.",
+      "Impossibility to perform a baseline PET scan (PET0) before randomization and treatment start."
+     ]
+    }
+   ],
+   "other": "[title]\nEvaluate a Treatment Adapted to the PET Response Compared to a Standard Treatment, for Low Risk DLBCL CD 20+ Patients\n\n[summary]\nIn this study, the investigators purpose is to evaluate the adaptation of treatment with early response based on PET scan results after 2 cycles of chemotherapy, for patient aged from 18 to 80 years, with low IPI DLBCL. This is an open randomized study. The primary endpoint is to evaluate the 3 years PFS with the aim to demonstrate the non inferiority of the experimental arm in comparison to standard arm: In standard arm, the patients will receive 6 cycles of R-CHOP 21 without taking into account of PET scan results after 2 cycles. In experimental arm, early good responder patients (defined as having a negative PET scan after 2 cycles, confirmed after 4 cycles) will receive only 4 cycles of R-CHOP 21. In both arms, if the PET scan remains positive after 4 cycles of chemotherapy, a biopsy exam is needed to confirm the failure and an intensive chemotherapy is then recommended. All of the patients, in both arms, will have an early evaluation with PET scan. All PET scan will be reviewed by a group of expert according to Deauville criteria defined by Meignan et al to adapt the decision after the 2nd cycle in experimental arm and after the 4th cycle for all patients. The final evaluation of response will be made according to 2007 Cheson's criteria.\n\n[detailed description]\nLocalized stages DLBCL with low IPI (aaIPI = 0) have a very good prognostic after a standard immuno-chemotherapy with 6 cycles of R-CHOP 21. Five years PFS is estimated over 75%, whatever the age of the patient. PET scan is actually considered as \"the gold standard\" for the initial staging and the evaluation of response after treatment. With this new technique, the response criteria have been redefined by Cheson and al. in 2007. Moreover, several recent studies showed that early evaluation of response with PET scan after only 2 cycles of chemotherapy was accurate to define two groups of patients: \"Early-good-responders\", when PET scan is negative \"Early-poor-responders\", when PET scan remains positive Prognostic for the first group is very good, and for the second poorer. At the present time, the interest of the modification and/or the intensification of the treatment for the early-poor-responder patients is not demonstrated by any publication. New studies are ongoing for patients with advanced stages of DLBC NHL (GELA trial LNH 07-3B) or Hodgkin's lymphoma (GELA and EORTC trial H10); the aim is to evaluate a new strategy of treatment adapted to early response criteria.\n\n[detailed description]\nNo trial has already been made for low IPI DLBCL. In this study, the investigators purpose is to evaluate the adaptation of treatment with early response based on PET scan results after 2 cycles of chemotherapy, for patient aged from 18 to 80 years, with low IPI DLBCL. This is an open randomized study. The primary endpoint is to evaluate the 3 years PFS with the aim to demonstrate the non inferiority of the experimental arm in comparison to standard arm: In standard arm, the patients will receive 6 cycles of R-CHOP 21 without taking into account of PET scan results after 2 cycles. In experimental arm, early good responder patients (defined as having a negative PET scan after 2 cycles, confirmed after 4 cycles) will receive only 4 cycles of R-CHOP 21. In both arms, if the PET scan remains positive after 4 cycles of chemotherapy, a biopsy exam is needed to confirm the failure and an intensive chemotherapy is then recommended. All of the patients, in both arms, will have an early evaluation with PET scan.\n\n[detailed description]\nAll PET scan will be reviewed by a group of expert according to Deauville criteria defined by Meignan et al to adapt the decision after the 2nd cycle in experimental arm and after the 4th cycle for all patients. The final evaluation of response will be made according to 2007 Cheson's criteria."
+  },
+  "n_criteria": 23
+ },
+ "answer": [
+  "Verdict: possibly eligible — more information needed",
+  "Your situation shows some alignment with the study criteria, but there are unresolved details that need further clarification.",
+  "Still to check: ECOG performance status (PS) score; Age-adjusted international prognostic index (aaIPI) score; Confirmation of the absence of central nervous system or meningeal involvement by lymphoma; Verification of renal and hepatic function; Check of bone marrow reserve; Review of HIV, HBV, and HCV serologies",
+  "There are potential risks associated with the chemotherapy regimen, including side effects and the need for regular monitoring. The study design includes close follow-up and evaluation through PET scans."
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "06ebdba995": {
+  "patient": [
+   {
+    "label": "19-year-old female",
+    "topic": "Age/Sex",
+    "src": "19 yo Hispanic female"
+   },
+   {
+    "label": "First pregnancy, 32+6 weeks gestation",
+    "topic": "Condition",
+    "src": "G1P1 at 32+ 6 weeks of gestational age"
+   },
+   {
+    "label": "BP 146/99",
+    "topic": "Tests",
+    "src": "BP of 146/99"
+   },
+   {
+    "label": "Repeat BP 150/100 mmHg",
+    "topic": "Tests",
+    "src": "Repeat BP a few hours later is 150/100 mmHg"
+   },
+   {
+    "label": "Urine dipstick 3+ protein",
+    "topic": "Tests",
+    "src": "urine dipstick with 3+ proteins"
+   },
+   {
+    "label": "Normal hematocrit, platelets, liver enzymes",
+    "topic": "Tests",
+    "src": "normal hematocrit, platelet count, and liver transaminase levels"
+   },
+   {
+    "label": "No past medical issues; only prenatal vitamins",
+    "topic": "Treatment",
+    "src": "She has no specific past medical issues and only uses prenatal vitamins"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "A patient will be considered for inclusion in the study if she meets all of the following criteria:",
+    "label": "",
+    "topic": "skip"
+   },
+   {
+    "text": "She has a term (≥37 completed weeks) live singleton gestation in cephalic presentation and has been admitted to the Labor and Delivery Unit",
+    "label": "Term (≥37 weeks) live singleton, cephalic, admitted to L&D",
+    "topic": "Condition"
+   },
+   {
+    "text": "She is in the latent phase of labor or has been admitted for induction of labor or at prenatal clinic visit",
+    "label": "Latent labor, or admitted for induction, or prenatal clinic visit",
+    "topic": "Condition"
+   },
+   {
+    "text": "She has had fewer than four prior vaginal deliveries.",
+    "label": "Fewer than four prior vaginal deliveries",
+    "topic": "Condition"
+   },
+   {
+    "text": "She reports no allergy to misoprostol. The following factors or conditions will exclude a patient from consideration as a subject:",
+    "label": "No allergy to misoprostol",
+    "topic": "Treatment"
+   },
+   {
+    "text": "The fetus has a known major fetal malformation or chromosome abnormality",
+    "label": "Known major fetal malformation or chromosome abnormality",
+    "topic": "Condition"
+   },
+   {
+    "text": "The gestation is multiple.",
+    "label": "Multiple gestation",
+    "topic": "Condition"
+   },
+   {
+    "text": "There is a breech or other malpresentation",
+    "label": "Breech or other malpresentation",
+    "topic": "Condition"
+   },
+   {
+    "text": "The patient reports involvement in another clinical trial currently or previously in this pregnancy.",
+    "label": "In another clinical trial now or earlier in this pregnancy",
+    "topic": "Other"
+   },
+   {
+    "text": "The patient is expected to have a cesarean delivery.",
+    "label": "Expected to have a cesarean delivery",
+    "topic": "Condition"
+   },
+   {
+    "text": "The patient had a prior cesarean delivery.",
+    "label": "Prior cesarean delivery",
+    "topic": "Condition"
+   },
+   {
+    "text": "There has been an intrauterine fetal death.",
+    "label": "Intrauterine fetal death",
+    "topic": "Condition"
+   },
+   {
+    "text": "There is polyhydramnios (amniotic fluid index >22 cm).",
+    "label": "Polyhydramnios (amniotic fluid index >22 cm)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Presence of acute or chronic renal disease",
+    "label": "Acute or chronic renal disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "Presence of preeclampsia Of subjects who enter the study, the development of certain conditions will exclude them post hoc from receiving misoprostol under the protocol, and from the data analysis. These conditions include:",
+    "label": "Preeclampsia present: excluded",
+    "topic": "Condition"
+   },
+   {
+    "text": "Unanticipated cesarean delivery.",
+    "label": "Unanticipated cesarean delivery",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Performance of episiotomy (third and fourth degree extensions will be excluded).",
+    "label": "Episiotomy (third and fourth degree extensions excluded)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Vaginal or cervical laceration, or perineal laceration of more than second degree in depth.",
+    "label": "Any vaginal/cervical laceration, or perineal laceration deeper than second degree",
+    "topic": "Condition"
+   },
+   {
+    "text": "Severe postpartum hemorrhage requiring intervention immediately after delivery.",
+    "label": "Severe postpartum hemorrhage needing immediate intervention",
+    "topic": "Condition"
+   },
+   {
+    "text": "Uterine rupture",
+    "label": "Uterine rupture",
+    "topic": "Condition"
+   },
+   {
+    "text": "Placental abruption.",
+    "label": "Placental abruption",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patient withdrawal of consent.",
+    "label": "Withdrawal of consent",
+    "topic": "Other"
+   }
+  ]
+ }
+}

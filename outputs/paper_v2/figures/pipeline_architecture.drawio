@@ -1,0 +1,155 @@
+<mxGraphModel dx="1400" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="1050" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- ══ INPUTS ══ -->
+    <mxCell id="pq" value="&lt;b&gt;Patient query&lt;/b&gt;  &lt;i&gt;q&lt;/i&gt;&lt;br&gt;&lt;font style=&apos;font-size:8px;color:#4a5568;&apos;&gt;lay-language: goal, symptoms, history&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2;fontFamily=Arial;fontSize=9;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="80" y="30" width="260" height="65" as="geometry" />
+    </mxCell>
+
+    <mxCell id="tc" value="&lt;b&gt;Trial corpus&lt;/b&gt;  &lt;i&gt;P&lt;/i&gt;&lt;br&gt;&lt;font style=&apos;font-size:8px;color:#4a5568;&apos;&gt;ClinicalTrials.gov passages&lt;/font&gt;"
+      style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2;fontFamily=Arial;fontSize=9;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="660" y="30" width="260" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ══ RETRIEVAL ══ -->
+    <mxCell id="ret" value="&lt;b&gt;Retrieval backbone&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:8px;color:#4a5568;&apos;&gt;BM25 full-text  →  cross-encoder rerank&lt;/font&gt;"
+      style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#4f46e5;strokeWidth=2;fontFamily=Arial;fontSize=9;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="130" y="155" width="760" height="60" as="geometry" />
+    </mxCell>
+
+    <!-- ══ SELECTOR (single box, all gates inside label) ══ -->
+    <mxCell id="sel"
+      value="&lt;b&gt;&lt;font style=&apos;font-size:9px;color:#92400e;&apos;&gt;Trial-first single-context selector — 5-gate ensemble&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;table style=&apos;font-family:Arial;font-size:8px;width:88%;margin:0 auto;&apos;&gt;&lt;tr&gt;&lt;td&gt;&lt;i&gt;ρ&lt;/i&gt;&amp;nbsp;&amp;nbsp;dominance ratio&lt;/td&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;≥ 1.35&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;i&gt;τ&lt;/i&gt;&amp;nbsp;&amp;nbsp;trial-score share&lt;/td&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;≥ 0.28&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;i&gt;μ&lt;/i&gt;&amp;nbsp;&amp;nbsp;raw cross-encoder max&lt;/td&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;≥ −4.5&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;i&gt;κ&lt;/i&gt;&amp;nbsp;&amp;nbsp;best passage rank&lt;/td&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;≤ 2&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;i&gt;g&lt;/i&gt;&amp;nbsp;&amp;nbsp;generic-question flag&lt;/td&gt;&lt;td align=&apos;right&apos;&gt;&lt;b&gt;must not fire&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;"
+      style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#d97706;strokeWidth=2;fontFamily=Arial;fontSize=9;align=center;verticalAlign=top;spacingTop=10;"
+      vertex="1" parent="1">
+      <mxGeometry x="80" y="275" width="760" height="185" as="geometry" />
+    </mxCell>
+
+    <!-- ══ ABSTAIN (right of selector) ══ -->
+    <mxCell id="abs" value="&lt;b&gt;Abstain&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:8px;&apos;&gt;clarification prompt&lt;br&gt;to patient&lt;/font&gt;"
+      style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fce4d6;strokeColor=#ea580c;strokeWidth=2;fontFamily=Arial;fontSize=9;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="880" y="325" width="160" height="80" as="geometry" />
+    </mxCell>
+
+    <!-- ══ ACCEPTED CONTEXT ══ -->
+    <mxCell id="ctx" value="&lt;b&gt;Accepted single-trial context&lt;/b&gt;  &lt;i&gt;E*&lt;/i&gt;&lt;br&gt;&lt;font style=&apos;font-size:8px;color:#4a5568;&apos;&gt;exactly one trial t* — all downstream modules draw from this evidence set&lt;/font&gt;"
+      style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e0f7fa;strokeColor=#0891b2;strokeWidth=2;fontFamily=Arial;fontSize=9;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="130" y="520" width="760" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ══ THREE OUTPUT MODULES ══ -->
+    <mxCell id="elig" value="&lt;b&gt;Guarded eligibility&lt;/b&gt;&lt;br&gt;&lt;b&gt;triage&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;color:#4a5568;&apos;&gt;likely-match / possible-match /&lt;br&gt;mismatch / cannot-determine&lt;/font&gt;"
+      style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="30" y="650" width="250" height="95" as="geometry" />
+    </mxCell>
+
+    <mxCell id="cons" value="&lt;b&gt;Strict consent-style&lt;/b&gt;&lt;br&gt;&lt;b&gt;explanation&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;color:#4a5568;&apos;&gt;purpose · who · procedures · risks ·&lt;br&gt;time; uncited fields → fallback&lt;/font&gt;"
+      style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="305" y="650" width="250" height="95" as="geometry" />
+    </mxCell>
+
+    <mxCell id="tback" value="&lt;b&gt;Uncertainty-aware&lt;/b&gt;&lt;br&gt;&lt;b&gt;teach-back&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:7px;color:#4a5568;&apos;&gt;clarification questions on missing&lt;br&gt;facts and unresolved requirements&lt;/font&gt;"
+      style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;strokeWidth=2;fontFamily=Arial;fontSize=8;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="580" y="650" width="250" height="95" as="geometry" />
+    </mxCell>
+
+    <!-- ══ PATIENT-FACING BUNDLE ══ -->
+    <mxCell id="bundle" value="&lt;b&gt;Patient-facing onboarding bundle&lt;/b&gt;&lt;br&gt;&lt;font style=&apos;font-size:8px;color:#4a5568;&apos;&gt;eligibility verdict · consent explanation · teach-back questions · coordinator-reviewable&lt;/font&gt;"
+      style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;strokeWidth=2;fontFamily=Arial;fontSize=9;align=center;verticalAlign=middle;"
+      vertex="1" parent="1">
+      <mxGeometry x="130" y="810" width="700" height="65" as="geometry" />
+    </mxCell>
+
+    <!-- ══ AUDIT BUNDLE (right column) ══ -->
+    <mxCell id="audit"
+      value="&lt;b&gt;Per-query audit bundle&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&apos;font-size:8px;&apos;&gt;• evidence set + cross-encoder scores&lt;br&gt;• selector signals ρ, τ, μ, κ + decision&lt;br&gt;• raw &amp;amp; postprocessed generations&lt;br&gt;• blinded dual-judge rubric scores&lt;br&gt;• per-gate leave-one-out ablations&lt;/font&gt;"
+      style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#64748b;strokeWidth=2;fontFamily=Arial;fontSize=9;align=left;spacingLeft=10;verticalAlign=top;spacingTop=8;"
+      vertex="1" parent="1">
+      <mxGeometry x="880" y="520" width="280" height="195" as="geometry" />
+    </mxCell>
+
+    <!-- ══ EDGES ══ -->
+
+    <!-- Inputs → Retrieval -->
+    <mxCell id="e_pq_ret" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;"
+      edge="1" source="pq" target="ret" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_tc_ret" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;"
+      edge="1" source="tc" target="ret" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Retrieval → Selector -->
+    <mxCell id="e_ret_sel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#4f46e5;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="ret" target="sel" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Selector → Abstain (exits RIGHT) -->
+    <mxCell id="e_sel_abs" value="&lt;font style=&apos;font-size:7px;color:#ea580c;&apos;&gt;no dominant trial&lt;/font&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#ea580c;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;"
+      edge="1" source="sel" target="abs" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Selector → Accepted context (exits BOTTOM) -->
+    <mxCell id="e_sel_ctx" value="&lt;font style=&apos;font-size:7px;color:#0891b2;&apos;&gt;accept t*&lt;/font&gt;"
+      style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#0891b2;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;"
+      edge="1" source="sel" target="ctx" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Context → Three modules -->
+    <mxCell id="e_ctx_elig" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#16a34a;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=0.2;exitY=1;exitDx=0;exitDy=0;"
+      edge="1" source="ctx" target="elig" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_ctx_cons" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#16a34a;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;"
+      edge="1" source="ctx" target="cons" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_ctx_tback" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#16a34a;strokeWidth=1.5;fontFamily=Arial;fontSize=8;exitX=0.8;exitY=1;exitDx=0;exitDy=0;"
+      edge="1" source="ctx" target="tback" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Modules → Bundle -->
+    <mxCell id="e_elig_bundle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="elig" target="bundle" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_cons_bundle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="cons" target="bundle" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="e_tback_bundle" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#1d4ed8;strokeWidth=1.5;fontFamily=Arial;fontSize=8;"
+      edge="1" source="tback" target="bundle" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Selector → Audit (dashed, exits right) -->
+    <mxCell id="e_sel_audit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#64748b;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;"
+      edge="1" source="sel" target="audit" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- Context → Audit (dashed) -->
+    <mxCell id="e_ctx_audit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#64748b;strokeWidth=1;dashed=1;fontFamily=Arial;fontSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.8;entryDx=0;entryDy=0;"
+      edge="1" source="ctx" target="audit" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>

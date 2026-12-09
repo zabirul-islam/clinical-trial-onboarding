@@ -1,0 +1,281 @@
+{
+ "blind_id": "7ba7825945",
+ "group": "general",
+ "layout": "v3",
+ "patient": {
+  "facts": [
+   {
+    "label": "25-year-old man",
+    "topic": "Age/Sex",
+    "src": "25-year-old man",
+    "id": "P1"
+   },
+   {
+    "label": "Type 1 diabetes confirmed 7 years ago",
+    "topic": "Condition",
+    "src": "type 1 diabetes confirmed with molecular analysis 7 years ago",
+    "id": "P2"
+   },
+   {
+    "label": "Cardiomyopathy, to get ACE inhibitors and beta blockers",
+    "topic": "Condition",
+    "src": "diagnosed with cardiomyopathy that will be treated with ACE inhibitors and Beta blockers",
+    "id": "P3"
+   },
+   {
+    "label": "NYHA class 2 (mild dyspnea on exertion)",
+    "topic": "Condition",
+    "src": "New York Heart Association class 2",
+    "id": "P4"
+   },
+   {
+    "label": "Uncle and grandfather have type 1 diabetes",
+    "topic": "Condition",
+    "src": "positive for DM type 1 in his uncle and his grandfather",
+    "id": "P5"
+   },
+   {
+    "label": "Takes 70/30 insulin and vitamin D",
+    "topic": "Treatment",
+    "src": "His takes 70/30 Insulin and vitamin D supplements",
+    "id": "P6"
+   },
+   {
+    "label": "FBS 100 mg/dl, HbA1c 6.5%",
+    "topic": "Tests",
+    "src": "FBS: 100 mg/dl HbA1c: 6.5%",
+    "id": "P7"
+   }
+  ],
+  "ask": "Am I eligible?",
+  "original": "I am considering a clinical trial. Here is my situation: The patient is a 25-year-old man with type 1 diabetes confirmed with molecular analysis 7 years ago. He presents to the clinic with shortness of breath and fatigue during activities. He claims mild dyspnea after climbing 3 floors, no dyspnea at rest and no angina (New York Heart Association class 2). He is diagnosed with cardiomyopathy that will be treated with ACE inhibitors and Beta blockers. His takes 70/30 Insulin and vitamin D supplements. His past medical history is not significant for any other medical issues. His family history is positive for DM type 1 in his uncle and his grandfather. His lab study is as bellow: FBS: 100 mg/dl HbA1c: 6.5% Cholesterol: 190 mg/dl TG: 140 mg/dl LDL: 125 mg/dl HDL: 40 mg/dl Am I eligible?"
+ },
+ "trial": {
+  "doc": "NCT00419562",
+  "title": "Oral Insulin for Prevention of Diabetes in Relatives at Risk for Type 1 Diabetes Mellitus",
+  "about": [
+   "Type 1 diabetes (T1D) is an autoimmune disease.",
+   "This means that the immune system (the part of the body which helps fight infections) mistakenly attacks and destroys the cells that produce insulin (islet cells found in the pancreas).",
+   "As these cells are destroyed, the body's ability to produce insulin decreases."
+  ],
+  "note": "",
+  "no_eligibility": false,
+  "groups": [
+   {
+    "heading": "Inclusion criteria",
+    "prefix": "I",
+    "items": [
+     {
+      "label": "Proband with T1DM (diabetes before age 40, insulin within 1 year); non-matching referred",
+      "topic": "Condition",
+      "text": "Have a proband with Type 1 diabetes mellitus (T1DM). A proband is an individual diagnosed with diabetes before age 40 and started on insulin therapy within 1-year of diagnosis. Probands considered to have type 1 diabetes by their physician who do not meet this definition will be referred to the TrialNet Eligibility Committee.",
+      "id": "I1"
+     },
+     {
+      "label": "Age 3-45 if proband is parent/sibling/child; 3-20 if second/third degree relative",
+      "topic": "Age/Sex",
+      "text": "If the proband is a parent, sibling or a child, the study participant must be 3 -45 years of age. If the proband is a second or third degree relative (i.e. niece, nephew, aunt, uncle, grandparent, cousin, or half-sibling), the study participant must be 3-20 years of age.",
+      "id": "I2"
+     },
+     {
+      "label": "Willing to sign informed consent",
+      "topic": "Other",
+      "text": "Willing to sign Informed Consent Form.",
+      "id": "I3"
+     },
+     {
+      "label": "OGTT within 7 weeks before randomization showing:",
+      "topic": "Tests",
+      "text": "Oral glucose tolerance test (OGTT) performed within 7 weeks prior to randomization in which:",
+      "id": "I4"
+     },
+     {
+      "label": "Fasting plasma glucose < 110 mg/dL (6.1 mmol/l)",
+      "topic": "Tests",
+      "text": "fasting plasma glucose < 110 mg/dL (6.1 mmol/l), and",
+      "id": "I5"
+     },
+     {
+      "label": "IFG: and 2-hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+      "topic": "Tests",
+      "text": "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+      "id": "I6"
+     },
+     {
+      "label": "mIAA confirmed positive within previous six months",
+      "topic": "Tests",
+      "text": "mIAA confirmed positive within the previous six months.",
+      "id": "I7"
+     },
+     {
+      "label": "Two samples with another autoantibody positive within six months",
+      "topic": "Tests",
+      "text": "Two samples with at least one autoantibody other than mIAA positive within the previous six months.",
+      "id": "I8"
+     }
+    ],
+    "registry_order": true,
+    "n_total": 8
+   },
+   {
+    "heading": "Exclusion criteria",
+    "prefix": "E",
+    "items": [
+     {
+      "label": "Not meeting inclusion criteria; mIAA positive alone not eligible",
+      "topic": "Other",
+      "text": "Does not satisfy the above inclusion criteria. Subjects with mIAA positive but no other autoantibodies positive are not eligible for randomization.",
+      "id": "E1"
+     },
+     {
+      "label": "Severe active disease (hepatitis, cardiac, pulmonary, renal…)",
+      "topic": "Condition",
+      "text": "Has severe active disease, e.g. chronic active hepatitis, severe cardiac, pulmonary, renal, hepatic, immune deficiency and/or disease that is likely to limit life expectancy or lead to therapies such as immunosuppression during the time of the study.",
+      "id": "E2"
+     },
+     {
+      "label": "Prior participation in a T1DM prevention trial",
+      "topic": "Treatment",
+      "text": "Prior participation in a trial for prevention of T1DM, e.g. nicotinamide, insulin, immunosuppressive drugs.",
+      "id": "E3"
+     },
+     {
+      "label": "History of insulin or oral hypoglycemic agent treatment",
+      "topic": "Treatment",
+      "text": "History of treatment with insulin or oral hypoglycemic agent.",
+      "id": "E4"
+     },
+     {
+      "label": "Immunosuppressant/glucocorticoid more than three months within past two years",
+      "topic": "Treatment",
+      "text": "History of therapy with immunosuppressive drugs or glucocorticoids within the past two years for a period of more than three months.",
+      "id": "E5"
+     },
+     {
+      "label": "Ongoing glucose-influencing drugs (sulfonylureas, metformin, beta blockers…)",
+      "topic": "Treatment",
+      "text": "Ongoing use of medications known to influence glucose, i.e. sulfonylureas, growth hormone, metformin, anticonvulsants, thiazide or potassium depleting diuretics, beta adrenergic blockers, niacin. Subjects on such medications should be changed to a suitable alternative, if available, and will become eligible one month after medication is discontinued.",
+      "id": "E6"
+     },
+     {
+      "label": "Pregnant, intends to become pregnant, or lactating",
+      "topic": "Age/Sex",
+      "text": "Pregnant or intends to become pregnant while on study or lactating.",
+      "id": "E7"
+     },
+     {
+      "label": "Unlikely or unable to comply with protocol",
+      "topic": "Other",
+      "text": "Deemed unlikely or unable to comply with the protocol.",
+      "id": "E8"
+     },
+     {
+      "label": "OGTT showing diabetes, IGT, or IFG",
+      "topic": "Tests",
+      "text": "OGTT that reveals Diabetes, Impaired Glucose Tolerance (IGT), or Impaired Fasting Glucose (IFG). Diabetes is defined by:",
+      "id": "E9"
+     },
+     {
+      "label": "Fasting plasma glucose 126 mg/dL or higher (7 mmol/l)",
+      "topic": "Tests",
+      "text": "fasting plasma glucose ³ 126 mg/dL (7 mmol/l), OR",
+      "id": "E10"
+     },
+     {
+      "label": "2-hour plasma glucose 200 mg/dL or higher (11.1 mmol/l)",
+      "topic": "Tests",
+      "text": "2 hour plasma glucose ³ 200 mg/dL (11.1 mmol/l) IGT is defined by:",
+      "id": "E11"
+     },
+     {
+      "label": "IGT also needs fasting plasma glucose < 126 mg/dL (7 mmol/l)",
+      "topic": "Tests",
+      "text": "fasting plasma glucose < 126 mg/dL (7 mmol/l), and",
+      "id": "E12"
+     },
+     {
+      "label": "IGT: 2-hour plasma glucose 140-199 mg/dL (7.8… (continues on next line)",
+      "topic": "Tests",
+      "text": "2 hour plasma glucose 140-199 mg/dL (7.8",
+      "id": "E13"
+     },
+     {
+      "label": "…11 mmol/l); IFG (impaired fasting glucose) is defined by:",
+      "topic": "Tests",
+      "text": "11mmol/l), IFG is defined by:",
+      "id": "E14"
+     },
+     {
+      "label": "IFG: fasting plasma glucose 110-125 mg/dL (6.1-6.9 mmol/l), and",
+      "topic": "Tests",
+      "text": "fasting plasma glucose 110-125 mg/dL (6.1-6.9 mmol/l) AND",
+      "id": "E15"
+     },
+     {
+      "label": "IFG: and 2-hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+      "topic": "Tests",
+      "text": "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+      "id": "E16"
+     },
+     {
+      "label": "HLA DQA1*0102, DQB1*0602 haplotype",
+      "topic": "Tests",
+      "text": "Subject has HLA DQA1*0102, DQB1*0602 haplotype.",
+      "id": "E17"
+     }
+    ],
+    "registry_order": true,
+    "n_total": 17
+   }
+  ],
+  "full": {
+   "eligibility": [
+    {
+     "heading": "Inclusion criteria",
+     "items": [
+      "Have a proband with Type 1 diabetes mellitus (T1DM). A proband is an individual diagnosed with diabetes before age 40 and started on insulin therapy within 1-year of diagnosis. Probands considered to have type 1 diabetes by their physician who do not meet this definition will be referred to the TrialNet Eligibility Committee.",
+      "If the proband is a parent, sibling or a child, the study participant must be 3 -45 years of age. If the proband is a second or third degree relative (i.e. niece, nephew, aunt, uncle, grandparent, cousin, or half-sibling), the study participant must be 3-20 years of age.",
+      "Willing to sign Informed Consent Form.",
+      "Oral glucose tolerance test (OGTT) performed within 7 weeks prior to randomization in which:",
+      "fasting plasma glucose < 110 mg/dL (6.1 mmol/l), and",
+      "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+      "mIAA confirmed positive within the previous six months.",
+      "Two samples with at least one autoantibody other than mIAA positive within the previous six months."
+     ]
+    },
+    {
+     "heading": "Exclusion criteria",
+     "items": [
+      "Does not satisfy the above inclusion criteria. Subjects with mIAA positive but no other autoantibodies positive are not eligible for randomization.",
+      "Has severe active disease, e.g. chronic active hepatitis, severe cardiac, pulmonary, renal, hepatic, immune deficiency and/or disease that is likely to limit life expectancy or lead to therapies such as immunosuppression during the time of the study.",
+      "Prior participation in a trial for prevention of T1DM, e.g. nicotinamide, insulin, immunosuppressive drugs.",
+      "History of treatment with insulin or oral hypoglycemic agent.",
+      "History of therapy with immunosuppressive drugs or glucocorticoids within the past two years for a period of more than three months.",
+      "Ongoing use of medications known to influence glucose, i.e. sulfonylureas, growth hormone, metformin, anticonvulsants, thiazide or potassium depleting diuretics, beta adrenergic blockers, niacin. Subjects on such medications should be changed to a suitable alternative, if available, and will become eligible one month after medication is discontinued.",
+      "Pregnant or intends to become pregnant while on study or lactating.",
+      "Deemed unlikely or unable to comply with the protocol.",
+      "OGTT that reveals Diabetes, Impaired Glucose Tolerance (IGT), or Impaired Fasting Glucose (IFG). Diabetes is defined by:",
+      "fasting plasma glucose ³ 126 mg/dL (7 mmol/l), OR",
+      "2 hour plasma glucose ³ 200 mg/dL (11.1 mmol/l) IGT is defined by:",
+      "fasting plasma glucose < 126 mg/dL (7 mmol/l), and",
+      "2 hour plasma glucose 140-199 mg/dL (7.8",
+      "11mmol/l), IFG is defined by:",
+      "fasting plasma glucose 110-125 mg/dL (6.1-6.9 mmol/l) AND",
+      "2 hour plasma glucose < 140 mg/dL (7.8 mmol/l)",
+      "Subject has HLA DQA1*0102, DQB1*0602 haplotype."
+     ]
+    }
+   ],
+   "other": "[title]\nOral Insulin for Prevention of Diabetes in Relatives at Risk for Type 1 Diabetes Mellitus\n\n[summary]\nType 1 diabetes (T1D) is an autoimmune disease. This means that the immune system (the part of the body which helps fight infections) mistakenly attacks and destroys the cells that produce insulin (islet cells found in the pancreas). As these cells are destroyed, the body's ability to produce insulin decreases. There is evidence suggesting that repeated oral administration of an autoantigen (the same protein that the immune system is reacting to) may introduce a protective immunity and cause the immune system to stop its attack. An earlier, large scale study was done to see if oral insulin could delay or prevent the development of Type 1 diabetes in relatives at risk for developing Type 1 diabetes. The overall results showed that for the entire study population, oral insulin did not delay or prevent Type 1 diabetes. However, an analysis that was done after the conclusion of the trial suggested a potential beneficial effect in a subgroup of participants. The participants who seemed to benefit from oral insulin had higher levels of insulin autoantibodies which are directed against insulin itself ( called mIAA). The Type 1 Diabetes TrialNet study group will further explore the potential role of oral insulin to delay or prevent Type 1 diabetes in a similar group of people. The study will also include a secondary group of individuals at different levels of risk than those in the primary cohort to gather information for future studies.\n\n[detailed description]\nEligible participants will be randomized to receive either oral insulin (7.5 mg of recombinant human insulin crystals) or placebo daily. All participants randomized into this study will be seen at a study site for a follow-up evaluation, three and six months after randomization, and every six months thereafter. Participants will be contacted by phone between 6-monthly clinic visits to assess changes in diabetes status, medication compliance and adverse events. These phone contacts will occur approximately 3 months from the date of the participants previous clinic visit. At the study visits, participants will undergo assessments of their insulin production, immunologic status, and overall health. As the primary outcome measure, subjects will be followed until development of type 1 diabetes or the conclusion of the study. The trial is expected to last approximately 7-8 years or until the required amount of information is gathered."
+  },
+  "n_criteria": 25
+ },
+ "answer": [
+  "Verdict: unlikely to be eligible for this trial",
+  "Based on the information provided, you may not be eligible for this clinical trial.",
+  "Still to check: mIAA confirmed positive within the previous six months",
+  "Still to check: Two samples with at least one autoantibody other than mIAA positive within the previous six months",
+  "Still to check: No severe active disease or conditions that would limit life expectancy or require immunosuppression",
+  "It is important to consult with your healthcare provider to ensure there are no safety concerns before participating in any clinical trial."
+ ]
+}

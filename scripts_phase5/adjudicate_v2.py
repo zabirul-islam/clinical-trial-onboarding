@@ -97,8 +97,17 @@ def main() -> int:
         assert doc == "N2" and s >= 2
         print("[selftest] PASS")
         return 0
+    global V2
+    if "--v3" in sys.argv:   # v3 packet; only the expert's "?" marks are attributed (judges are not the reference)
+        V2 = V2.parent / "v3"
     sheets = {p.stem: list(csv.DictReader(p.open())) for p in sorted((V2 / "returned").glob("*.csv"))}
-    sheets |= {f"judge_{p.stem}": list(csv.DictReader(p.open())) for p in sorted((V2 / "judges").glob("*.csv"))}
+    if "--v3" in sys.argv:   # released files name raters by role, as in the paper (see expert_results_v3.PUBLIC)
+        pub = {"pucar": "physician1", "muso": "physician2"}
+        sheets = {pub.get(k, k): v for k, v in sheets.items()}
+        if not sheets:
+            sheets = {p.stem: list(csv.DictReader(p.open())) for p in sorted((V2 / "ratings_public").glob("*.csv"))}
+    if "--v3" not in sys.argv:
+        sheets |= {f"judge_{p.stem}": list(csv.DictReader(p.open())) for p in sorted((V2 / "judges").glob("*.csv"))}
     if not sheets:
         print("[wait] no rater sheets in v2/returned/ and no judge sheets yet")
         return 0

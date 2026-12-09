@@ -1,0 +1,103 @@
+{
+ "217cfbc674": {
+  "patient": [
+   {
+    "label": "Female, age 34",
+    "topic": "Age/Sex",
+    "src": "34 year old woman"
+   },
+   {
+    "label": "Marfan's syndrome",
+    "topic": "Condition",
+    "src": "Marfan's syndrome"
+   },
+   {
+    "label": "Severe mitral valve prolapse with regurgitation",
+    "topic": "Condition",
+    "src": "known severe mitral valve prolapse with regurgitation"
+   },
+   {
+    "label": "Symptomatic",
+    "topic": "Condition",
+    "src": "She remains symptomatic"
+   },
+   {
+    "label": "Planned for mitral valve repair/replacement surgery",
+    "topic": "Treatment",
+    "src": "34 year old woman with Marfan's syndrome and known severe mitral valve prolapse with regurgitation, who was planned for a MV repair but was lost to follow-up. She remains symptomatic and is now prepared to undergo mitral valve repair/replacement surgery."
+   },
+   {
+    "label": "EF 65% on TTE",
+    "topic": "Tests",
+    "src": "EF of 65% on TTE"
+   },
+   {
+    "label": "History of hypertension with pregnancy; gestational diabetes",
+    "topic": "Condition",
+    "src": "History of gestational diabetes mellitus Hypertension with pregnancy"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "18-75 years.",
+    "label": "Age 18-75",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Asymptomatic patients. \"Asymptomatic\" is defined as absence of subjective limitations of exercise capacity or complaints expressed by the patient and confirmed by the treating cardiologist.",
+    "label": "Asymptomatic (no subjective exercise limitation or complaints, cardiologist-confirmed)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Severe organic mitral valve regurgitation. \"Severe organic mitral valve regurgitation\" is defined as non-ischemic mitral valve regurgitation with an organic cause (intrinsic valve lesion) as determined by echocardiographic core-lab reading based on the criteria for definition of severe MR as issued by the ESC guidelines [4]. For practical reasons, referring cardiologists can use an ESC guidelines based index that was validated in the investigator's core-lab (Jansen et al, Practical echocardiographic semi-quantitative scoring system to determine severity of mitral regurgitation. Abstract presentation at ESC EUROECHO Congress 2011 and annual spring congress 2012 Netherlands Society of Cardiology).",
+    "label": "Severe organic (non-ischemic) mitral regurgitation per echo core-lab, ESC criteria…",
+    "topic": "Condition"
+   },
+   {
+    "text": "Preserved left ventricular function, \"Preserved left ventricular function\" is defined as left ventricular ejection fraction >60% and left ventricular end-systolic dimension <45 mm (no indexed value, measured by echocardiography).",
+    "label": "Preserved LV function: LVEF >60%, LVESD <45 mm (no indexed value)",
+    "topic": "Tests"
+   },
+   {
+    "text": "The likelihood of MV repair should be more than 90% determined by the local heart team with a cardiologist and cardiothoracic surgeon.",
+    "label": "Likelihood of mitral valve repair more than 90% per local heart team",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Pulmonary hypertension (>50 mmHg at rest).",
+    "label": "Pulmonary hypertension (>50 mmHg at rest)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Atrial fibrillation, either on 12-lead ECG or holter-monitoring.",
+    "label": "Atrial fibrillation on 12-lead ECG or holter",
+    "topic": "Condition"
+   },
+   {
+    "text": "Physical inability as determined by the heart team to undergo surgery.",
+    "label": "Physical inability to undergo surgery, per heart team",
+    "topic": "Condition"
+   },
+   {
+    "text": "Other life-threatening morbidity.",
+    "label": "Other life-threatening morbidity",
+    "topic": "Condition"
+   },
+   {
+    "text": "Higher expected surgical risks in advance, according to the dedicated heart team.",
+    "label": "Higher expected surgical risk, per heart team",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Patients with moderate to severe kidney disease (estimated glomerular filtration rate (eGFR) less than 30 mL/min).",
+    "label": "Moderate to severe kidney disease (eGFR less than 30 mL/min)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Flail leaflet together with a left ventricular end systolic diameter (LVESD) ≥40 mm (no indexed value)",
+    "label": "Flail leaflet with LVESD ≥ 40 mm (no indexed value)",
+    "topic": "Tests"
+   }
+  ]
+ }
+}

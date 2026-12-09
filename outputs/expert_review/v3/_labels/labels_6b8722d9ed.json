@@ -1,0 +1,88 @@
+{
+ "6b8722d9ed": {
+  "patient": [
+   {
+    "label": "Female, age 15",
+    "topic": "Age/Sex",
+    "src": "15 year old girl"
+   },
+   {
+    "label": "Recurrent bilateral headache",
+    "topic": "Condition",
+    "src": "recurrent bilateral headache"
+   },
+   {
+    "label": "Attacks 2 times or more per week, each lasting around a day or a half",
+    "topic": "Condition",
+    "src": "The attacks come 2 times or more per week and each episode lasts around a day or a half"
+   },
+   {
+    "label": "Pulsating, severe pain with nausea and photophobia",
+    "topic": "Condition",
+    "src": "The pain is pulsating in quality and severe in intensity, causing trouble in her routine physical activity. The attacks are associated with nausea and photophobia."
+   },
+   {
+    "label": "More attacks around menstrual period",
+    "topic": "Condition",
+    "src": "there are more attacks around her menstrual period"
+   },
+   {
+    "label": "Diagnosed with migraine, under treatment",
+    "topic": "Condition",
+    "src": "She is diagnosed with the migraine headache and is under treatment"
+   },
+   {
+    "label": "BMI 21, BP 100/60",
+    "topic": "Tests",
+    "src": "Her BMI is 21 with the BP of 100/60"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Men and women from 18 to 65 years old.",
+    "label": "Men and women aged 18 to 65",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Diagnosis of migraine according to the ICHD-III of the IHS at least one year before the study.",
+    "label": "Migraine diagnosis (ICHD-III) at least one year before study",
+    "topic": "Condition"
+   },
+   {
+    "text": "You must have at least 4-14 migraine attacks per month.",
+    "label": "4-14 migraine attacks per month",
+    "topic": "Condition"
+   },
+   {
+    "text": "Not receiving prophylactic treatment for migraine",
+    "label": "Not receiving prophylactic migraine treatment",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Sign informed consent",
+    "label": "Signs informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Pregnant or lactating patients.",
+    "label": "Pregnant or lactating",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Patients with another type of non-migraine headache.",
+    "label": "Another type of non-migraine headache",
+    "topic": "Condition"
+   },
+   {
+    "text": "Allergy to Sodium Valproate and/or Memantine",
+    "label": "Allergy to sodium valproate and/or memantine",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Being a carrier of systemic disease (infectious, immunological, or metabolic processes) or cardiovascular (myocardial, coronary, or valvular disease) prevents their participation in the study.",
+    "label": "Systemic (infectious, immunological, metabolic) or cardiovascular disease …",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "f2950ee43b": {
+  "patient": [
+   {
+    "label": "15-year-old boy",
+    "topic": "Age/Sex",
+    "src": "15-year-old boy"
+   },
+   {
+    "label": "Asthma diagnosed a year ago",
+    "topic": "Condition",
+    "src": "asthma diagnosed a year ago"
+   },
+   {
+    "label": "Didn't respond to the usual corticosteroid inhaler",
+    "topic": "Condition",
+    "src": "he didn't respond to the usual corticosteroid inhaler"
+   },
+   {
+    "label": "FEV1 60% of predicted",
+    "topic": "Tests",
+    "src": "forced expiratory volume in the first second (FEV1) of 60% of the predicted"
+   },
+   {
+    "label": "Previously on inhaled corticosteroids plus Zafirlukast",
+    "topic": "Treatment",
+    "src": "combination of inhaled corticosteroids and Zafirlukast"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "All patients' parents (or legal guardians) must sign and date an informed consent consistent with ICH-GCP guidelines and local legislation prior to participation in the trial. Where appropriate, participants should assent to enroll in the study.",
+    "label": "Parent/guardian informed consent (and assent where appropriate)",
+    "topic": "Other"
+   },
+   {
+    "text": "Male or female patients between 1 and 5 years of age.",
+    "label": "Male or female, aged 1 to 5 years",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "By a physician documented (at least 6 month) history of persistent asthma symptoms, including (but not limited to) wheezing, cough, and/or shortness of breath. (persistent = need for inhalation corticosteroid maintenance therapy to control asthma symptoms)",
+    "label": "Persistent asthma history ≥ 6 months (symptoms not limited to those listed)",
+    "topic": "Condition"
+   },
+   {
+    "text": "For patients aged 5 years and capable of performing technically acceptable Pulmonary Function tests (PFTs): documented impaired lung function (i.e. pre-bronchodilator Forced Expiratory Volume in 1 second (FEV1) is smaller or equal to 90% of predicted normal).",
+    "label": "Age 5 able to do PFTs: pre-bronchodilator FEV1 ≤ 90% of predicted",
+    "topic": "Tests"
+   },
+   {
+    "text": "All patients must have been on maintenance treatment with an inhaled corticosteroid at stable dose, either as mono treatment or in combination with another controller medication, for at least 4 weeks before Visit 1. 6.",
+    "label": "Stable inhaled corticosteroid dose for at least 4 weeks before Visit 1",
+    "topic": "Treatment"
+   }
+  ]
+ }
+}

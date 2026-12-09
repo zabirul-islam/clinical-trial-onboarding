@@ -1,0 +1,98 @@
+{
+ "fb29f0e34f": {
+  "patient": [
+   {
+    "label": "Male, age 49",
+    "topic": "Age/Sex",
+    "src": "49-year-old man"
+   },
+   {
+    "label": "Groin bulge above inguinal ligament, enlarges on cough",
+    "topic": "Condition",
+    "src": "A 49-year-old man comes to the office because of the bulging in his groin. Physical examination shows a swelling above the inguinal ligament. When the patient is asked to cough, the size of the bulge increases."
+   },
+   {
+    "label": "Swelling above inguinal ligament",
+    "topic": "Tests",
+    "src": "swelling above the inguinal ligament"
+   },
+   {
+    "label": "Mild dyslipidemia, controlled by lifestyle",
+    "topic": "Condition",
+    "src": "mild dyslipidemia, which is under control by lifestyle modifications"
+   },
+   {
+    "label": "Scheduled for elective laparoscopic hernia repair",
+    "topic": "Treatment",
+    "src": "scheduled to undergo elective laparoscopic hernia repair"
+   },
+   {
+    "label": "Does not smoke; occasional alcohol",
+    "topic": "Other",
+    "src": "He does not smoke, but drinks alcohol occasionally"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "18 years of age or older",
+    "label": "Age 18 or older",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Able to give informed consent",
+    "label": "Able to give informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Unilateral or bilateral inguinal hernia",
+    "label": "Unilateral or bilateral inguinal hernia",
+    "topic": "Condition"
+   },
+   {
+    "text": "Scheduled for elective inguinal hernia repair",
+    "label": "Scheduled for elective inguinal hernia repair",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Eligible to tolerate general anesthesia",
+    "label": "Eligible to tolerate general anesthesia",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Eligible to undergo minimally invasive inguinal hernia repair",
+    "label": "Eligible for minimally invasive inguinal hernia repair",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Diagnosed with benign prostate hyperplasia (BPH)",
+    "label": "Diagnosed with benign prostate hyperplasia (BPH)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Younger than 18 years old",
+    "label": "Younger than 18",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Unable to give informed consent",
+    "label": "Unable to give informed consent",
+    "topic": "Other"
+   },
+   {
+    "text": "Emergent inguinal hernia repairs ( acute incarceration or strangulation)",
+    "label": "Emergent hernia repair (acute incarceration or strangulation)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Unable to tolerate general anesthesia",
+    "label": "Unable to tolerate general anesthesia",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Not eligible for minimally invasive inguinal hernia repair",
+    "label": "Not eligible for minimally invasive hernia repair",
+    "topic": "Treatment"
+   }
+  ]
+ }
+}

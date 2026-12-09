@@ -1,0 +1,83 @@
+{
+ "b99ba25608": {
+  "patient": [
+   {
+    "label": "61-year-old man",
+    "topic": "Age/Sex",
+    "src": "61-year-old man"
+   },
+   {
+    "label": "Left-sided pleural effusion with nodular pleural thickening on CT",
+    "topic": "Tests",
+    "src": "CT scan shows a left-sided pleural effusion and nodular thickening of the pleura"
+   },
+   {
+    "label": "Bloody pleural fluid at thoracentesis",
+    "topic": "Tests",
+    "src": "CT scan shows a left-sided pleural effusion and nodular thickening of the pleura. The plural fluid was bloody on thoracentesis."
+   },
+   {
+    "label": "Biopsy: epithelioid cells with very long microvilli",
+    "topic": "Tests",
+    "src": "Biopsy shows proliferation of epithelioid-type cells with very long microvilli"
+   },
+   {
+    "label": "Nonproductive cough and progressive dyspnea",
+    "topic": "Condition",
+    "src": "nonproductive cough and progressive dyspnea"
+   },
+   {
+    "label": "Smokes 2 packs daily for 30 years",
+    "topic": "Other",
+    "src": "He smokes 2 packs of cigarettes daily for the past 30 years"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Age 18 years or older patients with single previous thoracentesis of a unilateral pleural exudate according to Lights criteria without malignant cells.",
+    "label": "Age ≥ 18; one prior thoracentesis of unilateral exudate, no malignant cells",
+    "topic": "Condition"
+   },
+   {
+    "text": "Lights Criteria: Pleural fluid protein/serum protein ratio greater than 0.5 pleural fluid LDH/serum LDH ratio greater than 0.6 Pleural fluid LDH greater than two-thirds the upper limits of the Laboratorys normal Serum LDH",
+    "label": "Light's: protein ratio > 0.5, LDH ratio > 0.6, fluid LDH > two-thirds upper normal",
+    "topic": "Tests"
+   },
+   {
+    "text": "Contrast enhanced CT of the Chest and abdomen performed",
+    "label": "Contrast-enhanced CT of chest and abdomen performed",
+    "topic": "Tests"
+   },
+   {
+    "text": "Clinical suspicion of cancer such as, but not limited to, weight loss, malaise, anemia",
+    "label": "Clinical suspicion of cancer, not limited to weight loss, malaise, anemia",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pet-CT results or former cancer diagnosis Informed consent",
+    "label": "PET-CT results or former cancer diagnosis; informed consent",
+    "topic": "Tests"
+   },
+   {
+    "text": "bilateral pleural effusions",
+    "label": "Bilateral pleural effusions",
+    "topic": "Condition"
+   },
+   {
+    "text": "known cause of pleural effusion",
+    "label": "Known cause of pleural effusion",
+    "topic": "Condition"
+   },
+   {
+    "text": "likely non-malignant course of a unilateral pleura effusion such as (but not restricted to) pneumonia, trauma, pleuritis, heart failure",
+    "label": "Likely non-malignant unilateral effusion (pneumonia, trauma, pleuritis, heart failure…)",
+    "topic": "Condition"
+   },
+   {
+    "text": "any contraindication to the study procedures",
+    "label": "Any contraindication to study procedures",
+    "topic": "Other"
+   }
+  ]
+ }
+}

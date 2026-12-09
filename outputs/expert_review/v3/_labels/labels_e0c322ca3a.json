@@ -1,0 +1,88 @@
+{
+ "e0c322ca3a": {
+  "patient": [
+   {
+    "label": "Male, age 17",
+    "topic": "Age/Sex",
+    "src": "17-year-old male"
+   },
+   {
+    "label": "Several months of right elbow pain",
+    "topic": "Condition",
+    "src": "several months of right elbow pain"
+   },
+   {
+    "label": "Pain at lateral elbow, on pressure over lateral epicondyle",
+    "topic": "Tests",
+    "src": "pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle"
+   },
+   {
+    "label": "Pain worse when making a fist with elbow straight",
+    "topic": "Tests",
+    "src": "The comprehensive evaluation shows pain on the lateral side of the elbow, made worse by pressure applied on the lateral epicondyle of the humerus and when making a fist with the elbow joint straightened."
+   },
+   {
+    "label": "Pain since last year",
+    "topic": "Condition",
+    "src": "has this pain since last year"
+   },
+   {
+    "label": "Several courses of physical therapy",
+    "topic": "Treatment",
+    "src": "had several courses of physical therapy"
+   },
+   {
+    "label": "Tried over-the-counter medications, limited relief",
+    "topic": "Treatment",
+    "src": "tried over-the-counter medications with limited relief"
+   },
+   {
+    "label": "Eczema; uses topical hydrocortisone",
+    "topic": "Treatment",
+    "src": "Medical history is notable for eczema, and current medications include a topical hydrocortisone ointment. He is sexually active with his girlfriend and uses condoms."
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Patients aged 18 years and up",
+    "label": "Age ≥ 18",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Pain at the lateral side of the elbow",
+    "label": "Pain at lateral side of elbow",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pain at the lateral epicondyle during resisted dorsiflexion of the wrist with the elbow in full extension",
+    "label": "Lateral epicondyle pain on resisted wrist dorsiflexion, elbow fully extended",
+    "topic": "Tests"
+   },
+   {
+    "text": "Pain for longer than 3 months",
+    "label": "Pain for longer than 3 months",
+    "topic": "Condition"
+   },
+   {
+    "text": "Previous operations (including previous steroid injections for the disorder)",
+    "label": "Previous operations (including previous steroid injections for it)",
+    "topic": "Treatment"
+   },
+   {
+    "text": "Nerve entrapment",
+    "label": "Nerve entrapment",
+    "topic": "Condition"
+   },
+   {
+    "text": "Pregnancy and while breast-feeding",
+    "label": "Pregnant or breast-feeding",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Presence of systemic neuromuscular disorders such as myasthenia gravis",
+    "label": "Systemic neuromuscular disorders such as myasthenia gravis",
+    "topic": "Condition"
+   }
+  ]
+ }
+}

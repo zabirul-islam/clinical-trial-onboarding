@@ -7,7 +7,7 @@
 ## Setup
 
 - Local: `/Users/zabir/Desktop/Clinical-Trial` (git, origin = github.com/zabirul-islam/clinical-trial-onboarding)
-- Server: `islamm11@zabi-nvidia-gpu.bme.rpi.edu:~/Desktop/islamm11/avatar_trial_onboarding` (NVIDIA GB10, conda env `avatar_trial`)
+- Server: `user@gpu-server:~/Desktop/islamm11/avatar_trial_onboarding` (NVIDIA GB10, conda env `avatar_trial`)
 - SSH: key auth installed and verified (one-time password use; no password stored).
 - Server was **not** a git repo → initialized in place, fetched origin/main, index-only reset, then **per-file** restore of an inventoried divergence list (no blanket reset). Pre-overwrite backup: `~/server_pre_sync_backup_2026-06-12.tar.gz` (24 files).
 

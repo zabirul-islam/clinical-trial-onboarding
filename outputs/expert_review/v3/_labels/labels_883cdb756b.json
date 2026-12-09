@@ -1,0 +1,78 @@
+{
+ "883cdb756b": {
+  "patient": [
+   {
+    "label": "33-year-old woman",
+    "topic": "Age/Sex",
+    "src": "33-year-old woman"
+   },
+   {
+    "label": "Hashimoto disease, on levothyroxine",
+    "topic": "Treatment",
+    "src": "She uses levothyroxine because of the previously diagnosed Hashimoto disease"
+   },
+   {
+    "label": "Primary adrenal insufficiency (Addison disease)",
+    "topic": "Condition",
+    "src": "primary adrenal insufficiency (Addison disease)"
+   },
+   {
+    "label": "No cortisol rise after ACTH",
+    "topic": "Tests",
+    "src": "Measurement of serum cortisol before and after administration of exogenous adrenocorticotropic hormone (ACTH) shows no difference in the levels."
+   },
+   {
+    "label": "Starting stable glucocorticoid replacement",
+    "topic": "Treatment",
+    "src": "Stable glucocorticoid replacement therapy starts for her"
+   },
+   {
+    "label": "No other medical conditions; no tobacco, alcohol, or drugs",
+    "topic": "Other",
+    "src": "She has no other medical conditions and does not use tobacco, alcohol, or illicit drugs"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "patients with Addison's disease",
+    "label": "Addison's disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "Type 1 diabetes",
+    "label": "Type 1 diabetes",
+    "topic": "Condition"
+   },
+   {
+    "text": "malignant disease",
+    "label": "Malignant disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "pregnant women",
+    "label": "Pregnant women",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "cardiac disease",
+    "label": "Cardiac disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "lung disease",
+    "label": "Lung disease",
+    "topic": "Condition"
+   },
+   {
+    "text": "neuromuscular diseases",
+    "label": "Neuromuscular diseases",
+    "topic": "Condition"
+   },
+   {
+    "text": "pharmacological treatment with glucocorticoids or drugs that interfere with cortisol metabolism (anti-epileptics, rifampicin, St Johns wart, oral estrogens, antidepressives).",
+    "label": "Glucocorticoids or drugs interfering with cortisol metabolism…",
+    "topic": "Treatment"
+   }
+  ]
+ }
+}

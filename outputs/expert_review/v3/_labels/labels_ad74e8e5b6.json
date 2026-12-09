@@ -1,0 +1,108 @@
+{
+ "ad74e8e5b6": {
+  "patient": [
+   {
+    "label": "Age 78, male",
+    "topic": "Age/Sex",
+    "src": "78 year-old male"
+   },
+   {
+    "label": "History of BPH with multiple urological procedures",
+    "topic": "Condition",
+    "src": "h/o BPH s/p multiple urological procedures"
+   },
+   {
+    "label": "Prior suprapubic prostatectomy",
+    "topic": "Treatment",
+    "src": "s/p Suprapubic prostatectomy"
+   },
+   {
+    "label": "Bladder scan showed 360cc residual",
+    "topic": "Tests",
+    "src": "bladder scan showed 360cc residual"
+   },
+   {
+    "label": "Severe 2cm bulbar urethral stricture on cystoscopy",
+    "topic": "Condition",
+    "src": "Urology was consulted, performed a flexible cystoscopy in the ICU and found severe 2cm bulbar urethral stricture."
+   },
+   {
+    "label": "Stricture awaiting surgical repair",
+    "topic": "Treatment",
+    "src": "the stricture surgically fixed"
+   }
+  ],
+  "criteria": [
+   {
+    "text": "Adult males (18-year-old and more)",
+    "label": "Adult males (18 years and older)",
+    "topic": "Age/Sex"
+   },
+   {
+    "text": "Suffering bothersome LUTS or urinary retention secondary to BPH",
+    "label": "Bothersome LUTS or urinary retention secondary to BPH",
+    "topic": "Condition"
+   },
+   {
+    "text": "Cystoscopic examination documenting the predominant middle lobe prostatic adenoma that is considered to be the primary cause of BOO.",
+    "label": "Cystoscopy showing predominant middle lobe adenoma as primary cause of BOO",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patients neurogenic lower urinary tract dysfunction (Neurogenic Bladder)",
+    "label": "Neurogenic lower urinary tract dysfunction (neurogenic bladder)",
+    "topic": "Condition"
+   },
+   {
+    "text": "Not competent to give consent and/or inability to provide answers to the questionnaire",
+    "label": "Not competent to consent and/or unable to answer the questionnaire",
+    "topic": "Other"
+   },
+   {
+    "text": "Patient who refuse to participate in the study",
+    "label": "Refuses to participate",
+    "topic": "Other"
+   },
+   {
+    "text": "Patients without a median lobe",
+    "label": "Without a median lobe",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients who have a large prostate (more than 120 g on trans-abdominal ultrasound prostate sizing).",
+    "label": "Large prostate (more than 120 g on trans-abdominal ultrasound)",
+    "topic": "Tests"
+   },
+   {
+    "text": "Patients who have renal impairment secondary to BPH",
+    "label": "Renal impairment secondary to BPH",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with proven or suspicion of prostate cancer based on clinical examination and/or PSA level",
+    "label": "Proven or suspected prostate cancer on clinical exam and/or PSA",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with refractory hematuria secondary to BPH",
+    "label": "Refractory hematuria secondary to BPH",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with urethral strictures",
+    "label": "Urethral strictures",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with bladder cancer",
+    "label": "Bladder cancer",
+    "topic": "Condition"
+   },
+   {
+    "text": "Patients with history of pelvic radiotherapy",
+    "label": "History of pelvic radiotherapy",
+    "topic": "Treatment"
+   }
+  ]
+ }
+}
