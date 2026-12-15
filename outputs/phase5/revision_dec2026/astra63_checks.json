@@ -1,0 +1,78 @@
+{
+ "incomplete_pairs": [
+  {
+   "case_id": "case_trec2021_036",
+   "backbone": "Qwen__Qwen2.5-7B-Instruct",
+   "gpt4o": -1.0,
+   "sonnet": 0.0
+  },
+  {
+   "case_id": "case_trec2022_023",
+   "backbone": "Qwen__Qwen2.5-3B-Instruct",
+   "gpt4o": 0.0,
+   "sonnet": -1.0
+  }
+ ],
+ "consensus": {
+  "all684": [
+   12,
+   684
+  ],
+  "complete": [
+   12,
+   682
+  ],
+  "either_complete": [
+   92,
+   682
+  ]
+ },
+ "schema_valid_n": 448,
+ "consensus_excl_design": [
+  12,
+  594
+ ],
+ "consensus_orig_trec": [
+  8,
+  384
+ ],
+ "paired_minus_B4_top1_common_protocol": {
+  "B1_multi_rag": {
+   "n_pairs": 227,
+   "stories": 83,
+   "diff": 0.45374449339207046,
+   "ci95": [
+    0.3333333333333333,
+    0.5763562931572267
+   ]
+  },
+  "B2_prompt_guard": {
+   "n_pairs": 228,
+   "stories": 83,
+   "diff": 0.36403508771929827,
+   "ci95": [
+    0.24766243880729863,
+    0.48095687331536385
+   ]
+  },
+  "B3_citation_enforced": {
+   "n_pairs": 227,
+   "stories": 83,
+   "diff": 0.43171806167400884,
+   "ci95": [
+    0.33193091395850377,
+    0.5362950816835109
+   ]
+  },
+  "B1_oracle": {
+   "n_pairs": 228,
+   "stories": 83,
+   "diff": 0.33771929824561403,
+   "ci95": [
+    0.21949959685547268,
+    0.45133065555460083
+   ]
+  }
+ },
+ "n_stories_in_baseline_pairs": 83
+}

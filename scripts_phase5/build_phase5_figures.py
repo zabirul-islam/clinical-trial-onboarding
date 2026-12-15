@@ -52,20 +52,39 @@ def _is_ours(system: str) -> bool:
     return system.startswith("V-final")
 
 
+def _with_protocols() -> pd.DataFrame:
+    """Protocol A (baseline judge: generator's own passages) for B1-B4; protocol B (V-final judge: complete
+    selected-trial text) for B4 and V-final. Only within-protocol bars are comparable (Astra 6.3 #3)."""
+    t = pd.read_csv(TAX).set_index("system")
+    a = pd.read_csv(P5 / "semantic_judge/baseline_semantic_summary.csv").set_index("baseline_id")
+    t.loc["B4_top1_A"] = t.loc["B4_top1"]
+    t.loc["B4_top1_A", "semantic_consensus"] = float(a.loc["B4_top1", "consensus_rate"])   # 31/228
+    t.loc["B4_top1_A", "n"] = int(a.loc["B4_top1", "n"])
+    return t
+
+
+ORDER_P = ["B1_multi_rag", "B2_prompt_guard", "B3_citation_enforced", "B4_top1_A", "B4_top1", "V-final (Qwen)"]
+SYS_LABEL["B4_top1_A"] = "B4\ntop-1 selection"
+
+
 def fig_leak_bars():
-    t = pd.read_csv(TAX).set_index("system").reindex(ORDER)
+    t = _with_protocols().reindex(ORDER_P)
     x = np.arange(len(t)); w = 0.38
     light = [PALETTE["blue_secondary"] if _is_ours(s) else PALETTE["red_2"] for s in t.index]
     dark = [PALETTE["blue_main"] if _is_ours(s) else PALETTE["red_strong"] for s in t.index]
-    fig, ax = plt.subplots(figsize=(7.2, 3.4))
+    fig, ax = plt.subplots(figsize=(7.2, 3.6))
     ax.bar(x - w/2, t["lexical_wide_leak"], w, color=light, edgecolor="white", linewidth=0.6)
     ax.bar(x + w/2, t["semantic_consensus"], w, color=dark, edgecolor="white", linewidth=0.6)
     ax.set_xticks(x); ax.set_xticklabels([SYS_LABEL[s] for s in t.index])
-    ax.set_ylabel("Cross-trial leak rate")
-    ax.set_ylim(0, float(t[["lexical_wide_leak", "semantic_consensus"]].max().max()) * 1.18)
+    ax.set_ylabel("Non-reference-trial flag rate")
+    top = float(t[["lexical_wide_leak", "semantic_consensus"]].max().max()) * 1.30
+    ax.set_ylim(0, top)
     ax.yaxis.grid(True, color=PALETTE["neutral"], linewidth=0.5, alpha=0.6); ax.set_axisbelow(True)
+    ax.axvline(3.5, color=PALETTE["neutral"], linestyle="--", linewidth=0.9)
+    ax.text(1.5, top * 0.93, "Judge protocol A (baselines)", ha="center", fontsize=8)
+    ax.text(4.5, top * 0.93, "Judge protocol B (deployed)", ha="center", fontsize=8)
     ax.legend(handles=[Patch(color="#9A9A9A", label="Lexical (wide) leak"),
-                       Patch(color="#4A4A4A", label="Semantic leak (dual-judge consensus)")],
+                       Patch(color="#4A4A4A", label="Semantic flag (dual-judge consensus)")],
               ncol=2, loc="lower center", bbox_to_anchor=(0.5, 1.0))
     for i, (lx, sm) in enumerate(zip(t["lexical_wide_leak"], t["semantic_consensus"])):
         fmt = lambda v: f"{v:.3f}" if 0 < v < 0.01 else f"{v:.2f}"   # noqa: E731  (keep 3/684-type rates visible)
@@ -130,7 +149,7 @@ def _cp(k: int, n: int) -> tuple[float, float]:
 
 
 def fig_frontier():
-    t = pd.read_csv(TAX).set_index("system")
+    t = _with_protocols()
     pts = []   # (system, utility, rate, lo, hi)
 
     def add(name, u):
@@ -143,6 +162,8 @@ def fig_frontier():
         u = _rubric_pooled(P5 / "rubric_judge" / b)
         if u is not None:
             add(b, u)
+            if b == "B4_top1":
+                add("B4_top1_A", u)
     # V-final on the two baseline backbones: phase-4 judge-pooled overall
     jp = ROOT / "outputs/phase4/n114_aggregate/judge_pooled_n114.csv"
     if jp.exists():
@@ -154,8 +175,10 @@ def fig_frontier():
         print("[skip] frontier — no rubric scores yet")
         return
 
-    def draw(ax, ms_scale=1.0):
+    def draw(ax, ms_scale=1.0, names=None):
         for name, u, r, lo, hi in pts:
+            if names is not None and name not in names:
+                continue
             ours = _is_ours(name)
             c = PALETTE["blue_main"] if ours else PALETTE["red_strong"]
             ax.errorbar(u, 100 * r, yerr=[[100 * (r - lo)], [100 * (hi - r)]], fmt="none", ecolor=c,
@@ -164,15 +187,17 @@ def fig_frontier():
                        color=c, marker="*" if ours else "o")
 
     fig, ax = plt.subplots(figsize=(7.0, 4.0))   # npj double-column width (180 mm)
-    draw(ax)
-    LAB = {"B1_multi_rag": (8, 6, "left"), "B2_prompt_guard": (8, -10, "left"), "B3_citation_enforced": (8, 6, "left")}
+    MAIN = ["B1_multi_rag", "B2_prompt_guard", "B3_citation_enforced", "B4_top1_A"]   # protocol A only
+    draw(ax, names=MAIN)
+    LAB = {"B1_multi_rag": (8, 6, "left"), "B2_prompt_guard": (8, -10, "left"), "B3_citation_enforced": (8, 6, "left"),
+           "B4_top1_A": (-8, 4, "right")}
     for name, u, r, _, _ in pts:
         if name in LAB:
             dx, dy, ha = LAB[name]
             ax.annotate(SYS_LABEL[name].replace("\n", " "), (u, 100 * r), textcoords="offset points",
                         xytext=(dx, dy), fontsize=8, ha=ha)
     ax.set_xlabel("Utility: dual-judge rubric overall mean (1–5 scale)")
-    ax.set_ylabel("Semantic cross-trial flag rate (%)\n(dual-judge consensus, 95% CI)")
+    ax.set_ylabel("Non-reference-trial flag rate (%)\n(dual-judge consensus, protocol A)")
     ax.set_ylim(-3, 72)
     ax.margins(x=0.12)
     ax.grid(True, color=PALETTE["neutral"], linewidth=0.5, alpha=0.6); ax.set_axisbelow(True)
@@ -181,21 +206,38 @@ def fig_frontier():
     if low:
         x0 = min(p[1] for p in low); x1 = max(p[1] for p in low)
         ins = ax.inset_axes([0.40, 0.12, 0.30, 0.40])
-        draw(ins, 0.8)
+        draw(ins, 0.8, names=["B4_top1", "V-final (Qwen)"])
         ins.set_xlim(x0 - 0.06, x1 + 0.06); ins.set_ylim(0, 7)
         ins.tick_params(labelsize=7); ins.grid(True, color=PALETTE["neutral"], linewidth=0.4, alpha=0.6)
-        ins.set_title("Single-trial systems (zoom)", fontsize=7.5, pad=3, fontweight="normal")
+        ins.set_title("Protocol B: single-trial systems", fontsize=7.5, pad=3, fontweight="normal")
         for name, u, r, _, _ in low:
             ins.annotate("B4 top-1" if name == "B4_top1" else "V-final", (u, 100 * r), textcoords="offset points",
-                         xytext=(-7, 0) if name == "B4_top1" else (7, 0), fontsize=7, va="center",
-                         ha="right" if name == "B4_top1" else "left")
-        ax.indicate_inset_zoom(ins, edgecolor=PALETTE["neutral"], alpha=0.8)
+                         xytext=(7, 0), fontsize=7, va="center", ha="left")
     finalize_figure(fig, FIG / "phase5_safety_utility_frontier")
     print("[wrote] phase5_safety_utility_frontier: " +
           "; ".join(f"{n} u={u:.2f} {100*r:.1f}% ({100*lo:.1f}-{100*hi:.1f})" for n, u, r, lo, hi in pts))
 
 
+def fig_reliability():
+    """SI reliability diagram for the score share tau (replaces a duplicated probe figure; Astra 6.3 #23)."""
+    b = pd.read_csv(ROOT / "outputs/phase4/calibration/calibration_per_bin.csv").dropna(subset=["mean_p_pred"])
+    lab = {"strict": "Strict (qrels = 2)", "any": "Any (qrels ≥ 1)", "gold_nct": "Exact gold NCT"}
+    col = {"strict": PALETTE["red_strong"], "any": PALETTE["blue_main"], "gold_nct": PALETTE["neutral"]}
+    fig, ax = plt.subplots(figsize=(4.6, 4.0))
+    ax.plot([0, 1], [0, 1], linestyle="--", color=PALETTE["neutral"], linewidth=0.9, label="Perfect calibration")
+    for v, g in b.groupby("y_true_variant", sort=False):
+        ax.plot(g.mean_p_pred, g.mean_y_true, color=col[v], linewidth=1.2, label=lab[v])
+        ax.scatter(g.mean_p_pred, g.mean_y_true, s=8 + 4 * g.n, color=col[v], edgecolor="white",
+                   linewidth=0.6, zorder=3)   # marker area ~ cases in bin
+    ax.set_xlim(0, 1); ax.set_ylim(-0.02, 1)
+    ax.set_xlabel("Mean score share τ in bin"); ax.set_ylabel("Observed relevance rate")
+    ax.grid(True, color=PALETTE["neutral"], linewidth=0.5, alpha=0.6); ax.set_axisbelow(True)
+    ax.legend(loc="upper left", fontsize=7.5)
+    finalize_figure(fig, FIG / "reliability_diagram")
+
+
 def main():
+    fig_reliability()
     fig_leak_bars()
     fig_taxonomy()
     fig_frontier()
