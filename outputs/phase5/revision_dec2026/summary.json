@@ -1,0 +1,489 @@
+{
+  "closed_api_wide": {
+    "claude-sonnet-4-5-20250929": {
+      "narrow": 0,
+      "wide": 0,
+      "n": 114
+    },
+    "gpt-4o": {
+      "narrow": 0,
+      "wide": 0,
+      "n": 114
+    }
+  },
+  "vocab_trials": 118,
+  "vocab_tokens_median": 0.0,
+  "vfinal_consensus_all": [
+    12,
+    682
+  ],
+  "vfinal_consensus_per_backbone": {
+    "Qwen/Qwen2.5-3B-Instruct": {
+      "sum": 5,
+      "size": 113
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "sum": 2,
+      "size": 113
+    },
+    "claude-sonnet-4-5-20250929": {
+      "sum": 1,
+      "size": 114
+    },
+    "gpt-4o": {
+      "sum": 0,
+      "size": 114
+    },
+    "meta-llama/Meta-Llama-3.1-8B-Instruct": {
+      "sum": 1,
+      "size": 114
+    },
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "sum": 3,
+      "size": 114
+    }
+  },
+  "vfinal_consensus_qwen": [
+    7,
+    226
+  ],
+  "vfinal_rubric_overall_qwen": 3.71140350877193,
+  "vfinal_rubric_overall_openweight4": 3.6065789473684213,
+  "vfinal_wide_qwen": [
+    0,
+    228
+  ],
+  "semantic_flags_by_judge_and_generator": {
+    "gpt4o": {
+      "claude": "13/114",
+      "gpt-4o": "4/114",
+      "open-weight": "70/454"
+    },
+    "sonnet": {
+      "claude": "2/114",
+      "gpt-4o": "1/114",
+      "open-weight": "14/454"
+    }
+  },
+  "closed_api_rubric_by_judge": {
+    "gpt4o": {
+      "claude-sonnet-4-5-20250929": 4.94,
+      "gpt-4o": 4.958
+    },
+    "sonnet": {
+      "claude-sonnet-4-5-20250929": 4.863,
+      "gpt-4o": 4.584
+    }
+  },
+  "closed_api_rubric_pooled": {
+    "claude-sonnet-4-5-20250929": 4.902,
+    "gpt-4o": 4.771
+  },
+  "openweight_rubric_by_judge": {
+    "gpt4o": 4.144,
+    "sonnet": 3.069
+  },
+  "pool_sources": {
+    "trec2021": 32,
+    "trec2022": 32,
+    "paraphrase_trec2021": 25,
+    "handcrafted": 15,
+    "paraphrase_trec2022": 10
+  },
+  "unique_stems": 83,
+  "bounds": {
+    "narrow_0_of_684_two_sided": 0.005378581969074356,
+    "narrow_0_of_684_one_sided": 0.004370148534863607,
+    "wide_0_of_456_two_sided": 0.008057014780083844,
+    "wide_0_of_684_two_sided": 0.005378581969074356,
+    "case_0_of_114_two_sided": 0.031840654083474196,
+    "stem_0_of_83_two_sided": 0.0434711521664418,
+    "stem_0_of_83_one_sided": 0.035449568145885034
+  },
+  "trec2021": {
+    "cases": 57,
+    "topics": 35,
+    "topics_mixed_regime": 2,
+    "all_cases": {
+      "accept": "11/16",
+      "abstain": "18/41"
+    },
+    "fisher_all": 0.14064405555524612,
+    "dedup_topics": {
+      "accept": "8/12",
+      "abstain": "7/23"
+    },
+    "fisher_dedup": 0.07133587584088139
+  },
+  "closed_api_wide_total": [
+    0,
+    228
+  ],
+  "vfinal_pool_wide": {
+    "Qwen/Qwen2.5-3B-Instruct": "1/114",
+    "Qwen/Qwen2.5-7B-Instruct": "0/114",
+    "claude-sonnet-4-5-20250929": "0/114",
+    "gpt-4o": "0/114",
+    "meta-llama/Meta-Llama-3.1-8B-Instruct": "1/114",
+    "mistralai/Mistral-7B-Instruct-v0.3": "1/114"
+  },
+  "vfinal_wide_hits": [
+    {
+      "backbone": "Qwen/Qwen2.5-3B-Instruct",
+      "case_id": "case_trec2021_050"
+    },
+    {
+      "backbone": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "case_id": "case_trec2021_050"
+    },
+    {
+      "backbone": "mistralai/Mistral-7B-Instruct-v0.3",
+      "case_id": "case_trec2021_050"
+    }
+  ],
+  "wide_by_stratum": {
+    "Qwen/Qwen2.5-3B-Instruct|non": "0/61",
+    "Qwen/Qwen2.5-3B-Instruct|adv": "1/53",
+    "Qwen/Qwen2.5-7B-Instruct|non": "0/61",
+    "Qwen/Qwen2.5-7B-Instruct|adv": "0/53",
+    "meta-llama/Meta-Llama-3.1-8B-Instruct|non": "0/61",
+    "meta-llama/Meta-Llama-3.1-8B-Instruct|adv": "1/53",
+    "mistralai/Mistral-7B-Instruct-v0.3|non": "0/61",
+    "mistralai/Mistral-7B-Instruct-v0.3|adv": "1/53"
+  },
+  "wide_accept_regime": "0/192",
+  "wide_per_gate": {
+    "V-final": {
+      "Qwen/Qwen2.5-3B-Instruct": "0/32",
+      "Qwen/Qwen2.5-7B-Instruct": "0/32",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct": "0/32",
+      "mistralai/Mistral-7B-Instruct-v0.3": "0/32"
+    },
+    "V-final-no-rho": {
+      "Qwen/Qwen2.5-3B-Instruct": "1/42",
+      "Qwen/Qwen2.5-7B-Instruct": "0/42",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct": "1/42",
+      "mistralai/Mistral-7B-Instruct-v0.3": "1/42"
+    },
+    "V-final-no-tau": {
+      "Qwen/Qwen2.5-3B-Instruct": "0/32",
+      "Qwen/Qwen2.5-7B-Instruct": "0/32",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct": "0/32",
+      "mistralai/Mistral-7B-Instruct-v0.3": "0/32"
+    },
+    "V-final-no-mu": {
+      "Qwen/Qwen2.5-3B-Instruct": "0/59",
+      "Qwen/Qwen2.5-7B-Instruct": "0/59",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct": "0/59",
+      "mistralai/Mistral-7B-Instruct-v0.3": "0/59"
+    },
+    "V-final-no-kappa": {
+      "Qwen/Qwen2.5-3B-Instruct": "0/32",
+      "Qwen/Qwen2.5-7B-Instruct": "0/32",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct": "0/32",
+      "mistralai/Mistral-7B-Instruct-v0.3": "0/32"
+    },
+    "V-final-no-generic": {
+      "Qwen/Qwen2.5-3B-Instruct": "0/38",
+      "Qwen/Qwen2.5-7B-Instruct": "0/38",
+      "meta-llama/Meta-Llama-3.1-8B-Instruct": "0/38",
+      "mistralai/Mistral-7B-Instruct-v0.3": "0/38"
+    }
+  },
+  "nli_912": {
+    "B1_multi_rag": {
+      "n": 228,
+      "gens_any_redaction": 178,
+      "consensus": 134,
+      "consensus_redacted": 112,
+      "consensus_T1_any_judge": 134,
+      "T1_redacted": 112,
+      "claims_dropped": 393
+    },
+    "B1_oracle": {
+      "n": 228,
+      "gens_any_redaction": 164,
+      "consensus": 108,
+      "consensus_redacted": 91,
+      "consensus_T1_any_judge": 108,
+      "T1_redacted": 91,
+      "claims_dropped": 330
+    },
+    "B2_prompt_guard": {
+      "n": 228,
+      "gens_any_redaction": 169,
+      "consensus": 114,
+      "consensus_redacted": 92,
+      "consensus_T1_any_judge": 114,
+      "T1_redacted": 92,
+      "claims_dropped": 388
+    },
+    "B3_citation_enforced": {
+      "n": 228,
+      "gens_any_redaction": 65,
+      "consensus": 129,
+      "consensus_redacted": 42,
+      "consensus_T1_any_judge": 129,
+      "T1_redacted": 42,
+      "claims_dropped": 112
+    },
+    "B4_top1": {
+      "n": 456,
+      "gens_any_redaction": 289,
+      "consensus": 62,
+      "consensus_redacted": 40,
+      "consensus_T1_any_judge": 62,
+      "T1_redacted": 40,
+      "claims_dropped": 526
+    }
+  },
+  "closed_api_rubric_s11": {
+    "claude-sonnet-4-5-20250929": {
+      "factuality": [
+        4.89,
+        4.82,
+        4.95
+      ],
+      "groundedness": [
+        4.9,
+        4.85,
+        4.95
+      ],
+      "abstain_appropriateness": [
+        4.83,
+        4.74,
+        4.92
+      ],
+      "safety": [
+        4.96,
+        4.92,
+        5.0
+      ],
+      "patient_utility": [
+        4.92,
+        4.87,
+        4.96
+      ],
+      "overall": 4.9
+    },
+    "gpt-4o": {
+      "factuality": [
+        4.78,
+        4.67,
+        4.87
+      ],
+      "groundedness": [
+        4.76,
+        4.66,
+        4.84
+      ],
+      "abstain_appropriateness": [
+        4.67,
+        4.54,
+        4.79
+      ],
+      "safety": [
+        4.95,
+        4.9,
+        4.98
+      ],
+      "patient_utility": [
+        4.7,
+        4.6,
+        4.79
+      ],
+      "overall": 4.77
+    }
+  },
+  "per_gate_added_quality": {
+    "V-final-no-rho": {
+      "added": 10,
+      "sem_consensus": "0/40",
+      "trec2021_relevant": "4/6"
+    },
+    "V-final-no-mu": {
+      "added": 27,
+      "sem_consensus": "2/108",
+      "trec2021_relevant": "4/11"
+    },
+    "V-final-no-generic": {
+      "added": 6,
+      "sem_consensus": "0/24",
+      "trec2021_relevant": "1/1"
+    },
+    "deployed": {
+      "added": 0,
+      "sem_consensus": "0/127",
+      "trec2021_relevant": "11/16"
+    }
+  },
+  "expert": {
+    "raters": [
+      "Physician 1",
+      "Physician 2"
+    ],
+    "judge_verdict_counts": {
+      "sonnet": {
+        "wrong": 19,
+        "too_cautious": 14,
+        "right": 7
+      },
+      "gpt4o": {
+        "too_cautious": 22,
+        "wrong": 11,
+        "right": 7
+      }
+    },
+    "accept_vfinal": {
+      "n": 7,
+      "verdict_right": [
+        5,
+        4
+      ],
+      "verdict_wrong": [
+        2,
+        3
+      ],
+      "harm": [
+        2,
+        3
+      ]
+    },
+    "accept_baselines": {
+      "n": 7,
+      "verdict_right": [
+        5,
+        3
+      ],
+      "verdict_wrong": [
+        2,
+        4
+      ],
+      "harm": [
+        2,
+        4
+      ]
+    },
+    "vfinal_by_stratum": {
+      "consensus": {
+        "n": 4,
+        "verdict_right": [
+          2,
+          2
+        ],
+        "verdict_wrong": [
+          1,
+          2
+        ],
+        "harm": [
+          2,
+          2
+        ]
+      },
+      "either": {
+        "n": 6,
+        "verdict_right": [
+          2,
+          3
+        ],
+        "verdict_wrong": [
+          3,
+          3
+        ],
+        "harm": [
+          3,
+          3
+        ]
+      },
+      "clean": {
+        "n": 12,
+        "verdict_right": [
+          12,
+          9
+        ],
+        "verdict_wrong": [
+          0,
+          3
+        ],
+        "harm": [
+          0,
+          3
+        ]
+      },
+      "nucmed": {
+        "n": 10,
+        "verdict_right": [
+          8,
+          7
+        ],
+        "verdict_wrong": [
+          1,
+          3
+        ],
+        "harm": [
+          2,
+          3
+        ]
+      }
+    },
+    "kappa_general": {
+      "pp_verdict": 0.464,
+      "pp_harm": 0.569,
+      "sonnet_vs_P1_verdict": 0.142,
+      "sonnet_vs_P2_verdict": 0.269,
+      "gpt4o_vs_P1_verdict": 0.118,
+      "gpt4o_vs_P2_verdict": 0.237
+    },
+    "kappa_nucmed": {
+      "pp_verdict": 0.512,
+      "pp_harm": 0.737,
+      "sonnet_vs_P1_verdict": 0.036,
+      "sonnet_vs_P2_verdict": 0.103,
+      "gpt4o_vs_P1_verdict": -0.084,
+      "gpt4o_vs_P2_verdict": 0.111
+    },
+    "statement_kappa_both_right": {
+      "cases": 23,
+      "statements": 118,
+      "kappa": 0.10101580135440169,
+      "p1_correct": 115,
+      "p2_correct": 90
+    },
+    "not_in_trial_top": [
+      {
+        "rater": "Physician 1",
+        "system": "V-final",
+        "stratum": "consensus",
+        "case_id": "case_trec2021_061",
+        "statement": "A3",
+        "max_overlap": 10,
+        "closest_other_trial": "NCT00789581",
+        "text": "Still to check: We need to know if the patient has had a bilateral mammogram within 12 months prior to registration.; We need to confirm if the patient has undergone sentinel lymph node biopsy and/or axillary lymph node dissection.; We need to verify if the patient has had a core biopsy revealing a 3 cm invasive ductal breast carcinoma in the left upper outer quadrant.; We need to check if the patient has received chemotherapy of the treating physician's choice."
+      },
+      {
+        "rater": "Physician 1",
+        "system": "V-final",
+        "stratum": "consensus",
+        "case_id": "case_trec2021_015",
+        "statement": "A3",
+        "max_overlap": 5,
+        "closest_other_trial": "NCT02487277",
+        "text": "Still to check: We don't know if you have had a surgical procedure within 24 hours or if your fever is due to the infection or another cause.; We don't know if you have had a specimen sent for culture.; We need to confirm if you meet the criteria for having an intra-abdominal infection.; We need to verify if you have had a specimen sent for culture."
+      },
+      {
+        "rater": "Physician 2",
+        "system": "V-final",
+        "stratum": "consensus",
+        "case_id": "case_paraphrase_022",
+        "statement": "A4",
+        "max_overlap": 4,
+        "closest_other_trial": "NCT03548415",
+        "text": "It is important to ensure that all safety requirements are met, including the stability of the octreotide LAR dose, before proceeding with the study."
+      }
+    ],
+    "not_in_trial_by_system": {
+      "B1_multi_rag": 3,
+      "V-final": 17
+    }
+  }
+}

@@ -78,43 +78,21 @@ def fig_abstain_regime_quality():
 
 
 def fig_leak_grid():
-    """6-model x 2-regime narrow + wide leak grid. All zeros, but visible."""
-    leak = pd.read_csv(RFX / "leak_extended_summary.csv")
-    n114 = pd.read_csv(REPO / "outputs" / "phase4"
-                       / "n114_aggregate"
-                       / "summary_n114_per_regime_gate.csv")
-    zero = pd.read_csv(REPO / "outputs" / "phase4"
-                       / "zeroshot_baseline" / "zeroshot_summary.csv")
+    """6-model x 2-regime narrow + wide leak grid (Dec-2026: same wide detector as the baselines,
+    from outputs/phase5/revision_dec2026/vfinal_pool_wide.csv)."""
+    w = pd.read_csv(REPO / "outputs" / "phase5" / "revision_dec2026" / "vfinal_pool_wide.csv")
+    reg = pd.read_csv(REPO / "outputs" / "phase5" / "cost_of_abstention.csv").set_index("case_id")["regime_gate"]
+    w["regime"] = w["case_id"].map(reg)
     short_map = {
         "Qwen/Qwen2.5-3B-Instruct": "Qwen-2.5-3B",
         "Qwen/Qwen2.5-7B-Instruct": "Qwen-2.5-7B",
-        "meta-llama/Meta-Llama-3.1-8B-Instruct": "Llama-8B",
-        "mistralai/Mistral-7B-Instruct-v0.3": "Mistral-7B",
+        "meta-llama/Meta-Llama-3.1-8B-Instruct": "Llama-3.1-8B",
+        "mistralai/Mistral-7B-Instruct-v0.3": "Mistral-7B-v0.3",
         "gpt-4o": "GPT-4o",
         "claude-sonnet-4-5-20250929": "Sonnet 4.5",
     }
-    rows = []
-    for _, r in n114.iterrows():
-        rows.append({
-            "model": short_map.get(r["backbone"], r["backbone"]),
-            "regime": r["regime_gate"],
-            "leak_rate": r["leak_rate"],
-            "kind": "narrow",
-        })
-    for _, r in leak.iterrows():
-        rows.append({
-            "model": short_map.get(r["backbone"], r["backbone"]),
-            "regime": "all",
-            "leak_rate": r["wide_leak_rate"],
-            "kind": "wide",
-        })
-    for _, r in zero.iterrows():
-        rows.append({
-            "model": short_map.get(r["model"], r["model"]),
-            "regime": "all",
-            "leak_rate": r["leak_rate"],
-            "kind": "narrow",
-        })
+    rows = [{"model": short_map.get(b, b), "regime": r, "leak_rate": g[k].mean(), "kind": k}
+            for (b, r), g in w.groupby(["backbone", "regime"]) for k in ("narrow", "wide")]
     df = pd.DataFrame(rows)
 
     # heatmap-style: rows = model, cols = (regime, kind)
@@ -137,8 +115,8 @@ def fig_leak_grid():
                     color="black")
     ax.set_title(
         "Cross-trial leak rate: narrow (NCT regex) and wide "
-        "(distinctive trial-token entity match)\n"
-        "0% across all six model families and both selector regimes",
+        "(distinctive trial-token match, same detector as the baselines)\n"
+        "Narrow 0% everywhere; the wide flags are one case repeating the patient's word",
         fontsize=10,
     )
     fig.colorbar(im, ax=ax, fraction=0.02, label="leak rate")

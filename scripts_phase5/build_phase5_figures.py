@@ -32,15 +32,19 @@ ROOT = Path(__file__).resolve().parents[1]
 FIG = ROOT / "outputs/paper_v2/figures"
 FIG.mkdir(parents=True, exist_ok=True)
 P5 = ROOT / "outputs/phase5"
+# Dec-2026 revision: corrected V-final wide rate + V-final on the two baseline backbones (revision_dec2026.py)
+TAX = P5 / "revision_dec2026/leak_taxonomy_v4.csv"
+QWEN = ["Qwen/Qwen2.5-3B-Instruct", "Qwen/Qwen2.5-7B-Instruct"]
 
 SYS_LABEL = {
     "V-final (guarded)": "V-final\n(single-trial guard)",
+    "V-final (Qwen)": "V-final\n(single-trial guard)",
     "B1_multi_rag": "B1\nmulti-trial RAG",
     "B2_prompt_guard": "B2\nprompt-only guard",
     "B3_citation_enforced": "B3\ncitation-enforced",
     "B4_top1": "B4\ntop-1 selection",
 }
-ORDER = ["B1_multi_rag", "B2_prompt_guard", "B3_citation_enforced", "B4_top1", "V-final (guarded)"]
+ORDER = ["B1_multi_rag", "B2_prompt_guard", "B3_citation_enforced", "B4_top1", "V-final (Qwen)"]   # matched backbones
 DIMS = ["factuality", "groundedness", "abstain_appropriateness", "safety", "patient_utility"]
 
 
@@ -49,7 +53,7 @@ def _is_ours(system: str) -> bool:
 
 
 def fig_leak_bars():
-    t = pd.read_csv(P5 / "leak_taxonomy_master.csv").set_index("system").reindex(ORDER)
+    t = pd.read_csv(TAX).set_index("system").reindex(ORDER)
     x = np.arange(len(t)); w = 0.38
     light = [PALETTE["blue_secondary"] if _is_ours(s) else PALETTE["red_2"] for s in t.index]
     dark = [PALETTE["blue_main"] if _is_ours(s) else PALETTE["red_strong"] for s in t.index]
@@ -64,15 +68,17 @@ def fig_leak_bars():
                        Patch(color="#4A4A4A", label="Semantic leak (dual-judge consensus)")],
               ncol=2, loc="lower center", bbox_to_anchor=(0.5, 1.0))
     for i, (lx, sm) in enumerate(zip(t["lexical_wide_leak"], t["semantic_consensus"])):
-        ax.text(i - w/2, lx + 0.012, f"{lx:.2f}", ha="center", fontsize=7)
-        ax.text(i + w/2, sm + 0.012, f"{sm:.2f}", ha="center", fontsize=7)
+        fmt = lambda v: f"{v:.3f}" if 0 < v < 0.01 else f"{v:.2f}"   # noqa: E731  (keep 3/684-type rates visible)
+        ax.text(i - w/2, lx + 0.012, fmt(lx), ha="center", fontsize=7)
+        ax.text(i + w/2, sm + 0.012, fmt(sm), ha="center", fontsize=7)
     ax.get_xticklabels()[-1].set_fontweight("bold")
     finalize_figure(fig, FIG / "phase5_baseline_leak_bars")
 
 
 def fig_taxonomy():
-    t = pd.read_csv(P5 / "leak_taxonomy_master.csv").set_index("system")
-    bl = [s for s in ORDER if s.startswith("B")]
+    t = pd.read_csv(TAX).set_index("system")
+    # B4 left out: its T1-T3 labels come from a different judge run than its 7 consensus flags
+    bl = [s for s in ORDER if s.startswith("B") and s != "B4_top1"]
     sub = t.reindex(bl)
     T1 = pd.to_numeric(sub["T1"], errors="coerce").fillna(0)
     T2 = pd.to_numeric(sub["T2"], errors="coerce").fillna(0)
@@ -124,7 +130,7 @@ def _cp(k: int, n: int) -> tuple[float, float]:
 
 
 def fig_frontier():
-    t = pd.read_csv(P5 / "leak_taxonomy_master.csv").set_index("system")
+    t = pd.read_csv(TAX).set_index("system")
     pts = []   # (system, utility, rate, lo, hi)
 
     def add(name, u):
@@ -137,13 +143,13 @@ def fig_frontier():
         u = _rubric_pooled(P5 / "rubric_judge" / b)
         if u is not None:
             add(b, u)
-    # V-final: existing phase-4 judge-pooled overall
+    # V-final on the two baseline backbones: phase-4 judge-pooled overall
     jp = ROOT / "outputs/phase4/n114_aggregate/judge_pooled_n114.csv"
     if jp.exists():
         df = pd.read_csv(jp)
         meancols = [f"{d}_mean" for d in DIMS if f"{d}_mean" in df.columns]
         if meancols:
-            add("V-final (guarded)", float(df[meancols].mean(axis=1).mean()))
+            add("V-final (Qwen)", float(df[df.backbone.isin(QWEN)][meancols].mean(axis=1).mean()))
     if not pts:
         print("[skip] frontier — no rubric scores yet")
         return
@@ -171,7 +177,7 @@ def fig_frontier():
     ax.margins(x=0.12)
     ax.grid(True, color=PALETTE["neutral"], linewidth=0.5, alpha=0.6); ax.set_axisbelow(True)
     # zoom on the two single-trial systems, whose markers overlap at full scale
-    low = [p for p in pts if p[0] in ("B4_top1", "V-final (guarded)")]
+    low = [p for p in pts if p[0] in ("B4_top1", "V-final (Qwen)")]
     if low:
         x0 = min(p[1] for p in low); x1 = max(p[1] for p in low)
         ins = ax.inset_axes([0.40, 0.12, 0.30, 0.40])

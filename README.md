@@ -28,11 +28,11 @@ evidence-control baselines on the same pool, and had two blinded physicians rate
 
 | Measure | Result |
 |---|---|
-| Lexical cross-trial leakage, narrow NCT detector | 0 / 684 (upper 95% bound 0.54% pooled, 3.2% clustered) |
-| Lexical leakage, wide detector (open-weight backbones) | 0 / 456 |
+| Lexical cross-trial leakage, narrow NCT detector | 0 / 684 (upper 95% bound 0.54%; 4.3% clustered by 83 patient stories) |
+| Lexical leakage, wide detector (same implementation as baselines) | 3 / 684, all one case repeating the patient's own word; 0 / 192 in the accept regime |
 | Semantic flags, both LLM judges agree | 12 / 684 (1.75%); none confirmed as cross-trial content on author review |
 | Multi-trial retrieval, prompt-only guard, citation enforcement | flagged in 50.0–59.0% of generations |
-| Both single-trial systems (top-1 selection, deployed pipeline) | flagged in 3.1% (7/228 each, same two backbones) |
+| Both single-trial systems (top-1 selection, deployed pipeline) | flagged in 3.1% (7/228 top-1, 7/226 deployed; Qwen-2.5-3B and Qwen-2.5-7B) |
 | Two blinded physicians, 40 answers | 30 and 24 verdicts right; 9 and 16 potentially harmful, all "possibly" or "likely eligible" verdicts |
 | Physician–physician agreement | verdict κ 0.48, harm κ 0.61 |
 | LLM judge vs. physician, verdict κ | 0.07–0.22 |
@@ -91,6 +91,7 @@ Steps that need no GPU and no API key (they read the frozen bundle):
 | Table 5, Fig. 5, Supplementary Tables S19–S20 (clinical review) | `python scripts_phase5/expert_results_v3.py` · `python scripts_phase5/fig_expert_two_raters.py` |
 | Cost of abstention and top-1 relevance by regime (Results) | `python scripts_phase5/cost_of_abstention.py` |
 | Baseline lexical audit (Table 1, lexical column) | `python scripts_phase5/audit_baseline_leaks.py` |
+| Dec-2026 revision re-analysis: matched wide detector, bounds, pool composition, self-preference, NLI on baselines | `python scripts_phase5/revision_dec2026.py` → `outputs/phase5/revision_dec2026/` |
 | Baseline comparison, taxonomy and safety–utility figures (Figs. 2, 4, 6) | `python scripts_phase5/build_phase5_figures.py` |
 | Per-gate ablation (Table 3) | `python scripts_phase4/per_gate_ablation.py` |
 | Adversarial subset (Table 4) | `python scripts_phase4/adversarial_subset_analysis.py` |
